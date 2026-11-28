@@ -41144,5 +41144,30 @@
     "price_text": null,
     "audience": [],
     "_default_type": "other"
+  },
+  {
+    "id": "amoca-2026-11-27-black-friglaze-a-family-workshop-5ecdf78edd",
+    "venue_id": "amoca",
+    "title": "Black FriGlaze! – A Family Workshop",
+    "description": "Friday, November 27, 2026 • 11:30 AM–12:30 PM • In Person • $35-$50 Join AMOCA this Black Friday for a family-friendly glaze workshop, painting and decorating pottery on your choice of prepared bisqued bowls, cups, or plates. Participants will learn different glazing techniques for high-fired ceramics like dipping, waxing, and layering colors. Our instructors will show you how to get lovely colors and teach creative techniques for customizing your bowl, cup, or plate. We’ll then dip your piece in clear glaze and kiln fire so your personalized bowl, cup, or plate will be food and drink safe. Projects will be ready for pick up 1–2 weeks after the class. AMOCA’s family workshops are for all ages and everyone is welcome! Both adults and children will be given supplies to participate in the art",
+    "event_type": "workshop",
+    "start": "2026-11-27T11:30:00-08:00",
+    "end": "2026-11-27T12:30:00-08:00",
+    "all_day": false,
+    "url": "https://www.amoca.org/calendar/",
+    "image": null,
+    "artists": [],
+    "location_override": null,
+    "source": "amoca.org",
+    "scraped_at": "2026-11-27T17:19:24+00:00",
+    "event_types": [
+      "workshop"
+    ],
+    "is_free": null,
+    "price_text": "$35–$50",
+    "audience": [
+      "family"
+    ],
+    "_default_type": "other"
   }
 ]
