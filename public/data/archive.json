@@ -18547,6 +18547,30 @@
     "_default_type": "other"
   },
   {
+    "id": "joan-2026-09-12-saodat-ismailova-other-light-at-western-d51cd37bcb",
+    "venue_id": "joan",
+    "title": "Saodat Ismailova, Other Light at Western Front",
+    "description": "",
+    "event_type": "exhibition",
+    "start": "2026-09-12",
+    "end": "2026-11-28",
+    "all_day": true,
+    "url": "https://joanlosangeles.org/",
+    "image": null,
+    "artists": [],
+    "location_override": null,
+    "source": "joanlosangeles.org",
+    "scraped_at": "2026-11-27T17:18:38+00:00",
+    "event_types": [
+      "exhibition"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other",
+    "_asserted_type": "exhibition"
+  },
+  {
     "id": "pvac-2026-09-12-malaga-cove-art-on-the-lawn-show-debe289d7b",
     "venue_id": "pvac",
     "title": "Malaga Cove Art on the Lawn Show",
@@ -41146,6 +41170,36 @@
     "_default_type": "other"
   },
   {
+    "id": "la_phil-2026-11-27-home-alone-in-concert-f3536f7248",
+    "venue_id": "la_phil",
+    "title": "Home Alone in Concert",
+    "description": "",
+    "event_type": "performance",
+    "start": "2026-11-27",
+    "end": "2026-11-28",
+    "all_day": true,
+    "url": "https://www.laphil.com/events/instances/1py8126p/2026-11-27/home-alone-in-concert-2026",
+    "image": "https://images.baskercdn.com/laphil/media/v/1781134914732/HomeAloneInConcert2-1-Hero-1200x1000.png?w=250&h=250&f=cover&fx=50&fy=50",
+    "artists": [],
+    "location_override": null,
+    "source": "laphil.com",
+    "scraped_at": "2026-11-27T17:19:12+00:00",
+    "event_types": [
+      "performance"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "performance",
+    "_run": true,
+    "run_count": 2,
+    "run_dates": [
+      "2026-11-27",
+      "2026-11-28"
+    ],
+    "recurrence_note": "2 performances · Nov 27 – Nov 28"
+  },
+  {
     "id": "amoca-2026-11-27-black-friglaze-a-family-workshop-5ecdf78edd",
     "venue_id": "amoca",
     "title": "Black FriGlaze! – A Family Workshop",
@@ -41169,5 +41223,100 @@
       "family"
     ],
     "_default_type": "other"
+  },
+  {
+    "id": "academy_museum-2026-11-28-calm-morning-stopmotion-stories-of-famil-996371075f",
+    "venue_id": "academy_museum",
+    "title": "Calm Morning: Stop-Motion Stories of Family",
+    "description": "",
+    "event_type": "screening",
+    "start": "2026-11-28T09:00:00-08:00",
+    "end": "2026-11-28T13:00:00-08:00",
+    "all_day": false,
+    "url": "https://www.academymuseum.org/en/programs/detail/calm-morning-stop-motion-stories-of-family-01a11db5-5683-d01b-cf83-f1c3cb7c39ac",
+    "image": "https://images.ctfassets.net/m3qyzuwrf176/3NeGR97lHXIHXcZtWRK2oO/3cf94dce4c7cd97400a8587fdcc15302/Calm_Morning_Animation_and_Family.jpg",
+    "artists": [],
+    "location_override": null,
+    "source": "academymuseum.org",
+    "scraped_at": "2026-11-28T16:01:58+00:00",
+    "event_types": [
+      "screening"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [
+      "family"
+    ],
+    "_default_type": "screening"
+  },
+  {
+    "id": "ica_la-2026-11-28-day-without-art-2026-seeds-in-a-dying-co-c752aeb5cd",
+    "venue_id": "ica_la",
+    "title": "Day With(out) Art 2026: seeds in a dying colony",
+    "description": "",
+    "event_type": "screening",
+    "start": "2026-11-28T11:00:00-08:00",
+    "end": null,
+    "all_day": false,
+    "url": "https://www.theicala.org/en/events/3838-day-with-out-art-2026-seeds-in-a-dying-colony",
+    "image": null,
+    "artists": [],
+    "location_override": null,
+    "source": "theicala.org",
+    "scraped_at": "2026-11-28T16:01:50+00:00",
+    "event_types": [
+      "screening"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other",
+    "_asserted_type": "screening"
+  },
+  {
+    "id": "academy_museum-2026-11-28-gremlins-2f6bd218ae",
+    "venue_id": "academy_museum",
+    "title": "Gremlins",
+    "description": "",
+    "event_type": "screening",
+    "start": "2026-11-28T11:00:00-08:00",
+    "end": "2026-11-28T12:30:00-08:00",
+    "all_day": false,
+    "url": "https://www.academymuseum.org/en/programs/detail/gremlins-019fceba-f20a-417b-ed3c-bd5163cf63fa",
+    "image": "https://images.ctfassets.net/m3qyzuwrf176/j8bZDsHHMqsM8lfJW2osX/09f3026a01d77e507b49ffee250eca70/Nov28_GREMLINS_FamilyMatinee1MHL.png",
+    "artists": [],
+    "location_override": null,
+    "source": "academymuseum.org",
+    "scraped_at": "2026-11-28T16:01:58+00:00",
+    "event_types": [
+      "screening"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "screening"
+  },
+  {
+    "id": "academy_museum-2026-11-29-europe-51-0fd1a54547",
+    "venue_id": "academy_museum",
+    "title": "Europe ’51",
+    "description": "",
+    "event_type": "screening",
+    "start": "2026-11-28T19:30:00-08:00",
+    "end": "2026-11-28T22:30:00-08:00",
+    "all_day": false,
+    "url": "https://www.academymuseum.org/en/programs/detail/europe-51-019fcebb-d046-d251-bb9d-d238cf827fbb",
+    "image": "https://images.ctfassets.net/m3qyzuwrf176/5Z0E6blH5ZgLIMKqIFXGIE/aa65540c37a7dbdc13af6118c5d1108d/Nov28_EUROPA_51_Rossellini2.jpg",
+    "artists": [],
+    "location_override": null,
+    "source": "academymuseum.org",
+    "scraped_at": "2026-11-28T16:01:58+00:00",
+    "event_types": [
+      "screening"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "screening"
   }
 ]
