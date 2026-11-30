@@ -33659,6 +33659,53 @@
     "_default_type": "other"
   },
   {
+    "id": "pasadena_playhouse-2026-11-04-passing-strange-5eb5e56fb2",
+    "venue_id": "pasadena_playhouse",
+    "title": "Passing Strange",
+    "description": "",
+    "event_type": "performance",
+    "start": "2026-11-04",
+    "end": "2026-11-29",
+    "all_day": true,
+    "url": "https://www.pasadenaplayhouse.org/show_event/passing-strange-4/",
+    "image": null,
+    "artists": [],
+    "location_override": null,
+    "source": "pasadenaplayhouse.org",
+    "scraped_at": "2026-11-07T13:49:09+00:00",
+    "event_types": [
+      "performance"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "performance",
+    "_run": true,
+    "run_count": 25,
+    "run_dates": [
+      "2026-11-04",
+      "2026-11-05",
+      "2026-11-06",
+      "2026-11-07",
+      "2026-11-11",
+      "2026-11-12",
+      "2026-11-13",
+      "2026-11-14",
+      "2026-11-15",
+      "2026-11-18",
+      "2026-11-19",
+      "2026-11-20",
+      "2026-11-21",
+      "2026-11-22",
+      "2026-11-24",
+      "2026-11-25",
+      "2026-11-27",
+      "2026-11-28",
+      "2026-11-29"
+    ],
+    "recurrence_note": "25 performances · Nov 4 – Nov 29"
+  },
+  {
     "id": "hammer-2026-11-04-lunchtime-art-talk-on-mavis-pusey-1c52dd80b7",
     "venue_id": "hammer",
     "title": "Lunchtime Art Talk on Mavis Pusey",
@@ -35853,6 +35900,47 @@
     "price_text": null,
     "audience": [],
     "_default_type": "other"
+  },
+  {
+    "id": "geffen_playhouse-2026-11-11-purpose-7644e2a1cf",
+    "venue_id": "geffen_playhouse",
+    "title": "Purpose",
+    "description": "",
+    "event_type": "performance",
+    "start": "2026-11-11",
+    "end": "2026-11-29",
+    "all_day": true,
+    "url": "https://www.geffenplayhouse.org/tickets/",
+    "image": null,
+    "artists": [],
+    "location_override": null,
+    "source": "geffenplayhouse.org",
+    "scraped_at": "2026-11-12T02:58:14+00:00",
+    "event_types": [
+      "performance"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "performance",
+    "_run": true,
+    "run_count": 13,
+    "run_dates": [
+      "2026-11-11",
+      "2026-11-12",
+      "2026-11-13",
+      "2026-11-14",
+      "2026-11-15",
+      "2026-11-18",
+      "2026-11-19",
+      "2026-11-20",
+      "2026-11-21",
+      "2026-11-22",
+      "2026-11-27",
+      "2026-11-28",
+      "2026-11-29"
+    ],
+    "recurrence_note": "13 performances · Nov 11 – Nov 29"
   },
   {
     "id": "wende-2026-11-11-wellness-wednesday-returns-november-18-700da9935f",
@@ -41225,6 +41313,36 @@
     "_default_type": "other"
   },
   {
+    "id": "la_phil-2026-11-28-elf-in-concert-4eafdf6f71",
+    "venue_id": "la_phil",
+    "title": "Elf in Concert",
+    "description": "",
+    "event_type": "performance",
+    "start": "2026-11-28",
+    "end": "2026-11-29",
+    "all_day": true,
+    "url": "https://www.laphil.com/events/instances/11j63r3g/2026-11-28/elf-in-concert",
+    "image": "https://images.baskercdn.com/laphil/media/v/1793996693962/elf-poster.avif?w=250&h=250&f=cover&fx=50&fy=50",
+    "artists": [],
+    "location_override": null,
+    "source": "laphil.com",
+    "scraped_at": "2026-11-28T16:02:41+00:00",
+    "event_types": [
+      "performance"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "performance",
+    "_run": true,
+    "run_count": 2,
+    "run_dates": [
+      "2026-11-28",
+      "2026-11-29"
+    ],
+    "recurrence_note": "2 performances · Nov 28 – Nov 29"
+  },
+  {
     "id": "academy_museum-2026-11-28-calm-morning-stopmotion-stories-of-famil-996371075f",
     "venue_id": "academy_museum",
     "title": "Calm Morning: Stop-Motion Stories of Family",
@@ -41297,6 +41415,29 @@
     "_default_type": "screening"
   },
   {
+    "id": "molaa-2026-11-28-molaa-store-holiday-sale-museum-store-su-b6e1eccd2e",
+    "venue_id": "molaa",
+    "title": "MOLAA Store Holiday Sale & Museum Store Sunday",
+    "description": "Celebrate the holiday shopping season with MOLAA Store on November 28 and 29! Enjoy 10% off purchases in person and online. MOLAA members receive an additional 10% discount. Discover art-inspired gifts and shop while supporting the museum.",
+    "event_type": "other",
+    "start": "2026-11-28T11:00:00-08:00",
+    "end": "2026-11-29T18:00:00-08:00",
+    "all_day": false,
+    "url": "https://molaa.org/events/2026/12/29/museumstoresunday",
+    "image": "https://images.squarespace-cdn.com/content/v1/59b9c2b7d2b8570174037c16/1619545731521-U5KDIFZEXLM8XYWU44TX/Tienda-Thumbnail-Website.png",
+    "artists": [],
+    "location_override": "Museum of Latin American Art, 628 Alamitos Avenue",
+    "source": "molaa.org",
+    "scraped_at": "2026-11-29T16:04:09+00:00",
+    "event_types": [
+      "other"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other"
+  },
+  {
     "id": "academy_museum-2026-11-29-europe-51-0fd1a54547",
     "venue_id": "academy_museum",
     "title": "Europe ’51",
@@ -41318,5 +41459,169 @@
     "price_text": null,
     "audience": [],
     "_default_type": "screening"
+  },
+  {
+    "id": "museum_of_tolerance-2026-11-29-aviyah-farkas-5b9d0c2d42",
+    "venue_id": "museum_of_tolerance",
+    "title": "Aviyah Farkas",
+    "description": "",
+    "event_type": "other",
+    "start": "2026-11-29",
+    "end": "2026-11-29",
+    "all_day": true,
+    "url": "https://museumoftolerance.com/event/wtt-speaker-karen-roseman-3-0",
+    "image": null,
+    "artists": [],
+    "location_override": null,
+    "source": "museumoftolerance.com",
+    "scraped_at": "2026-11-28T16:02:09+00:00",
+    "event_types": [
+      "other"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other"
+  },
+  {
+    "id": "museum_of_tolerance-2026-11-29-eva-perlman-e8a6cf0894",
+    "venue_id": "museum_of_tolerance",
+    "title": "Eva Perlman",
+    "description": "",
+    "event_type": "other",
+    "start": "2026-11-29",
+    "end": "2026-11-29",
+    "all_day": true,
+    "url": "https://museumoftolerance.com/event/wtt-speaker-priscilla-schneider-2-0-0",
+    "image": null,
+    "artists": [],
+    "location_override": null,
+    "source": "museumoftolerance.com",
+    "scraped_at": "2026-11-28T16:02:09+00:00",
+    "event_types": [
+      "other"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other"
+  },
+  {
+    "id": "huntington-2026-11-29-mandarin-tour-this-land-is-ba14b33dac",
+    "venue_id": "huntington",
+    "title": "Mandarin Tour: THIS LAND IS ...",
+    "description": "",
+    "event_type": "tour",
+    "start": "2026-11-29",
+    "end": null,
+    "all_day": true,
+    "url": "https://www.huntington.org/event/chinese-tour-this-land-is",
+    "image": "https://www.huntington.org/_next/image?url=https%3A%2F%2Fcms.huntington.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fevent_tombstone%2Fpublic%2Frail%2FHU13U3SF.jpg%3Fh%3Dd73728dc%26itok%3DU6zK7HZv&w=3840&q=75",
+    "artists": [],
+    "location_override": null,
+    "source": "huntington.org",
+    "scraped_at": "2026-11-28T16:01:53+00:00",
+    "event_types": [
+      "tour"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other"
+  },
+  {
+    "id": "wende-2026-11-29-family-day-stomp-rockets-ced892bda2",
+    "venue_id": "wende",
+    "title": "Family Day: Stomp Rockets",
+    "description": "Families and young visitors design, build, and launch their own stomp rockets in the garden. Space-themed snacks, including Tang and astronaut ice cream, join the usual Family Day activities. The program takes place outdoors in the garden, so please dress for the weather.",
+    "event_type": "fair",
+    "start": "2026-11-29T13:30:00-08:00",
+    "end": "2026-11-29T16:00:00-08:00",
+    "all_day": false,
+    "url": "https://wendemuseum.org/event/family-day-stomp-rockets/",
+    "image": "https://wendemuseum.org/wp-content/uploads/2026/11/Family_Day_Stomp_Rockets_16x9.jpg",
+    "artists": [],
+    "location_override": null,
+    "source": "wendemuseum.org",
+    "scraped_at": "2026-11-29T16:04:08+00:00",
+    "event_types": [
+      "fair"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [
+      "family"
+    ],
+    "_default_type": "other"
+  },
+  {
+    "id": "molaa-2026-11-29-film-screening-the-virgin-of-quarry-lake-315c1e56c9",
+    "venue_id": "molaa",
+    "title": "Film Screening: The Virgin of Quarry Lake\" and Conversation with Producer Tomás Eloy Muñoz Lázaro",
+    "description": "Film Screening: The Virgin of Quarry Lake\" and Conversation with Producer Tomás Eloy Muñoz Lázaro",
+    "event_type": "screening",
+    "start": "2026-11-29T15:00:00-08:00",
+    "end": "2026-11-29T17:30:00-08:00",
+    "all_day": false,
+    "url": "https://molaa.org/events/2026/11/29/film-screening",
+    "image": "https://images.squarespace-cdn.com/content/v1/59b9c2b7d2b8570174037c16/1697241691425-8568Z4OH6BERLCYT7CQ7/Film-Screening-Graphic.jpg",
+    "artists": [],
+    "location_override": "Museum of Latin American Art, 628 Alamitos Avenue",
+    "source": "molaa.org",
+    "scraped_at": "2026-11-29T16:04:09+00:00",
+    "event_types": [
+      "screening",
+      "lecture"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other"
+  },
+  {
+    "id": "academy_museum-2026-11-30-fear-la-paura-in-4k-15eb693d61",
+    "venue_id": "academy_museum",
+    "title": "Fear (La Paura) in 4K",
+    "description": "",
+    "event_type": "screening",
+    "start": "2026-11-29T18:30:00-08:00",
+    "end": "2026-11-29T22:30:00-08:00",
+    "all_day": false,
+    "url": "https://www.academymuseum.org/en/programs/detail/fear-019fcebe-17ab-0bb5-1708-5843377f4226",
+    "image": "https://images.ctfassets.net/m3qyzuwrf176/7hEqC51o9bb4bdLY43bX0W/1b4129775969c3c5cf90ecb04376259f/Fear-_La-Paura_-in-4K.jpg",
+    "artists": [],
+    "location_override": null,
+    "source": "academymuseum.org",
+    "scraped_at": "2026-11-29T16:04:18+00:00",
+    "event_types": [
+      "screening"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "screening"
+  },
+  {
+    "id": "calarts-2026-11-30-school-of-music-visiting-artist-ben-wynn-6e6b936ff0",
+    "venue_id": "calarts",
+    "title": "School of Music Visiting Artist - Ben Wynn",
+    "description": "",
+    "event_type": "other",
+    "start": "2026-11-30T10:00:00-08:00",
+    "end": null,
+    "all_day": false,
+    "url": "https://calarts.edu/calarts-events/school-music-visiting-artist-ben-wynn",
+    "image": null,
+    "artists": [],
+    "location_override": null,
+    "source": "calarts.edu",
+    "scraped_at": "2026-11-29T16:04:43+00:00",
+    "event_types": [
+      "other"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other"
   }
 ]
