@@ -1,7 +1,7 @@
 {
  "v2|18th_street|events|https://www.18thstreet.org/events/|rendered": {
-  "at": "2026-11-29T16:04:12+00:00",
-  "hash": "fae8dbaf9b1a416b0ba2",
+  "at": "2026-12-02T04:11:40+00:00",
+  "hash": "987c5302e309d854a87e",
   "items": []
  },
  "v2|a_noise_within|events|https://www.anoisewithin.org/2026-27-season-those-better-angels/": {
@@ -181,8 +181,8 @@
   ]
  },
  "v2|artcenter|events|https://www.artcenter.edu/about/exhibitions/overview.html": {
-  "at": "2026-11-30T20:02:36+00:00",
-  "hash": "9512d7628d567d5f6db1",
+  "at": "2026-12-02T04:12:35+00:00",
+  "hash": "1b4f7eb41ac2808153e9",
   "items": [
    {
     "description": "Created in collaboration with artist collective, Torolab. The unique exhibition examines the dynamics of life across the political and physical boundaries of the US/Mexico border.",
@@ -270,20 +270,9 @@
   ]
  },
  "v2|beyond_baroque|events|https://www.beyondbaroque.org/": {
-  "at": "2026-11-29T16:04:43+00:00",
-  "hash": "5cbb1117b909c5489f37",
+  "at": "2026-12-02T04:12:12+00:00",
+  "hash": "e4ff34cffd74555da9c2",
   "items": [
-   {
-    "description": "A community writing workshop in which participants are asked to bring 2-3 pages of fiction to read and receive feedback.",
-    "end_date": null,
-    "image": "https://images.squarespace-cdn.com/content/v1/6962a4f3a17cc84c40eccde8/1768084968743-SSGDEN17AUDESV6L70C8/1.png",
-    "kind": "event",
-    "price_text": null,
-    "start_date": "2026-11-30",
-    "start_time": null,
-    "title": "Monday Night Fiction Workshop with Raquel Baker",
-    "url": "https://www.beyondbaroque.org/calendar/monday-night-workshop8-17-tk445-6d8ng-ent4e-66gd3-fxsal-kgry5-5ngr3-zj4bm-nyrac-pdxhb-hbp2n-9n336-98ehr-3kr7k"
-   },
    {
     "description": "The West Coast's longest-running free poetry workshop welcomes new and seasoned poets to share new work and provide feedback.",
     "end_date": null,
@@ -307,7 +296,7 @@
     "url": "https://www.beyondbaroque.org/calendar/skulls-stairs"
    },
    {
-    "description": "A Reading with Jen Siraganian",
+    "description": null,
     "end_date": null,
     "image": "https://images.squarespace-cdn.com/content/v1/6962a4f3a17cc84c40eccde8/1794359079125-BQAXL9F7XAIJAGON5294/dec4IG+%281%29.png",
     "kind": "event",
@@ -318,7 +307,7 @@
     "url": "https://www.beyondbaroque.org/calendar/a-reading-with-jen-siraganian"
    },
    {
-    "description": "A Reading with Charlotte Ward",
+    "description": null,
     "end_date": null,
     "image": "https://images.squarespace-cdn.com/content/v1/6962a4f3a17cc84c40eccde8/1794610243959-113V4ANJGCSA6C4U4ZOZ/dec5IG.png",
     "kind": "event",
@@ -329,7 +318,7 @@
     "url": "https://www.beyondbaroque.org/calendar/a-reading-with-charlotte-ward"
    },
    {
-    "description": "An Evening with What Books Press",
+    "description": null,
     "end_date": null,
     "image": "https://images.squarespace-cdn.com/content/v1/6962a4f3a17cc84c40eccde8/1793925795470-97D2CRHL5WPTNWYPO2BT/whatbookspress.png",
     "kind": "event",
@@ -340,7 +329,7 @@
     "url": "https://www.beyondbaroque.org/calendar/an-evening-with-what-books-press"
    },
    {
-    "description": "A community writing workshop in which participants are asked to bring 2-3 pages of fiction to read and receive feedback.",
+    "description": "A community writing workshop in which participants are asked to bring 2-3 pages of fiction to read and receive feedback. Facilitated by Raquel Baker via Zoom. Registration required.",
     "end_date": null,
     "image": "https://images.squarespace-cdn.com/content/v1/6962a4f3a17cc84c40eccde8/1768084968743-SSGDEN17AUDESV6L70C8/1.png",
     "kind": "event",
@@ -362,7 +351,7 @@
     "url": "https://www.beyondbaroque.org/calendar/wednesday-night-poetry-workshop8-17-dd9xz-mztaz-ybd4y-gpmej-55jw5-6t324-4tafx-xkzd6-4jwfx-a3t9b-ag9hr-4pb2k-kmrpg-23mre-7z7hk-brnkf"
    },
    {
-    "description": "La Di DADA",
+    "description": null,
     "end_date": null,
     "image": "https://images.squarespace-cdn.com/content/v1/6962a4f3a17cc84c40eccde8/1794183588935-N2NB0W8DS96YZAFII1P3/dec11.jpg",
     "kind": "event",
@@ -373,9 +362,20 @@
     "url": "https://www.beyondbaroque.org/calendar/la-di-dada"
    },
    {
+    "description": null,
+    "end_date": null,
+    "image": "https://images.squarespace-cdn.com/content/v1/6962a4f3a17cc84c40eccde8/1790386667261-1GFMANJNYEG4VHSXIR00/dylanlandisIG+%281%29.jpg",
+    "kind": "event",
+    "price_text": null,
+    "start_date": "2026-12-12",
+    "start_time": null,
+    "title": "Fiction & Memoir Generative Surge",
+    "url": "https://www.beyondbaroque.org/calendar/fiction-memoir-generative-surge"
+   },
+   {
     "description": "Mike Kelley Gallery exhibition on view November 7, 2026 - January 16, 2027.",
     "end_date": "2027-01-16",
-    "image": null,
+    "image": "https://images.squarespace-cdn.com/content/v1/6962a4f3a17cc84c40eccde8/43cde167-0180-414c-818a-c74302f0497f/EVgallery.jpg",
     "kind": "exhibition",
     "price_text": null,
     "start_date": "2026-11-07",
@@ -469,8 +469,8 @@
   ]
  },
  "v2|cap_ucla|events|https://cap.ucla.edu/calendar": {
-  "at": "2026-11-22T15:09:34+00:00",
-  "hash": "e369f03a857ca99c974f",
+  "at": "2026-12-02T04:13:13+00:00",
+  "hash": "8c99d4fa5c4df9f5e651",
   "items": [
    {
     "description": "With Andrew Yee and Rothko String Quartet.",
@@ -528,18 +528,18 @@
     "url": "https://cap.ucla.edu/event/pussy-king-pirates"
    },
    {
-    "description": "School matinee performance for grades 6-12 with Vijay Iyer.",
+    "description": "School matinee performance for grades 6-12 featuring Jennifer Koh and Vijay Iyer.",
     "end_date": null,
     "image": "https://cap.ucla.edu/sites/default/files/styles/event_teaser/public/2026-08/900x600_DFSjennifervijay.jpg?itok=7q8yqpoz",
     "kind": "event",
     "price_text": null,
     "start_date": "2027-01-15",
     "start_time": "10:45",
-    "title": "JENNIFER KOH, violin",
+    "title": "design-sharing-jennifer-koh-and-vijay-iyer",
     "url": "https://cap.ucla.edu/event/design-sharing-jennifer-koh-and-vijay-iyer"
    },
    {
-    "description": "Jennifer Koh, violin and Vijay Iyer, composer, piano.",
+    "description": "Jennifer Koh and Vijay Iyer live performance.",
     "end_date": null,
     "image": "https://cap.ucla.edu/sites/default/files/styles/event_teaser/public/2026-06/900x600_vijayjennifer.jpg?itok=rdmh-LQI",
     "kind": "event",
@@ -550,7 +550,7 @@
     "url": "https://cap.ucla.edu/event/jennifer-koh-and-vijay-iyer"
    },
    {
-    "description": "Live theater performance.",
+    "description": "La Comète Films and Théâtre Aleph live performance.",
     "end_date": "2027-01-23",
     "image": "https://cap.ucla.edu/sites/default/files/styles/event_teaser/public/2026-06/900x600_cuervo.jpg?itok=LhWMcCe0",
     "kind": "event",
@@ -561,7 +561,7 @@
     "url": "https://cap.ucla.edu/event/cuervo"
    },
    {
-    "description": "Live performance at Freud Playhouse.",
+    "description": "Kronos Quartet live performance at Freud Playhouse.",
     "end_date": null,
     "image": "https://cap.ucla.edu/sites/default/files/styles/event_teaser/public/2026-06/900x600_kronos.jpg?itok=ghlWh2Rh",
     "kind": "event",
@@ -572,18 +572,18 @@
     "url": "https://cap.ucla.edu/event/kronos-quartet-2026-27"
    },
    {
-    "description": "School matinee performance for grades 4-8 at Freud Playhouse.",
+    "description": "School matinee performance for grades 4-8 by Kronos Quartet.",
     "end_date": null,
     "image": "https://cap.ucla.edu/sites/default/files/styles/event_teaser/public/2026-08/900x600_DFSkronos.jpg?itok=kWs0qQrh",
     "kind": "event",
     "price_text": null,
     "start_date": "2027-02-01",
     "start_time": "10:45",
-    "title": "Kronos Quartet",
+    "title": "design-sharing-kronos-quartet",
     "url": "https://cap.ucla.edu/event/design-sharing-kronos-quartet"
    },
    {
-    "description": "Live theater performance at Freud Playhouse.",
+    "description": "Live performance at Freud Playhouse.",
     "end_date": "2027-02-06",
     "image": "https://cap.ucla.edu/sites/default/files/styles/event_teaser/public/2026-06/900x600_catarina.jpg?itok=6XA5yTzb",
     "kind": "event",
@@ -594,14 +594,14 @@
     "url": "https://cap.ucla.edu/event/catarina"
    },
    {
-    "description": "School matinee performance for grades 5-8.",
+    "description": "School matinee performance for grades 5-8 by Sō Percussion.",
     "end_date": null,
     "image": "https://cap.ucla.edu/sites/default/files/styles/event_teaser/public/2026-08/SO_2884_%28c%29Anja%20Schutz_banner_900x600.png.jpg?itok=ehl4DLKy",
     "kind": "event",
     "price_text": null,
     "start_date": "2027-02-10",
     "start_time": "10:45",
-    "title": "Sō Percussion",
+    "title": "design-sharing-so-percussion",
     "url": "https://cap.ucla.edu/event/design-sharing-so-percussion"
    },
    {
@@ -627,18 +627,18 @@
     "url": "https://cap.ucla.edu/event/piano-spheres-performs-enno-poppes-rundfunk"
    },
    {
-    "description": "Wild Up live performance at The Nimoy.",
+    "description": "after it's over, it's gone in the air.",
     "end_date": null,
     "image": "https://cap.ucla.edu/sites/default/files/styles/event_teaser/public/2026-06/900x600_wildup3.jpg?itok=E6aXyCMY",
     "kind": "event",
     "price_text": null,
     "start_date": "2027-02-20",
     "start_time": "20:00",
-    "title": "after it's over, it's gone in the air.",
+    "title": "Wild Up at The Nimoy",
     "url": "https://cap.ucla.edu/event/wild-nimoy-2026-27"
    },
    {
-    "description": "Shamel Pitts | TRIBE live dance performance at Royce Hall.",
+    "description": "Shamel Pitts | TRIBE live performance at Royce Hall.",
     "end_date": null,
     "image": "https://cap.ucla.edu/sites/default/files/styles/event_teaser/public/2026-06/900x600_shamel.jpg?itok=HXIbtZzM",
     "kind": "event",
@@ -649,7 +649,7 @@
     "url": "https://cap.ucla.edu/event/shamel-pitts-tribe"
    },
    {
-    "description": "Mohamed El Khatib live installation-performance.",
+    "description": "Mohamed El Khatib live performance.",
     "end_date": "2027-03-05",
     "image": "https://cap.ucla.edu/sites/default/files/styles/event_teaser/public/2026-06/900x600_mohamed.jpg?itok=spa7QD53",
     "kind": "event",
@@ -693,14 +693,14 @@
     "url": "https://cap.ucla.edu/event/nadia-sirota"
    },
    {
-    "description": "School matinee performance for grades 6-12.",
+    "description": "School matinee performance for grades 6-12 by Varijashree Venugopal.",
     "end_date": null,
     "image": "https://cap.ucla.edu/sites/default/files/styles/event_teaser/public/2026-08/900x600_DFSvari.jpg?itok=Q_A5Jmk7",
     "kind": "event",
     "price_text": null,
     "start_date": "2027-04-16",
     "start_time": "10:45",
-    "title": "Varijashree Venugopal",
+    "title": "design-sharing-varijashree-venugopal",
     "url": "https://cap.ucla.edu/event/design-sharing-varijashree-venugopal"
    },
    {
@@ -726,7 +726,7 @@
     "url": "https://cap.ucla.edu/event/dorian-wood"
    },
    {
-    "description": "Caleb Teicher and Nic Gareiss live dance performance at The Nimoy.",
+    "description": "Caleb Teicher and Nic Gareiss live performance at The Nimoy.",
     "end_date": null,
     "image": "https://cap.ucla.edu/sites/default/files/styles/event_teaser/public/2026-06/900x600_calebnic.jpg?itok=MtaqmdLB",
     "kind": "event",
@@ -1411,7 +1411,7 @@
   ]
  },
  "v2|la_artcore|events|https://laartcore.org/": {
-  "at": "2026-11-10T15:30:05+00:00",
+  "at": "2026-12-02T04:13:05+00:00",
   "hash": "d6cd44e4258eac7ce24a",
   "items": [
    {
@@ -1420,7 +1420,7 @@
     "image": "https://images.squarespace-cdn.com/content/v1/58d195bf197aea92138ec1b1/1794270633976-RK3NXGURQO79YXL39PHB/becoming+a+wave.png",
     "kind": "exhibition",
     "price_text": null,
-    "start_date": "2026-11-10",
+    "start_date": "2026-12-02",
     "start_time": null,
     "title": "Becoming the Wave",
     "url": "https://laartcore.org/becoming-the-wave"
@@ -1433,13 +1433,13 @@
   "items": []
  },
  "v2|lacma|exhibitions|https://www.lacma.org/art/exhibitions/current": {
-  "at": "2026-11-25T17:52:32+00:00",
-  "hash": "f16a6fece4c07a939f61",
+  "at": "2026-12-02T04:11:35+00:00",
+  "hash": "6d928d6e2ae9d7d2ff39",
   "items": [
    {
     "description": "The most prominent Black American architect of his generation, Paul R. Williams helped shape his native Los Angeles during its rapid growth from the 1920s through the early 1970s.",
     "end_date": "2027-05-31",
-    "image": "https://www-images.lacma.org/s3fs-public/styles/media_4_3/public/2026-09/EX9518_268_LEXC.jpg.webp?VersionId=WhzeQZIrCOgwdB73Qa4aoBkoQExhIsaX&itok=40TGqtCJ",
+    "image": "https://www-images.lacma.org/s3fs-public/contextual/styles/me_full_width_1x/public/2026-09/EX9518_268_LEXC__jpg/3742.webp?VersionId=YgC0yeohlepe1qwFxI7SNTjXREbhYQFl&itok=LENhDoMp&h=da6edb74",
     "kind": "exhibition",
     "price_text": null,
     "start_date": "2026-11-15",
@@ -1448,9 +1448,9 @@
     "url": null
    },
    {
-    "description": "The first large-scale exhibition dedicated to the impact of the Brockman Gallery, founded in South L.A. by brothers Alonzo and Dale Brockman Davis.",
+    "description": "The first large-scale exhibition dedicated to the impact of the Brockman Gallery, founded in South L.A. by brothers Alonzo and Dale Brockman Davis in the wake of the Watts Rebellion.",
     "end_date": "2027-01-24",
-    "image": "https://www-images.lacma.org/s3fs-public/styles/media_4_3/public/2026-02/Brockman-Image.jpg.webp?VersionId=Ur_tG.WM9sVvN76T569wKoIpSxbnwByR&itok=raQoxFre",
+    "image": "https://www-images.lacma.org/s3fs-public/contextual/styles/me_full_width_1x/public/2026-02/Brockman-Image.jpg.webp?h=daec638f&itok=alFaoQIB",
     "kind": "exhibition",
     "price_text": null,
     "start_date": "2026-10-18",
@@ -1459,7 +1459,7 @@
     "url": null
    },
    {
-    "description": "Traces how the American home of tomorrow was imagined, packaged, and sold through models, drawings, photographs, films, and objects.",
+    "description": "Architectural models, drawings, photographs, films, and objects explore American visions of domestic life from 1925 to 1985.",
     "end_date": "2027-03-14",
     "image": "https://www-images.lacma.org/s3fs-public/contextual/styles/media_4_3/public/2026-09/EX8979_121_RGB_0__jpg/4008.webp?VersionId=F83NZd3ZXHGDzCHPowBeaBrUB_VKI9JN&itok=bsQHsOQH&h=5cf02f56",
     "kind": "exhibition",
@@ -1470,7 +1470,7 @@
     "url": null
    },
    {
-    "description": "Brings two influential kitchens from LACMA's collection into conversation, by Margarete Schütte-Lihotzky and Charlotte Perriand with Le Corbusier.",
+    "description": "The Kitchen and Its Discontents brings two influential kitchens from LACMA's collection into conversation.",
     "end_date": "2027-03-14",
     "image": "https://www-images.lacma.org/s3fs-public/styles/media_4_3/public/2026-06/AC1992_197_113-HWphoto.jpg.webp?VersionId=B3TPpaVy9A2IwpiOrBonzPaJiSMWSRdm&itok=f428Sq5u",
     "kind": "exhibition",
@@ -1481,7 +1481,7 @@
     "url": null
    },
    {
-    "description": "Provides an in-depth survey of Japanese designer Reiko Sudō's textile work created with her collective NUNO.",
+    "description": "Textile Alchemy provides an in-depth survey of the acclaimed Japanese designer's work created with her studio NUNO.",
     "end_date": "2027-03-07",
     "image": "https://www-images.lacma.org/s3fs-public/styles/media_4_3/public/2026-02/M2020_288_8-DL001_3_2.jpg.webp?VersionId=y3dcjCK9xI8ZU176Tnj8wHgyQIRwe6UR&itok=MWdDX153",
     "kind": "exhibition",
@@ -1492,7 +1492,7 @@
     "url": null
    },
    {
-    "description": "Presents the provocative photography and video of Los Angeles–based artist Eileen Cowin, surveying more than 50 years of work.",
+    "description": "Presents the provocative photography and video of the Los Angeles–based artist Eileen Cowin, spanning more than 50 years.",
     "end_date": "2027-01-03",
     "image": "https://www-images.lacma.org/s3fs-public/styles/media_4_3/public/2026-02/EX9537_17.jpg.webp?VersionId=f1YScMiW9Cu58ZVh2p00hDWWYwYOa7mE&itok=dqH9y6F6",
     "kind": "exhibition",
@@ -1503,7 +1503,29 @@
     "url": null
    },
    {
-    "description": "Offers a narrative about the people and institutions behind collecting French Impressionism and the broader visual culture of 19th-century France.",
+    "description": "The danse macabre, a visual allegory of life's impermanence, was popularized in woodcut illustrations from the 14th century.",
+    "end_date": "2026-12-06",
+    "image": "https://www-images.lacma.org/s3fs-public/contextual/styles/media_4_3/public/2026-06/M88_91_20a%20%281%29%20%281%29__jpg/3749.webp?VersionId=fPmnUNi8237qBT9IBJvZhY4XzL5t_YMd&itok=oRf1GqMp&h=2c7b2181",
+    "kind": "exhibition",
+    "price_text": null,
+    "start_date": "2026-06-12",
+    "start_time": null,
+    "title": "Danse Macabre: Death in Print from Durer to Dix",
+    "url": null
+   },
+   {
+    "description": "The human figure was Pablo Picasso's favorite subject, and portraiture remained a constant throughout his career.",
+    "end_date": "2026-12-06",
+    "image": "https://www-images.lacma.org/s3fs-public/styles/media_4_3/public/2026-06/M2005_70_101.jpg.webp?VersionId=0jsD9PA5n2bWz3_GJb5I.5vjX1zyGPA8&itok=3cTqMpEo",
+    "kind": "exhibition",
+    "price_text": null,
+    "start_date": "2026-06-12",
+    "start_time": null,
+    "title": "Pablo Picasso—Portraits in Disguise",
+    "url": null
+   },
+   {
+    "description": "Visual culture in late 19th-century France expanded beyond painting, sculpture, and drawing to include printmaking, photography, decorative arts, and fashion.",
     "end_date": "2027-01-03",
     "image": "https://www-images.lacma.org/s3fs-public/styles/media_4_3/public/primary_image/2025-05/M2024_83-AV001-20240314-Access_CROP.png.webp?VersionId=h_r9TERQNG5imvU1q.oTPW9wf0HihtPf&itok=prhNPjv1",
     "kind": "exhibition",
@@ -1514,7 +1536,7 @@
     "url": null
    },
    {
-    "description": "A year-long artwork by Irish artist john gerrard, made from photoscanned plastic sandals and shoes collected from beaches around the world.",
+    "description": "A year-long artwork designed to be experienced on a mobile browser, built from scans of 96 plastic sandals and shoes collected from beaches.",
     "end_date": "2026-12-20",
     "image": "https://www-images.lacma.org/s3fs-public/styles/media_4_3/public/2026-09/john_gerrard_spirit_75.jpg.webp?VersionId=JDsuzVFhzJ2A257R6fwzp3PjWBqZl6ya&itok=g7kWZeDi",
     "kind": "exhibition",
@@ -1866,8 +1888,8 @@
   "items": []
  },
  "v2|mona|events|https://www.neonmona.org/events/": {
-  "at": "2026-11-27T17:19:37+00:00",
-  "hash": "9a8307fd3c9e52bd6ec4",
+  "at": "2026-12-02T04:13:05+00:00",
+  "hash": "b8a6471799bbe3f3ee2b",
   "items": []
  },
  "v2|mona|events|https://www.neonmona.org/events/|rendered": {
@@ -1898,16 +1920,16 @@
   "items": []
  },
  "v2|natural_history_museum|events|https://nhm.org/calendar": {
-  "at": "2026-11-27T17:19:34+00:00",
-  "hash": "bd5fb447d12d5898037a",
+  "at": "2026-12-02T04:13:01+00:00",
+  "hash": "c3810cd93bdb0aa4e0b2",
   "items": [
    {
-    "description": "Ever pictured yourself reflected in bubbling asphalt? Wished you could meet the iconic mammoth family of Wilshire Boulevard? Now's your chance! Sink your saber teeth into this exclusive behind-the-scenes tour.",
+    "description": "Ever pictured yourself reflected in bubbling asphalt? Wished you could meet the iconic mammoth family of Wilshire Boulevard? Now's your chance! Sink your saber teeth into this exclusive behind-the-scenes tour. Get your backstage pass to the Ice Age.",
     "end_date": "2027-02-07",
     "image": "https://nhm.org/sites/default/files/styles/link_tile_slider/public/2026-02/Cholick-lbtp-tours1474_2502x1462_web.jpg?h=18906c29",
     "kind": "event",
     "price_text": null,
-    "start_date": "2026-11-27",
+    "start_date": "2026-12-02",
     "start_time": "11:00",
     "title": "La Brea Tar Pits Insider Tour",
     "url": "https://tarpits.org/tar-pits-insider-museum-tour"
@@ -2087,21 +2109,9 @@
   ]
  },
  "v2|plaza_de_la_raza|events|https://www.plazadelaraza.org/": {
-  "at": "2026-11-26T17:38:11+00:00",
-  "hash": "036a8c31ffbc8cbe0427",
-  "items": [
-   {
-    "description": null,
-    "end_date": null,
-    "image": "https://images.squarespace-cdn.com/content/v1/5769909d59cc685fff52347d/1791831243162-OYAW4KTP7L4TDL9QICBM/PDLR+DDLM+2026+flyer+for+digital_Page_1.jpg",
-    "kind": "event",
-    "price_text": null,
-    "start_date": "2026-10-12",
-    "start_time": null,
-    "title": "Dia De Los Muertos 2026",
-    "url": "https://www.plazadelaraza.org/news/2026/10/12/dia-de-los-muertos-2026"
-   }
-  ]
+  "at": "2026-12-02T04:13:05+00:00",
+  "hash": "36655a9717986249bbae",
+  "items": []
  },
  "v2|pvac|events|https://pvartcenter.org/events|rendered": {
   "at": "2026-11-27T17:18:30+00:00",
@@ -2109,32 +2119,9 @@
   "items": []
  },
  "v2|self_help_graphics|events|https://www.selfhelpgraphics.com/events-calendar|rendered": {
-  "at": "2026-11-20T15:58:24+00:00",
-  "hash": "7bb5fcfdb5e84b717508",
-  "items": [
-   {
-    "description": "Noche de Ofrenda at Tonalli Studios, 6:00 PM – 9:00 PM.",
-    "end_date": null,
-    "image": null,
-    "kind": "event",
-    "price_text": null,
-    "start_date": "2026-11-01",
-    "start_time": "18:00",
-    "title": "Noche de Ofrenda",
-    "url": "https://www.selfhelpgraphics.com/upcoming-events/110126-nochedeofrenda"
-   },
-   {
-    "description": "Annual Día de los Muertos celebration at Self Help Graphics & Art, 3:00 PM – 10:00 PM.",
-    "end_date": null,
-    "image": "https://images.squarespace-cdn.com/content/v1/5953d7f83a0411214b269873/1790274215297-Z7F52L3A7RZF5F87G6R4/SHG+DoD+2026+Flyer-09232026+export.png?format=300w",
-    "kind": "event",
-    "price_text": null,
-    "start_date": "2026-11-07",
-    "start_time": "15:00",
-    "title": "Self Help Graphics & Art’s 53rd Annual Día de los Muertos Celebration",
-    "url": "https://www.selfhelpgraphics.com/upcoming-events/110726-dod"
-   }
-  ]
+  "at": "2026-12-02T04:11:39+00:00",
+  "hash": "aebcf26eea493912811e",
+  "items": []
  },
  "v2|sparc|events|https://sparcinla.org/calendar/|rendered": {
   "at": "2026-11-27T17:18:52+00:00",
@@ -2257,16 +2244,16 @@
   ]
  },
  "v2|tsa_la|exhibitions|https://www.tigerstrikesasteroid.com/exhibitions": {
-  "at": "2026-11-30T20:02:47+00:00",
-  "hash": "80f99bf07c12b2c7fffd",
+  "at": "2026-12-02T04:12:52+00:00",
+  "hash": "fb8f8f5f83d6c82b7d21",
   "items": [
    {
-    "description": "Online benefit running through the end of the year.",
+    "description": "Online benefit through the end of the year.",
     "end_date": "2026-12-31",
     "image": "https://images.squarespace-cdn.com/content/v1/6553bae47295c65eba193e64/8fdae123-e0e6-4ab2-a8db-f7cb41a1329b/LA+Benefit+Collage.jpg",
     "kind": "event",
     "price_text": null,
-    "start_date": "2026-11-30",
+    "start_date": "2026-12-02",
     "start_time": null,
     "title": "LA Online Benefit",
     "url": "https://www.tigerstrikesasteroid.com/los-angeles-benefit"
@@ -2302,8 +2289,8 @@
   ]
  },
  "v2|velaslavasay|events|https://www.panoramaonview.org/upcoming-events": {
-  "at": "2026-11-22T15:08:58+00:00",
-  "hash": "c785d2e127c5a8dc9367",
+  "at": "2026-12-02T04:12:53+00:00",
+  "hash": "4f69abdb3052feebfe51",
   "items": [
    {
     "description": "Florence in Ruin: An Excavation is an installation that organizes and displays a psychic fixation on the Alameda Corridor and the Port of Long Beach as a terminal for corruption, paranoia, petroleum industries, and the transmission of art history.",
@@ -2317,7 +2304,7 @@
     "url": "https://www.panoramaonview.org/events/florence-ruin-excavation"
    },
    {
-    "description": "Archivists Ruby Carlson and Sara Velas present a 20 min. experimental slideshow as the debut event for the exhibition Florence in Ruin: An Excavation.",
+    "description": "Archivists Ruby Carlson and Sara Velas will present a 20 min. experimental slideshow Florence in Ruin—or—The Great Escape as the debut event for the exhibition Florence in Ruin: An Excavation.",
     "end_date": null,
     "image": null,
     "kind": "event",
@@ -2332,22 +2319,11 @@
     "end_date": "2026-12-05",
     "image": "https://panoramaonview.org/sites/default/files/MITT-Saloon-Brown-Frame-500_0.gif",
     "kind": "event",
-    "price_text": "$45",
+    "price_text": "$45 ($5 off for VPES Members)",
     "start_date": "2026-12-03",
     "start_time": "11:30",
     "title": "The Man in the Tuskhut",
     "url": "https://www.panoramaonview.org/events/man-tuskhut-8"
-   },
-   {
-    "description": "A panel discussion at Forest Lawn Museum, Glendale, on the history of immersive artworks, amusement parks, and related media.",
-    "end_date": null,
-    "image": null,
-    "kind": "event",
-    "price_text": "Free",
-    "start_date": "2027-01-16",
-    "start_time": "14:00",
-    "title": "Immersive Art and Entertainment: From Panoramas to Disneyland",
-    "url": "https://www.panoramaonview.org/events/immersive-art-and-entertainment-panoramas-disneyland"
    }
   ]
  },
@@ -2457,8 +2433,8 @@
   "items": []
  },
  "v2|weisman_pepperdine|exhibitions|https://arts.pepperdine.edu/museum/": {
-  "at": "2026-11-26T17:37:35+00:00",
-  "hash": "f3dee910446a191b8780",
+  "at": "2026-12-02T04:12:54+00:00",
+  "hash": "9f63cc2530f36fc4a14b",
   "items": [
    {
     "description": "Sebastian Thomas is an American painter whose work reimagines medieval iconography through a contemporary lens, blending mythic storytelling with reflections on modern culture.",

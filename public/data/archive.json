@@ -3441,6 +3441,29 @@
     "audience": []
   },
   {
+    "id": "getty_villa-2026-03-04-the-egyptian-book-of-the-deadexh-7c794cd386",
+    "venue_id": "getty_villa",
+    "title": "The Egyptian Book of the Dead",
+    "description": "Exhibition",
+    "event_type": "exhibition",
+    "start": "2026-03-04",
+    "end": "2026-11-30T15:59:59-08:00",
+    "all_day": true,
+    "url": "https://www.getty.edu/exhibitions/book-of-the-dead",
+    "image": null,
+    "artists": [],
+    "location_override": "Getty Villa",
+    "source": "getty.edu",
+    "scraped_at": "2026-11-30T20:01:33+00:00",
+    "event_types": [
+      "exhibition"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other"
+  },
+  {
     "id": "moah-2026-03-07-artist-walkthrough-with-vojislav-radovan-d0383376e6",
     "venue_id": "moah",
     "title": "Artist Walkthrough with Vojislav Radovanović",
@@ -8076,6 +8099,29 @@
     "_default_type": "screening",
     "_asserted_type": "other",
     "audience": []
+  },
+  {
+    "id": "amoca-2026-06-27-fractured-foundations-250-years-of-ameri-800e28c0ed",
+    "venue_id": "amoca",
+    "title": "Fractured Foundations: 250 Years of American History",
+    "description": "Fractured Foundations coincides with the 250thanniversary of the founding of the United States. For this occasion, AMOCAinvited ceramic artists to reconsider a historical event through the lens ofcontemporary art, challenging historical narratives and offering a more accurateperspective on our country. Fractured Foundations will be on view in Gallery B June 27 - November 29, 2026. Learn more about the exhibition: https://www.amoca.org/future-exhibitions/fractured_foundations/ AMOCA is open for visitors Fridays, Saturdays, and Sundays from 11am-4pm. Plan your visit.",
+    "event_type": "exhibition",
+    "start": "2026-06-27",
+    "end": "2026-11-30",
+    "all_day": true,
+    "url": "https://www.amoca.org/calendar/",
+    "image": null,
+    "artists": [],
+    "location_override": null,
+    "source": "amoca.org",
+    "scraped_at": "2026-11-29T16:05:16+00:00",
+    "event_types": [
+      "exhibition"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other"
   },
   {
     "id": "academy_museum-2026-06-27-the-prince-and-the-showgirl-in-35mm-with-6884a7bc6f",
@@ -35902,47 +35948,6 @@
     "_default_type": "other"
   },
   {
-    "id": "geffen_playhouse-2026-11-11-purpose-7644e2a1cf",
-    "venue_id": "geffen_playhouse",
-    "title": "Purpose",
-    "description": "",
-    "event_type": "performance",
-    "start": "2026-11-11",
-    "end": "2026-11-29",
-    "all_day": true,
-    "url": "https://www.geffenplayhouse.org/tickets/",
-    "image": null,
-    "artists": [],
-    "location_override": null,
-    "source": "geffenplayhouse.org",
-    "scraped_at": "2026-11-12T02:58:14+00:00",
-    "event_types": [
-      "performance"
-    ],
-    "is_free": null,
-    "price_text": null,
-    "audience": [],
-    "_default_type": "performance",
-    "_run": true,
-    "run_count": 13,
-    "run_dates": [
-      "2026-11-11",
-      "2026-11-12",
-      "2026-11-13",
-      "2026-11-14",
-      "2026-11-15",
-      "2026-11-18",
-      "2026-11-19",
-      "2026-11-20",
-      "2026-11-21",
-      "2026-11-22",
-      "2026-11-27",
-      "2026-11-28",
-      "2026-11-29"
-    ],
-    "recurrence_note": "13 performances · Nov 11 – Nov 29"
-  },
-  {
     "id": "wende-2026-11-11-wellness-wednesday-returns-november-18-700da9935f",
     "venue_id": "wende",
     "title": "Wellness Wednesday Returns November 18",
@@ -41530,6 +41535,29 @@
     "_default_type": "other"
   },
   {
+    "id": "amoca-2026-11-29-museum-store-sunday-1e8634d901",
+    "venue_id": "amoca",
+    "title": "Museum Store Sunday",
+    "description": "Shop AMOCA on November 29 and “Shop With Purpose” as part of Museum Store Sunday. Visit us in person or shop online. Our Museum Store is open Friday-Sunday from 11 AM – 4 PM and always available to you online at amoca.shoplightspeed.com . Purchases made at our museum store on Museum Store Sunday–or any day–directly support individual artists as well as AMOCA’s mission: to champion the art, history, creation, and technology of ceramics. Learn more about Museum Store Sunday at https://www.amoca.org/events/museum-store-sunday-2026/",
+    "event_type": "other",
+    "start": "2026-11-29T11:00:00-08:00",
+    "end": "2026-11-30",
+    "all_day": false,
+    "url": "https://www.amoca.org/calendar/",
+    "image": null,
+    "artists": [],
+    "location_override": null,
+    "source": "amoca.org",
+    "scraped_at": "2026-11-29T16:05:16+00:00",
+    "event_types": [
+      "other"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other"
+  },
+  {
     "id": "wende-2026-11-29-family-day-stomp-rockets-ced892bda2",
     "venue_id": "wende",
     "title": "Family Day: Stomp Rockets",
@@ -41553,6 +41581,29 @@
       "family"
     ],
     "_default_type": "other"
+  },
+  {
+    "id": "academy_museum-2026-11-29-once-upon-a-time-in-hollywood-in-70mm-8639ce6088",
+    "venue_id": "academy_museum",
+    "title": "Once Upon a Time… in Hollywood in 70mm",
+    "description": "",
+    "event_type": "screening",
+    "start": "2026-11-29T14:00:00-08:00",
+    "end": "2026-11-30",
+    "all_day": false,
+    "url": "https://www.academymuseum.org/en/programs/detail/once-upon-a-time-in-hollywood-019fcebd-2334-62f5-48c4-fadf0162246e",
+    "image": "https://images.ctfassets.net/m3qyzuwrf176/5iLNOzp0TEVDBjhvXGTAQI/448958a8b5f586179d9a8618cbda79ab/SERIES_HERO_Nov21_ONCE_UPON_A_TIME_IN_HOLLYWOOD_OscarSundays1MHL.jpg",
+    "artists": [],
+    "location_override": null,
+    "source": "academymuseum.org",
+    "scraped_at": "2026-11-29T16:04:18+00:00",
+    "event_types": [
+      "screening"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "screening"
   },
   {
     "id": "molaa-2026-11-29-film-screening-the-virgin-of-quarry-lake-315c1e56c9",
@@ -41616,6 +41667,218 @@
     "location_override": null,
     "source": "calarts.edu",
     "scraped_at": "2026-11-29T16:04:43+00:00",
+    "event_types": [
+      "other"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other"
+  },
+  {
+    "id": "academy_museum-2026-12-01-joan-of-arc-at-the-stake-in-35mm-28af74a0de",
+    "venue_id": "academy_museum",
+    "title": "Joan of Arc at the Stake in 35mm",
+    "description": "",
+    "event_type": "screening",
+    "start": "2026-11-30T19:30:00-08:00",
+    "end": "2026-11-30T22:30:00-08:00",
+    "all_day": false,
+    "url": "https://www.academymuseum.org/en/programs/detail/joan-of-arc-at-the-stake-019fcebe-b2fc-b261-ca38-3420c3634eed",
+    "image": "https://images.ctfassets.net/m3qyzuwrf176/62WZBxHX2FX0JP79xhlL9Q/3fa44782fbc632f983faf0821aa82d02/Nov30_JOAN_OF_ARC_AT_THE_STAKE_Rossellini1.jpg",
+    "artists": [],
+    "location_override": null,
+    "source": "academymuseum.org",
+    "scraped_at": "2026-11-30T20:01:47+00:00",
+    "event_types": [
+      "screening"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "screening"
+  },
+  {
+    "id": "fowler-2026-12-01-lunch-learn-jay-t-last-collection-at-the-0b4359e281",
+    "venue_id": "fowler",
+    "title": "Lunch & Learn: Jay T. Last Collection at the Fowler",
+    "description": "ONLINE RSVP Fowler curatorial specialist Haley L. Jones will shed light on...",
+    "event_type": "other",
+    "start": "2026-12-01T11:30:00-08:00",
+    "end": null,
+    "all_day": false,
+    "url": "https://fowler.ucla.edu/events/lunch-learn-jay-t-last-collection-at-the-fowler/?occurrence=2026-12-01",
+    "image": "https://fowler.ucla.edu/wp-content/uploads/2026/09/last-banner-image-final-scaled.jpg",
+    "artists": [],
+    "location_override": null,
+    "source": "fowler.ucla.edu",
+    "scraped_at": "2026-11-30T20:01:47+00:00",
+    "event_types": [
+      "other"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other"
+  },
+  {
+    "id": "18th_street-2026-12-01-cocreate-studio-open-house-tours-fa8560d621",
+    "venue_id": "18th_street",
+    "title": "Co-Create Studio Open House Tours",
+    "description": "Co-Create Studio Open House Tours Tuesday, December 1st | 4PM – 4:30PM Co-Create Studio at 18th Street Arts Center 1639 18th Street. Santa Monica, CA 90404 Free + Open to the Public Curious about the Co-Create Studio? Join 18th Street for a free, 30-minute open house tour of 18th Street Arts Center’s new membership-based creative workspace: a shared studio for sewing, painting, cutting, building, and whatever else your hands are dreaming up. The Co-Create Studio is located in Judy Chicago’s former studio, where she and more than 400 volunteers and workers created The Dinner Party from 1974–1979. Today it’s a welcoming place where artists, makers, neighbors, and curious beginners can work alongside one another. On the tour, you’ll see the space, meet the team, and learn about membership opt",
+    "event_type": "workshop",
+    "start": "2026-12-01T16:00:00-08:00",
+    "end": "2026-12-01T16:30:00-08:00",
+    "all_day": false,
+    "url": "https://18thstreet.org/event/co-create-studio-open-house-tours-5/",
+    "image": "https://18thstreet.org/wp-content/uploads/2026/09/Co-Create-Studio-Open-House-Tours.png",
+    "artists": [],
+    "location_override": null,
+    "source": "18thstreet.org",
+    "scraped_at": "2026-11-30T20:01:37+00:00",
+    "event_types": [
+      "workshop",
+      "tour",
+      "fair"
+    ],
+    "is_free": true,
+    "price_text": "Free",
+    "audience": [],
+    "_default_type": "other",
+    "_asserted_type": "workshop"
+  },
+  {
+    "id": "calarts-2026-12-01-aesthetic-and-politics-open-house-5e5bb39093",
+    "venue_id": "calarts",
+    "title": "Aesthetic and Politics Open House",
+    "description": "",
+    "event_type": "fair",
+    "start": "2026-12-01T17:00:00-08:00",
+    "end": null,
+    "all_day": false,
+    "url": "https://apply.calarts.edu/register/?id=dc4ffb69-54be-4a79-bd07-5fda0f4065fa",
+    "image": null,
+    "artists": [],
+    "location_override": null,
+    "source": "calarts.edu",
+    "scraped_at": "2026-11-30T20:02:07+00:00",
+    "event_types": [
+      "fair"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other"
+  },
+  {
+    "id": "18th_street-2026-12-01-intersection-annual-winter-gathering-c47c791283",
+    "venue_id": "18th_street",
+    "title": "Intersection: Annual Winter Gathering",
+    "description": "Intersection: Annual Winter Gathering Tuesday, December 1st | 5PM – 7PM 18th Street Arts Center 1639 18th Street. Santa Monica, CA 90404 Free + Open to the Public It’s the most wonderful time of the year, and we’re bringing our 18th Street community together to celebrate! Join us for a cozy and festive evening filled with good food, drinks, music, laughter, and holiday cheer. We’re welcoming our artists in residence, community members, partners, board, and staff to gather, reconnect, and celebrate another year of creativity and connection. White Elephant Gift Exchange! Bring a wrapped gift valued at $10 or less or something fun, quirky, or worth re-gifting from home! Get ready to unwrap surprises, steal gifts, and share a few laughs in our holiday gift exchange. Participation is completely",
+    "event_type": "workshop",
+    "start": "2026-12-01T17:00:00-08:00",
+    "end": "2026-12-01T19:00:00-08:00",
+    "all_day": false,
+    "url": "https://18thstreet.org/event/intersection-annual-winter-gathering-2/",
+    "image": "https://18thstreet.org/wp-content/uploads/2026/09/Intersection-Winter-Gathering.png",
+    "artists": [],
+    "location_override": null,
+    "source": "18thstreet.org",
+    "scraped_at": "2026-11-30T20:01:37+00:00",
+    "event_types": [
+      "workshop"
+    ],
+    "is_free": true,
+    "price_text": "Free",
+    "audience": [],
+    "_default_type": "other",
+    "_asserted_type": "workshop"
+  },
+  {
+    "id": "lacma-2026-12-01-academy-awardcontender-series-being-heum-0a8180f61d",
+    "venue_id": "lacma",
+    "title": "Academy Award®-Contender Series: Being Heumann and Post-Scre...",
+    "description": "LACMA members are invited to join FILM at LACMA for a special screening ofBeing Heumann, followed by a conversation with editor Geraud Brisson and composer Francesco Le Metre...",
+    "event_type": "screening",
+    "start": "2026-12-01T18:00:00-08:00",
+    "end": null,
+    "all_day": false,
+    "url": "https://www.lacma.org/event/exclusive-member-screening-being-huemann",
+    "image": "https://www-images.lacma.org/s3fs-public/styles/card_16_9/public/2026-11/Being_Heumann_Photo_0102%20%281%29.jpg?VersionId=IkWpm_.ORUK69aOGojF9pSjtqP4Wt2mc&itok=AF44IZDs",
+    "artists": [],
+    "location_override": null,
+    "source": "lacma.org",
+    "scraped_at": "2026-11-30T20:01:33+00:00",
+    "event_types": [
+      "screening",
+      "lecture"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other"
+  },
+  {
+    "id": "la_phil-2026-12-01-holiday-brass-8d0f12eaf0",
+    "venue_id": "la_phil",
+    "title": "Holiday Brass",
+    "description": "Chamber Music with Members of the Los Angeles Philharmonic",
+    "event_type": "performance",
+    "start": "2026-12-01T20:00:00-08:00",
+    "end": null,
+    "all_day": false,
+    "url": "https://www.laphil.com/events/instances/e91ss1j9/2026-12-01/holiday-brass-chamber-music",
+    "image": "https://images.baskercdn.com/laphil/media/v/1773746478002/Chamber1-Brass-1-Hero-1200x1000.png?w=250&h=250&f=cover&fx=50&fy=50",
+    "artists": [],
+    "location_override": null,
+    "source": "laphil.com",
+    "scraped_at": "2026-11-30T20:02:36+00:00",
+    "event_types": [
+      "performance"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "performance"
+  },
+  {
+    "id": "calarts-2026-12-01-travis-paul-ponders-it-all-0264bfd921",
+    "venue_id": "calarts",
+    "title": "Travis Paul Ponders It All",
+    "description": "",
+    "event_type": "other",
+    "start": "2026-12-01T20:00:00-08:00",
+    "end": null,
+    "all_day": false,
+    "url": "https://calarts.edu/calarts-events/travis-paul-ponders-it-all-0",
+    "image": null,
+    "artists": [],
+    "location_override": null,
+    "source": "calarts.edu",
+    "scraped_at": "2026-11-30T20:02:07+00:00",
+    "event_types": [
+      "other"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other"
+  },
+  {
+    "id": "calarts-2026-12-01-travis-paul-ponders-it-all-cancelled-7c58bffe11",
+    "venue_id": "calarts",
+    "title": "Travis Paul Ponders It All (CANCELLED)",
+    "description": "",
+    "event_type": "other",
+    "start": "2026-12-01T20:00:00-08:00",
+    "end": null,
+    "all_day": false,
+    "url": "https://calarts.edu/calarts-events/travis-paul-ponders-it-all-0",
+    "image": null,
+    "artists": [],
+    "location_override": null,
+    "source": "calarts.edu",
+    "scraped_at": "2026-12-02T04:12:13+00:00",
     "event_types": [
       "other"
     ],

@@ -75,5 +75,27 @@
   "input_tokens": 1669139,
   "output_tokens": 201131,
   "usd": 0.2673
+ },
+ "2026-12": {
+  "by_purpose": {
+   "listing:18th_street": 1,
+   "listing:artcenter": 1,
+   "listing:beyond_baroque": 1,
+   "listing:cap_ucla": 1,
+   "listing:la_artcore": 1,
+   "listing:lacma": 1,
+   "listing:mona": 1,
+   "listing:natural_history_museum": 1,
+   "listing:plaza_de_la_raza": 1,
+   "listing:self_help_graphics": 1,
+   "listing:tsa_la": 1,
+   "listing:velaslavasay": 1,
+   "listing:weisman_pepperdine": 1,
+   "recover": 2
+  },
+  "calls": 15,
+  "input_tokens": 59776,
+  "output_tokens": 11477,
+  "usd": 0.0117
  }
 }
