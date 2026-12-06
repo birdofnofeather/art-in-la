@@ -83,9 +83,9 @@
    "listing:arroyo_arts": 1,
    "listing:artcenter": 3,
    "listing:autry": 1,
-   "listing:beyond_baroque": 3,
-   "listing:cap_ucla": 3,
-   "listing:claremont_lewis": 3,
+   "listing:beyond_baroque": 4,
+   "listing:cap_ucla": 4,
+   "listing:claremont_lewis": 4,
    "listing:crenshaw_dairy_mart": 1,
    "listing:csun_galleries": 1,
    "listing:fountain_theatre": 1,
@@ -97,19 +97,20 @@
    "listing:la_artcore": 1,
    "listing:lacma": 3,
    "listing:mona": 3,
-   "listing:natural_history_museum": 5,
+   "listing:natural_history_museum": 7,
    "listing:norton_simon": 1,
    "listing:plaza_de_la_raza": 1,
+   "listing:pvac": 1,
    "listing:self_help_graphics": 1,
    "listing:torrance_art_museum": 1,
    "listing:tsa_la": 1,
    "listing:velaslavasay": 3,
    "listing:weisman_pepperdine": 2,
-   "recover": 20
+   "recover": 26
   },
-  "calls": 69,
-  "input_tokens": 287089,
-  "output_tokens": 44264,
-  "usd": 0.0508
+  "calls": 81,
+  "input_tokens": 323404,
+  "output_tokens": 52257,
+  "usd": 0.05842
  }
 }
