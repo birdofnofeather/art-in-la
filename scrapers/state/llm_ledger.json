@@ -80,12 +80,12 @@
   "by_purpose": {
    "listing:18th_street": 1,
    "listing:a_noise_within": 1,
-   "listing:arroyo_arts": 1,
+   "listing:arroyo_arts": 2,
    "listing:artcenter": 3,
    "listing:autry": 1,
-   "listing:beyond_baroque": 4,
+   "listing:beyond_baroque": 5,
    "listing:cap_ucla": 4,
-   "listing:claremont_lewis": 5,
+   "listing:claremont_lewis": 6,
    "listing:crenshaw_dairy_mart": 1,
    "listing:csun_galleries": 1,
    "listing:fountain_theatre": 1,
@@ -96,7 +96,8 @@
    "listing:japan_house": 2,
    "listing:la_artcore": 1,
    "listing:lacma": 4,
-   "listing:mona": 4,
+   "listing:lucas_museum": 2,
+   "listing:mona": 5,
    "listing:natural_history_museum": 7,
    "listing:norton_simon": 1,
    "listing:plaza_de_la_raza": 1,
@@ -106,11 +107,11 @@
    "listing:tsa_la": 2,
    "listing:velaslavasay": 3,
    "listing:weisman_pepperdine": 2,
-   "recover": 32
+   "recover": 38
   },
-  "calls": 91,
-  "input_tokens": 350417,
-  "output_tokens": 55515,
-  "usd": 0.06275
+  "calls": 103,
+  "input_tokens": 384951,
+  "output_tokens": 59217,
+  "usd": 0.06804
  }
 }

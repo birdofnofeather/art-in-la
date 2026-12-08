@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-07T20:43:02.608139+00:00",
+  "generated_at": "2026-12-08T19:26:10.910214+00:00",
   "verdict": "yellow",
   "totals": {
-    "events": 443,
-    "exhibitions": 105,
-    "venues_producing": 69,
+    "events": 439,
+    "exhibitions": 106,
+    "venues_producing": 70,
     "venues_checked": 112,
     "unpublishable_records": 0
   },
   "counts": {
     "red": 4,
-    "yellow": 67,
-    "green": 41
+    "yellow": 65,
+    "green": 43
   },
   "unreachable": [
     "armory_pasadena",
@@ -32,9 +32,9 @@
   "known_exhibition_gap": [
     "moah",
     "armory_pasadena",
-    "janm",
     "usc_fisher",
     "huntington",
+    "janm",
     "molaa",
     "skirball"
   ],
@@ -46,9 +46,9 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 25,
-      "zero_streak": 20,
+      "zero_streak": 21,
       "reasons": [
-        "no events for 20 consecutive runs (last produced 2026-11-16)"
+        "no events for 21 consecutive runs (last produced 2026-11-16)"
       ],
       "known_gaps": [
         "the page shows 25 dates, but the LLM reader examined it and found nothing upcoming — past or undated listings, not a broken parser"
@@ -61,9 +61,9 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 29,
-      "zero_streak": 3,
+      "zero_streak": 4,
       "reasons": [
-        "no events for 3 consecutive runs (last produced 2026-12-04)"
+        "no events for 4 consecutive runs (last produced 2026-12-04)"
       ],
       "known_gaps": [
         "the page shows 29 dates, but the LLM reader examined it and found nothing upcoming — past or undated listings, not a broken parser"
@@ -76,9 +76,9 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 18,
-      "zero_streak": 22,
+      "zero_streak": 23,
       "reasons": [
-        "no events for 22 consecutive runs (last produced 2026-11-14)"
+        "no events for 23 consecutive runs (last produced 2026-11-14)"
       ],
       "known_gaps": [
         "the page shows 18 dates, but the LLM reader examined it and found nothing upcoming — past or undated listings, not a broken parser",
@@ -92,10 +92,10 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 8,
-      "zero_streak": 12,
+      "zero_streak": 13,
       "reasons": [
         "the venue's page advertises 8 upcoming dates but we extracted nothing",
-        "no events for 12 consecutive runs (last produced 2026-11-24)"
+        "no events for 13 consecutive runs (last produced 2026-11-24)"
       ],
       "known_gaps": []
     },
@@ -103,7 +103,7 @@
       "venue_id": "academy_museum",
       "verdict": "yellow",
       "unreachable": false,
-      "events": 115,
+      "events": 113,
       "exhibitions": 0,
       "dates_on_page": 0,
       "zero_streak": 0,
@@ -119,7 +119,7 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 1,
-      "zero_streak": 36,
+      "zero_streak": 37,
       "reasons": [
         "nothing on the site for this venue, and no check could tell us why"
       ],
@@ -160,10 +160,10 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 0,
-      "zero_streak": 15,
+      "zero_streak": 16,
       "reasons": [],
       "known_gaps": [
-        "no events for 15 runs, and the venue's page currently shows no upcoming dates either (nothing scheduled, or a bot wall)"
+        "no events for 16 runs, and the venue's page currently shows no upcoming dates either (nothing scheduled, or a bot wall)"
       ]
     },
     {
@@ -226,7 +226,7 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": null,
-      "zero_streak": 36,
+      "zero_streak": 37,
       "reasons": [
         "nothing on the site for this venue, and no check could tell us why"
       ],
@@ -239,7 +239,7 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": null,
-      "zero_streak": 36,
+      "zero_streak": 37,
       "reasons": [
         "nothing on the site for this venue, and no check could tell us why"
       ],
@@ -250,7 +250,7 @@
       "verdict": "yellow",
       "unreachable": true,
       "events": 8,
-      "exhibitions": 4,
+      "exhibitions": 3,
       "dates_on_page": null,
       "zero_streak": 0,
       "reasons": [
@@ -265,7 +265,7 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 0,
-      "zero_streak": 36,
+      "zero_streak": 37,
       "reasons": [
         "nothing on the site for this venue — though its own page shows no upcoming dates either, so this may simply be a quiet period"
       ],
@@ -278,10 +278,10 @@
       "events": 10,
       "exhibitions": 0,
       "dates_on_page": 0,
-      "zero_streak": 34,
+      "zero_streak": 35,
       "reasons": [],
       "known_gaps": [
-        "no events for 34 runs, and the venue's page currently shows no upcoming dates either (nothing scheduled, or a bot wall)"
+        "no events for 35 runs, and the venue's page currently shows no upcoming dates either (nothing scheduled, or a bot wall)"
       ]
     },
     {
@@ -291,7 +291,7 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 24,
-      "zero_streak": 36,
+      "zero_streak": 37,
       "reasons": [],
       "known_gaps": [
         "the page shows 24 dates, but the LLM reader examined it and found nothing upcoming — past or undated listings, not a broken parser"
@@ -304,7 +304,7 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 0,
-      "zero_streak": 36,
+      "zero_streak": 37,
       "reasons": [
         "nothing on the site for this venue — though its own page shows no upcoming dates either, so this may simply be a quiet period"
       ],
@@ -317,7 +317,7 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 0,
-      "zero_streak": 36,
+      "zero_streak": 37,
       "reasons": [
         "nothing on the site for this venue — though its own page shows no upcoming dates either, so this may simply be a quiet period"
       ],
@@ -330,7 +330,7 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 0,
-      "zero_streak": 36,
+      "zero_streak": 37,
       "reasons": [
         "nothing on the site for this venue — though its own page shows no upcoming dates either, so this may simply be a quiet period"
       ],
@@ -343,7 +343,7 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 11,
-      "zero_streak": 106,
+      "zero_streak": 107,
       "reasons": [],
       "known_gaps": [
         "the page shows 11 dates, but the LLM reader examined it and found nothing upcoming — past or undated listings, not a broken parser"
@@ -353,12 +353,12 @@
       "venue_id": "east_west_players",
       "verdict": "yellow",
       "unreachable": false,
-      "events": 8,
+      "events": 7,
       "exhibitions": 0,
-      "dates_on_page": 24,
+      "dates_on_page": 23,
       "zero_streak": 0,
       "reasons": [
-        "produced 8, well below its recent average of 24"
+        "produced 7, well below its recent average of 24"
       ],
       "known_gaps": []
     },
@@ -369,9 +369,9 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": null,
-      "zero_streak": 144,
+      "zero_streak": 145,
       "reasons": [
-        "no events for 144 runs, but the website could not be reached at all — this looks like their site or a block on our address, not our parser"
+        "no events for 145 runs, but the website could not be reached at all — this looks like their site or a block on our address, not our parser"
       ],
       "known_gaps": []
     },
@@ -382,7 +382,7 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 0,
-      "zero_streak": 36,
+      "zero_streak": 37,
       "reasons": [
         "nothing on the site for this venue — though its own page shows no upcoming dates either, so this may simply be a quiet period"
       ],
@@ -410,7 +410,7 @@
       "dates_on_page": 0,
       "zero_streak": 0,
       "reasons": [
-        "produced 1, well below its recent average of 19"
+        "produced 1, well below its recent average of 20"
       ],
       "known_gaps": []
     },
@@ -423,7 +423,7 @@
       "dates_on_page": 0,
       "zero_streak": 0,
       "reasons": [
-        "produced 24, well below its recent average of 348",
+        "produced 24, well below its recent average of 349",
         "8 exhibitions, fewer than the expected 11 — a venue can look healthy on events while its exhibitions are broken"
       ],
       "known_gaps": []
@@ -432,12 +432,12 @@
       "venue_id": "hammer",
       "verdict": "yellow",
       "unreachable": false,
-      "events": 10,
+      "events": 9,
       "exhibitions": 6,
-      "dates_on_page": 7,
+      "dates_on_page": 6,
       "zero_streak": 0,
       "reasons": [
-        "produced 16, well below its recent average of 106"
+        "produced 15, well below its recent average of 106"
       ],
       "known_gaps": []
     },
@@ -461,7 +461,7 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 0,
-      "zero_streak": 36,
+      "zero_streak": 37,
       "reasons": [
         "nothing on the site for this venue — though its own page shows no upcoming dates either, so this may simply be a quiet period"
       ],
@@ -474,7 +474,7 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 0,
-      "zero_streak": 36,
+      "zero_streak": 37,
       "reasons": [
         "nothing on the site for this venue — though its own page shows no upcoming dates either, so this may simply be a quiet period"
       ],
@@ -492,21 +492,6 @@
         "produced 5, well below its recent average of 14"
       ],
       "known_gaps": []
-    },
-    {
-      "venue_id": "janm",
-      "verdict": "yellow",
-      "unreachable": false,
-      "events": 1,
-      "exhibitions": 1,
-      "dates_on_page": 13,
-      "zero_streak": 0,
-      "reasons": [
-        "produced 2, well below its recent average of 5"
-      ],
-      "known_gaps": [
-        "exhibitions"
-      ]
     },
     {
       "venue_id": "joan",
@@ -528,7 +513,7 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 0,
-      "zero_streak": 36,
+      "zero_streak": 37,
       "reasons": [
         "nothing on the site for this venue — though its own page shows no upcoming dates either, so this may simply be a quiet period"
       ],
@@ -568,7 +553,7 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 0,
-      "zero_streak": 36,
+      "zero_streak": 37,
       "reasons": [
         "nothing on the site for this venue — though its own page shows no upcoming dates either, so this may simply be a quiet period"
       ],
@@ -592,27 +577,14 @@
       "venue_id": "lacma",
       "verdict": "yellow",
       "unreachable": false,
-      "events": 3,
+      "events": 2,
       "exhibitions": 8,
       "dates_on_page": 6,
       "zero_streak": 0,
       "reasons": [
-        "produced 11, well below its recent average of 45"
+        "produced 10, well below its recent average of 45"
       ],
       "known_gaps": []
-    },
-    {
-      "venue_id": "lamag",
-      "verdict": "yellow",
-      "unreachable": false,
-      "events": 0,
-      "exhibitions": 0,
-      "dates_on_page": 1,
-      "zero_streak": 15,
-      "reasons": [],
-      "known_gaps": [
-        "no events for 15 runs, and the venue's page currently shows no upcoming dates either (nothing scheduled, or a bot wall)"
-      ]
     },
     {
       "venue_id": "las_fotos_project",
@@ -634,7 +606,7 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 1,
-      "zero_streak": 36,
+      "zero_streak": 37,
       "reasons": [
         "nothing on the site for this venue, and no check could tell us why"
       ],
@@ -660,7 +632,7 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 0,
-      "zero_streak": 36,
+      "zero_streak": 37,
       "reasons": [
         "nothing on the site for this venue — though its own page shows no upcoming dates either, so this may simply be a quiet period"
       ],
@@ -700,7 +672,7 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 0,
-      "zero_streak": 36,
+      "zero_streak": 37,
       "reasons": [
         "nothing on the site for this venue — though its own page shows no upcoming dates either, so this may simply be a quiet period"
       ],
@@ -713,10 +685,10 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 0,
-      "zero_streak": 12,
+      "zero_streak": 13,
       "reasons": [],
       "known_gaps": [
-        "no events for 12 runs, and the venue's page currently shows no upcoming dates either (nothing scheduled, or a bot wall)"
+        "no events for 13 runs, and the venue's page currently shows no upcoming dates either (nothing scheduled, or a bot wall)"
       ]
     },
     {
@@ -726,7 +698,7 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 0,
-      "zero_streak": 36,
+      "zero_streak": 37,
       "reasons": [
         "nothing on the site for this venue — though its own page shows no upcoming dates either, so this may simply be a quiet period"
       ],
@@ -739,11 +711,11 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 5,
-      "zero_streak": 2,
-      "reasons": [
-        "nothing on the site for this venue, and no check could tell us why"
-      ],
-      "known_gaps": []
+      "zero_streak": 3,
+      "reasons": [],
+      "known_gaps": [
+        "no events for 3 runs, and the venue's page currently shows no upcoming dates either (nothing scheduled, or a bot wall)"
+      ]
     },
     {
       "venue_id": "navel",
@@ -752,7 +724,7 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 0,
-      "zero_streak": 36,
+      "zero_streak": 37,
       "reasons": [
         "nothing on the site for this venue — though its own page shows no upcoming dates either, so this may simply be a quiet period"
       ],
@@ -790,7 +762,7 @@
       "unreachable": false,
       "events": 3,
       "exhibitions": 1,
-      "dates_on_page": 48,
+      "dates_on_page": 47,
       "zero_streak": 0,
       "reasons": [
         "produced 4, well below its recent average of 21"
@@ -804,7 +776,7 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 6,
-      "zero_streak": 36,
+      "zero_streak": 37,
       "reasons": [],
       "known_gaps": [
         "the page shows 6 dates, but the LLM reader examined it and found nothing upcoming — past or undated listings, not a broken parser"
@@ -817,11 +789,13 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 4,
-      "zero_streak": 2,
+      "zero_streak": 3,
       "reasons": [
         "0 events, fewer than the expected 2"
       ],
-      "known_gaps": []
+      "known_gaps": [
+        "no events for 3 runs, and the venue's page currently shows no upcoming dates either (nothing scheduled, or a bot wall)"
+      ]
     },
     {
       "venue_id": "redcat",
@@ -857,7 +831,7 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 0,
-      "zero_streak": 36,
+      "zero_streak": 37,
       "reasons": [
         "nothing on the site for this venue — though its own page shows no upcoming dates either, so this may simply be a quiet period"
       ],
@@ -870,7 +844,7 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 0,
-      "zero_streak": 36,
+      "zero_streak": 37,
       "reasons": [
         "nothing on the site for this venue — though its own page shows no upcoming dates either, so this may simply be a quiet period"
       ],
@@ -883,7 +857,7 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 0,
-      "zero_streak": 36,
+      "zero_streak": 37,
       "reasons": [
         "nothing on the site for this venue — though its own page shows no upcoming dates either, so this may simply be a quiet period"
       ],
@@ -896,9 +870,9 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": null,
-      "zero_streak": 34,
+      "zero_streak": 35,
       "reasons": [
-        "no events for 34 runs, but the website could not be reached at all — this looks like their site or a block on our address, not our parser"
+        "no events for 35 runs, but the website could not be reached at all — this looks like their site or a block on our address, not our parser"
       ],
       "known_gaps": []
     },
@@ -909,7 +883,7 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 0,
-      "zero_streak": 36,
+      "zero_streak": 37,
       "reasons": [
         "nothing on the site for this venue — though its own page shows no upcoming dates either, so this may simply be a quiet period"
       ],
@@ -922,7 +896,7 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 2,
-      "zero_streak": 1,
+      "zero_streak": 2,
       "reasons": [
         "nothing on the site for this venue, and no check could tell us why"
       ],
@@ -935,7 +909,7 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": null,
-      "zero_streak": 36,
+      "zero_streak": 37,
       "reasons": [
         "nothing on the site for this venue, and no check could tell us why"
       ],
@@ -963,7 +937,7 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 0,
-      "zero_streak": 36,
+      "zero_streak": 37,
       "reasons": [
         "nothing on the site for this venue — though its own page shows no upcoming dates either, so this may simply be a quiet period"
       ],
@@ -973,12 +947,12 @@
       "venue_id": "wende",
       "verdict": "yellow",
       "unreachable": false,
-      "events": 15,
+      "events": 14,
       "exhibitions": 0,
       "dates_on_page": 0,
       "zero_streak": 0,
       "reasons": [
-        "produced 15, well below its recent average of 46",
+        "produced 14, well below its recent average of 45",
         "0 exhibitions, fewer than the expected 1 — a venue can look healthy on events while its exhibitions are broken"
       ],
       "known_gaps": []
@@ -1141,7 +1115,7 @@
       "venue_id": "corita_art_center",
       "verdict": "green",
       "unreachable": true,
-      "events": 2,
+      "events": 1,
       "exhibitions": 0,
       "dates_on_page": null,
       "zero_streak": 0,
@@ -1163,7 +1137,7 @@
       "venue_id": "ford_theatres",
       "verdict": "green",
       "unreachable": false,
-      "events": 2,
+      "events": 3,
       "exhibitions": 0,
       "dates_on_page": 0,
       "zero_streak": 0,
@@ -1207,7 +1181,7 @@
       "venue_id": "huntington",
       "verdict": "green",
       "unreachable": true,
-      "events": 14,
+      "events": 16,
       "exhibitions": 0,
       "dates_on_page": null,
       "zero_streak": 0,
@@ -1226,6 +1200,19 @@
       "zero_streak": 0,
       "reasons": [],
       "known_gaps": []
+    },
+    {
+      "venue_id": "janm",
+      "verdict": "green",
+      "unreachable": false,
+      "events": 2,
+      "exhibitions": 1,
+      "dates_on_page": 13,
+      "zero_streak": 0,
+      "reasons": [],
+      "known_gaps": [
+        "exhibitions"
+      ]
     },
     {
       "venue_id": "japan_house",
@@ -1272,6 +1259,17 @@
       "known_gaps": []
     },
     {
+      "venue_id": "lamag",
+      "verdict": "green",
+      "unreachable": false,
+      "events": 0,
+      "exhibitions": 2,
+      "dates_on_page": 1,
+      "zero_streak": 0,
+      "reasons": [],
+      "known_gaps": []
+    },
+    {
       "venue_id": "lbma",
       "verdict": "green",
       "unreachable": false,
@@ -1288,7 +1286,7 @@
       "unreachable": false,
       "events": 0,
       "exhibitions": 5,
-      "dates_on_page": 12,
+      "dates_on_page": 11,
       "zero_streak": 0,
       "reasons": [],
       "known_gaps": []
@@ -1299,7 +1297,7 @@
       "unreachable": false,
       "events": 0,
       "exhibitions": 5,
-      "dates_on_page": 12,
+      "dates_on_page": 11,
       "zero_streak": 0,
       "reasons": [],
       "known_gaps": []
@@ -1433,7 +1431,7 @@
       "venue_id": "williamson_scripps",
       "verdict": "green",
       "unreachable": false,
-      "events": 6,
+      "events": 5,
       "exhibitions": 0,
       "dates_on_page": 0,
       "zero_streak": 0,
