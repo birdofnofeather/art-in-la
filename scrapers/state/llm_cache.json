@@ -158,11 +158,11 @@
   "items": []
  },
  "v2|artcenter|events|https://www.artcenter.edu/about/exhibitions/overview.html": {
-  "at": "2026-12-09T22:11:51+00:00",
-  "hash": "9512d7628d567d5f6db1",
+  "at": "2026-12-10T23:50:57+00:00",
+  "hash": "1b4f7eb41ac2808153e9",
   "items": [
    {
-    "description": "Created in collaboration with artist collective, Torolab, the exhibition examines the dynamics of life across the political and physical boundaries of the US/Mexico border.",
+    "description": "The unique exhibition examines the dynamics of life across the political and physical boundaries of the US/Mexico border.",
     "end_date": "2027-03-06",
     "image": "https://cms.artcenter.edu/image/25080/b1/0.53,0.3/small",
     "kind": "exhibition",
@@ -247,20 +247,9 @@
   ]
  },
  "v2|beyond_baroque|events|https://www.beyondbaroque.org/": {
-  "at": "2026-12-08T19:24:04+00:00",
-  "hash": "c389e0684de8be9c255d",
+  "at": "2026-12-10T23:50:35+00:00",
+  "hash": "0f2652068793263f2dbb",
   "items": [
-   {
-    "description": "A community writing workshop in which participants are asked to bring 2-3 pages of fiction to read and receive feedback. Facilitated by Raquel Baker via Zoom. Registration required.",
-    "end_date": null,
-    "image": "https://images.squarespace-cdn.com/content/v1/6962a4f3a17cc84c40eccde8/1768084968743-SSGDEN17AUDESV6L70C8/1.png",
-    "kind": "event",
-    "price_text": null,
-    "start_date": "2026-12-07",
-    "start_time": null,
-    "title": "Monday Night Fiction Workshop with Raquel Baker",
-    "url": "https://www.beyondbaroque.org/calendar/monday-night-workshop8-17-tk445-6d8ng-ent4e-66gd3-fxsal-kgry5-5ngr3-zj4bm-nyrac-pdxhb-hbp2n-9n336-98ehr-3kr7k-88a5d"
-   },
    {
     "description": "The West Coast's longest-running free poetry workshop welcomes new and seasoned poets to share new work and provide feedback.",
     "end_date": null,
@@ -273,7 +262,7 @@
     "url": "https://www.beyondbaroque.org/calendar/wednesday-night-poetry-workshop8-17-dd9xz-mztaz-ybd4y-gpmej-55jw5-6t324-4tafx-xkzd6-4jwfx-a3t9b-ag9hr-4pb2k-kmrpg-23mre-7z7hk-brnkf"
    },
    {
-    "description": "La Di DADA",
+    "description": null,
     "end_date": null,
     "image": "https://images.squarespace-cdn.com/content/v1/6962a4f3a17cc84c40eccde8/1794183588935-N2NB0W8DS96YZAFII1P3/dec11.jpg",
     "kind": "event",
@@ -295,7 +284,7 @@
     "url": "https://www.beyondbaroque.org/calendar/fiction-memoir-generative-surge"
    },
    {
-    "description": "LA Book Launch Mike Sonksen",
+    "description": null,
     "end_date": null,
     "image": "https://images.squarespace-cdn.com/content/v1/6962a4f3a17cc84c40eccde8/1795883728451-X9T52DDT4MO7SWD89661/mikebldec12.png",
     "kind": "event",
@@ -306,7 +295,7 @@
     "url": "https://www.beyondbaroque.org/calendar/la-book-launch-mike-sonksen"
    },
    {
-    "description": "LA Poet Laureates",
+    "description": null,
     "end_date": null,
     "image": "https://images.squarespace-cdn.com/content/v1/6962a4f3a17cc84c40eccde8/1795186148292-7J77LEJPTKA7BQ2C13B4/Instagram+Graphic+New+Size+%232+%282%29.jpg",
     "kind": "event",
@@ -348,6 +337,17 @@
     "start_time": null,
     "title": "Wednesday Night Poetry Workshop with Rooja Mohassessy",
     "url": "https://www.beyondbaroque.org/calendar/wednesday-night-poetry-workshop8-17-dd9xz-mztaz-ybd4y-gpmej-55jw5-6t324-4tafx-xkzd6-4jwfx-a3t9b-ag9hr-4pb2k-kmrpg-23mre-7z7hk-brnkf-6kblf"
+   },
+   {
+    "description": "Join us for a session of careful, attentive live reading and interpretation of \"What is Authority\" by Hannah Arendt and The School of Public Life by the late Fred Dewey.",
+    "end_date": null,
+    "image": "https://images.squarespace-cdn.com/content/v1/6962a4f3a17cc84c40eccde8/1796515406505-RPYW0GI1TC7BZ9Y6CL4W/TableReaddec19+%281%29.jpg",
+    "kind": "event",
+    "price_text": null,
+    "start_date": "2026-12-19",
+    "start_time": null,
+    "title": "Table Reading",
+    "url": "https://www.beyondbaroque.org/calendar/tablereadingwhatisautority"
    },
    {
     "description": "Mike Kelley Gallery exhibition on view November 7, 2026 - January 16, 2027.",
@@ -699,9 +699,21 @@
   "items": []
  },
  "v2|chinese_american_museum|events|https://camla.org/upcoming-events/": {
-  "at": "2026-11-20T15:59:27+00:00",
-  "hash": "74420ca2c4b5bc1926cb",
-  "items": []
+  "at": "2026-12-10T23:51:04+00:00",
+  "hash": "9e3c7dda8662d49b060d",
+  "items": [
+   {
+    "description": "Ms. Rita from the Los Angeles Public Library’s Chinatown Branch reads Ninja Claus! by Arree Chung, hosted virtually on Zoom.",
+    "end_date": null,
+    "image": "https://camla.org/wp-content/uploads/2026/12/KS-12.15.26-2-819x1024.png",
+    "kind": "event",
+    "price_text": null,
+    "start_date": "2026-12-15",
+    "start_time": "16:00",
+    "title": "Kids’ Storytime",
+    "url": "https://camla.org/storytime"
+   }
+  ]
  },
  "v2|chinese_american_museum|events|https://camla.org/upcoming-events/|rendered": {
   "at": "2026-11-27T17:19:24+00:00",
@@ -765,8 +777,8 @@
   ]
  },
  "v2|claremont_lewis|events|https://clmoa.org/events/|rendered": {
-  "at": "2026-12-07T20:41:30+00:00",
-  "hash": "bb86bb942b2a14ffbc1a",
+  "at": "2026-12-10T23:51:29+00:00",
+  "hash": "740e3e8de5fdf4c7d069",
   "items": [
    {
     "description": "A festive, guided watercolor workshop led step-by-step by Miranda Rosso, with four hand-illustrated holiday card designs; all materials and refreshments provided, 21+ event.",
@@ -1838,16 +1850,16 @@
   ]
  },
  "v2|natural_history_museum|events|https://nhm.org/calendar|rendered": {
-  "at": "2026-12-09T22:12:30+00:00",
-  "hash": "c3810cd93bdb0aa4e0b2",
+  "at": "2026-12-10T23:51:26+00:00",
+  "hash": "2928c55c910ed598461b",
   "items": [
    {
-    "description": "Ever pictured yourself reflected in bubbling asphalt? Wished you could meet the iconic mammoth family of Wilshire Boulevard? Now's your chance! Sink your saber teeth into this exclusive behind-the-scenes tour. Get your backstage pass to the Ice Age.",
+    "description": "Ever pictured yourself reflected in bubbling asphalt? Wished you could meet the iconic mammoth family of Wilshire Boulevard? Now's your chance! Sink your saber teeth into this exclusive behind-the-scenes tour.",
     "end_date": "2027-02-07",
     "image": "https://nhm.org/sites/default/files/styles/link_tile_slider/public/2026-02/Cholick-lbtp-tours1474_2502x1462_web.jpg?h=18906c29",
     "kind": "event",
     "price_text": null,
-    "start_date": "2026-12-09",
+    "start_date": "2026-12-10",
     "start_time": "11:00",
     "title": "La Brea Tar Pits Insider Tour",
     "url": "https://tarpits.org/tar-pits-insider-museum-tour"
@@ -1860,8 +1872,8 @@
   "items": []
  },
  "v2|natural_history_museum|exhibitions|https://nhm.org/experience-nhm/exhibitions-natural-history-museum|rendered": {
-  "at": "2026-12-05T16:12:55+00:00",
-  "hash": "f26e176e7302c2480a5d",
+  "at": "2026-12-10T23:51:36+00:00",
+  "hash": "ea1d026cc2ef482560ca",
   "items": []
  },
  "v2|navel|events|https://www.navel.la/programs": {
@@ -2015,8 +2027,8 @@
   "items": []
  },
  "v2|pvac|events|https://pvartcenter.org/events|rendered": {
-  "at": "2026-12-06T16:13:13+00:00",
-  "hash": "c0e43ebb6300e39da730",
+  "at": "2026-12-10T23:50:21+00:00",
+  "hash": "dc1889fac8e308e48daf",
   "items": []
  },
  "v2|self_help_graphics|events|https://www.selfhelpgraphics.com/events-calendar|rendered": {

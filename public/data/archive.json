@@ -2641,6 +2641,29 @@
     "_default_type": "other"
   },
   {
+    "id": "calarts-2026-01-15-school-of-music-visiting-artist-aiyun-hu-821eaee3be",
+    "venue_id": "calarts",
+    "title": "School of Music Visiting Artist - Aiyun Huang & Shahrokh Yadegari",
+    "description": "",
+    "event_type": "other",
+    "start": "2026-01-15T20:00:00-08:00",
+    "end": null,
+    "all_day": false,
+    "url": "https://calarts.edu/calarts-events/school-music-visiting-artist-aiyun-huang-shahrokh-yadegari",
+    "image": null,
+    "artists": [],
+    "location_override": null,
+    "source": "calarts.edu",
+    "scraped_at": "2026-12-10T23:50:36+00:00",
+    "event_types": [
+      "other"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other"
+  },
+  {
     "id": "amoca-2026-01-17-air-2026-compulsion-e4ef7046d0",
     "venue_id": "amoca",
     "title": "AIR 2026: Compulsion",
@@ -2876,6 +2899,29 @@
     "_default_type": "other",
     "_asserted_type": "exhibition",
     "audience": []
+  },
+  {
+    "id": "amoca-2026-02-05-galleries-open-114-c9c3528d29",
+    "venue_id": "amoca",
+    "title": "Galleries Open 11-4",
+    "description": "AMOCA is open for visitors! Current Exhibitions: https://www.amoca.org/exhibitions/current/ Admission Information: https://www.amoca.org/visit/",
+    "event_type": "exhibition",
+    "start": "2026-02-05T11:00:00-08:00",
+    "end": "2026-04-19T16:00:00-07:00",
+    "all_day": false,
+    "url": "https://www.amoca.org/calendar/",
+    "image": null,
+    "artists": [],
+    "location_override": null,
+    "source": "amoca.org",
+    "scraped_at": "2026-12-10T23:51:05+00:00",
+    "event_types": [
+      "exhibition"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other"
   },
   {
     "id": "moah-2026-02-05-guided-tours-of-current-exhibitions-d1e70b1d72",
@@ -4124,29 +4170,6 @@
       "other"
     ],
     "audience": []
-  },
-  {
-    "id": "amoca-2026-04-17-galleries-open-114-b71bb518c7",
-    "venue_id": "amoca",
-    "title": "Galleries Open 11-4",
-    "description": "AMOCA is open for visitors! Current Exhibitions: https://www.amoca.org/exhibitions/current/ Admission Information: https://www.amoca.org/visit/",
-    "event_type": "exhibition",
-    "start": "2026-04-17T11:00:00-07:00",
-    "end": "2026-04-19T16:00:00-07:00",
-    "all_day": false,
-    "url": "https://www.amoca.org/calendar/",
-    "image": null,
-    "artists": [],
-    "location_override": null,
-    "source": "amoca.org",
-    "scraped_at": "2026-11-12T15:52:00+00:00",
-    "event_types": [
-      "exhibition"
-    ],
-    "is_free": null,
-    "price_text": null,
-    "audience": [],
-    "_default_type": "other"
   },
   {
     "id": "art_practice-2026-04-18-kinship-community-5cc946b779",
@@ -44704,6 +44727,52 @@
     "_default_type": "performance"
   },
   {
+    "id": "huntington-2026-12-09-chinese-medicinal-garden-open-house-c3d35adc2b",
+    "venue_id": "huntington",
+    "title": "Chinese Medicinal Garden Open House",
+    "description": "",
+    "event_type": "fair",
+    "start": "2026-12-09",
+    "end": null,
+    "all_day": true,
+    "url": "https://www.huntington.org/event/chinese-medicinal-garden-open-house",
+    "image": "https://www.huntington.org/_next/image?url=https%3A%2F%2Fcms.huntington.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fevent_tombstone%2Fpublic%2F2024-10%2Ftwo-people-looking-at-a-plant-bed-in-chinese-medicinal-garden-straight-on-shot.jpg%3Fh%3D10d202d3%26itok%3Dz48eBEIu&w=3840&q=75",
+    "artists": [],
+    "location_override": null,
+    "source": "huntington.org",
+    "scraped_at": "2026-12-08T19:23:41+00:00",
+    "event_types": [
+      "fair"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other"
+  },
+  {
+    "id": "huntington-2026-12-09-experience-the-art-of-q-gng-with-kathy-y-a5d6f45a1f",
+    "venue_id": "huntington",
+    "title": "Experience the Art of Qì Gōng with Kathy Yep",
+    "description": "",
+    "event_type": "other",
+    "start": "2026-12-09",
+    "end": null,
+    "all_day": true,
+    "url": "https://www.huntington.org/event/experience-art-qi-gong-kathy-yep",
+    "image": "https://www.huntington.org/_next/image?url=https%3A%2F%2Fcms.huntington.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fevent_tombstone%2Fpublic%2Frail%2FHU13XRBB.jpg%3Fh%3D56d0ca2e%26itok%3DPPtwcy0k&w=3840&q=75",
+    "artists": [],
+    "location_override": null,
+    "source": "huntington.org",
+    "scraped_at": "2026-12-08T19:23:41+00:00",
+    "event_types": [
+      "other"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other"
+  },
+  {
     "id": "getty_center-2026-12-09-seeing-through-drawing-getty-center-2f1073a73c",
     "venue_id": "getty_center",
     "title": "Seeing Through Drawing: Getty Center",
@@ -44750,5 +44819,263 @@
     "price_text": null,
     "audience": [],
     "_default_type": "other"
+  },
+  {
+    "id": "caam-2026-12-09-curatorial-walkthrough-reggie-burrows-ho-8792110ed7",
+    "venue_id": "caam",
+    "title": "Curatorial Walkthrough: Reggie Burrows Hodges: A Theater of Miracles",
+    "description": "Join exhibition curator Bridget R. Cooks as she leads a tour of Reggie Burrows Hodges: A Theater of Miracles.",
+    "event_type": "performance",
+    "start": "2026-12-09T14:00:00-08:00",
+    "end": "2026-12-09T15:00:00-08:00",
+    "all_day": false,
+    "url": "https://www.eventbrite.com/e/curatorial-walkthrough-reggie-burrows-hodges-a-theater-of-miracles-tickets-2005293182891",
+    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198542496%2F214015320389%2F1%2Foriginal.20261123-163603?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=aae8a0e07c45086669c2f810ac27efc7",
+    "artists": [],
+    "location_override": "California African American Museum",
+    "source": "eventbrite.com (CAAM)",
+    "scraped_at": "2026-12-09T22:11:38+00:00",
+    "event_types": [
+      "performance",
+      "tour"
+    ],
+    "is_free": true,
+    "price_text": "Free",
+    "audience": [],
+    "_default_type": "other"
+  },
+  {
+    "id": "calarts-2026-12-09-hexed-screening-artist-panel-768594b5a0",
+    "venue_id": "calarts",
+    "title": "Hexed Screening & Artist Panel",
+    "description": "",
+    "event_type": "screening",
+    "start": "2026-12-09T18:00:00-08:00",
+    "end": null,
+    "all_day": false,
+    "url": "https://hexedscreeningartistpanel.splashthat.com",
+    "image": null,
+    "artists": [],
+    "location_override": null,
+    "source": "calarts.edu",
+    "scraped_at": "2026-12-09T22:11:35+00:00",
+    "event_types": [
+      "screening",
+      "lecture"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other"
+  },
+  {
+    "id": "molaa-2026-12-09-red-red-red-geometry-of-a-scar-identity-a43bf56a4d",
+    "venue_id": "molaa",
+    "title": "RED RED RED Geometry of a Scar: Identity, Representation, and the intersectionality of race, gender, ethnicity, and socioeconomic status",
+    "description": "Join us for a very special spotlight on MIA artist Dulce Pinzon as she discusses her work, which combines humor, popular culture, and social commentary. Moderated by Dr. Alison Heney, this talk will explore how Pinzon's work challenges stereotypes and highlights the often-invisible contributions of immigrant communities.",
+    "event_type": "lecture",
+    "start": "2026-12-09T18:00:00-08:00",
+    "end": "2026-12-09T19:00:00-08:00",
+    "all_day": false,
+    "url": "https://molaa.org/events/2026/12/09/redredred-dulcepinzon",
+    "image": "https://images.squarespace-cdn.com/content/v1/59b9c2b7d2b8570174037c16/393ef2a4-10bc-440e-880d-f000de494f10/MIA+Art+Collection_RED+RED+RED_LOGO.jpg",
+    "artists": [],
+    "location_override": "Museum of Latin American Art, 628 Alamitos Avenue",
+    "source": "molaa.org",
+    "scraped_at": "2026-12-09T22:11:05+00:00",
+    "event_types": [
+      "lecture"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other"
+  },
+  {
+    "id": "lacma-2026-12-09-academy-awardcontender-series-michael-an-e594cb83b3",
+    "venue_id": "lacma",
+    "title": "Academy Award®-Contender Series: Michael and Conversation wi...",
+    "description": "LACMA members are invited to join FILM at LACMA for a special screening ofMichael, followed by a conversation with producer Graham King, p.g.a., director Antoine Fuqua, and actors Jaafar Jackson, Colman Domingo, Nia Long, and Juliano Valdi...",
+    "event_type": "screening",
+    "start": "2026-12-09T19:00:00-08:00",
+    "end": null,
+    "all_day": false,
+    "url": "https://www.lacma.org/event/exclusive-member-screening-michael",
+    "image": "https://www-images.lacma.org/s3fs-public/styles/card_16_9/public/2026-12/jaafar-mj-2%20%281%29.jpg?VersionId=AxGiNNMeVnbYmFsSaTq1sGqcPPE9CmMs&itok=VLbydK_J",
+    "artists": [],
+    "location_override": "Online",
+    "source": "lacma.org",
+    "scraped_at": "2026-12-09T22:11:01+00:00",
+    "event_types": [
+      "screening",
+      "lecture"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other"
+  },
+  {
+    "id": "ica_la-2026-12-09-catalogue-launch-speaking-in-tongues-4d2af4da38",
+    "venue_id": "ica_la",
+    "title": "Catalogue Launch: Speaking in Tongues",
+    "description": "",
+    "event_type": "lecture",
+    "start": "2026-12-09T19:00:00-08:00",
+    "end": null,
+    "all_day": false,
+    "url": "https://www.theicala.org/en/events/3937-catalogue-launch-speaking-in-tongues",
+    "image": null,
+    "artists": [],
+    "location_override": null,
+    "source": "theicala.org",
+    "scraped_at": "2026-12-09T22:11:03+00:00",
+    "event_types": [
+      "lecture"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other",
+    "_asserted_type": "lecture"
+  },
+  {
+    "id": "carpenter_center-2026-12-09-christmas-dreaming-with-stella-cole-057e0ae46f",
+    "venue_id": "carpenter_center",
+    "title": "Christmas Dreaming with Stella Cole",
+    "description": "",
+    "event_type": "performance",
+    "start": "2026-12-09T19:00:00-08:00",
+    "end": null,
+    "all_day": false,
+    "url": "https://www.carpenterarts.org/event/stella-cole",
+    "image": "https://www.carpenterarts.org/sites/cpac/files/styles/wysiwyg_450w/public/images/2026-05/StellaCole_artistimage.jpg?itok=nquwgTGV",
+    "artists": [],
+    "location_override": null,
+    "source": "carpenterarts.org",
+    "scraped_at": "2026-12-09T22:12:39+00:00",
+    "event_types": [
+      "performance"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "performance"
+  },
+  {
+    "id": "academy_museum-2026-12-10-the-jungle-book-bf1a77cda8",
+    "venue_id": "academy_museum",
+    "title": "The Jungle Book",
+    "description": "",
+    "event_type": "screening",
+    "start": "2026-12-09T19:30:00-08:00",
+    "end": "2026-12-09T22:30:00-08:00",
+    "all_day": false,
+    "url": "https://www.academymuseum.org/en/programs/detail/the-jungle-book-01a19da6-dae4-65cb-9d90-dd68292d6b2f",
+    "image": "https://images.ctfassets.net/m3qyzuwrf176/523uNyJ0ZZdhQAHqOstgFJ/75d493d0b85abd0c9919236dc6730fda/SELECT_Dec9_JUNGLE_BOOK_BranchSelects1MHL.jpg",
+    "artists": [],
+    "location_override": null,
+    "source": "academymuseum.org",
+    "scraped_at": "2026-12-09T22:11:16+00:00",
+    "event_types": [
+      "screening"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "screening"
+  },
+  {
+    "id": "hammer-2026-12-09-the-harlem-globetrotters-bright-road-b80ce13135",
+    "venue_id": "hammer",
+    "title": "The Harlem Globetrotters / Bright Road",
+    "description": "Screening of two Dorothy Dandridge's films from the 1950s, co-starring the Harlem Globetrotters and Harry Belafonte, respectively.",
+    "event_type": "screening",
+    "start": "2026-12-09T19:30:59-08:00",
+    "end": null,
+    "all_day": false,
+    "url": "https://hammer.ucla.edu/programs-events/2026/harlem-globetrotters-bright-road",
+    "image": "https://hammer.ucla.edu/sites/default/files/styles/program_series_teaser/public/2026-10/Harlem-Globetrotters.jpg?h=404c3a8c&itok=HtkWRVBB",
+    "artists": [],
+    "location_override": null,
+    "source": "hammer.ucla.edu",
+    "scraped_at": "2026-12-09T22:10:59+00:00",
+    "event_types": [
+      "screening"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other"
+  },
+  {
+    "id": "la_phil-2026-12-09-the-last-testament-with-hlne-grimaud-f4a5764255",
+    "venue_id": "la_phil",
+    "title": "The Last Testament with Hélène Grimaud",
+    "description": "Colburn Celebrity Recital",
+    "event_type": "performance",
+    "start": "2026-12-09T20:00:00-08:00",
+    "end": null,
+    "all_day": false,
+    "url": "https://www.laphil.com/events/instances/tmjz4jpx/2026-12-09/the-last-testament-with-helene-grimaud",
+    "image": "https://images.baskercdn.com/laphil/media/v/1792095964278/HeleneGrimaud_PhotoBy_MatHennek_01_1875x2625.jpg?w=250&h=250&f=cover&fx=47.47499023642864&fy=44.919154962823086",
+    "artists": [],
+    "location_override": null,
+    "source": "laphil.com",
+    "scraped_at": "2026-12-09T22:11:55+00:00",
+    "event_types": [
+      "performance"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "performance"
+  },
+  {
+    "id": "calarts-2026-12-10-calarts-artisan-holiday-popup-market-357e2b3e81",
+    "venue_id": "calarts",
+    "title": "CalArts Artisan Holiday Pop-Up Market",
+    "description": "",
+    "event_type": "fair",
+    "start": "2026-12-10T11:30:00-08:00",
+    "end": null,
+    "all_day": false,
+    "url": "https://www.eventbrite.com/e/calarts-holiday-artisan-pop-up-market-tickets-2005821390775",
+    "image": null,
+    "artists": [],
+    "location_override": null,
+    "source": "calarts.edu",
+    "scraped_at": "2026-12-09T22:11:35+00:00",
+    "event_types": [
+      "fair"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other"
+  },
+  {
+    "id": "norton_simon-2026-12-10-helen-frankenthalers-adriatic-1968-b1255fb6e1",
+    "venue_id": "norton_simon",
+    "title": "Helen Frankenthaler’s Adriatic (1968)",
+    "description": "",
+    "event_type": "tour",
+    "start": "2026-12-10T13:00:00-08:00",
+    "end": "2026-12-10T14:00:00-08:00",
+    "all_day": false,
+    "url": "https://www.nortonsimon.org/calendar/2026/fall-2026/Helen-Frankenthalers-Adriatic-1968-11-12-2026-100PM#2026-12-10",
+    "image": "https://www.nortonsimon.org/assets/events-images/P1969138_Frankenthaler_600x600__ScaleWidthWzMwMF0.jpg",
+    "artists": [],
+    "location_override": null,
+    "source": "nortonsimon.org",
+    "scraped_at": "2026-12-09T22:11:29+00:00",
+    "event_types": [
+      "tour"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other",
+    "_asserted_type": "tour"
   }
 ]
