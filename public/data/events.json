@@ -13,7 +13,7 @@
     "artists": [],
     "location_override": null,
     "source": "https://lapca.org/exhibitions/",
-    "scraped_at": "2026-12-12T00:18:18+00:00",
+    "scraped_at": "2026-12-12T22:58:44+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -37,7 +37,7 @@
     "artists": [],
     "location_override": null,
     "source": "https://lapca.org/exhibitions/",
-    "scraped_at": "2026-12-12T00:18:18+00:00",
+    "scraped_at": "2026-12-12T22:58:44+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -61,7 +61,7 @@
     "artists": [],
     "location_override": null,
     "source": "lacma.org+llm",
-    "scraped_at": "2026-12-12T00:17:41+00:00",
+    "scraped_at": "2026-12-12T22:58:13+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -85,7 +85,7 @@
     "artists": [],
     "location_override": null,
     "source": "lacma.org+llm",
-    "scraped_at": "2026-12-12T00:17:41+00:00",
+    "scraped_at": "2026-12-12T22:58:13+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -109,7 +109,7 @@
     "artists": [],
     "location_override": null,
     "source": "pomona.edu/museum",
-    "scraped_at": "2026-12-12T00:18:09+00:00",
+    "scraped_at": "2026-12-12T22:58:32+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -133,7 +133,7 @@
     "artists": [],
     "location_override": null,
     "source": "pomona.edu/museum",
-    "scraped_at": "2026-12-12T00:18:09+00:00",
+    "scraped_at": "2026-12-12T22:58:32+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -178,7 +178,7 @@
     "artists": [],
     "location_override": null,
     "source": "hammer.ucla.edu+llm",
-    "scraped_at": "2026-12-12T00:17:38+00:00",
+    "scraped_at": "2026-12-12T22:58:11+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -202,7 +202,7 @@
     "artists": [],
     "location_override": null,
     "source": "eventbrite.com (CAAM)+llm",
-    "scraped_at": "2026-12-12T00:18:26+00:00",
+    "scraped_at": "2026-12-12T22:58:58+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -226,7 +226,7 @@
     "artists": [],
     "location_override": null,
     "source": "fowler.ucla.edu+llm",
-    "scraped_at": "2026-12-10T23:50:17+00:00",
+    "scraped_at": "2026-12-12T22:58:30+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -265,25 +265,24 @@
     "id": "chinese_american_museum-2026-05-28-seasons-in-cosmos-works-by-diana-shuiu-w-20fbe4f9f2",
     "venue_id": "chinese_american_museum",
     "title": "Seasons in Cosmos: Works by Diana Shuiu Wong",
-    "description": "",
+    "description": "The first exhibition to occupy the museum's newly expanded gallery space, spanning more than seven decades of Diana Shuiu Wong's work.",
     "event_type": "exhibition",
     "start": "2026-05-28",
     "end": "2027-04-25",
     "all_day": true,
-    "url": "https://camla.org/current-exhibits/#seasons-in-cosmos-works-by-diana-shuiu-wong",
+    "url": "https://camla.org/current-exhibits/",
     "image": "https://camla.org/wp-content/uploads/2026/05/sic-preview-photo.png",
     "artists": [],
     "location_override": null,
-    "source": "camla.org",
-    "scraped_at": "2026-12-12T00:18:45+00:00",
+    "source": "camla.org+llm",
+    "scraped_at": "2026-12-12T22:59:37+00:00",
     "event_types": [
       "exhibition"
     ],
     "is_free": null,
     "price_text": null,
     "audience": [],
-    "_default_type": "other",
-    "_asserted_type": "exhibition"
+    "_default_type": "other"
   },
   {
     "id": "autry-2026-05-30-life-liberty-and-los-angeles-ddacba10ed",
@@ -299,7 +298,7 @@
     "artists": [],
     "location_override": null,
     "source": "theautry.org+llm",
-    "scraped_at": "2026-12-12T00:17:59+00:00",
+    "scraped_at": "2026-12-12T22:58:27+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -323,7 +322,7 @@
     "artists": [],
     "location_override": null,
     "source": "amoca.org",
-    "scraped_at": "2026-12-12T00:18:46+00:00",
+    "scraped_at": "2026-12-12T22:59:21+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -346,7 +345,7 @@
     "artists": [],
     "location_override": null,
     "source": "amoca.org",
-    "scraped_at": "2026-12-12T00:18:46+00:00",
+    "scraped_at": "2026-12-12T22:59:21+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -369,7 +368,7 @@
     "artists": [],
     "location_override": "Getty Center",
     "source": "getty.edu",
-    "scraped_at": "2026-12-12T00:17:39+00:00",
+    "scraped_at": "2026-12-12T22:58:09+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -392,7 +391,7 @@
     "artists": [],
     "location_override": null,
     "source": "fowler.ucla.edu+llm",
-    "scraped_at": "2026-12-10T23:50:17+00:00",
+    "scraped_at": "2026-12-12T22:58:30+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -416,7 +415,7 @@
     "artists": [],
     "location_override": null,
     "source": "fowler.ucla.edu+llm",
-    "scraped_at": "2026-12-10T23:50:17+00:00",
+    "scraped_at": "2026-12-12T22:58:30+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -440,7 +439,7 @@
     "artists": [],
     "location_override": null,
     "source": "thebroad.org",
-    "scraped_at": "2026-12-12T00:17:37+00:00",
+    "scraped_at": "2026-12-12T22:58:10+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -463,7 +462,7 @@
     "artists": [],
     "location_override": null,
     "source": "fisher.usc.edu",
-    "scraped_at": "2026-12-10T23:50:19+00:00",
+    "scraped_at": "2026-12-12T22:58:24+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -486,7 +485,7 @@
     "artists": [],
     "location_override": null,
     "source": "pomona.edu/museum",
-    "scraped_at": "2026-12-12T00:18:09+00:00",
+    "scraped_at": "2026-12-12T22:58:32+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -510,7 +509,7 @@
     "artists": [],
     "location_override": null,
     "source": "pomona.edu/museum",
-    "scraped_at": "2026-12-12T00:18:09+00:00",
+    "scraped_at": "2026-12-12T22:58:32+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -534,7 +533,7 @@
     "artists": [],
     "location_override": null,
     "source": "pomona.edu/museum",
-    "scraped_at": "2026-12-12T00:18:09+00:00",
+    "scraped_at": "2026-12-12T22:58:32+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -558,7 +557,7 @@
     "artists": [],
     "location_override": null,
     "source": "lacma.org+llm",
-    "scraped_at": "2026-12-12T00:17:41+00:00",
+    "scraped_at": "2026-12-12T22:58:13+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -582,7 +581,7 @@
     "artists": [],
     "location_override": null,
     "source": "arts.pepperdine.edu+llm",
-    "scraped_at": "2026-12-12T00:18:46+00:00",
+    "scraped_at": "2026-12-12T22:59:21+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -605,7 +604,7 @@
     "artists": [],
     "location_override": "Getty Center",
     "source": "getty.edu",
-    "scraped_at": "2026-12-12T00:17:39+00:00",
+    "scraped_at": "2026-12-12T22:58:09+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -628,7 +627,7 @@
     "artists": [],
     "location_override": "Getty Center",
     "source": "getty.edu",
-    "scraped_at": "2026-12-12T00:17:39+00:00",
+    "scraped_at": "2026-12-12T22:58:09+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -651,7 +650,7 @@
     "artists": [],
     "location_override": null,
     "source": "redcat.org",
-    "scraped_at": "2026-12-12T00:17:38+00:00",
+    "scraped_at": "2026-12-12T22:58:11+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -675,7 +674,7 @@
     "artists": [],
     "location_override": null,
     "source": "hammer.ucla.edu+llm",
-    "scraped_at": "2026-12-12T00:17:38+00:00",
+    "scraped_at": "2026-12-12T22:58:11+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -698,7 +697,7 @@
     "artists": [],
     "location_override": "Getty Center",
     "source": "getty.edu",
-    "scraped_at": "2026-12-12T00:17:39+00:00",
+    "scraped_at": "2026-12-12T22:58:09+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -722,7 +721,7 @@
     "artists": [],
     "location_override": null,
     "source": "marcianoartfoundation.org",
-    "scraped_at": "2026-12-12T00:17:55+00:00",
+    "scraped_at": "2026-12-12T22:58:20+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -746,7 +745,7 @@
     "artists": [],
     "location_override": null,
     "source": "museum.forestlawn.com",
-    "scraped_at": "2026-12-12T00:18:10+00:00",
+    "scraped_at": "2026-12-12T22:58:34+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -770,7 +769,7 @@
     "artists": [],
     "location_override": null,
     "source": "hammer.ucla.edu+llm",
-    "scraped_at": "2026-12-12T00:17:38+00:00",
+    "scraped_at": "2026-12-12T22:58:11+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -793,7 +792,7 @@
     "artists": [],
     "location_override": null,
     "source": "moca.org+llm",
-    "scraped_at": "2026-12-12T00:17:41+00:00",
+    "scraped_at": "2026-12-12T22:58:08+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -817,7 +816,7 @@
     "artists": [],
     "location_override": null,
     "source": "moca.org+llm",
-    "scraped_at": "2026-12-12T00:18:08+00:00",
+    "scraped_at": "2026-12-12T22:58:31+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -841,7 +840,7 @@
     "artists": [],
     "location_override": null,
     "source": "moca.org+llm",
-    "scraped_at": "2026-12-12T00:17:41+00:00",
+    "scraped_at": "2026-12-12T22:58:08+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -865,7 +864,7 @@
     "artists": [],
     "location_override": null,
     "source": "moca.org+llm",
-    "scraped_at": "2026-12-12T00:18:08+00:00",
+    "scraped_at": "2026-12-12T22:58:31+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -889,7 +888,7 @@
     "artists": [],
     "location_override": null,
     "source": "lacma.org+llm",
-    "scraped_at": "2026-12-12T00:17:41+00:00",
+    "scraped_at": "2026-12-12T22:58:13+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -913,7 +912,7 @@
     "artists": [],
     "location_override": "Getty Center",
     "source": "getty.edu",
-    "scraped_at": "2026-12-12T00:17:39+00:00",
+    "scraped_at": "2026-12-12T22:58:09+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -936,7 +935,7 @@
     "artists": [],
     "location_override": null,
     "source": "lacma.org+llm",
-    "scraped_at": "2026-12-12T00:17:41+00:00",
+    "scraped_at": "2026-12-12T22:58:13+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -960,7 +959,7 @@
     "artists": [],
     "location_override": null,
     "source": "hammer.ucla.edu+llm",
-    "scraped_at": "2026-12-12T00:17:38+00:00",
+    "scraped_at": "2026-12-12T22:58:11+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -984,7 +983,7 @@
     "artists": [],
     "location_override": null,
     "source": "lacma.org+llm",
-    "scraped_at": "2026-12-12T00:17:41+00:00",
+    "scraped_at": "2026-12-12T22:58:13+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -1008,7 +1007,7 @@
     "artists": [],
     "location_override": null,
     "source": "fulcrumarts.org",
-    "scraped_at": "2026-12-12T00:18:45+00:00",
+    "scraped_at": "2026-12-12T22:59:20+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -1022,7 +1021,7 @@
     "id": "artcenter-2026-10-10-conejo-negro-tortilleria-and-print-shop-ccfa5a6b50",
     "venue_id": "artcenter",
     "title": "Conejo Negro: Tortilleria and Print Shop",
-    "description": "The unique exhibition examines the dynamics of life across the political and physical boundaries of the US/Mexico border.",
+    "description": "Created in collaboration with artist collective, Torolab. The unique exhibition examines the dynamics of life across the political and physical boundaries of the US/Mexico border.",
     "event_type": "exhibition",
     "start": "2026-10-10",
     "end": "2027-03-06",
@@ -1032,7 +1031,7 @@
     "artists": [],
     "location_override": null,
     "source": "artcenter.edu+llm",
-    "scraped_at": "2026-12-12T00:18:40+00:00",
+    "scraped_at": "2026-12-12T22:59:10+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -1055,7 +1054,7 @@
     "artists": [],
     "location_override": null,
     "source": "hammer.ucla.edu+llm",
-    "scraped_at": "2026-12-12T00:17:38+00:00",
+    "scraped_at": "2026-12-12T22:58:11+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -1079,7 +1078,7 @@
     "artists": [],
     "location_override": null,
     "source": "lbma.org",
-    "scraped_at": "2026-12-12T00:18:02+00:00",
+    "scraped_at": "2026-12-12T22:58:31+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -1103,7 +1102,7 @@
     "artists": [],
     "location_override": null,
     "source": "pacificasiamuseum.usc.edu",
-    "scraped_at": "2026-12-10T23:50:30+00:00",
+    "scraped_at": "2026-12-12T22:58:36+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -1127,7 +1126,7 @@
     "artists": [],
     "location_override": null,
     "source": "pacificasiamuseum.usc.edu",
-    "scraped_at": "2026-12-10T23:50:30+00:00",
+    "scraped_at": "2026-12-12T22:58:36+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -1151,7 +1150,7 @@
     "artists": [],
     "location_override": null,
     "source": "lacma.org+llm",
-    "scraped_at": "2026-12-12T00:17:41+00:00",
+    "scraped_at": "2026-12-12T22:58:13+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -1174,7 +1173,7 @@
     "artists": [],
     "location_override": null,
     "source": "artandpractice.org",
-    "scraped_at": "2026-12-12T00:18:13+00:00",
+    "scraped_at": "2026-12-12T22:58:37+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -1198,7 +1197,7 @@
     "artists": [],
     "location_override": null,
     "source": "eventbrite.com (CAAM)+llm",
-    "scraped_at": "2026-12-12T00:18:26+00:00",
+    "scraped_at": "2026-12-12T22:58:58+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -1222,7 +1221,7 @@
     "artists": [],
     "location_override": "Getty Center",
     "source": "getty.edu",
-    "scraped_at": "2026-12-12T00:17:39+00:00",
+    "scraped_at": "2026-12-12T22:58:09+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -1246,7 +1245,7 @@
     "artists": [],
     "location_override": null,
     "source": "eventbrite.com (CAAM)+llm",
-    "scraped_at": "2026-12-12T00:18:26+00:00",
+    "scraped_at": "2026-12-12T22:58:58+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -1270,7 +1269,7 @@
     "artists": [],
     "location_override": null,
     "source": "makcenter.org",
-    "scraped_at": "2026-12-12T00:17:51+00:00",
+    "scraped_at": "2026-12-12T22:58:20+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -1293,7 +1292,7 @@
     "artists": [],
     "location_override": null,
     "source": "artcenter.edu+llm",
-    "scraped_at": "2026-12-12T00:18:40+00:00",
+    "scraped_at": "2026-12-12T22:59:10+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -1317,7 +1316,7 @@
     "artists": [],
     "location_override": null,
     "source": "japanhousela.com+llm",
-    "scraped_at": "2026-12-10T23:51:14+00:00",
+    "scraped_at": "2026-12-12T22:59:33+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -1340,7 +1339,7 @@
     "artists": [],
     "location_override": null,
     "source": "beyondbaroque.org+llm",
-    "scraped_at": "2026-12-12T00:18:19+00:00",
+    "scraped_at": "2026-12-12T22:58:40+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -1363,7 +1362,7 @@
     "artists": [],
     "location_override": null,
     "source": "joanlosangeles.org",
-    "scraped_at": "2026-12-12T00:18:03+00:00",
+    "scraped_at": "2026-12-12T22:58:31+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -1412,7 +1411,7 @@
     "artists": [],
     "location_override": null,
     "source": "sciarc.edu",
-    "scraped_at": "2026-12-12T00:18:16+00:00",
+    "scraped_at": "2026-12-12T22:58:38+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -1494,7 +1493,7 @@
     "artists": [],
     "location_override": null,
     "source": "sciarc.edu",
-    "scraped_at": "2026-12-12T00:18:16+00:00",
+    "scraped_at": "2026-12-12T22:58:38+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -1518,7 +1517,7 @@
     "artists": [],
     "location_override": null,
     "source": "panoramaonview.org+llm",
-    "scraped_at": "2026-12-12T00:18:47+00:00",
+    "scraped_at": "2026-12-12T22:59:21+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -1541,7 +1540,7 @@
     "artists": [],
     "location_override": null,
     "source": "lbma.org",
-    "scraped_at": "2026-12-12T00:18:02+00:00",
+    "scraped_at": "2026-12-12T22:58:31+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -1565,7 +1564,7 @@
     "artists": [],
     "location_override": null,
     "source": "lbma.org",
-    "scraped_at": "2026-12-12T00:18:02+00:00",
+    "scraped_at": "2026-12-12T22:58:31+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -1588,7 +1587,7 @@
     "artists": [],
     "location_override": null,
     "source": "craftcontemporary.org",
-    "scraped_at": "2026-12-12T00:17:43+00:00",
+    "scraped_at": "2026-12-12T22:58:12+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -1612,7 +1611,7 @@
     "artists": [],
     "location_override": null,
     "source": "craftcontemporary.org",
-    "scraped_at": "2026-12-12T00:17:42+00:00",
+    "scraped_at": "2026-12-12T22:58:12+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -1636,7 +1635,7 @@
     "artists": [],
     "location_override": null,
     "source": "moca.org+llm",
-    "scraped_at": "2026-12-12T00:17:41+00:00",
+    "scraped_at": "2026-12-12T22:58:08+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -1660,7 +1659,7 @@
     "artists": [],
     "location_override": null,
     "source": "moca.org+llm",
-    "scraped_at": "2026-12-12T00:18:08+00:00",
+    "scraped_at": "2026-12-12T22:58:31+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -1684,7 +1683,7 @@
     "artists": [],
     "location_override": null,
     "source": "craftcontemporary.org",
-    "scraped_at": "2026-12-12T00:17:41+00:00",
+    "scraped_at": "2026-12-12T22:58:11+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -1708,7 +1707,7 @@
     "artists": [],
     "location_override": null,
     "source": "lacma.org+llm",
-    "scraped_at": "2026-12-12T00:17:41+00:00",
+    "scraped_at": "2026-12-12T22:58:13+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -1732,7 +1731,7 @@
     "artists": [],
     "location_override": null,
     "source": "moca.org+llm",
-    "scraped_at": "2026-12-12T00:17:41+00:00",
+    "scraped_at": "2026-12-12T22:58:08+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -1756,7 +1755,7 @@
     "artists": [],
     "location_override": null,
     "source": "moca.org+llm",
-    "scraped_at": "2026-12-12T00:18:08+00:00",
+    "scraped_at": "2026-12-12T22:58:31+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -1780,7 +1779,7 @@
     "artists": [],
     "location_override": null,
     "source": "eventbrite.com (CAAM)+llm",
-    "scraped_at": "2026-12-12T00:18:26+00:00",
+    "scraped_at": "2026-12-12T22:58:58+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -1804,7 +1803,7 @@
     "artists": [],
     "location_override": null,
     "source": "eventbrite.com (CAAM)+llm",
-    "scraped_at": "2026-12-12T00:18:26+00:00",
+    "scraped_at": "2026-12-12T22:58:58+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -1828,7 +1827,7 @@
     "artists": [],
     "location_override": null,
     "source": "vincentpriceartmuseum.org+llm",
-    "scraped_at": "2026-12-12T00:17:44+00:00",
+    "scraped_at": "2026-12-12T22:58:14+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -1852,7 +1851,7 @@
     "artists": [],
     "location_override": null,
     "source": "laopera.org",
-    "scraped_at": "2026-12-12T00:18:44+00:00",
+    "scraped_at": "2026-12-12T22:59:20+00:00",
     "event_types": [
       "performance"
     ],
@@ -1877,7 +1876,7 @@
     "artists": [],
     "location_override": null,
     "source": "hammer.ucla.edu+llm",
-    "scraped_at": "2026-12-12T00:17:38+00:00",
+    "scraped_at": "2026-12-12T22:58:11+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -1901,7 +1900,7 @@
     "artists": [],
     "location_override": null,
     "source": "thebroad.org",
-    "scraped_at": "2026-12-12T00:17:37+00:00",
+    "scraped_at": "2026-12-12T22:58:10+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -1924,7 +1923,7 @@
     "artists": [],
     "location_override": null,
     "source": "vincentpriceartmuseum.org+llm",
-    "scraped_at": "2026-12-12T00:17:44+00:00",
+    "scraped_at": "2026-12-12T22:58:14+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -1948,7 +1947,7 @@
     "artists": [],
     "location_override": "Getty Center",
     "source": "getty.edu",
-    "scraped_at": "2026-12-12T00:17:39+00:00",
+    "scraped_at": "2026-12-12T22:58:09+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -1995,7 +1994,7 @@
     "artists": [],
     "location_override": null,
     "source": "clmoa.org+llm",
-    "scraped_at": "2026-12-12T00:19:35+00:00",
+    "scraped_at": "2026-12-12T22:59:48+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -2018,7 +2017,7 @@
     "artists": [],
     "location_override": null,
     "source": "calarts.edu",
-    "scraped_at": "2026-12-12T00:18:22+00:00",
+    "scraped_at": "2026-12-12T22:58:46+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -2027,29 +2026,6 @@
     "audience": [],
     "_default_type": "other",
     "_asserted_type": "exhibition"
-  },
-  {
-    "id": "calarts-2026-12-07-plant-music-magic-wavecave-installation-c208e8220b",
-    "venue_id": "calarts",
-    "title": "PLANT MUSIC MAGIC WaveCave Installation",
-    "description": "",
-    "event_type": "exhibition",
-    "start": "2026-12-07T09:00:00-08:00",
-    "end": "2026-12-11T22:00:00-08:00",
-    "all_day": false,
-    "url": "https://calarts.edu/calarts-events/plant-music-magic-wavecave-installation",
-    "image": null,
-    "artists": [],
-    "location_override": null,
-    "source": "calarts.edu",
-    "scraped_at": "2026-12-12T00:18:22+00:00",
-    "event_types": [
-      "exhibition"
-    ],
-    "is_free": null,
-    "price_text": null,
-    "audience": [],
-    "_default_type": "other"
   },
   {
     "id": "calarts-2026-12-08-yermaexh-52dd8957a8",
@@ -2065,7 +2041,7 @@
     "artists": [],
     "location_override": null,
     "source": "calarts.edu",
-    "scraped_at": "2026-12-12T00:18:22+00:00",
+    "scraped_at": "2026-12-12T22:58:46+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -2161,142 +2137,27 @@
     "_default_type": "screening"
   },
   {
-    "id": "calarts-2026-12-11-world-music-collective-2026-87f11fb591",
-    "venue_id": "calarts",
-    "title": "World Music Collective 2026",
-    "description": "",
-    "event_type": "other",
-    "start": "2026-12-11T18:00:00-08:00",
+    "id": "sparc-2026-12-12-2026-holiday-sale-gallery-open-house-5abab1f427",
+    "venue_id": "sparc",
+    "title": "2026 Holiday Sale & Gallery Open House",
+    "description": "SPARC's Holiday Sale on December 12 at Bergamot Station Arts Center featuring Fine Art prints and merchandise.",
+    "event_type": "fair",
+    "start": "2026-12-12",
     "end": null,
-    "all_day": false,
-    "url": "https://calarts.edu/calarts-events/world-music-collective-2026",
-    "image": null,
+    "all_day": true,
+    "url": "https://sparcinla.org/event/2026-holiday-sale-gallery-open-house/",
+    "image": "https://sparcinla.org/wp-content/uploads/2026/11/holiday-sale-2.0.jpg",
     "artists": [],
     "location_override": null,
-    "source": "calarts.edu",
-    "scraped_at": "2026-12-12T00:18:22+00:00",
+    "source": "sparcinla.org+llm",
+    "scraped_at": "2026-12-12T22:58:45+00:00",
     "event_types": [
-      "other"
-    ],
-    "is_free": null,
-    "price_text": null,
-    "audience": [],
-    "_default_type": "other"
-  },
-  {
-    "id": "cap_ucla-2026-12-11-crushing-wheelchairs-a5ac359710",
-    "venue_id": "cap_ucla",
-    "title": "Crushing Wheelchairs",
-    "description": "POOR Magazine and Green Diamond Projects present Crushing Wheelchairs at The Nimoy, a film screening.",
-    "event_type": "screening",
-    "start": "2026-12-11T19:00:00-08:00",
-    "end": null,
-    "all_day": false,
-    "url": "https://cap.ucla.edu/event/crushing-wheelchairs",
-    "image": "https://cap.ucla.edu/sites/default/files/styles/event_teaser/public/2026-06/900x600_crushingwheelchairs.jpg?itok=vVc1AAHL",
-    "artists": [],
-    "location_override": null,
-    "source": "cap.ucla.edu+llm",
-    "scraped_at": "2026-12-12T00:19:12+00:00",
-    "event_types": [
-      "screening"
-    ],
-    "is_free": null,
-    "price_text": null,
-    "audience": [],
-    "_default_type": "performance"
-  },
-  {
-    "id": "la_phil-2026-12-11-neighborhood-concert-compton-college-d99a8aaa65",
-    "venue_id": "la_phil",
-    "title": "Neighborhood Concert: Compton College",
-    "description": "",
-    "event_type": "performance",
-    "start": "2026-12-11T19:00:00-08:00",
-    "end": null,
-    "all_day": false,
-    "url": "https://www.laphil.com/events/instances/60nfd86e/2026-12-11/neighborhood-concert-compton-college",
-    "image": "https://images.baskercdn.com/laphil/media/v/1790100878969/LAPO-2023-04-11-WDCH2223-ChamberBrass-FullSize-21.jpg?w=250&h=250&f=cover&fx=50&fy=50",
-    "artists": [],
-    "location_override": null,
-    "source": "laphil.com",
-    "scraped_at": "2026-12-12T00:18:41+00:00",
-    "event_types": [
-      "performance"
-    ],
-    "is_free": null,
-    "price_text": null,
-    "audience": [],
-    "_default_type": "performance"
-  },
-  {
-    "id": "academy_museum-2026-12-12-skate-hunnies-party-on-wheels-at-the-aca-76d0a29105",
-    "venue_id": "academy_museum",
-    "title": "Skate Hunnies Party on Wheels at the Academy Museum",
-    "description": "",
-    "event_type": "screening",
-    "start": "2026-12-11T19:00:00-08:00",
-    "end": "2026-12-11T22:00:00-08:00",
-    "all_day": false,
-    "url": "https://www.academymuseum.org/en/programs/detail/skate-hunnies-with-metro-at-the-academy-museum-30aa1e65-dc33-a088-9448-1fe8fa0b17ac",
-    "image": "https://images.ctfassets.net/m3qyzuwrf176/1w1i79TQQuOlXKU2wiUC1G/d05527b81950f61293f2e7fe50f77bfb/Skate_Hunnies_AMMP.jpg",
-    "artists": [],
-    "location_override": null,
-    "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
-    "event_types": [
-      "screening"
+      "fair"
     ],
     "is_free": true,
     "price_text": "Free",
     "audience": [],
-    "_default_type": "screening"
-  },
-  {
-    "id": "cerritos_center-2026-12-11-jake-shimabukuros-holidays-in-hawaii-a6391660ac",
-    "venue_id": "cerritos_center",
-    "title": "Jake Shimabukuro's Holidays in Hawai'i",
-    "description": "",
-    "event_type": "performance",
-    "start": "2026-12-11T20:00:00-08:00",
-    "end": null,
-    "all_day": false,
-    "url": "https://www.ticketmaster.com/event/0B006478F212557A",
-    "image": "https://www.cerritoscenter.com/media/be0hcjm0/jakeshimabukuro1080.png?width=400&height=400&v=1dd778dca56e790&format=webp",
-    "artists": [],
-    "location_override": null,
-    "source": "cerritoscenter.com",
-    "scraped_at": "2026-12-12T00:18:53+00:00",
-    "event_types": [
-      "performance"
-    ],
-    "is_free": null,
-    "price_text": null,
-    "audience": [],
-    "_default_type": "performance"
-  },
-  {
-    "id": "carpenter_center-2026-12-11-nella-cbaf0219a0",
-    "venue_id": "carpenter_center",
-    "title": "Nella",
-    "description": "",
-    "event_type": "performance",
-    "start": "2026-12-11T20:00:00-08:00",
-    "end": null,
-    "all_day": false,
-    "url": "https://www.carpenterarts.org/event/nella",
-    "image": "https://www.carpenterarts.org/sites/cpac/files/styles/wysiwyg_600w/public/images/2026-10/Nella_2T5A9803_1-980x654.webp_.jpg?itok=lHMEiGDm",
-    "artists": [],
-    "location_override": null,
-    "source": "carpenterarts.org",
-    "scraped_at": "2026-12-12T00:19:11+00:00",
-    "event_types": [
-      "performance"
-    ],
-    "is_free": null,
-    "price_text": null,
-    "audience": [],
-    "_default_type": "performance"
+    "_default_type": "other"
   },
   {
     "id": "beyond_baroque-2026-12-12-a-celebration-of-la-poet-laureates-at-be-9b996ff0ae",
@@ -2383,7 +2244,7 @@
     "artists": [],
     "location_override": null,
     "source": "pacificasiamuseum.usc.edu",
-    "scraped_at": "2026-12-10T23:50:30+00:00",
+    "scraped_at": "2026-12-12T22:58:36+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -2433,6 +2294,29 @@
     "scraped_at": "2026-12-10T23:50:10+00:00",
     "event_types": [
       "workshop"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other"
+  },
+  {
+    "id": "japan_house-2026-12-12-mindfulness-lounge-f3fe31797f",
+    "venue_id": "japan_house",
+    "title": "Mindfulness Lounge",
+    "description": "",
+    "event_type": "other",
+    "start": "2026-12-12",
+    "end": null,
+    "all_day": true,
+    "url": "https://www.japanhousela.com/events/",
+    "image": "https://www.japanhousela.com/wp-content/uploads/2025/02/Mindfulness-Lounge-1280-655x328.jpg",
+    "artists": [],
+    "location_override": null,
+    "source": "japanhousela.com+llm",
+    "scraped_at": "2026-12-12T22:59:32+00:00",
+    "event_types": [
+      "other"
     ],
     "is_free": null,
     "price_text": null,
@@ -2499,7 +2383,7 @@
     "artists": [],
     "location_override": null,
     "source": "pacificasiamuseum.usc.edu",
-    "scraped_at": "2026-12-10T23:50:30+00:00",
+    "scraped_at": "2026-12-12T22:58:36+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -2546,129 +2430,12 @@
     "artists": [],
     "location_override": null,
     "source": "theautry.org",
-    "scraped_at": "2026-12-12T00:17:58+00:00",
+    "scraped_at": "2026-12-12T22:58:26+00:00",
     "event_types": [
       "other"
     ],
     "is_free": null,
     "price_text": null,
-    "audience": [],
-    "_default_type": "other"
-  },
-  {
-    "id": "ica_la-2026-12-12-art-mart-2026-86a4267365",
-    "venue_id": "ica_la",
-    "title": "ART MART 2026",
-    "description": "",
-    "event_type": "other",
-    "start": "2026-12-12T11:00:00-08:00",
-    "end": null,
-    "all_day": false,
-    "url": "https://www.theicala.org/en/events/4300-art-mart-2026",
-    "image": null,
-    "artists": [],
-    "location_override": null,
-    "source": "theicala.org",
-    "scraped_at": "2026-12-12T00:17:42+00:00",
-    "event_types": [
-      "other"
-    ],
-    "is_free": null,
-    "price_text": null,
-    "audience": [],
-    "_default_type": "other"
-  },
-  {
-    "id": "side_street-2026-12-12-free-oneoff-youth-woodworking-08a97d9aeb",
-    "venue_id": "side_street",
-    "title": "FREE One-Off Youth Woodworking",
-    "description": "",
-    "event_type": "workshop",
-    "start": "2026-12-12T11:00:00-08:00",
-    "end": null,
-    "all_day": false,
-    "url": "https://www.sidestreet.org/event-calendar/ww-youth-bk4wl-y2ket-5bhds-yjb2k-jf3t3-686x5-fwysr-wxmhx-ccmwy",
-    "image": null,
-    "artists": [],
-    "location_override": null,
-    "source": "sidestreet.org",
-    "scraped_at": "2026-12-12T00:18:44+00:00",
-    "event_types": [
-      "workshop"
-    ],
-    "is_free": true,
-    "price_text": "Free",
-    "audience": [
-      "teen"
-    ],
-    "_default_type": "workshop"
-  },
-  {
-    "id": "side_street-2026-12-12-free-skillshare-make-a-stained-glass-poc-40b502a90d",
-    "venue_id": "side_street",
-    "title": "Free Skillshare: Make a Stained Glass \"Pocket\" Photo Frame with Rachel Burnstein Sat",
-    "description": "",
-    "event_type": "workshop",
-    "start": "2026-12-12T11:00:00-08:00",
-    "end": null,
-    "all_day": false,
-    "url": "https://www.sidestreet.org/event-calendar/2026/12/12/free-skillshare-make-a-stained-glass-pocket-photo-frame-with-rachel-burnstein-sat-dec-12-11-am-3-pm",
-    "image": null,
-    "artists": [],
-    "location_override": null,
-    "source": "sidestreet.org",
-    "scraped_at": "2026-12-12T00:18:44+00:00",
-    "event_types": [
-      "workshop"
-    ],
-    "is_free": true,
-    "price_text": "Free",
-    "audience": [],
-    "_default_type": "workshop"
-  },
-  {
-    "id": "academy_museum-2026-12-12-paranorman-in-3d-5c127a7bbd",
-    "venue_id": "academy_museum",
-    "title": "ParaNorman in 3D",
-    "description": "",
-    "event_type": "screening",
-    "start": "2026-12-12T11:00:00-08:00",
-    "end": "2026-12-12T12:15:00-08:00",
-    "all_day": false,
-    "url": "https://www.academymuseum.org/en/programs/detail/para-norman-in-3-d-01a19d92-bdb4-f254-7c39-9417fe7901d3",
-    "image": "https://images.ctfassets.net/m3qyzuwrf176/6saUK3bH93rTSuDlDHRWrp/8b0c576a203d5c0cfe89dbfe278f2bec/Dec29_PARANORMAN_3December1MHL.jpg",
-    "artists": [],
-    "location_override": null,
-    "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
-    "event_types": [
-      "screening"
-    ],
-    "is_free": null,
-    "price_text": null,
-    "audience": [],
-    "_default_type": "screening"
-  },
-  {
-    "id": "sparc-2026-12-12-2026-holiday-sale-038-gallery-open-house-7af5d22905",
-    "venue_id": "sparc",
-    "title": "2026 Holiday Sale & Gallery Open House",
-    "description": "This the season! Bring a piece of the Great Wall of Los Angeles home with you when you shop special Fine Art prints and other merchandise during SPARC’s Holiday Sale on December 12 at Bergamot Station Arts Center! Shop local this season and discover unique artworks and other speciality items while exploring The 1980’s: The Taste of Bitter Fruit , now in progress. SPARC at Bergamot Station Saturday, December 12, 1-5pm",
-    "event_type": "fair",
-    "start": "2026-12-12T13:00:00-08:00",
-    "end": "2026-12-12T17:00:00-08:00",
-    "all_day": false,
-    "url": "https://sparcinla.org/event/2026-holiday-sale-gallery-open-house/",
-    "image": "https://sparcinla.org/wp-content/uploads/2026/11/holiday-sale-2.0.jpg",
-    "artists": [],
-    "location_override": null,
-    "source": "sparcinla.org",
-    "scraped_at": "2026-12-12T00:18:16+00:00",
-    "event_types": [
-      "fair"
-    ],
-    "is_free": true,
-    "price_text": "Free",
     "audience": [],
     "_default_type": "other"
   },
@@ -2686,39 +2453,13 @@
     "artists": [],
     "location_override": null,
     "source": "janm.org",
-    "scraped_at": "2026-12-12T00:17:53+00:00",
+    "scraped_at": "2026-12-12T22:58:21+00:00",
     "event_types": [
       "lecture"
     ],
     "is_free": null,
     "price_text": null,
     "audience": [],
-    "_default_type": "other"
-  },
-  {
-    "id": "wende-2026-12-12-writegirl-neighborhood-workshop-e1ec8784a8",
-    "venue_id": "wende",
-    "title": "WriteGirl Neighborhood Workshop",
-    "description": "Uncover the power of poetry as we explore different styles of poetry and ways that poems can express your unique voice! PLUS, you’ll experiment with new techniques which will help you make your poetry expressive and impactful! Whether you’re someone who’s already passionate about poetry or just starting to explore it, you will benefit from this poetic workshop! The workshop will be held on Dec. 12, 2026 from 1pm – 2:30pm at the Wende Museum. WriteGirl is a Los Angeles-based creative writing and mentoring organization for teen girls and gender-expansive teens ages 13-18. WriteGirl offers workshops, mentoring and college guidance at no cost to participants. Learn more at www.writegirl.org or email membership@writegirl.org .",
-    "event_type": "workshop",
-    "start": "2026-12-12T13:00:00-08:00",
-    "end": "2026-12-12T14:30:00-08:00",
-    "all_day": false,
-    "url": "https://wendemuseum.org/event/writegirl-neighborhood-workshop-4/",
-    "image": "https://wendemuseum.org/wp-content/uploads/2026/09/WriteGirlLogo-16x9-1.png",
-    "artists": [],
-    "location_override": null,
-    "source": "wendemuseum.org",
-    "scraped_at": "2026-12-12T00:17:43+00:00",
-    "event_types": [
-      "workshop",
-      "lecture"
-    ],
-    "is_free": null,
-    "price_text": null,
-    "audience": [
-      "teen"
-    ],
     "_default_type": "other"
   },
   {
@@ -2735,7 +2476,7 @@
     "artists": [],
     "location_override": null,
     "source": "theautry.org",
-    "scraped_at": "2026-12-12T00:17:58+00:00",
+    "scraped_at": "2026-12-12T22:58:26+00:00",
     "event_types": [
       "screening"
     ],
@@ -2748,49 +2489,24 @@
     "id": "corita_art_center-2026-12-12-coritas-legacy-a-panel-discussion-c5bfa48a5f",
     "venue_id": "corita_art_center",
     "title": "Corita's Legacy: A Panel Discussion",
-    "description": "",
-    "event_type": "performance",
+    "description": "Panel discussion at Palo Alto Art Center.",
+    "event_type": "lecture",
     "start": "2026-12-12T14:00:00-08:00",
-    "end": "2026-12-12T15:00:00-08:00",
+    "end": "2026-12-12",
     "all_day": false,
     "url": "https://www.corita.org/event/coritas-legacy-a-panel-discussion",
-    "image": null,
+    "image": "https://cdn.prod.website-files.com/5f3ec06747cffd9ff9dffdbd/6ae3e5897dc0f57eac1a478b_2026_Executive%20Directior_Nellie%20Scott%20(1).jpg",
     "artists": [],
-    "location_override": "Palo Alto Art Center",
-    "source": "https://www.corita.org/events",
-    "scraped_at": "2026-12-12T00:18:18+00:00",
+    "location_override": null,
+    "source": "corita.org+llm",
+    "scraped_at": "2026-12-12T22:58:54+00:00",
     "event_types": [
-      "performance",
       "lecture"
     ],
     "is_free": null,
     "price_text": null,
     "audience": [],
-    "_default_type": "other",
-    "_asserted_type": "performance"
-  },
-  {
-    "id": "la_phil-2026-12-12-holiday-brass-2636511246",
-    "venue_id": "la_phil",
-    "title": "Holiday Brass",
-    "description": "Chamber Music with Members of the Los Angeles Philharmonic",
-    "event_type": "performance",
-    "start": "2026-12-12T14:00:00-08:00",
-    "end": null,
-    "all_day": false,
-    "url": "https://www.laphil.com/events/instances/e91ss1j9/2026-12-12/holiday-brass-chamber-music",
-    "image": "https://images.baskercdn.com/laphil/media/v/1773746478002/Chamber1-Brass-1-Hero-1200x1000.png?w=250&h=250&f=cover&fx=50&fy=50",
-    "artists": [],
-    "location_override": null,
-    "source": "laphil.com",
-    "scraped_at": "2026-12-12T00:18:41+00:00",
-    "event_types": [
-      "performance"
-    ],
-    "is_free": null,
-    "price_text": null,
-    "audience": [],
-    "_default_type": "performance"
+    "_default_type": "other"
   },
   {
     "id": "academy_museum-2026-12-12-pakeezah-the-pure-one-in-4k-49cac6142e",
@@ -2806,7 +2522,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -2814,30 +2530,6 @@
     "price_text": null,
     "audience": [],
     "_default_type": "screening"
-  },
-  {
-    "id": "getty_center-2026-12-12-artist-talk-with-gala-porraskim-nonconse-5509f253d7",
-    "venue_id": "getty_center",
-    "title": "Artist Talk with Gala Porras-Kim: *Non-Consenting Collaborators*",
-    "description": "Talk",
-    "event_type": "lecture",
-    "start": "2026-12-12T15:00:00-08:00",
-    "end": null,
-    "all_day": false,
-    "url": "https://www.getty.edu/calendar/non-consenting-collaborators-gala-porras-kim",
-    "image": null,
-    "artists": [],
-    "location_override": "Getty Center",
-    "source": "getty.edu",
-    "scraped_at": "2026-12-12T00:17:39+00:00",
-    "event_types": [
-      "lecture",
-      "fair"
-    ],
-    "is_free": null,
-    "price_text": null,
-    "audience": [],
-    "_default_type": "other"
   },
   {
     "id": "avenue_50-2026-12-12-book-release-pocha-prayer-book-acbb724206",
@@ -2853,7 +2545,7 @@
     "artists": [],
     "location_override": null,
     "source": "avenue50studio.org",
-    "scraped_at": "2026-12-12T00:18:06+00:00",
+    "scraped_at": "2026-12-12T22:58:35+00:00",
     "event_types": [
       "other"
     ],
@@ -2876,7 +2568,7 @@
     "artists": [],
     "location_override": "Pieter Performance Space, 2701 North Broadway",
     "source": "pieterpasd.com",
-    "scraped_at": "2026-12-12T00:18:12+00:00",
+    "scraped_at": "2026-12-12T22:58:36+00:00",
     "event_types": [
       "other"
     ],
@@ -2899,7 +2591,7 @@
     "artists": [],
     "location_override": null,
     "source": "nortonsimon.org",
-    "scraped_at": "2026-12-12T00:18:12+00:00",
+    "scraped_at": "2026-12-12T22:58:40+00:00",
     "event_types": [
       "workshop"
     ],
@@ -2923,7 +2615,7 @@
     "artists": [],
     "location_override": "Garrison Theater, Scripps College Performing Arts Center, 241 East 10th Street, Claremont, CA, 91711, United States",
     "source": "scrippscollege.edu",
-    "scraped_at": "2026-12-12T00:17:48+00:00",
+    "scraped_at": "2026-12-12T22:58:17+00:00",
     "event_types": [
       "screening",
       "performance"
@@ -2947,7 +2639,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -2970,7 +2662,7 @@
     "artists": [],
     "location_override": "David Geffen Galleries | LACMA",
     "source": "lacma.org",
-    "scraped_at": "2026-12-12T00:17:38+00:00",
+    "scraped_at": "2026-12-12T22:58:10+00:00",
     "event_types": [
       "other"
     ],
@@ -2985,7 +2677,7 @@
     "title": "Tribute to Director Stan Lathan: Go Tell It on the Mountain",
     "description": "Trailblazing producer-director Stan Lathan will be on hand to discuss this 1985 American Playhouse telefilm adaptation, loved by author James Baldwin.",
     "event_type": "screening",
-    "start": "2026-12-12T19:30:36-08:00",
+    "start": "2026-12-12T19:30:08-08:00",
     "end": null,
     "all_day": false,
     "url": "https://hammer.ucla.edu/programs-events/2026/tribute-director-stan-lathan-go-tell-it-mountain",
@@ -2993,7 +2685,7 @@
     "artists": [],
     "location_override": null,
     "source": "hammer.ucla.edu",
-    "scraped_at": "2026-12-12T00:17:36+00:00",
+    "scraped_at": "2026-12-12T22:58:08+00:00",
     "event_types": [
       "screening"
     ],
@@ -3017,7 +2709,7 @@
     "artists": [],
     "location_override": null,
     "source": "carpenterarts.org",
-    "scraped_at": "2026-12-12T00:19:11+00:00",
+    "scraped_at": "2026-12-12T22:59:52+00:00",
     "event_types": [
       "performance"
     ],
@@ -3027,10 +2719,10 @@
     "_default_type": "performance"
   },
   {
-    "id": "cap_ucla-2026-12-12-the-unknown-exalted-ed44324234",
+    "id": "cap_ucla-2026-12-12-spellling-91c7d00d91",
     "venue_id": "cap_ucla",
-    "title": "The Unknown Exalted",
-    "description": "SPELLLING performs The Unknown Exalted at The Nimoy, a live performance.",
+    "title": "SPELLLING",
+    "description": "The Unknown Exalted, live performance at The Nimoy.",
     "event_type": "performance",
     "start": "2026-12-12T20:00:00-08:00",
     "end": null,
@@ -3040,7 +2732,7 @@
     "artists": [],
     "location_override": null,
     "source": "cap.ucla.edu+llm",
-    "scraped_at": "2026-12-12T00:19:12+00:00",
+    "scraped_at": "2026-12-12T23:00:06+00:00",
     "event_types": [
       "performance"
     ],
@@ -3063,7 +2755,7 @@
     "artists": [],
     "location_override": null,
     "source": "beyondbaroque.org+llm",
-    "scraped_at": "2026-12-12T00:18:19+00:00",
+    "scraped_at": "2026-12-12T22:58:40+00:00",
     "event_types": [
       "other"
     ],
@@ -3086,7 +2778,7 @@
     "artists": [],
     "location_override": null,
     "source": "highwaysperformance.org",
-    "scraped_at": "2026-12-12T00:19:10+00:00",
+    "scraped_at": "2026-12-12T22:59:51+00:00",
     "event_types": [
       "screening",
       "fair"
@@ -3110,7 +2802,7 @@
     "artists": [],
     "location_override": null,
     "source": "angelsgateart.org+llm",
-    "scraped_at": "2026-12-12T00:18:02+00:00",
+    "scraped_at": "2026-12-12T22:58:29+00:00",
     "event_types": [
       "other"
     ],
@@ -3133,7 +2825,7 @@
     "artists": [],
     "location_override": null,
     "source": "https://www.selfhelpgraphics.com/events-calendar",
-    "scraped_at": "2026-12-12T00:17:36+00:00",
+    "scraped_at": "2026-12-12T22:58:09+00:00",
     "event_types": [
       "other"
     ],
@@ -3156,7 +2848,7 @@
     "artists": [],
     "location_override": null,
     "source": "museumoftolerance.com",
-    "scraped_at": "2026-12-12T00:18:12+00:00",
+    "scraped_at": "2026-12-12T22:58:35+00:00",
     "event_types": [
       "other"
     ],
@@ -3179,7 +2871,7 @@
     "artists": [],
     "location_override": "Museum of Latin American Art, 628 Alamitos Avenue",
     "source": "molaa.org",
-    "scraped_at": "2026-12-12T00:17:45+00:00",
+    "scraped_at": "2026-12-12T22:58:13+00:00",
     "event_types": [
       "workshop"
     ],
@@ -3202,7 +2894,7 @@
     "artists": [],
     "location_override": "W.M. Keck Education Center | LACMA",
     "source": "lacma.org",
-    "scraped_at": "2026-12-12T00:17:38+00:00",
+    "scraped_at": "2026-12-12T22:58:10+00:00",
     "event_types": [
       "workshop"
     ],
@@ -3227,7 +2919,7 @@
     "artists": [],
     "location_override": null,
     "source": "theautry.org",
-    "scraped_at": "2026-12-12T00:17:58+00:00",
+    "scraped_at": "2026-12-12T22:58:26+00:00",
     "event_types": [
       "performance"
     ],
@@ -3250,7 +2942,7 @@
     "artists": [],
     "location_override": "Museum of Latin American Art, 628 Alamitos Avenue",
     "source": "molaa.org",
-    "scraped_at": "2026-12-12T00:17:45+00:00",
+    "scraped_at": "2026-12-12T22:58:13+00:00",
     "event_types": [
       "lecture"
     ],
@@ -3264,26 +2956,24 @@
   {
     "id": "sparc-2026-12-13-workshop-celebrating-the-season-of-light-8c1560b1b4",
     "venue_id": "sparc",
-    "title": "[Workshop] Celebrating the Season of Light Monoprinting Workshop",
-    "description": "Sunday, Dec 13 Join Us for a Free Community Art Workshop with Elsie Sims, artist-in-residence Two Options: Workshop for all ages: 12:30pm – 2:30pm Workshop for all ages: 3:30pm – 5:30pm **SPACE IS LIMITED Use this form to register for one of these two FREE workshops below. You may register multiple people for a workshop. No experience needed, all supplies provided! All workshops take place at SPARC at 685 Venice Blvd, Venice, CA 90291 Email us for more information at info@sparcinla.org or call (310) 822-9560 ext 113 Elsie Sim: Instagram https://www.instagram.com/elsiedyesimsart/ Website elsiedyesims.com",
+    "title": "Workshop: Celebrating the Season of Light Monoprinting Workshop",
+    "description": "Join Us for a Free Community Art Workshop with Elsie Sims, artist-in-residence, Sunday, Dec 13.",
     "event_type": "workshop",
     "start": "2026-12-13T12:30:00-08:00",
-    "end": "2026-12-13T17:30:00-08:00",
+    "end": null,
     "all_day": false,
     "url": "https://sparcinla.org/event/workshop-celebrating-the-season-of-light-monoprinting-workshop/",
     "image": "https://sparcinla.org/wp-content/uploads/2026/11/SPARC_LIGHT_2026.jpg",
     "artists": [],
     "location_override": null,
-    "source": "sparcinla.org",
-    "scraped_at": "2026-12-12T00:18:16+00:00",
+    "source": "sparcinla.org+llm",
+    "scraped_at": "2026-12-12T22:58:45+00:00",
     "event_types": [
       "workshop"
     ],
     "is_free": true,
     "price_text": "Free",
-    "audience": [
-      "family"
-    ],
+    "audience": [],
     "_default_type": "other"
   },
   {
@@ -3300,7 +2990,7 @@
     "artists": [],
     "location_override": null,
     "source": "nortonsimon.org",
-    "scraped_at": "2026-12-12T00:18:12+00:00",
+    "scraped_at": "2026-12-12T22:58:40+00:00",
     "event_types": [
       "tour"
     ],
@@ -3324,7 +3014,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -3347,7 +3037,7 @@
     "artists": [],
     "location_override": "Museum of Latin American Art, 628 Alamitos Avenue",
     "source": "molaa.org",
-    "scraped_at": "2026-12-12T00:17:45+00:00",
+    "scraped_at": "2026-12-12T22:58:13+00:00",
     "event_types": [
       "lecture"
     ],
@@ -3370,7 +3060,7 @@
     "artists": [],
     "location_override": "Garrison Theater, Scripps College Performing Arts Center, 241 East 10th Street, Claremont, CA, 91711, United States",
     "source": "scrippscollege.edu",
-    "scraped_at": "2026-12-12T00:17:48+00:00",
+    "scraped_at": "2026-12-12T22:58:17+00:00",
     "event_types": [
       "screening",
       "performance"
@@ -3394,7 +3084,7 @@
     "artists": [],
     "location_override": null,
     "source": "wendemuseum.org",
-    "scraped_at": "2026-12-12T00:17:43+00:00",
+    "scraped_at": "2026-12-12T22:58:14+00:00",
     "event_types": [
       "workshop"
     ],
@@ -3419,7 +3109,7 @@
     "artists": [],
     "location_override": null,
     "source": "wendemuseum.org",
-    "scraped_at": "2026-12-12T00:17:43+00:00",
+    "scraped_at": "2026-12-12T22:58:14+00:00",
     "event_types": [
       "performance"
     ],
@@ -3442,7 +3132,7 @@
     "artists": [],
     "location_override": "Las Fotos Project , 2210 East Cesar E Chavez Avenue",
     "source": "lasfotosproject.org",
-    "scraped_at": "2026-12-12T00:18:02+00:00",
+    "scraped_at": "2026-12-12T22:58:30+00:00",
     "event_types": [
       "other"
     ],
@@ -3465,7 +3155,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -3488,7 +3178,7 @@
     "artists": [],
     "location_override": null,
     "source": "cerritoscenter.com",
-    "scraped_at": "2026-12-12T00:18:53+00:00",
+    "scraped_at": "2026-12-12T22:59:26+00:00",
     "event_types": [
       "performance",
       "screening"
@@ -3513,7 +3203,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -3536,7 +3226,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening",
       "workshop"
@@ -3552,7 +3242,7 @@
     "title": "Malaga / The Decks Ran Red",
     "description": "Screening of two Dorothy Dandridge's films, including a feature from the U.K. and a low-budget MGM movie by idiosyncratic director Andrew L. Stone.",
     "event_type": "screening",
-    "start": "2026-12-13T19:00:36-08:00",
+    "start": "2026-12-13T19:00:08-08:00",
     "end": null,
     "all_day": false,
     "url": "https://hammer.ucla.edu/programs-events/2026/malaga-decks-ran-red",
@@ -3560,7 +3250,7 @@
     "artists": [],
     "location_override": null,
     "source": "hammer.ucla.edu",
-    "scraped_at": "2026-12-12T00:17:36+00:00",
+    "scraped_at": "2026-12-12T22:58:08+00:00",
     "event_types": [
       "screening"
     ],
@@ -3583,7 +3273,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -3606,7 +3296,7 @@
     "artists": [],
     "location_override": "Getty Center",
     "source": "getty.edu",
-    "scraped_at": "2026-12-12T00:17:39+00:00",
+    "scraped_at": "2026-12-12T22:58:09+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -3629,7 +3319,7 @@
     "artists": [],
     "location_override": "Getty Center",
     "source": "getty.edu",
-    "scraped_at": "2026-12-12T00:17:39+00:00",
+    "scraped_at": "2026-12-12T22:58:09+00:00",
     "event_types": [
       "tour"
     ],
@@ -3642,8 +3332,8 @@
     "id": "chinese_american_museum-2026-12-15-kids-storytime-6829f62daa",
     "venue_id": "chinese_american_museum",
     "title": "Kids’ Storytime",
-    "description": "Ms. Rita from the Los Angeles Public Library’s Chinatown Branch reads Ninja Claus! by Arree Chung, hosted virtually on Zoom.",
-    "event_type": "other",
+    "description": "Join the Chinese American Museum and Ms. Rita from the Los Angeles Public Library’s Chinatown Branch for this month’s Kids’ Storytime on Tuesday, December 15 at 4pm PST, reading Ninja Claus! by Arree Chung, hosted virtually on Zoom.",
+    "event_type": "lecture",
     "start": "2026-12-15T16:00:00-08:00",
     "end": null,
     "all_day": false,
@@ -3652,9 +3342,9 @@
     "artists": [],
     "location_override": null,
     "source": "camla.org+llm",
-    "scraped_at": "2026-12-12T00:18:44+00:00",
+    "scraped_at": "2026-12-12T22:59:25+00:00",
     "event_types": [
-      "other"
+      "lecture"
     ],
     "is_free": null,
     "price_text": null,
@@ -3677,7 +3367,7 @@
     "artists": [],
     "location_override": "Online",
     "source": "lacma.org",
-    "scraped_at": "2026-12-12T00:17:38+00:00",
+    "scraped_at": "2026-12-12T22:58:10+00:00",
     "event_types": [
       "screening",
       "lecture"
@@ -3701,7 +3391,7 @@
     "artists": [],
     "location_override": null,
     "source": "laphil.com",
-    "scraped_at": "2026-12-12T00:18:41+00:00",
+    "scraped_at": "2026-12-12T22:59:08+00:00",
     "event_types": [
       "performance"
     ],
@@ -3709,29 +3399,6 @@
     "price_text": null,
     "audience": [],
     "_default_type": "performance"
-  },
-  {
-    "id": "jaccc-2026-12-16-hiroshi-yoshimura-quiet-forest-a-listeni-fc548a8076",
-    "venue_id": "jaccc",
-    "title": "Hiroshi Yoshimura: Quiet Forest A Listening Party",
-    "description": "• 7:00 pm - 10:00 pm Where TWCCC & James Irvine Japanese Garden 244 S. San Pedro Street, Los Angeles, CA 90012 Price $15.00 (+$1.50 fee) This event is 21+. Buy Tickets Share About Join us in celebrating the first-ever reissue of Hiroshi Yoshimura's cult classic downtempo ambient album Quiet Forest. Originally issued on compact disc in 1996, Quiet",
-    "event_type": "other",
-    "start": "2026-12-16",
-    "end": null,
-    "all_day": true,
-    "url": "https://jaccc.org/events/hiroshi-yoshimura-quiet-forest-a-listening-party/",
-    "image": null,
-    "artists": [],
-    "location_override": null,
-    "source": "jaccc.org",
-    "scraped_at": "2026-12-12T00:18:29+00:00",
-    "event_types": [
-      "other"
-    ],
-    "is_free": null,
-    "price_text": "$1.50–$15",
-    "audience": [],
-    "_default_type": "other"
   },
   {
     "id": "huntington-2026-12-16-the-whiteness-between-us-how-early-moder-475ce06229",
@@ -3747,7 +3414,7 @@
     "artists": [],
     "location_override": null,
     "source": "huntington.org",
-    "scraped_at": "2026-12-12T00:17:45+00:00",
+    "scraped_at": "2026-12-12T22:58:19+00:00",
     "event_types": [
       "performance"
     ],
@@ -3770,7 +3437,7 @@
     "artists": [],
     "location_override": "Getty Center",
     "source": "getty.edu",
-    "scraped_at": "2026-12-12T00:17:39+00:00",
+    "scraped_at": "2026-12-12T22:58:09+00:00",
     "event_types": [
       "tour",
       "workshop"
@@ -3787,7 +3454,7 @@
     "title": "Lunchtime Art Talk on Mavis Pusey",
     "description": "Design and production specialist Ramon Espinosa leads an in-person discussion of Mavis Pusey's work.",
     "event_type": "lecture",
-    "start": "2026-12-16T12:30:36-08:00",
+    "start": "2026-12-16T12:30:08-08:00",
     "end": null,
     "all_day": false,
     "url": "https://hammer.ucla.edu/programs-events/2026/lunchtime-art-talk-mavis-pusey-2",
@@ -3795,7 +3462,7 @@
     "artists": [],
     "location_override": null,
     "source": "hammer.ucla.edu",
-    "scraped_at": "2026-12-12T00:17:36+00:00",
+    "scraped_at": "2026-12-12T22:58:08+00:00",
     "event_types": [
       "lecture"
     ],
@@ -3818,7 +3485,7 @@
     "artists": [],
     "location_override": "Getty Center",
     "source": "getty.edu",
-    "scraped_at": "2026-12-12T00:17:39+00:00",
+    "scraped_at": "2026-12-12T22:58:09+00:00",
     "event_types": [
       "tour"
     ],
@@ -3841,7 +3508,7 @@
     "artists": [],
     "location_override": "Lennox Library",
     "source": "lacma.org",
-    "scraped_at": "2026-12-12T00:17:38+00:00",
+    "scraped_at": "2026-12-12T22:58:10+00:00",
     "event_types": [
       "workshop"
     ],
@@ -3865,7 +3532,30 @@
     "artists": [],
     "location_override": null,
     "source": "wendemuseum.org",
-    "scraped_at": "2026-12-12T00:17:43+00:00",
+    "scraped_at": "2026-12-12T22:58:14+00:00",
+    "event_types": [
+      "other"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other"
+  },
+  {
+    "id": "jaccc-2026-12-16-hiroshi-yoshimura-quiet-forest-b485f5f355",
+    "venue_id": "jaccc",
+    "title": "Hiroshi Yoshimura: Quiet Forest",
+    "description": "",
+    "event_type": "other",
+    "start": "2026-12-16T19:00:00-08:00",
+    "end": null,
+    "all_day": false,
+    "url": "https://jaccc.org/events/hiroshi-yoshimura-quiet-forest-a-listening-party/",
+    "image": "https://jaccc.org/wp-content/uploads/2026/11/forest_square-768x768.jpg",
+    "artists": [],
+    "location_override": null,
+    "source": "jaccc.org+llm",
+    "scraped_at": "2026-12-12T22:59:11+00:00",
     "event_types": [
       "other"
     ],
@@ -3888,7 +3578,7 @@
     "artists": [],
     "location_override": null,
     "source": "theicala.org",
-    "scraped_at": "2026-12-12T00:17:42+00:00",
+    "scraped_at": "2026-12-12T22:58:13+00:00",
     "event_types": [
       "lecture"
     ],
@@ -3911,7 +3601,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -3926,7 +3616,7 @@
     "title": "A War on Women",
     "description": "Director Raha Shizari will be on hand to discuss her powerful documentary, which tells of the generational struggle of Iranian women to achieve basic human rights.",
     "event_type": "screening",
-    "start": "2026-12-16T19:30:36-08:00",
+    "start": "2026-12-16T19:30:08-08:00",
     "end": null,
     "all_day": false,
     "url": "https://hammer.ucla.edu/programs-events/2026/war-women",
@@ -3934,7 +3624,7 @@
     "artists": [],
     "location_override": null,
     "source": "hammer.ucla.edu",
-    "scraped_at": "2026-12-12T00:17:36+00:00",
+    "scraped_at": "2026-12-12T22:58:08+00:00",
     "event_types": [
       "screening"
     ],
@@ -3957,7 +3647,7 @@
     "artists": [],
     "location_override": null,
     "source": "laphil.com",
-    "scraped_at": "2026-12-12T00:18:41+00:00",
+    "scraped_at": "2026-12-12T22:59:08+00:00",
     "event_types": [
       "performance"
     ],
@@ -3980,7 +3670,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -4003,7 +3693,7 @@
     "artists": [],
     "location_override": null,
     "source": "cerritoscenter.com",
-    "scraped_at": "2026-12-12T00:18:53+00:00",
+    "scraped_at": "2026-12-12T22:59:26+00:00",
     "event_types": [
       "performance"
     ],
@@ -4026,7 +3716,7 @@
     "artists": [],
     "location_override": "BCAM, Level 2 | LACMA",
     "source": "lacma.org",
-    "scraped_at": "2026-12-12T00:17:38+00:00",
+    "scraped_at": "2026-12-12T22:58:10+00:00",
     "event_types": [
       "other"
     ],
@@ -4049,7 +3739,7 @@
     "artists": [],
     "location_override": "Resnick Pavilion",
     "source": "lacma.org",
-    "scraped_at": "2026-12-12T00:17:38+00:00",
+    "scraped_at": "2026-12-12T22:58:10+00:00",
     "event_types": [
       "lecture",
       "tour"
@@ -4074,7 +3764,7 @@
     "artists": [],
     "location_override": "East West Bank Commons (Outdoors)",
     "source": "lacma.org",
-    "scraped_at": "2026-12-12T00:17:38+00:00",
+    "scraped_at": "2026-12-12T22:58:10+00:00",
     "event_types": [
       "lecture"
     ],
@@ -4097,7 +3787,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -4120,7 +3810,7 @@
     "artists": [],
     "location_override": null,
     "source": "laphil.com",
-    "scraped_at": "2026-12-12T00:18:41+00:00",
+    "scraped_at": "2026-12-12T22:59:08+00:00",
     "event_types": [
       "performance"
     ],
@@ -4138,28 +3828,27 @@
     "recurrence_note": "3 performances · Dec 18 – Dec 20"
   },
   {
-    "id": "japan_house-2026-12-18-screening-series-22-animated-classics-fr-5ce30a6be2",
-    "venue_id": "japan_house",
-    "title": "SCREENING SERIES | 22 Animated Classics from Japan’s Studio Ghibli",
-    "description": "",
-    "event_type": "exhibition",
-    "start": "2026-12-18",
-    "end": "2027-01-10",
-    "all_day": true,
-    "url": "https://www.japanhousela.com/events/",
-    "image": "https://www.japanhousela.com/wp-content/uploads/2026/11/studio-ghibli-film-series-2026-top-1-1280x400.jpeg",
+    "id": "lacma-2026-12-18-member-previewsroberto-gil-de-montes-wat-39c4aa88a3",
+    "venue_id": "lacma",
+    "title": "Member Previews—Roberto Gil de Montes: Water Drops on Burnin...",
+    "description": "...",
+    "event_type": "other",
+    "start": "2026-12-18T11:00:00-08:00",
+    "end": null,
+    "all_day": false,
+    "url": "https://www.lacma.org/event/member-previews-roberto-gil-de-montes-dec18",
+    "image": "https://www-images.lacma.org/s3fs-public/styles/card_16_9/public/2026-10/EX9549_18-Access.jpg?VersionId=wkiaS7RNz1pHEpFT1alDQ7Cz7klynukd&itok=r1P6B5pb",
     "artists": [],
-    "location_override": null,
-    "source": "japanhousela.com+llm",
-    "scraped_at": "2026-12-10T23:51:12+00:00",
+    "location_override": "BCAM, Level 2 | LACMA",
+    "source": "lacma.org",
+    "scraped_at": "2026-12-12T22:58:10+00:00",
     "event_types": [
-      "exhibition"
+      "other"
     ],
     "is_free": null,
     "price_text": null,
     "audience": [],
-    "_default_type": "other",
-    "_asserted_type": "exhibition"
+    "_default_type": "other"
   },
   {
     "id": "academy_museum-2026-12-18-in-focus-choreographing-marilyn-monroe-ff7847ea0a",
@@ -4175,7 +3864,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -4198,7 +3887,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -4206,6 +3895,29 @@
     "price_text": null,
     "audience": [],
     "_default_type": "screening"
+  },
+  {
+    "id": "lacma-2026-12-18-sketch-the-view-in-the-david-geffen-gall-7c05d061fb",
+    "venue_id": "lacma",
+    "title": "Sketch the View in the David Geffen Galleries",
+    "description": "Drop in for a relaxed drawing session exploring the architecture and landscapes of LACMA’s new David Geffen Galleries, where you’ll capture the building, light, and perspectives at your own pace...",
+    "event_type": "workshop",
+    "start": "2026-12-18T15:00:00-08:00",
+    "end": null,
+    "all_day": false,
+    "url": "https://www.lacma.org/event/sketch-view-david-geffen-galleries",
+    "image": "https://www-images.lacma.org/s3fs-public/styles/card_16_9/public/2026-09/SF3832_29%20%281%29.jpg?VersionId=mOm4SNXEz61uB_6IUvPjBHDG2G4sOzF4&itok=8CTzJjJz",
+    "artists": [],
+    "location_override": "David Geffen Galleries",
+    "source": "lacma.org",
+    "scraped_at": "2026-12-12T22:58:10+00:00",
+    "event_types": [
+      "workshop"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other"
   },
   {
     "id": "academy_museum-2026-12-19-dropin-workshop-for-teens-acting-e20e31ebdb",
@@ -4221,7 +3933,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "workshop"
     ],
@@ -4231,6 +3943,29 @@
       "teen"
     ],
     "_default_type": "screening"
+  },
+  {
+    "id": "lacma-2026-12-18-how-paul-r-williams-made-los-angeles-191c54e4a0",
+    "venue_id": "lacma",
+    "title": "How Paul R. Williams Made Los Angeles",
+    "description": "Hear from artist Janna Ireland and LACMA curator Staci Steinberger, who will explore Paul R. Williams’s profound impact on Los Angeles at a talk presented alongside the exhibitionPaul R....",
+    "event_type": "lecture",
+    "start": "2026-12-18T19:00:00-08:00",
+    "end": null,
+    "all_day": false,
+    "url": "https://www.lacma.org/event/how-paul-r-williams-made-los-angeles",
+    "image": "https://www-images.lacma.org/s3fs-public/styles/card_16_9/public/2026-12/Ireland-SeaView%2C%20Rancho%20Palos%20Verdes%2C%20Number%2001.jpg?VersionId=5LaK85ynVCNRJ1bV10KK_qDBKfLbk2Ly&itok=i5gQyl1X",
+    "artists": [],
+    "location_override": "East West Bank Commons (Outdoors)",
+    "source": "lacma.org",
+    "scraped_at": "2026-12-12T22:58:10+00:00",
+    "event_types": [
+      "lecture"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other"
   },
   {
     "id": "academy_museum-2026-12-19-the-devils-in-4k-fc3b80e887",
@@ -4246,7 +3981,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -4269,7 +4004,7 @@
     "artists": [],
     "location_override": null,
     "source": "cerritoscenter.com",
-    "scraped_at": "2026-12-12T00:18:53+00:00",
+    "scraped_at": "2026-12-12T22:59:26+00:00",
     "event_types": [
       "performance",
       "tour"
@@ -4279,6 +4014,29 @@
     "audience": [],
     "_default_type": "performance",
     "_asserted_type": "performance"
+  },
+  {
+    "id": "jaccc-2026-12-19-casa-kyoto-holiday-workshops-6e566ae25b",
+    "venue_id": "jaccc",
+    "title": "Casa Kyoto: Holiday Workshops",
+    "description": "",
+    "event_type": "workshop",
+    "start": "2026-12-19",
+    "end": "2026-12-20",
+    "all_day": true,
+    "url": "https://jaccc.org/events/casa-kyoto-holiday-workshops/",
+    "image": "https://jaccc.org/wp-content/uploads/2026/11/Casa-Kyoto-1080-x-1080-px-1-768x768.png",
+    "artists": [],
+    "location_override": null,
+    "source": "jaccc.org+llm",
+    "scraped_at": "2026-12-12T22:59:11+00:00",
+    "event_types": [
+      "workshop"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other"
   },
   {
     "id": "huntington-2026-12-19-flower-arranging-holiday-centerpieces-d455110310",
@@ -4294,7 +4052,7 @@
     "artists": [],
     "location_override": null,
     "source": "huntington.org",
-    "scraped_at": "2026-12-12T00:17:45+00:00",
+    "scraped_at": "2026-12-12T22:58:19+00:00",
     "event_types": [
       "other"
     ],
@@ -4317,7 +4075,7 @@
     "artists": [],
     "location_override": null,
     "source": "lacphoto.org",
-    "scraped_at": "2026-12-12T00:18:45+00:00",
+    "scraped_at": "2026-12-12T22:59:15+00:00",
     "event_types": [
       "other"
     ],
@@ -4340,7 +4098,7 @@
     "artists": [],
     "location_override": null,
     "source": "thebroad.org",
-    "scraped_at": "2026-12-12T00:17:37+00:00",
+    "scraped_at": "2026-12-12T22:58:10+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -4363,7 +4121,7 @@
     "artists": [],
     "location_override": null,
     "source": "beyondbaroque.org+llm",
-    "scraped_at": "2026-12-12T00:18:19+00:00",
+    "scraped_at": "2026-12-12T22:58:40+00:00",
     "event_types": [
       "lecture"
     ],
@@ -4386,7 +4144,7 @@
     "artists": [],
     "location_override": null,
     "source": "highwaysperformance.org",
-    "scraped_at": "2026-12-12T00:19:10+00:00",
+    "scraped_at": "2026-12-12T22:59:51+00:00",
     "event_types": [
       "performance"
     ],
@@ -4394,6 +4152,31 @@
     "price_text": null,
     "audience": [],
     "_default_type": "performance"
+  },
+  {
+    "id": "autry-2026-12-19-family-fun-day-frosty-the-snowman-0fb1238bc7",
+    "venue_id": "autry",
+    "title": "Family Fun Day: \"Frosty the Snowman\"",
+    "description": "Member Events, Holidays, Family Activities",
+    "event_type": "other",
+    "start": "2026-12-19T10:00:00-08:00",
+    "end": "2026-12-19T14:00:00-08:00",
+    "all_day": false,
+    "url": "https://theautry.org/events/member-events/family-fun-day-frosty-snowman",
+    "image": "https://theautry.org/sites/default/files/styles/golden_tiny/public/2026-12/Frosty%20the%20Snowman%20V1_0.png?h=7e41c63a&itok=CszqSauQ",
+    "artists": [],
+    "location_override": null,
+    "source": "theautry.org",
+    "scraped_at": "2026-12-12T22:58:26+00:00",
+    "event_types": [
+      "other"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [
+      "family"
+    ],
+    "_default_type": "other"
   },
   {
     "id": "wende-2026-12-19-tales-in-two-tongues-bilingual-russianen-7ea17949e6",
@@ -4409,7 +4192,7 @@
     "artists": [],
     "location_override": null,
     "source": "wendemuseum.org",
-    "scraped_at": "2026-12-12T00:17:43+00:00",
+    "scraped_at": "2026-12-12T22:58:14+00:00",
     "event_types": [
       "other"
     ],
@@ -4434,7 +4217,7 @@
     "artists": [],
     "location_override": null,
     "source": "theicala.org",
-    "scraped_at": "2026-12-12T00:17:42+00:00",
+    "scraped_at": "2026-12-12T22:58:13+00:00",
     "event_types": [
       "other"
     ],
@@ -4457,7 +4240,7 @@
     "artists": [],
     "location_override": "Lancaster Museum of Art and History",
     "source": "eventbrite.com/cc/moah",
-    "scraped_at": "2026-12-12T00:18:22+00:00",
+    "scraped_at": "2026-12-12T22:58:49+00:00",
     "event_types": [
       "other"
     ],
@@ -4480,7 +4263,7 @@
     "artists": [],
     "location_override": null,
     "source": "laphil.com",
-    "scraped_at": "2026-12-12T00:18:41+00:00",
+    "scraped_at": "2026-12-12T22:59:08+00:00",
     "event_types": [
       "performance"
     ],
@@ -4503,7 +4286,7 @@
     "artists": [],
     "location_override": null,
     "source": "amoca.org",
-    "scraped_at": "2026-12-12T00:18:46+00:00",
+    "scraped_at": "2026-12-12T22:59:21+00:00",
     "event_types": [
       "workshop"
     ],
@@ -4529,7 +4312,7 @@
     "artists": [],
     "location_override": null,
     "source": "nortonsimon.org",
-    "scraped_at": "2026-12-12T00:18:12+00:00",
+    "scraped_at": "2026-12-12T22:58:40+00:00",
     "event_types": [
       "tour"
     ],
@@ -4553,7 +4336,7 @@
     "artists": [],
     "location_override": "California African American Museum",
     "source": "eventbrite.com (CAAM)",
-    "scraped_at": "2026-12-12T00:18:19+00:00",
+    "scraped_at": "2026-12-12T22:58:50+00:00",
     "event_types": [
       "workshop"
     ],
@@ -4576,7 +4359,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -4599,7 +4382,7 @@
     "artists": [],
     "location_override": null,
     "source": "avenue50studio.org",
-    "scraped_at": "2026-12-12T00:18:06+00:00",
+    "scraped_at": "2026-12-12T22:58:35+00:00",
     "event_types": [
       "opening"
     ],
@@ -4622,7 +4405,7 @@
     "artists": [],
     "location_override": null,
     "source": "wendemuseum.org",
-    "scraped_at": "2026-12-12T00:17:43+00:00",
+    "scraped_at": "2026-12-12T22:58:14+00:00",
     "event_types": [
       "performance"
     ],
@@ -4645,7 +4428,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -4660,7 +4443,7 @@
     "title": "Tamango / Tarzan's Peril",
     "description": "Screening of two Dorothy Dandridge's films from the 1950s, including a French/Italian production set on a Dutch slave ship, and a classic Tarzan film.",
     "event_type": "screening",
-    "start": "2026-12-19T19:30:36-08:00",
+    "start": "2026-12-19T19:30:08-08:00",
     "end": null,
     "all_day": false,
     "url": "https://hammer.ucla.edu/programs-events/2026/tamango-tarzans-peril",
@@ -4668,7 +4451,7 @@
     "artists": [],
     "location_override": null,
     "source": "hammer.ucla.edu",
-    "scraped_at": "2026-12-12T00:17:36+00:00",
+    "scraped_at": "2026-12-12T22:58:08+00:00",
     "event_types": [
       "screening"
     ],
@@ -4691,7 +4474,7 @@
     "artists": [],
     "location_override": null,
     "source": "museumoftolerance.com",
-    "scraped_at": "2026-12-12T00:18:12+00:00",
+    "scraped_at": "2026-12-12T22:58:35+00:00",
     "event_types": [
       "other"
     ],
@@ -4714,7 +4497,7 @@
     "artists": [],
     "location_override": null,
     "source": "nortonsimon.org",
-    "scraped_at": "2026-12-12T00:18:12+00:00",
+    "scraped_at": "2026-12-12T22:58:40+00:00",
     "event_types": [
       "tour"
     ],
@@ -4738,7 +4521,7 @@
     "artists": [],
     "location_override": null,
     "source": "wendemuseum.org",
-    "scraped_at": "2026-12-12T00:17:43+00:00",
+    "scraped_at": "2026-12-12T22:58:14+00:00",
     "event_types": [
       "workshop",
       "fair"
@@ -4764,7 +4547,7 @@
     "artists": [],
     "location_override": "California African American Museum",
     "source": "eventbrite.com (CAAM)",
-    "scraped_at": "2026-12-12T00:18:20+00:00",
+    "scraped_at": "2026-12-12T22:58:51+00:00",
     "event_types": [
       "workshop"
     ],
@@ -4788,7 +4571,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -4811,7 +4594,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -4826,7 +4609,7 @@
     "title": "Carmen Jones",
     "description": "Screening of director Otto Preminger's \"all Black\" version of Georges Bizet's opera and Oscar Hammerstein’s musical, starring Dorothy Dandridge and Harry Belafonte.",
     "event_type": "screening",
-    "start": "2026-12-20T19:00:36-08:00",
+    "start": "2026-12-20T19:00:08-08:00",
     "end": null,
     "all_day": false,
     "url": "https://hammer.ucla.edu/programs-events/2026/carmen-jones",
@@ -4834,7 +4617,7 @@
     "artists": [],
     "location_override": null,
     "source": "hammer.ucla.edu",
-    "scraped_at": "2026-12-12T00:17:36+00:00",
+    "scraped_at": "2026-12-12T22:58:08+00:00",
     "event_types": [
       "screening",
       "performance"
@@ -4858,7 +4641,7 @@
     "artists": [],
     "location_override": "Museum of Latin American Art, 628 Alamitos Avenue",
     "source": "molaa.org",
-    "scraped_at": "2026-12-12T00:17:45+00:00",
+    "scraped_at": "2026-12-12T22:58:13+00:00",
     "event_types": [
       "other"
     ],
@@ -4881,7 +4664,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -4904,7 +4687,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "performance"
     ],
@@ -4927,7 +4710,7 @@
     "artists": [],
     "location_override": null,
     "source": "huntington.org",
-    "scraped_at": "2026-12-12T00:17:45+00:00",
+    "scraped_at": "2026-12-12T22:58:19+00:00",
     "event_types": [
       "other"
     ],
@@ -4950,7 +4733,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -4973,7 +4756,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -4996,7 +4779,7 @@
     "artists": [],
     "location_override": null,
     "source": "museumoftolerance.com",
-    "scraped_at": "2026-12-12T00:18:12+00:00",
+    "scraped_at": "2026-12-12T22:58:35+00:00",
     "event_types": [
       "other"
     ],
@@ -5019,7 +4802,7 @@
     "artists": [],
     "location_override": null,
     "source": "museumoftolerance.com",
-    "scraped_at": "2026-12-12T00:18:12+00:00",
+    "scraped_at": "2026-12-12T22:58:35+00:00",
     "event_types": [
       "other"
     ],
@@ -5042,7 +4825,7 @@
     "artists": [],
     "location_override": null,
     "source": "huntington.org",
-    "scraped_at": "2026-12-12T00:17:45+00:00",
+    "scraped_at": "2026-12-12T22:58:19+00:00",
     "event_types": [
       "tour"
     ],
@@ -5065,7 +4848,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -5088,7 +4871,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -5111,7 +4894,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "workshop"
     ],
@@ -5134,7 +4917,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -5157,7 +4940,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -5180,7 +4963,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "workshop"
     ],
@@ -5203,7 +4986,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -5226,7 +5009,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -5249,7 +5032,7 @@
     "artists": [],
     "location_override": null,
     "source": "brandlibrary.org",
-    "scraped_at": "2026-12-12T00:18:11+00:00",
+    "scraped_at": "2026-12-12T22:58:34+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -5273,7 +5056,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "workshop"
     ],
@@ -5296,7 +5079,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -5319,7 +5102,7 @@
     "artists": [],
     "location_override": null,
     "source": "laphil.com",
-    "scraped_at": "2026-12-12T00:18:41+00:00",
+    "scraped_at": "2026-12-12T22:59:08+00:00",
     "event_types": [
       "performance"
     ],
@@ -5342,7 +5125,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "workshop"
     ],
@@ -5365,7 +5148,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -5388,7 +5171,7 @@
     "artists": [],
     "location_override": null,
     "source": "cerritoscenter.com",
-    "scraped_at": "2026-12-12T00:18:53+00:00",
+    "scraped_at": "2026-12-12T22:59:26+00:00",
     "event_types": [
       "performance",
       "tour"
@@ -5413,7 +5196,7 @@
     "artists": [],
     "location_override": null,
     "source": "huntington.org",
-    "scraped_at": "2026-12-12T00:17:45+00:00",
+    "scraped_at": "2026-12-12T22:58:19+00:00",
     "event_types": [
       "other"
     ],
@@ -5436,7 +5219,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -5459,7 +5242,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -5482,7 +5265,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -5505,7 +5288,7 @@
     "artists": [],
     "location_override": null,
     "source": "18thstreet.org",
-    "scraped_at": "2026-12-10T23:50:05+00:00",
+    "scraped_at": "2026-12-12T22:58:12+00:00",
     "event_types": [
       "other"
     ],
@@ -5528,7 +5311,7 @@
     "artists": [],
     "location_override": "Getty Center",
     "source": "getty.edu",
-    "scraped_at": "2026-12-12T00:17:39+00:00",
+    "scraped_at": "2026-12-12T22:58:09+00:00",
     "event_types": [
       "tour"
     ],
@@ -5551,7 +5334,7 @@
     "artists": [],
     "location_override": null,
     "source": "laphil.com",
-    "scraped_at": "2026-12-12T00:18:41+00:00",
+    "scraped_at": "2026-12-12T22:59:08+00:00",
     "event_types": [
       "performance"
     ],
@@ -5582,7 +5365,7 @@
     "artists": [],
     "location_override": null,
     "source": "nortonsimon.org",
-    "scraped_at": "2026-12-12T00:18:12+00:00",
+    "scraped_at": "2026-12-12T22:58:40+00:00",
     "event_types": [
       "screening"
     ],
@@ -5606,7 +5389,7 @@
     "artists": [],
     "location_override": null,
     "source": "amoca.org",
-    "scraped_at": "2026-12-12T00:18:46+00:00",
+    "scraped_at": "2026-12-12T22:59:21+00:00",
     "event_types": [
       "workshop"
     ],
@@ -5629,7 +5412,7 @@
     "artists": [],
     "location_override": null,
     "source": "amoca.org",
-    "scraped_at": "2026-12-12T00:18:46+00:00",
+    "scraped_at": "2026-12-12T22:59:21+00:00",
     "event_types": [
       "workshop"
     ],
@@ -5642,7 +5425,7 @@
     "id": "cap_ucla-2027-01-08-pussy-king-of-the-pirates-5bf36b5c62",
     "venue_id": "cap_ucla",
     "title": "Pussy, King of the Pirates",
-    "description": "Written by Kathy Acker and the Mekons, performed at The Nimoy.",
+    "description": "Written by Kathy Acker and the Mekons, live performance at The Nimoy.",
     "event_type": "performance",
     "start": "2027-01-08T20:00:00-08:00",
     "end": "2027-01-09",
@@ -5652,7 +5435,7 @@
     "artists": [],
     "location_override": null,
     "source": "cap.ucla.edu+llm",
-    "scraped_at": "2026-12-12T00:19:12+00:00",
+    "scraped_at": "2026-12-12T23:00:06+00:00",
     "event_types": [
       "performance"
     ],
@@ -5660,6 +5443,29 @@
     "price_text": null,
     "audience": [],
     "_default_type": "performance"
+  },
+  {
+    "id": "jaccc-2027-01-09-10th-annual-cultural-ikebana-exhibition-f4a75afe5c",
+    "venue_id": "jaccc",
+    "title": "10th Annual Cultural Ikebana Exhibition",
+    "description": "",
+    "event_type": "exhibition",
+    "start": "2027-01-09",
+    "end": "2027-01-10",
+    "all_day": true,
+    "url": "https://jaccc.org/events/10th-annual-cultural-ikebana-exhibition/",
+    "image": "https://jaccc.org/wp-content/uploads/2025/12/Ike_oran-768x956.png",
+    "artists": [],
+    "location_override": null,
+    "source": "jaccc.org+llm",
+    "scraped_at": "2026-12-12T22:59:11+00:00",
+    "event_types": [
+      "exhibition"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other"
   },
   {
     "id": "huntington-2027-01-09-chinese-medicinal-garden-open-house-516316369d",
@@ -5675,7 +5481,7 @@
     "artists": [],
     "location_override": null,
     "source": "huntington.org",
-    "scraped_at": "2026-12-12T00:17:45+00:00",
+    "scraped_at": "2026-12-12T22:58:19+00:00",
     "event_types": [
       "fair"
     ],
@@ -5698,55 +5504,9 @@
     "artists": [],
     "location_override": null,
     "source": "huntington.org",
-    "scraped_at": "2026-12-12T00:17:45+00:00",
+    "scraped_at": "2026-12-12T22:58:19+00:00",
     "event_types": [
       "other"
-    ],
-    "is_free": null,
-    "price_text": null,
-    "audience": [],
-    "_default_type": "other"
-  },
-  {
-    "id": "jaccc-2027-01-09-soul-train-a-new-years-dance-party-shinn-2073088681",
-    "venue_id": "jaccc",
-    "title": "Soul Train A New Year's Dance Party & Shinnenkai",
-    "description": "• 6:00 pm - 11:00 pm Doors: 6:00 pm | Dance: 7:30 pm Where Nishi Hongwanji Buddhist Temple 815 1st St., Los Angeles, CA 90012 Price Sponsorship Levels & Tickets: Soul Train Line: $2,500 (Table of 10) Scramble Board: $1,500 (Table of 10) Cha Cha Slide: $750 (Table of 10) TSOP: $75 (Individual Ticket, Unreserved Seating) Sponsorship Form Share About",
-    "event_type": "performance",
-    "start": "2027-01-09",
-    "end": null,
-    "all_day": true,
-    "url": "https://jaccc.org/events/soul-train-a-new-years-dance-party-shinnenkai/",
-    "image": null,
-    "artists": [],
-    "location_override": null,
-    "source": "jaccc.org",
-    "scraped_at": "2026-12-12T00:18:29+00:00",
-    "event_types": [
-      "performance"
-    ],
-    "is_free": null,
-    "price_text": "$1–$750",
-    "audience": [],
-    "_default_type": "other"
-  },
-  {
-    "id": "jaccc-2027-01-09-10th-annual-cultural-ikebana-exhibition-f4a75afe5c",
-    "venue_id": "jaccc",
-    "title": "10th Annual Cultural Ikebana Exhibition",
-    "description": "- 4:00 pm Opening Ceremony: Sunday, January 10, 2027 • 11:00 am Where George J. Doizaki Gallery 244 South San Pedro St., Lobby, Los Angeles, CA 90012 Price Free, with RSVP. RSVP Share Photo by Courtney Mariko. About Celebrate the New Year through the beauty of Japanese flower arrangements at the 10th Annual Cultural Ikebana Exhibition , presented",
-    "event_type": "opening",
-    "start": "2027-01-09T11:00:00-08:00",
-    "end": "2027-01-10",
-    "all_day": false,
-    "url": "https://jaccc.org/events/10th-annual-cultural-ikebana-exhibition/",
-    "image": null,
-    "artists": [],
-    "location_override": null,
-    "source": "jaccc.org",
-    "scraped_at": "2026-12-12T00:18:29+00:00",
-    "event_types": [
-      "opening"
     ],
     "is_free": null,
     "price_text": null,
@@ -5767,7 +5527,7 @@
     "artists": [],
     "location_override": null,
     "source": "laphil.com",
-    "scraped_at": "2026-12-12T00:18:41+00:00",
+    "scraped_at": "2026-12-12T22:59:08+00:00",
     "event_types": [
       "performance"
     ],
@@ -5790,7 +5550,30 @@
     "artists": [],
     "location_override": "Getty Center",
     "source": "getty.edu",
-    "scraped_at": "2026-12-12T00:17:39+00:00",
+    "scraped_at": "2026-12-12T22:58:09+00:00",
+    "event_types": [
+      "other"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other"
+  },
+  {
+    "id": "jaccc-2027-01-09-soul-train-172ae6b65b",
+    "venue_id": "jaccc",
+    "title": "Soul Train",
+    "description": "",
+    "event_type": "other",
+    "start": "2027-01-09T18:00:00-08:00",
+    "end": null,
+    "all_day": false,
+    "url": "https://jaccc.org/events/soul-train-a-new-years-dance-party-shinnenkai/",
+    "image": "https://jaccc.org/wp-content/uploads/2026/11/1-768x960.png",
+    "artists": [],
+    "location_override": null,
+    "source": "jaccc.org+llm",
+    "scraped_at": "2026-12-12T22:59:11+00:00",
     "event_types": [
       "other"
     ],
@@ -5813,7 +5596,7 @@
     "artists": [],
     "location_override": null,
     "source": "huntington.org",
-    "scraped_at": "2026-12-12T00:17:45+00:00",
+    "scraped_at": "2026-12-12T22:58:19+00:00",
     "event_types": [
       "other"
     ],
@@ -5836,7 +5619,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening",
       "workshop"
@@ -5860,7 +5643,7 @@
     "artists": [],
     "location_override": null,
     "source": "avenue50studio.org",
-    "scraped_at": "2026-12-12T00:18:06+00:00",
+    "scraped_at": "2026-12-12T22:58:35+00:00",
     "event_types": [
       "closing"
     ],
@@ -5883,7 +5666,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -5906,7 +5689,7 @@
     "artists": [],
     "location_override": null,
     "source": "laphil.com",
-    "scraped_at": "2026-12-12T00:18:41+00:00",
+    "scraped_at": "2026-12-12T22:59:08+00:00",
     "event_types": [
       "performance"
     ],
@@ -5929,7 +5712,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -5952,7 +5735,7 @@
     "artists": [],
     "location_override": null,
     "source": "wendemuseum.org",
-    "scraped_at": "2026-12-12T00:17:43+00:00",
+    "scraped_at": "2026-12-12T22:58:14+00:00",
     "event_types": [
       "lecture"
     ],
@@ -5975,7 +5758,7 @@
     "artists": [],
     "location_override": null,
     "source": "laphil.com",
-    "scraped_at": "2026-12-12T00:18:41+00:00",
+    "scraped_at": "2026-12-12T22:59:08+00:00",
     "event_types": [
       "performance"
     ],
@@ -5998,7 +5781,7 @@
     "artists": [],
     "location_override": null,
     "source": "huntington.org",
-    "scraped_at": "2026-12-12T00:17:45+00:00",
+    "scraped_at": "2026-12-12T22:58:19+00:00",
     "event_types": [
       "other"
     ],
@@ -6021,7 +5804,7 @@
     "artists": [],
     "location_override": null,
     "source": "huntington.org",
-    "scraped_at": "2026-12-12T00:17:45+00:00",
+    "scraped_at": "2026-12-12T22:58:19+00:00",
     "event_types": [
       "other"
     ],
@@ -6044,7 +5827,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -6067,7 +5850,7 @@
     "artists": [],
     "location_override": null,
     "source": "huntington.org",
-    "scraped_at": "2026-12-12T00:17:45+00:00",
+    "scraped_at": "2026-12-12T22:58:19+00:00",
     "event_types": [
       "other"
     ],
@@ -6090,7 +5873,7 @@
     "artists": [],
     "location_override": null,
     "source": "laphil.com",
-    "scraped_at": "2026-12-12T00:18:41+00:00",
+    "scraped_at": "2026-12-12T22:59:08+00:00",
     "event_types": [
       "performance"
     ],
@@ -6122,7 +5905,7 @@
     "artists": [],
     "location_override": null,
     "source": "18thstreet.org",
-    "scraped_at": "2026-12-10T23:50:05+00:00",
+    "scraped_at": "2026-12-12T22:58:12+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -6146,7 +5929,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -6156,32 +5939,9 @@
     "_default_type": "screening"
   },
   {
-    "id": "jaccc-2027-01-15-everyday-americans-book-presentation-sig-a14aaee0fc",
-    "venue_id": "jaccc",
-    "title": "Everyday Americans — Book Presentation & Signing with Neil G. Ruiz",
-    "description": "• 6:00 pm - 7:00 pm Doors: 5:30 pm | Presentation & Signing: 6:00 pm Where TWCCC/Japanese Garden 244 S. San Pedro Street, Los Angeles, CA 90012 Price Free, with RSVP. RSVP Share About Explore the diverse identities, experiences, and contributions of Asian Americans during a free evening with author and researcher Neil G. Ruiz, celebrating the rele",
-    "event_type": "other",
-    "start": "2027-01-15",
-    "end": null,
-    "all_day": true,
-    "url": "https://jaccc.org/events/everyday-americans-book-presentation-signing-with-neil-g-ruiz/",
-    "image": null,
-    "artists": [],
-    "location_override": null,
-    "source": "jaccc.org",
-    "scraped_at": "2026-12-12T00:18:29+00:00",
-    "event_types": [
-      "other"
-    ],
-    "is_free": null,
-    "price_text": null,
-    "audience": [],
-    "_default_type": "other"
-  },
-  {
-    "id": "cap_ucla-2027-01-15-jennifer-koh-violin-e76d951dba",
+    "id": "cap_ucla-2027-01-15-design-sharing-jennifer-koh-and-vijay-iy-c04cb33234",
     "venue_id": "cap_ucla",
-    "title": "JENNIFER KOH, violin",
+    "title": "Design Sharing: Jennifer Koh and Vijay Iyer",
     "description": "School matinee performance for grades 6-12 at The Nimoy.",
     "event_type": "screening",
     "start": "2027-01-15T10:45:00-08:00",
@@ -6192,7 +5952,7 @@
     "artists": [],
     "location_override": null,
     "source": "cap.ucla.edu+llm",
-    "scraped_at": "2026-12-12T00:19:12+00:00",
+    "scraped_at": "2026-12-12T23:00:06+00:00",
     "event_types": [
       "screening",
       "performance"
@@ -6216,7 +5976,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -6239,7 +5999,7 @@
     "artists": [],
     "location_override": "Getty Center",
     "source": "getty.edu",
-    "scraped_at": "2026-12-12T00:17:39+00:00",
+    "scraped_at": "2026-12-12T22:58:09+00:00",
     "event_types": [
       "tour"
     ],
@@ -6262,7 +6022,7 @@
     "artists": [],
     "location_override": null,
     "source": "nortonsimon.org",
-    "scraped_at": "2026-12-12T00:18:12+00:00",
+    "scraped_at": "2026-12-12T22:58:40+00:00",
     "event_types": [
       "screening"
     ],
@@ -6271,6 +6031,29 @@
     "audience": [],
     "_default_type": "other",
     "_asserted_type": "screening"
+  },
+  {
+    "id": "jaccc-2027-01-15-everyday-americans-book-presentation-sig-a14aaee0fc",
+    "venue_id": "jaccc",
+    "title": "Everyday Americans — Book Presentation & Signing with Neil G. Ruiz",
+    "description": "",
+    "event_type": "other",
+    "start": "2027-01-15T18:00:00-08:00",
+    "end": null,
+    "all_day": false,
+    "url": "https://jaccc.org/events/everyday-americans-book-presentation-signing-with-neil-g-ruiz/",
+    "image": "https://jaccc.org/wp-content/uploads/2026/11/Everyday-Americans_-Asians-in-the-U.S-768x768.png",
+    "artists": [],
+    "location_override": null,
+    "source": "jaccc.org+llm",
+    "scraped_at": "2026-12-12T22:59:11+00:00",
+    "event_types": [
+      "other"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other"
   },
   {
     "id": "academy_museum-2027-01-16-the-quatermass-xperiment-with-quatermass-ff19c2ed10",
@@ -6286,7 +6069,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -6309,7 +6092,7 @@
     "artists": [],
     "location_override": null,
     "source": "armoryarts.org",
-    "scraped_at": "2026-12-12T00:17:52+00:00",
+    "scraped_at": "2026-12-12T22:58:27+00:00",
     "event_types": [
       "lecture"
     ],
@@ -6332,7 +6115,7 @@
     "artists": [],
     "location_override": null,
     "source": "huntington.org",
-    "scraped_at": "2026-12-12T00:17:45+00:00",
+    "scraped_at": "2026-12-12T22:58:19+00:00",
     "event_types": [
       "tour"
     ],
@@ -6355,7 +6138,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -6378,7 +6161,7 @@
     "artists": [],
     "location_override": null,
     "source": "laphil.com",
-    "scraped_at": "2026-12-12T00:18:41+00:00",
+    "scraped_at": "2026-12-12T22:59:08+00:00",
     "event_types": [
       "performance"
     ],
@@ -6386,6 +6169,29 @@
     "price_text": null,
     "audience": [],
     "_default_type": "performance"
+  },
+  {
+    "id": "corita_art_center-2027-01-16-tour-close-looking-d411d708d6",
+    "venue_id": "corita_art_center",
+    "title": "Tour: Close Looking",
+    "description": "",
+    "event_type": "tour",
+    "start": "2027-01-16T13:00:00-08:00",
+    "end": "2027-01-16",
+    "all_day": false,
+    "url": "https://www.corita.org/event/tour-close-looking-january16",
+    "image": "https://cdn.prod.website-files.com/5f3ec06747cffd9ff9dffdbd/69d59c9e66810034560ed9e3_corita-unordinarydays-004.jpg",
+    "artists": [],
+    "location_override": null,
+    "source": "corita.org+llm",
+    "scraped_at": "2026-12-12T22:58:54+00:00",
+    "event_types": [
+      "tour"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other"
   },
   {
     "id": "ica_la-2027-01-16-designing-belonging-9f0efd6709",
@@ -6401,7 +6207,7 @@
     "artists": [],
     "location_override": null,
     "source": "theicala.org",
-    "scraped_at": "2026-12-12T00:17:42+00:00",
+    "scraped_at": "2026-12-12T22:58:13+00:00",
     "event_types": [
       "performance"
     ],
@@ -6425,7 +6231,7 @@
     "artists": [],
     "location_override": "golden-state-mutual-building",
     "source": "getty.edu",
-    "scraped_at": "2026-12-12T00:17:39+00:00",
+    "scraped_at": "2026-12-12T22:58:09+00:00",
     "event_types": [
       "performance"
     ],
@@ -6448,7 +6254,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -6471,7 +6277,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -6479,6 +6285,29 @@
     "price_text": null,
     "audience": [],
     "_default_type": "screening"
+  },
+  {
+    "id": "corita_art_center-2027-01-16-workshop-connect-and-create-6d03af628c",
+    "venue_id": "corita_art_center",
+    "title": "Workshop: Connect and Create",
+    "description": "",
+    "event_type": "workshop",
+    "start": "2027-01-16T15:00:00-08:00",
+    "end": "2027-01-16",
+    "all_day": false,
+    "url": "https://www.corita.org/event/workshop-connect-and-create-january16",
+    "image": "https://cdn.prod.website-files.com/5f3ec06747cffd9ff9dffdbd/6a47fe1e382b64230af569d8_BDF-Collage%20Cubed%20Mark%20Murphy-Angela%20Grabowska-100626-24.jpeg",
+    "artists": [],
+    "location_override": null,
+    "source": "corita.org+llm",
+    "scraped_at": "2026-12-12T22:58:54+00:00",
+    "event_types": [
+      "workshop"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other"
   },
   {
     "id": "getty_villa-2027-01-16-the-labors-play-reading-de50bc601a",
@@ -6494,7 +6323,7 @@
     "artists": [],
     "location_override": "Getty Villa",
     "source": "getty.edu",
-    "scraped_at": "2026-12-12T00:17:39+00:00",
+    "scraped_at": "2026-12-12T22:58:09+00:00",
     "event_types": [
       "performance",
       "lecture"
@@ -6518,7 +6347,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -6528,10 +6357,10 @@
     "_default_type": "screening"
   },
   {
-    "id": "cap_ucla-2027-01-16-music-from-scenes-of-living-and-dying-3c126fedfa",
+    "id": "cap_ucla-2027-01-16-jennifer-koh-and-vijay-iyer-936fb8ed35",
     "venue_id": "cap_ucla",
-    "title": "Music from Scenes of Living and Dying",
-    "description": "Jennifer Koh and Vijay Iyer perform at The Nimoy.",
+    "title": "Jennifer Koh and Vijay Iyer",
+    "description": "Music from Scenes of Living and Dying at The Nimoy.",
     "event_type": "performance",
     "start": "2027-01-16T20:00:00-08:00",
     "end": null,
@@ -6541,7 +6370,7 @@
     "artists": [],
     "location_override": null,
     "source": "cap.ucla.edu+llm",
-    "scraped_at": "2026-12-12T00:19:12+00:00",
+    "scraped_at": "2026-12-12T23:00:06+00:00",
     "event_types": [
       "performance"
     ],
@@ -6564,7 +6393,7 @@
     "artists": [],
     "location_override": null,
     "source": "huntington.org",
-    "scraped_at": "2026-12-12T00:17:45+00:00",
+    "scraped_at": "2026-12-12T22:58:19+00:00",
     "event_types": [
       "other"
     ],
@@ -6587,7 +6416,7 @@
     "artists": [],
     "location_override": null,
     "source": "huntington.org",
-    "scraped_at": "2026-12-12T00:17:45+00:00",
+    "scraped_at": "2026-12-12T22:58:19+00:00",
     "event_types": [
       "other"
     ],
@@ -6610,7 +6439,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -6633,7 +6462,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -6656,7 +6485,7 @@
     "artists": [],
     "location_override": null,
     "source": "laphil.com",
-    "scraped_at": "2026-12-12T00:18:41+00:00",
+    "scraped_at": "2026-12-12T22:59:08+00:00",
     "event_types": [
       "performance"
     ],
@@ -6679,7 +6508,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -6702,7 +6531,7 @@
     "artists": [],
     "location_override": null,
     "source": "18thstreet.org",
-    "scraped_at": "2026-12-10T23:50:05+00:00",
+    "scraped_at": "2026-12-12T22:58:12+00:00",
     "event_types": [
       "lecture"
     ],
@@ -6725,7 +6554,7 @@
     "artists": [],
     "location_override": null,
     "source": "wendemuseum.org",
-    "scraped_at": "2026-12-12T00:17:43+00:00",
+    "scraped_at": "2026-12-12T22:58:14+00:00",
     "event_types": [
       "other"
     ],
@@ -6748,7 +6577,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -6771,7 +6600,7 @@
     "artists": [],
     "location_override": null,
     "source": "laphil.com",
-    "scraped_at": "2026-12-12T00:18:41+00:00",
+    "scraped_at": "2026-12-12T22:59:08+00:00",
     "event_types": [
       "performance"
     ],
@@ -6803,7 +6632,7 @@
     "artists": [],
     "location_override": null,
     "source": "wendemuseum.org",
-    "scraped_at": "2026-12-12T00:17:43+00:00",
+    "scraped_at": "2026-12-12T22:58:14+00:00",
     "event_types": [
       "performance"
     ],
@@ -6826,7 +6655,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -6849,7 +6678,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -6872,7 +6701,7 @@
     "artists": [],
     "location_override": null,
     "source": "nortonsimon.org",
-    "scraped_at": "2026-12-12T00:18:12+00:00",
+    "scraped_at": "2026-12-12T22:58:40+00:00",
     "event_types": [
       "screening"
     ],
@@ -6896,7 +6725,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -6909,7 +6738,7 @@
     "id": "cap_ucla-2027-01-22-cuervo-d25c30ce99",
     "venue_id": "cap_ucla",
     "title": "Cuervo",
-    "description": "La Comète Films and Théâtre Aleph present Cuervo at The Nimoy, a live performance.",
+    "description": "La Comète Films and Théâtre Aleph live performance at The Nimoy.",
     "event_type": "screening",
     "start": "2027-01-22T20:00:00-08:00",
     "end": "2027-01-23",
@@ -6919,7 +6748,7 @@
     "artists": [],
     "location_override": null,
     "source": "cap.ucla.edu+llm",
-    "scraped_at": "2026-12-12T00:19:12+00:00",
+    "scraped_at": "2026-12-12T23:00:06+00:00",
     "event_types": [
       "screening",
       "performance"
@@ -6943,7 +6772,7 @@
     "artists": [],
     "location_override": null,
     "source": "carpenterarts.org",
-    "scraped_at": "2026-12-12T00:19:11+00:00",
+    "scraped_at": "2026-12-12T22:59:52+00:00",
     "event_types": [
       "performance"
     ],
@@ -6966,7 +6795,7 @@
     "artists": [],
     "location_override": null,
     "source": "janm.org+llm",
-    "scraped_at": "2026-12-12T00:17:54+00:00",
+    "scraped_at": "2026-12-12T22:58:23+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -6990,7 +6819,7 @@
     "artists": [],
     "location_override": null,
     "source": "armoryarts.org",
-    "scraped_at": "2026-12-12T00:17:52+00:00",
+    "scraped_at": "2026-12-12T22:58:27+00:00",
     "event_types": [
       "other"
     ],
@@ -7013,7 +6842,7 @@
     "artists": [],
     "location_override": null,
     "source": "https://lapca.org/upcoming-programs/",
-    "scraped_at": "2026-12-12T00:18:18+00:00",
+    "scraped_at": "2026-12-12T22:58:44+00:00",
     "event_types": [
       "performance",
       "workshop"
@@ -7040,12 +6869,61 @@
     "artists": [],
     "location_override": null,
     "source": "amoca.org",
-    "scraped_at": "2026-12-12T00:18:46+00:00",
+    "scraped_at": "2026-12-12T22:59:21+00:00",
     "event_types": [
       "lecture"
     ],
     "is_free": true,
     "price_text": "Free",
+    "audience": [],
+    "_default_type": "other"
+  },
+  {
+    "id": "vincent_price-2027-01-23-friends-of-the-buddhist-bug-paper-creatu-a208c51b47",
+    "venue_id": "vincent_price",
+    "title": "Friends of the buddhist bug: paper creature workshop",
+    "description": "@ Opening Reception, Anida Yoeu Ali: The Buddhist Bug . Photo by Monica Orozco. What does your inner creature look like? Where would it go? and what stories would it tell? Inspired by our exhibition, Anida Yoeu Ali: The Buddhist Bug , this hands on, art-making workshop invites participants of all ages to create their own imaginary creatures through paper sculpture. Experiment with cutting, folding, pleating and other paper techniques to create an altar ego that helps you explore the world in novel ways, then photograph your creature’s adventures in different environments. Open to all ages. Families welcome. Admission is free, reservations requested. Register Add to calendar Google Calendar iCalendar Outlook 365 Outlook Live acknowledgements Anida Yoeu Ali: The Buddhist Bug is organized by",
+    "event_type": "opening",
+    "start": "2027-01-23T13:00:00-08:00",
+    "end": "2027-01-23T15:00:00-08:00",
+    "all_day": false,
+    "url": "https://vpam.org/event/friends-of-the-buddhist-bug-paper-creature-workshop/",
+    "image": "https://vpam.org/wp-content/uploads/2026/12/092626BuddhistBug_byMO_119WEB.jpg",
+    "artists": [],
+    "location_override": null,
+    "source": "vincentpriceartmuseum.org",
+    "scraped_at": "2026-12-12T22:58:14+00:00",
+    "event_types": [
+      "opening",
+      "workshop"
+    ],
+    "is_free": true,
+    "price_text": "Free",
+    "audience": [
+      "family"
+    ],
+    "_default_type": "other"
+  },
+  {
+    "id": "corita_art_center-2027-01-23-tour-close-looking-4f067d423c",
+    "venue_id": "corita_art_center",
+    "title": "Tour: Close Looking",
+    "description": "",
+    "event_type": "tour",
+    "start": "2027-01-23T13:00:00-08:00",
+    "end": "2027-01-23",
+    "all_day": false,
+    "url": "https://www.corita.org/event/tour-close-looking-january23",
+    "image": "https://cdn.prod.website-files.com/5f3ec06747cffd9ff9dffdbd/69d59c9e66810034560ed9e3_corita-unordinarydays-004.jpg",
+    "artists": [],
+    "location_override": null,
+    "source": "corita.org+llm",
+    "scraped_at": "2026-12-12T22:58:54+00:00",
+    "event_types": [
+      "tour"
+    ],
+    "is_free": null,
+    "price_text": null,
     "audience": [],
     "_default_type": "other"
   },
@@ -7063,7 +6941,7 @@
     "artists": [],
     "location_override": null,
     "source": "wendemuseum.org",
-    "scraped_at": "2026-12-12T00:17:43+00:00",
+    "scraped_at": "2026-12-12T22:58:14+00:00",
     "event_types": [
       "performance"
     ],
@@ -7086,7 +6964,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -7094,6 +6972,29 @@
     "price_text": null,
     "audience": [],
     "_default_type": "screening"
+  },
+  {
+    "id": "corita_art_center-2027-01-23-workshop-connect-and-create-9375d7d861",
+    "venue_id": "corita_art_center",
+    "title": "Workshop: Connect and Create",
+    "description": "",
+    "event_type": "workshop",
+    "start": "2027-01-23T15:00:00-08:00",
+    "end": "2027-01-23",
+    "all_day": false,
+    "url": "https://www.corita.org/event/workshop-connect-and-create-january23",
+    "image": "https://cdn.prod.website-files.com/5f3ec06747cffd9ff9dffdbd/6a48007f27961ef3d89c8165_IMG_4959.jpeg",
+    "artists": [],
+    "location_override": null,
+    "source": "corita.org+llm",
+    "scraped_at": "2026-12-12T22:58:54+00:00",
+    "event_types": [
+      "workshop"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other"
   },
   {
     "id": "pvac-2027-01-23-glory-american-medallic-sculpture-c0902ffacb",
@@ -7132,7 +7033,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -7155,7 +7056,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -7178,7 +7079,7 @@
     "artists": [],
     "location_override": null,
     "source": "carpenterarts.org",
-    "scraped_at": "2026-12-12T00:19:11+00:00",
+    "scraped_at": "2026-12-12T22:59:52+00:00",
     "event_types": [
       "performance"
     ],
@@ -7201,7 +7102,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -7224,7 +7125,7 @@
     "artists": [],
     "location_override": null,
     "source": "laphil.com",
-    "scraped_at": "2026-12-12T00:18:41+00:00",
+    "scraped_at": "2026-12-12T22:59:08+00:00",
     "event_types": [
       "performance"
     ],
@@ -7247,7 +7148,7 @@
     "artists": [],
     "location_override": null,
     "source": "clockshop.org+llm",
-    "scraped_at": "2026-12-12T00:18:25+00:00",
+    "scraped_at": "2026-12-12T22:58:56+00:00",
     "event_types": [
       "other"
     ],
@@ -7270,7 +7171,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -7293,7 +7194,7 @@
     "artists": [],
     "location_override": null,
     "source": "laphil.com",
-    "scraped_at": "2026-12-12T00:18:41+00:00",
+    "scraped_at": "2026-12-12T22:59:08+00:00",
     "event_types": [
       "performance"
     ],
@@ -7316,7 +7217,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -7339,7 +7240,7 @@
     "artists": [],
     "location_override": null,
     "source": "humanresourcesla.com",
-    "scraped_at": "2026-12-12T00:17:44+00:00",
+    "scraped_at": "2026-12-12T22:58:13+00:00",
     "event_types": [
       "performance"
     ],
@@ -7362,7 +7263,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -7385,7 +7286,7 @@
     "artists": [],
     "location_override": null,
     "source": "laphil.com",
-    "scraped_at": "2026-12-12T00:18:41+00:00",
+    "scraped_at": "2026-12-12T22:59:08+00:00",
     "event_types": [
       "performance"
     ],
@@ -7416,7 +7317,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -7439,7 +7340,7 @@
     "artists": [],
     "location_override": null,
     "source": "nortonsimon.org",
-    "scraped_at": "2026-12-12T00:18:12+00:00",
+    "scraped_at": "2026-12-12T22:58:40+00:00",
     "event_types": [
       "screening"
     ],
@@ -7463,7 +7364,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -7486,7 +7387,7 @@
     "artists": [],
     "location_override": null,
     "source": "amoca.org",
-    "scraped_at": "2026-12-12T00:18:46+00:00",
+    "scraped_at": "2026-12-12T22:59:21+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -7509,7 +7410,7 @@
     "artists": [],
     "location_override": null,
     "source": "amoca.org",
-    "scraped_at": "2026-12-12T00:18:46+00:00",
+    "scraped_at": "2026-12-12T22:59:21+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -7532,7 +7433,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -7555,7 +7456,7 @@
     "artists": [],
     "location_override": null,
     "source": "https://lapca.org/upcoming-programs/",
-    "scraped_at": "2026-12-12T00:18:18+00:00",
+    "scraped_at": "2026-12-12T22:58:44+00:00",
     "event_types": [
       "performance"
     ],
@@ -7579,7 +7480,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -7602,7 +7503,7 @@
     "artists": [],
     "location_override": "Lancaster Museum of Art and History",
     "source": "eventbrite.com/cc/moah",
-    "scraped_at": "2026-12-12T00:18:22+00:00",
+    "scraped_at": "2026-12-12T22:58:49+00:00",
     "event_types": [
       "opening",
       "fair"
@@ -7626,7 +7527,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -7649,7 +7550,7 @@
     "artists": [],
     "location_override": null,
     "source": "carpenterarts.org",
-    "scraped_at": "2026-12-12T00:19:11+00:00",
+    "scraped_at": "2026-12-12T22:59:52+00:00",
     "event_types": [
       "performance"
     ],
@@ -7657,36 +7558,6 @@
     "price_text": null,
     "audience": [],
     "_default_type": "performance"
-  },
-  {
-    "id": "cap_ucla-2027-01-31-kronos-quartet-c45a65851a",
-    "venue_id": "cap_ucla",
-    "title": "Kronos Quartet",
-    "description": "Kronos Quartet performs at the Freud Playhouse.",
-    "event_type": "performance",
-    "start": "2027-01-31",
-    "end": "2027-02-01",
-    "all_day": true,
-    "url": "https://cap.ucla.edu/event/kronos-quartet-2026-27",
-    "image": "https://cap.ucla.edu/sites/default/files/styles/event_teaser/public/2026-06/900x600_kronos.jpg?itok=ghlWh2Rh",
-    "artists": [],
-    "location_override": null,
-    "source": "cap.ucla.edu+llm",
-    "scraped_at": "2026-12-12T00:19:12+00:00",
-    "event_types": [
-      "performance"
-    ],
-    "is_free": null,
-    "price_text": null,
-    "audience": [],
-    "_default_type": "performance",
-    "_run": true,
-    "run_count": 2,
-    "run_dates": [
-      "2027-01-31",
-      "2027-02-01"
-    ],
-    "recurrence_note": "2 performances · Jan 31 – Feb 1"
   },
   {
     "id": "amoca-2027-01-31-opening-reception-the-art-of-big-105077b92c",
@@ -7702,7 +7573,7 @@
     "artists": [],
     "location_override": null,
     "source": "amoca.org",
-    "scraped_at": "2026-12-12T00:18:46+00:00",
+    "scraped_at": "2026-12-12T22:59:21+00:00",
     "event_types": [
       "opening"
     ],
@@ -7725,7 +7596,7 @@
     "artists": [],
     "location_override": "Pieter Performance Space, 2701 North Broadway",
     "source": "pieterpasd.com",
-    "scraped_at": "2026-12-12T00:18:12+00:00",
+    "scraped_at": "2026-12-12T22:58:36+00:00",
     "event_types": [
       "workshop"
     ],
@@ -7748,7 +7619,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -7771,7 +7642,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening",
       "workshop"
@@ -7780,6 +7651,29 @@
     "price_text": null,
     "audience": [],
     "_default_type": "screening"
+  },
+  {
+    "id": "cap_ucla-2027-01-31-kronos-quartet-c45a65851a",
+    "venue_id": "cap_ucla",
+    "title": "Kronos Quartet",
+    "description": "Live performance at Freud Playhouse.",
+    "event_type": "performance",
+    "start": "2027-01-31T16:00:00-08:00",
+    "end": null,
+    "all_day": false,
+    "url": "https://cap.ucla.edu/event/kronos-quartet-2026-27",
+    "image": "https://cap.ucla.edu/sites/default/files/styles/event_teaser/public/2026-06/900x600_kronos.jpg?itok=ghlWh2Rh",
+    "artists": [],
+    "location_override": null,
+    "source": "cap.ucla.edu+llm",
+    "scraped_at": "2026-12-12T23:00:06+00:00",
+    "event_types": [
+      "performance"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "performance"
   },
   {
     "id": "carpenter_center-2027-01-31-featuring-kate-kortum-and-david-marino-aef8ebea7e",
@@ -7795,7 +7689,7 @@
     "artists": [],
     "location_override": null,
     "source": "carpenterarts.org",
-    "scraped_at": "2026-12-12T00:19:11+00:00",
+    "scraped_at": "2026-12-12T22:59:52+00:00",
     "event_types": [
       "performance"
     ],
@@ -7818,7 +7712,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -7826,6 +7720,30 @@
     "price_text": null,
     "audience": [],
     "_default_type": "screening"
+  },
+  {
+    "id": "cap_ucla-2027-02-01-design-sharing-kronos-quartet-68fc562859",
+    "venue_id": "cap_ucla",
+    "title": "Design Sharing: Kronos Quartet",
+    "description": "School matinee performance for grades 4-8 at Freud Playhouse.",
+    "event_type": "screening",
+    "start": "2027-02-01T10:45:00-08:00",
+    "end": null,
+    "all_day": false,
+    "url": "https://cap.ucla.edu/event/design-sharing-kronos-quartet",
+    "image": "https://cap.ucla.edu/sites/default/files/styles/event_teaser/public/2026-08/900x600_DFSkronos.jpg?itok=kWs0qQrh",
+    "artists": [],
+    "location_override": null,
+    "source": "cap.ucla.edu+llm",
+    "scraped_at": "2026-12-12T23:00:06+00:00",
+    "event_types": [
+      "screening",
+      "performance"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "performance"
   },
   {
     "id": "getty_villa-2027-02-03-ancient-queenship-art-power-and-presence-8303b83b4e",
@@ -7841,7 +7759,7 @@
     "artists": [],
     "location_override": "Getty Villa",
     "source": "getty.edu",
-    "scraped_at": "2026-12-12T00:17:39+00:00",
+    "scraped_at": "2026-12-12T22:58:09+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -7864,7 +7782,7 @@
     "artists": [],
     "location_override": null,
     "source": "pasadenaplayhouse.org",
-    "scraped_at": "2026-12-12T00:19:09+00:00",
+    "scraped_at": "2026-12-12T22:59:51+00:00",
     "event_types": [
       "performance"
     ],
@@ -7912,7 +7830,7 @@
     "artists": [],
     "location_override": null,
     "source": "theicala.org",
-    "scraped_at": "2026-12-12T00:17:42+00:00",
+    "scraped_at": "2026-12-12T22:58:13+00:00",
     "event_types": [
       "performance"
     ],
@@ -7936,7 +7854,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -7959,7 +7877,7 @@
     "artists": [],
     "location_override": null,
     "source": "https://lapca.org/upcoming-programs/",
-    "scraped_at": "2026-12-12T00:18:18+00:00",
+    "scraped_at": "2026-12-12T22:58:44+00:00",
     "event_types": [
       "performance"
     ],
@@ -7983,7 +7901,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -8006,7 +7924,7 @@
     "artists": [],
     "location_override": null,
     "source": "laphil.com",
-    "scraped_at": "2026-12-12T00:18:41+00:00",
+    "scraped_at": "2026-12-12T22:59:08+00:00",
     "event_types": [
       "performance"
     ],
@@ -8037,7 +7955,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -8060,7 +7978,7 @@
     "artists": [],
     "location_override": "Getty Center",
     "source": "getty.edu",
-    "scraped_at": "2026-12-12T00:17:39+00:00",
+    "scraped_at": "2026-12-12T22:58:09+00:00",
     "event_types": [
       "tour"
     ],
@@ -8083,7 +8001,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -8096,7 +8014,7 @@
     "id": "cap_ucla-2027-02-05-catarina-a3ece38199",
     "venue_id": "cap_ucla",
     "title": "Catarina",
-    "description": "Tiago Rodrigues presents Catarina at the Freud Playhouse, a live performance.",
+    "description": "Tiago Rodrigues live performance at Freud Playhouse.",
     "event_type": "performance",
     "start": "2027-02-05T20:00:00-08:00",
     "end": "2027-02-06",
@@ -8106,7 +8024,7 @@
     "artists": [],
     "location_override": null,
     "source": "cap.ucla.edu+llm",
-    "scraped_at": "2026-12-12T00:19:12+00:00",
+    "scraped_at": "2026-12-12T23:00:06+00:00",
     "event_types": [
       "performance"
     ],
@@ -8129,7 +8047,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -8152,7 +8070,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -8175,7 +8093,7 @@
     "artists": [],
     "location_override": null,
     "source": "laphil.com",
-    "scraped_at": "2026-12-12T00:18:41+00:00",
+    "scraped_at": "2026-12-12T22:59:08+00:00",
     "event_types": [
       "performance"
     ],
@@ -8198,7 +8116,7 @@
     "artists": [],
     "location_override": "Getty Center & Online",
     "source": "getty.edu",
-    "scraped_at": "2026-12-12T00:17:39+00:00",
+    "scraped_at": "2026-12-12T22:58:09+00:00",
     "event_types": [
       "lecture"
     ],
@@ -8221,7 +8139,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -8244,7 +8162,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -8267,7 +8185,7 @@
     "artists": [],
     "location_override": null,
     "source": "nortonsimon.org",
-    "scraped_at": "2026-12-12T00:18:12+00:00",
+    "scraped_at": "2026-12-12T22:58:40+00:00",
     "event_types": [
       "lecture"
     ],
@@ -8291,7 +8209,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -8314,7 +8232,7 @@
     "artists": [],
     "location_override": null,
     "source": "carpenterarts.org",
-    "scraped_at": "2026-12-12T00:19:11+00:00",
+    "scraped_at": "2026-12-12T22:59:52+00:00",
     "event_types": [
       "performance"
     ],
@@ -8337,7 +8255,7 @@
     "artists": [],
     "location_override": null,
     "source": "anoisewithin.org+llm",
-    "scraped_at": "2026-12-12T00:19:15+00:00",
+    "scraped_at": "2026-12-12T22:59:58+00:00",
     "event_types": [
       "performance"
     ],
@@ -8362,7 +8280,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -8385,7 +8303,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -8408,7 +8326,7 @@
     "artists": [],
     "location_override": null,
     "source": "janm.org",
-    "scraped_at": "2026-12-12T00:17:53+00:00",
+    "scraped_at": "2026-12-12T22:58:21+00:00",
     "event_types": [
       "workshop"
     ],
@@ -8431,7 +8349,7 @@
     "artists": [],
     "location_override": "Museum of Latin American Art, 628 Alamitos Avenue",
     "source": "molaa.org",
-    "scraped_at": "2026-12-12T00:17:45+00:00",
+    "scraped_at": "2026-12-12T22:58:13+00:00",
     "event_types": [
       "other"
     ],
@@ -8454,32 +8372,8 @@
     "artists": [],
     "location_override": null,
     "source": "laphil.com",
-    "scraped_at": "2026-12-12T00:18:41+00:00",
+    "scraped_at": "2026-12-12T22:59:08+00:00",
     "event_types": [
-      "performance"
-    ],
-    "is_free": null,
-    "price_text": null,
-    "audience": [],
-    "_default_type": "performance"
-  },
-  {
-    "id": "cap_ucla-2027-02-10-s-percussion-3c93bc12ce",
-    "venue_id": "cap_ucla",
-    "title": "Sō Percussion",
-    "description": "School matinee performance for grades 5-8 at The Nimoy.",
-    "event_type": "screening",
-    "start": "2027-02-10T10:45:00-08:00",
-    "end": null,
-    "all_day": false,
-    "url": "https://cap.ucla.edu/event/design-sharing-so-percussion",
-    "image": "https://cap.ucla.edu/sites/default/files/styles/event_teaser/public/2026-08/SO_2884_%28c%29Anja%20Schutz_banner_900x600.png.jpg?itok=ehl4DLKy",
-    "artists": [],
-    "location_override": null,
-    "source": "cap.ucla.edu+llm",
-    "scraped_at": "2026-12-12T00:19:12+00:00",
-    "event_types": [
-      "screening",
       "performance"
     ],
     "is_free": null,
@@ -8501,7 +8395,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening",
       "tour"
@@ -8525,7 +8419,7 @@
     "artists": [],
     "location_override": null,
     "source": "18thstreet.org",
-    "scraped_at": "2026-12-10T23:50:05+00:00",
+    "scraped_at": "2026-12-12T22:58:12+00:00",
     "event_types": [
       "other"
     ],
@@ -8548,7 +8442,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -8558,10 +8452,10 @@
     "_default_type": "screening"
   },
   {
-    "id": "cap_ucla-2027-02-10-just-like-the-world-a78a63c8cc",
+    "id": "cap_ucla-2027-02-10-helado-negro-kate-stables-and-s-percussi-741b36d288",
     "venue_id": "cap_ucla",
-    "title": "Just Like the World",
-    "description": "Helado Negro, Kate Stables and Sō Percussion perform Just Like the World at The Nimoy.",
+    "title": "Helado Negro, Kate Stables and Sō Percussion",
+    "description": "Just Like the World, live performance at The Nimoy.",
     "event_type": "performance",
     "start": "2027-02-10T20:00:00-08:00",
     "end": null,
@@ -8571,7 +8465,7 @@
     "artists": [],
     "location_override": null,
     "source": "cap.ucla.edu+llm",
-    "scraped_at": "2026-12-12T00:19:12+00:00",
+    "scraped_at": "2026-12-12T23:00:06+00:00",
     "event_types": [
       "performance"
     ],
@@ -8594,7 +8488,7 @@
     "artists": [],
     "location_override": null,
     "source": "lamag.org",
-    "scraped_at": "2026-12-12T00:18:21+00:00",
+    "scraped_at": "2026-12-12T22:58:39+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -8618,7 +8512,7 @@
     "artists": [],
     "location_override": null,
     "source": "lamag.org",
-    "scraped_at": "2026-12-12T00:18:21+00:00",
+    "scraped_at": "2026-12-12T22:58:39+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -8642,7 +8536,7 @@
     "artists": [],
     "location_override": null,
     "source": "laphil.com",
-    "scraped_at": "2026-12-12T00:18:41+00:00",
+    "scraped_at": "2026-12-12T22:59:08+00:00",
     "event_types": [
       "performance"
     ],
@@ -8673,7 +8567,7 @@
     "artists": [],
     "location_override": null,
     "source": "https://lapca.org/upcoming-programs/",
-    "scraped_at": "2026-12-12T00:18:18+00:00",
+    "scraped_at": "2026-12-12T22:58:44+00:00",
     "event_types": [
       "performance"
     ],
@@ -8697,7 +8591,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -8720,7 +8614,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -8743,7 +8637,7 @@
     "artists": [],
     "location_override": "Garrison Theater, 231 E. 10th Street, Claremont, CA, 91711",
     "source": "scrippscollege.edu",
-    "scraped_at": "2026-12-12T00:17:48+00:00",
+    "scraped_at": "2026-12-12T22:58:17+00:00",
     "event_types": [
       "lecture"
     ],
@@ -8791,12 +8685,35 @@
     "artists": [],
     "location_override": null,
     "source": "clockshop.org",
-    "scraped_at": "2026-12-12T00:18:25+00:00",
+    "scraped_at": "2026-12-12T22:58:56+00:00",
     "event_types": [
       "other"
     ],
     "is_free": null,
     "price_text": null,
+    "audience": [],
+    "_default_type": "other"
+  },
+  {
+    "id": "angels_gate--spoon-carving-workshop-e3df5c86b6",
+    "venue_id": "angels_gate",
+    "title": "Spoon Carving Workshop",
+    "description": "",
+    "event_type": "workshop",
+    "start": "2027-02-13",
+    "end": null,
+    "all_day": true,
+    "url": "https://angelsgateart.org/listing/spoon-carving-workshop-4/",
+    "image": "https://angelsgateart.org/wp-content/uploads/2026/12/wooden-spoon-e1796931941574-400x284.jpg",
+    "artists": [],
+    "location_override": null,
+    "source": "angelsgateart.org+llm",
+    "scraped_at": "2026-12-12T22:58:29+00:00",
+    "event_types": [
+      "workshop"
+    ],
+    "is_free": null,
+    "price_text": "$180 + $30 for materials",
     "audience": [],
     "_default_type": "other"
   },
@@ -8814,7 +8731,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -8837,7 +8754,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -8850,7 +8767,7 @@
     "id": "cap_ucla-2027-02-13-piano-spheres-performs-enno-poppes-rundf-52d670b669",
     "venue_id": "cap_ucla",
     "title": "Piano Spheres performs Enno Poppe's Rundfunk",
-    "description": "Piano Spheres performs Enno Poppe's Rundfunk at The Nimoy.",
+    "description": "Live performance at The Nimoy.",
     "event_type": "performance",
     "start": "2027-02-13T20:00:00-08:00",
     "end": null,
@@ -8860,7 +8777,7 @@
     "artists": [],
     "location_override": null,
     "source": "cap.ucla.edu+llm",
-    "scraped_at": "2026-12-12T00:19:12+00:00",
+    "scraped_at": "2026-12-12T23:00:06+00:00",
     "event_types": [
       "performance"
     ],
@@ -8883,7 +8800,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "workshop"
     ],
@@ -8906,7 +8823,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -8929,7 +8846,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -8952,7 +8869,7 @@
     "artists": [],
     "location_override": null,
     "source": "humanresourcesla.com",
-    "scraped_at": "2026-12-12T00:17:44+00:00",
+    "scraped_at": "2026-12-12T22:58:13+00:00",
     "event_types": [
       "other"
     ],
@@ -8975,7 +8892,7 @@
     "artists": [],
     "location_override": "palm-springs-art-museum",
     "source": "getty.edu",
-    "scraped_at": "2026-12-12T00:17:39+00:00",
+    "scraped_at": "2026-12-12T22:58:09+00:00",
     "event_types": [
       "lecture"
     ],
@@ -8998,7 +8915,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -9021,7 +8938,7 @@
     "artists": [],
     "location_override": null,
     "source": "18thstreet.org",
-    "scraped_at": "2026-12-10T23:50:05+00:00",
+    "scraped_at": "2026-12-12T22:58:12+00:00",
     "event_types": [
       "lecture"
     ],
@@ -9044,7 +8961,7 @@
     "artists": [],
     "location_override": null,
     "source": "wendemuseum.org",
-    "scraped_at": "2026-12-12T00:17:43+00:00",
+    "scraped_at": "2026-12-12T22:58:14+00:00",
     "event_types": [
       "other"
     ],
@@ -9067,7 +8984,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -9090,7 +9007,7 @@
     "artists": [],
     "location_override": null,
     "source": "laphil.com",
-    "scraped_at": "2026-12-12T00:18:41+00:00",
+    "scraped_at": "2026-12-12T22:59:08+00:00",
     "event_types": [
       "performance"
     ],
@@ -9122,7 +9039,7 @@
     "artists": [],
     "location_override": null,
     "source": "eastwestplayers.org",
-    "scraped_at": "2026-12-12T00:19:09+00:00",
+    "scraped_at": "2026-12-12T22:59:49+00:00",
     "event_types": [
       "performance"
     ],
@@ -9161,7 +9078,7 @@
     "artists": [],
     "location_override": null,
     "source": "https://lapca.org/upcoming-programs/",
-    "scraped_at": "2026-12-12T00:18:18+00:00",
+    "scraped_at": "2026-12-12T22:58:44+00:00",
     "event_types": [
       "performance"
     ],
@@ -9185,7 +9102,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -9208,7 +9125,7 @@
     "artists": [],
     "location_override": "Getty Center",
     "source": "getty.edu",
-    "scraped_at": "2026-12-12T00:17:39+00:00",
+    "scraped_at": "2026-12-12T22:58:09+00:00",
     "event_types": [
       "lecture"
     ],
@@ -9231,7 +9148,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -9254,7 +9171,7 @@
     "artists": [],
     "location_override": "Getty Center",
     "source": "getty.edu",
-    "scraped_at": "2026-12-12T00:17:39+00:00",
+    "scraped_at": "2026-12-12T22:58:09+00:00",
     "event_types": [
       "tour"
     ],
@@ -9277,7 +9194,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -9300,7 +9217,7 @@
     "artists": [],
     "location_override": null,
     "source": "laphil.com",
-    "scraped_at": "2026-12-12T00:18:41+00:00",
+    "scraped_at": "2026-12-12T22:59:08+00:00",
     "event_types": [
       "performance"
     ],
@@ -9323,7 +9240,7 @@
     "artists": [],
     "location_override": null,
     "source": "laphil.com",
-    "scraped_at": "2026-12-12T00:18:41+00:00",
+    "scraped_at": "2026-12-12T22:59:08+00:00",
     "event_types": [
       "performance"
     ],
@@ -9355,7 +9272,7 @@
     "artists": [],
     "location_override": null,
     "source": "eastwestplayers.org",
-    "scraped_at": "2026-12-12T00:19:09+00:00",
+    "scraped_at": "2026-12-12T22:59:49+00:00",
     "event_types": [
       "lecture"
     ],
@@ -9378,7 +9295,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -9391,7 +9308,7 @@
     "id": "cap_ucla-2027-02-20-wild-up-at-the-nimoy-0a7480068f",
     "venue_id": "cap_ucla",
     "title": "Wild Up at The Nimoy",
-    "description": "Wild Up presents after it's over, it's gone in the air. at The Nimoy.",
+    "description": "after it's over, it's gone in the air, live performance at The Nimoy.",
     "event_type": "performance",
     "start": "2027-02-20T20:00:00-08:00",
     "end": null,
@@ -9401,7 +9318,7 @@
     "artists": [],
     "location_override": null,
     "source": "cap.ucla.edu+llm",
-    "scraped_at": "2026-12-12T00:19:12+00:00",
+    "scraped_at": "2026-12-12T23:00:06+00:00",
     "event_types": [
       "performance"
     ],
@@ -9424,7 +9341,7 @@
     "artists": [],
     "location_override": null,
     "source": "eastwestplayers.org",
-    "scraped_at": "2026-12-12T00:19:09+00:00",
+    "scraped_at": "2026-12-12T22:59:49+00:00",
     "event_types": [
       "performance"
     ],
@@ -9447,7 +9364,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -9470,7 +9387,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -9493,7 +9410,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -9516,7 +9433,7 @@
     "artists": [],
     "location_override": null,
     "source": "moca.org+llm",
-    "scraped_at": "2026-12-12T00:17:41+00:00",
+    "scraped_at": "2026-12-12T22:58:08+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -9540,7 +9457,7 @@
     "artists": [],
     "location_override": null,
     "source": "moca.org+llm",
-    "scraped_at": "2026-12-12T00:18:08+00:00",
+    "scraped_at": "2026-12-12T22:58:31+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -9564,7 +9481,7 @@
     "artists": [],
     "location_override": null,
     "source": "makcenter.org",
-    "scraped_at": "2026-12-12T00:17:51+00:00",
+    "scraped_at": "2026-12-12T22:58:20+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -9574,27 +9491,28 @@
     "_default_type": "other"
   },
   {
-    "id": "jaccc-2027-02-24-hiroshi-yoshimura-sound-of-place-place-o-2f3cc927cd",
+    "id": "jaccc-2027-02-24-hiroshi-yoshimura-sound-of-place-place-o-5d757a4e53",
     "venue_id": "jaccc",
-    "title": "Hiroshi Yoshimura: Sound of Place, Place of Sound An exhibition exploring the legacy of a pioneering Japanese environmental composer",
-    "description": "Where George J. Doizaki Gallery 244 S. San Pedro Street, Lobby, Los Angeles, CA 90012 More information coming soon. Share About Produced and co-presented by JACCC, LA Phil Insight, REDCAT, Temporal Drift, and Wild Up, Hiroshi Yoshimura: Sound of Place, Place of Sound is an exhibition examining the life and work of minimalist music pioneer Hiroshi",
+    "title": "Hiroshi Yoshimura: Sound of Place, Place of Sound",
+    "description": "",
     "event_type": "exhibition",
     "start": "2027-02-24",
     "end": "2027-04-30",
     "all_day": true,
     "url": "https://jaccc.org/events/hiroshi-yoshimura-sound-of-place-place-of-sound/",
-    "image": null,
+    "image": "https://jaccc.org/wp-content/uploads/2026/11/Hiroshi-Yoshimura-Arizona-%E3%82%A2%E3%83%AA%E3%82%BE%E3%83%8A%E5%B7%9E%E3%82%BB%E3%83%89%E3%83%8A%E3%81%AE%E3%83%B4%E3%82%A9%E3%83%AB%E3%83%86%E3%83%83%E3%82%AF%E3%82%B9%E3%81%AB%E3%81%A6%E3%80%811993%E5%B9%B4-768x512.jpg",
     "artists": [],
     "location_override": null,
-    "source": "jaccc.org",
-    "scraped_at": "2026-12-12T00:18:29+00:00",
+    "source": "jaccc.org+llm",
+    "scraped_at": "2026-12-12T22:59:11+00:00",
     "event_types": [
       "exhibition"
     ],
     "is_free": null,
     "price_text": null,
     "audience": [],
-    "_default_type": "other"
+    "_default_type": "other",
+    "_asserted_type": "exhibition"
   },
   {
     "id": "academy_museum-2027-02-25-blade-runner-the-final-cut-in-4k-348ece2450",
@@ -9610,7 +9528,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -9633,7 +9551,7 @@
     "artists": [],
     "location_override": null,
     "source": "laphil.com",
-    "scraped_at": "2026-12-12T00:18:41+00:00",
+    "scraped_at": "2026-12-12T22:59:08+00:00",
     "event_types": [
       "performance"
     ],
@@ -9656,7 +9574,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -9679,7 +9597,7 @@
     "artists": [],
     "location_override": null,
     "source": "laphil.com",
-    "scraped_at": "2026-12-12T00:18:41+00:00",
+    "scraped_at": "2026-12-12T22:59:08+00:00",
     "event_types": [
       "performance"
     ],
@@ -9702,7 +9620,7 @@
     "artists": [],
     "location_override": null,
     "source": "laphil.com",
-    "scraped_at": "2026-12-12T00:18:41+00:00",
+    "scraped_at": "2026-12-12T22:59:08+00:00",
     "event_types": [
       "performance"
     ],
@@ -9732,7 +9650,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -9755,7 +9673,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -9778,7 +9696,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -9801,7 +9719,7 @@
     "artists": [],
     "location_override": null,
     "source": "laopera.org",
-    "scraped_at": "2026-12-12T00:18:44+00:00",
+    "scraped_at": "2026-12-12T22:59:20+00:00",
     "event_types": [
       "performance"
     ],
@@ -9826,7 +9744,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -9849,7 +9767,7 @@
     "artists": [],
     "location_override": null,
     "source": "thebroad.org",
-    "scraped_at": "2026-12-12T00:17:36+00:00",
+    "scraped_at": "2026-12-12T22:58:09+00:00",
     "event_types": [
       "opening",
       "workshop",
@@ -9874,7 +9792,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -9897,7 +9815,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -9920,7 +9838,7 @@
     "artists": [],
     "location_override": null,
     "source": "nortonsimon.org",
-    "scraped_at": "2026-12-12T00:18:12+00:00",
+    "scraped_at": "2026-12-12T22:58:40+00:00",
     "event_types": [
       "lecture"
     ],
@@ -9934,7 +9852,7 @@
     "id": "cap_ucla-2027-02-27-shamel-pitts-tribe-98842ac442",
     "venue_id": "cap_ucla",
     "title": "Shamel Pitts | TRIBE",
-    "description": "Shamel Pitts | TRIBE performs Marks of RED at Royce Hall.",
+    "description": "Marks of RED, live performance at Royce Hall.",
     "event_type": "performance",
     "start": "2027-02-27T20:00:00-08:00",
     "end": null,
@@ -9944,7 +9862,7 @@
     "artists": [],
     "location_override": null,
     "source": "cap.ucla.edu+llm",
-    "scraped_at": "2026-12-12T00:19:12+00:00",
+    "scraped_at": "2026-12-12T23:00:06+00:00",
     "event_types": [
       "performance"
     ],
@@ -9967,7 +9885,7 @@
     "artists": [],
     "location_override": null,
     "source": "skirball.org",
-    "scraped_at": "2026-12-12T00:18:09+00:00",
+    "scraped_at": "2026-12-12T22:58:32+00:00",
     "event_types": [
       "other"
     ],
@@ -9990,7 +9908,7 @@
     "artists": [],
     "location_override": null,
     "source": "skirball.org",
-    "scraped_at": "2026-12-12T00:18:09+00:00",
+    "scraped_at": "2026-12-12T22:58:32+00:00",
     "event_types": [
       "other"
     ],
@@ -10013,7 +9931,7 @@
     "artists": [],
     "location_override": null,
     "source": "skirball.org",
-    "scraped_at": "2026-12-12T00:18:09+00:00",
+    "scraped_at": "2026-12-12T22:58:32+00:00",
     "event_types": [
       "other"
     ],
@@ -10036,7 +9954,7 @@
     "artists": [],
     "location_override": null,
     "source": "skirball.org",
-    "scraped_at": "2026-12-12T00:18:09+00:00",
+    "scraped_at": "2026-12-12T22:58:32+00:00",
     "event_types": [
       "other"
     ],
@@ -10059,7 +9977,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "workshop"
     ],
@@ -10082,7 +10000,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -10105,7 +10023,7 @@
     "artists": [],
     "location_override": null,
     "source": "wendemuseum.org",
-    "scraped_at": "2026-12-12T00:17:43+00:00",
+    "scraped_at": "2026-12-12T22:58:14+00:00",
     "event_types": [
       "performance"
     ],
@@ -10129,7 +10047,7 @@
     "artists": [],
     "location_override": null,
     "source": "academymuseum.org",
-    "scraped_at": "2026-12-12T00:17:56+00:00",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
     "event_types": [
       "screening"
     ],
@@ -10152,7 +10070,7 @@
     "artists": [],
     "location_override": null,
     "source": "laphil.com",
-    "scraped_at": "2026-12-12T00:18:41+00:00",
+    "scraped_at": "2026-12-12T22:59:08+00:00",
     "event_types": [
       "performance"
     ],
@@ -10175,7 +10093,7 @@
     "artists": [],
     "location_override": null,
     "source": "18thstreet.org",
-    "scraped_at": "2026-12-10T23:50:05+00:00",
+    "scraped_at": "2026-12-12T22:58:12+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -10199,7 +10117,7 @@
     "artists": [],
     "location_override": null,
     "source": "laopera.org",
-    "scraped_at": "2026-12-12T00:18:44+00:00",
+    "scraped_at": "2026-12-12T22:59:20+00:00",
     "event_types": [
       "performance"
     ],
@@ -10222,7 +10140,7 @@
     "artists": [],
     "location_override": null,
     "source": "laphil.com",
-    "scraped_at": "2026-12-12T00:18:41+00:00",
+    "scraped_at": "2026-12-12T22:59:08+00:00",
     "event_types": [
       "performance"
     ],
@@ -10245,7 +10163,7 @@
     "artists": [],
     "location_override": null,
     "source": "laphil.com",
-    "scraped_at": "2026-12-12T00:18:41+00:00",
+    "scraped_at": "2026-12-12T22:59:08+00:00",
     "event_types": [
       "performance"
     ],
@@ -10265,7 +10183,7 @@
     "id": "cap_ucla-2027-03-04-mohamed-el-khatib-c09f666390",
     "venue_id": "cap_ucla",
     "title": "Mohamed El Khatib",
-    "description": "Mohamed El Khatib presents La Vie Secrète des Vieux at The Nimoy, an installation-performance.",
+    "description": "La Vie Secrète des Vieux, live performance at The Nimoy.",
     "event_type": "performance",
     "start": "2027-03-04T20:00:00-08:00",
     "end": "2027-03-05",
@@ -10275,7 +10193,7 @@
     "artists": [],
     "location_override": null,
     "source": "cap.ucla.edu+llm",
-    "scraped_at": "2026-12-12T00:19:12+00:00",
+    "scraped_at": "2026-12-12T23:00:06+00:00",
     "event_types": [
       "performance"
     ],
@@ -10298,7 +10216,7 @@
     "artists": [],
     "location_override": null,
     "source": "nortonsimon.org+llm",
-    "scraped_at": "2026-12-12T00:18:20+00:00",
+    "scraped_at": "2026-12-12T22:58:47+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -10322,7 +10240,7 @@
     "artists": [],
     "location_override": "Getty Center",
     "source": "getty.edu",
-    "scraped_at": "2026-12-12T00:17:39+00:00",
+    "scraped_at": "2026-12-12T22:58:09+00:00",
     "event_types": [
       "tour"
     ],
@@ -10345,7 +10263,7 @@
     "artists": [],
     "location_override": null,
     "source": "clockshop.org",
-    "scraped_at": "2026-12-12T00:18:25+00:00",
+    "scraped_at": "2026-12-12T22:58:56+00:00",
     "event_types": [
       "closing",
       "lecture"
@@ -10369,7 +10287,7 @@
     "artists": [],
     "location_override": null,
     "source": "https://lapca.org/upcoming-programs/",
-    "scraped_at": "2026-12-12T00:18:18+00:00",
+    "scraped_at": "2026-12-12T22:58:44+00:00",
     "event_types": [
       "performance"
     ],
@@ -10393,7 +10311,7 @@
     "artists": [],
     "location_override": null,
     "source": "laphil.com",
-    "scraped_at": "2026-12-12T00:18:41+00:00",
+    "scraped_at": "2026-12-12T22:59:08+00:00",
     "event_types": [
       "performance",
       "screening"
@@ -10418,7 +10336,7 @@
     "artists": [],
     "location_override": null,
     "source": "laphil.com",
-    "scraped_at": "2026-12-12T00:18:41+00:00",
+    "scraped_at": "2026-12-12T22:59:08+00:00",
     "event_types": [
       "performance"
     ],
@@ -10441,7 +10359,7 @@
     "artists": [],
     "location_override": null,
     "source": "fulcrumarts.org",
-    "scraped_at": "2026-12-12T00:18:45+00:00",
+    "scraped_at": "2026-12-12T22:59:20+00:00",
     "event_types": [
       "other"
     ],
@@ -10464,7 +10382,7 @@
     "artists": [],
     "location_override": null,
     "source": "laphil.com",
-    "scraped_at": "2026-12-12T00:18:41+00:00",
+    "scraped_at": "2026-12-12T22:59:08+00:00",
     "event_types": [
       "performance"
     ],
@@ -10487,7 +10405,7 @@
     "artists": [],
     "location_override": null,
     "source": "laphil.com",
-    "scraped_at": "2026-12-12T00:18:41+00:00",
+    "scraped_at": "2026-12-12T22:59:08+00:00",
     "event_types": [
       "performance"
     ],
@@ -10510,7 +10428,7 @@
     "artists": [],
     "location_override": null,
     "source": "laphil.com",
-    "scraped_at": "2026-12-12T00:18:41+00:00",
+    "scraped_at": "2026-12-12T22:59:08+00:00",
     "event_types": [
       "performance"
     ],
@@ -10533,7 +10451,7 @@
     "artists": [],
     "location_override": null,
     "source": "carpenterarts.org",
-    "scraped_at": "2026-12-12T00:19:11+00:00",
+    "scraped_at": "2026-12-12T22:59:52+00:00",
     "event_types": [
       "performance"
     ],
@@ -10556,7 +10474,7 @@
     "artists": [],
     "location_override": null,
     "source": "https://lapca.org/upcoming-programs/",
-    "scraped_at": "2026-12-12T00:18:18+00:00",
+    "scraped_at": "2026-12-12T22:58:44+00:00",
     "event_types": [
       "performance"
     ],
@@ -10580,7 +10498,7 @@
     "artists": [],
     "location_override": null,
     "source": "laphil.com",
-    "scraped_at": "2026-12-12T00:18:41+00:00",
+    "scraped_at": "2026-12-12T22:59:08+00:00",
     "event_types": [
       "performance"
     ],
@@ -10610,7 +10528,7 @@
     "artists": [],
     "location_override": "Getty Center & Online",
     "source": "getty.edu",
-    "scraped_at": "2026-12-12T00:17:39+00:00",
+    "scraped_at": "2026-12-12T22:58:09+00:00",
     "event_types": [
       "lecture"
     ],
@@ -10633,7 +10551,7 @@
     "artists": [],
     "location_override": null,
     "source": "laopera.org",
-    "scraped_at": "2026-12-12T00:18:44+00:00",
+    "scraped_at": "2026-12-12T22:59:20+00:00",
     "event_types": [
       "performance"
     ],
@@ -10658,7 +10576,7 @@
     "artists": [],
     "location_override": null,
     "source": "eastwestplayers.org",
-    "scraped_at": "2026-12-12T00:19:09+00:00",
+    "scraped_at": "2026-12-12T22:59:49+00:00",
     "event_types": [
       "performance"
     ],
@@ -10681,7 +10599,7 @@
     "artists": [],
     "location_override": null,
     "source": "https://lapca.org/upcoming-programs/",
-    "scraped_at": "2026-12-12T00:18:18+00:00",
+    "scraped_at": "2026-12-12T22:58:44+00:00",
     "event_types": [
       "performance",
       "fair"
@@ -10708,7 +10626,7 @@
     "artists": [],
     "location_override": null,
     "source": "carpenterarts.org",
-    "scraped_at": "2026-12-12T00:19:11+00:00",
+    "scraped_at": "2026-12-12T22:59:52+00:00",
     "event_types": [
       "performance"
     ],
@@ -10731,7 +10649,7 @@
     "artists": [],
     "location_override": null,
     "source": "laphil.com",
-    "scraped_at": "2026-12-12T00:18:41+00:00",
+    "scraped_at": "2026-12-12T22:59:08+00:00",
     "event_types": [
       "performance"
     ],
@@ -10754,7 +10672,7 @@
     "artists": [],
     "location_override": null,
     "source": "laphil.com",
-    "scraped_at": "2026-12-12T00:18:41+00:00",
+    "scraped_at": "2026-12-12T22:59:08+00:00",
     "event_types": [
       "performance"
     ],
@@ -10804,7 +10722,7 @@
     "artists": [],
     "location_override": null,
     "source": "wendemuseum.org",
-    "scraped_at": "2026-12-12T00:17:43+00:00",
+    "scraped_at": "2026-12-12T22:58:14+00:00",
     "event_types": [
       "other"
     ],
@@ -10827,7 +10745,7 @@
     "artists": [],
     "location_override": null,
     "source": "laphil.com",
-    "scraped_at": "2026-12-12T00:18:41+00:00",
+    "scraped_at": "2026-12-12T22:59:08+00:00",
     "event_types": [
       "performance"
     ],
@@ -10858,7 +10776,7 @@
     "artists": [],
     "location_override": null,
     "source": "carpenterarts.org",
-    "scraped_at": "2026-12-12T00:19:11+00:00",
+    "scraped_at": "2026-12-12T22:59:52+00:00",
     "event_types": [
       "performance"
     ],
@@ -10881,7 +10799,7 @@
     "artists": [],
     "location_override": null,
     "source": "laphil.com",
-    "scraped_at": "2026-12-12T00:18:41+00:00",
+    "scraped_at": "2026-12-12T22:59:08+00:00",
     "event_types": [
       "performance"
     ],
@@ -10911,7 +10829,7 @@
     "artists": [],
     "location_override": null,
     "source": "laphil.com",
-    "scraped_at": "2026-12-12T00:18:41+00:00",
+    "scraped_at": "2026-12-12T22:59:08+00:00",
     "event_types": [
       "performance"
     ],
@@ -10941,7 +10859,7 @@
     "artists": [],
     "location_override": null,
     "source": "armoryarts.org",
-    "scraped_at": "2026-12-12T00:17:52+00:00",
+    "scraped_at": "2026-12-12T22:58:27+00:00",
     "event_types": [
       "other"
     ],
@@ -10964,7 +10882,7 @@
     "artists": [],
     "location_override": null,
     "source": "museum.forestlawn.com",
-    "scraped_at": "2026-12-12T00:18:10+00:00",
+    "scraped_at": "2026-12-12T22:58:34+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -10988,7 +10906,7 @@
     "artists": [],
     "location_override": null,
     "source": "eastwestplayers.org",
-    "scraped_at": "2026-12-12T00:19:09+00:00",
+    "scraped_at": "2026-12-12T22:59:49+00:00",
     "event_types": [
       "performance"
     ],
@@ -11011,7 +10929,7 @@
     "artists": [],
     "location_override": null,
     "source": "carpenterarts.org",
-    "scraped_at": "2026-12-12T00:19:11+00:00",
+    "scraped_at": "2026-12-12T22:59:52+00:00",
     "event_types": [
       "performance"
     ],
@@ -11024,7 +10942,7 @@
     "id": "cap_ucla-2027-03-20-roomful-of-teeth-b79b11e5fc",
     "venue_id": "cap_ucla",
     "title": "Roomful of Teeth",
-    "description": "Roomful of Teeth performs at The Nimoy.",
+    "description": "Live performance at The Nimoy.",
     "event_type": "performance",
     "start": "2027-03-20T20:00:00-07:00",
     "end": null,
@@ -11034,7 +10952,7 @@
     "artists": [],
     "location_override": null,
     "source": "cap.ucla.edu+llm",
-    "scraped_at": "2026-12-12T00:19:12+00:00",
+    "scraped_at": "2026-12-12T23:00:06+00:00",
     "event_types": [
       "performance"
     ],
@@ -11057,7 +10975,7 @@
     "artists": [],
     "location_override": null,
     "source": "anoisewithin.org+llm",
-    "scraped_at": "2026-12-12T00:19:15+00:00",
+    "scraped_at": "2026-12-12T22:59:58+00:00",
     "event_types": [
       "performance"
     ],
@@ -11082,7 +11000,7 @@
     "artists": [],
     "location_override": null,
     "source": "carpenterarts.org",
-    "scraped_at": "2026-12-12T00:19:11+00:00",
+    "scraped_at": "2026-12-12T22:59:52+00:00",
     "event_types": [
       "performance"
     ],
@@ -11105,7 +11023,7 @@
     "artists": [],
     "location_override": null,
     "source": "laphil.com",
-    "scraped_at": "2026-12-12T00:18:41+00:00",
+    "scraped_at": "2026-12-12T22:59:08+00:00",
     "event_types": [
       "performance"
     ],
@@ -11135,7 +11053,7 @@
     "artists": [],
     "location_override": null,
     "source": "https://lapca.org/upcoming-programs/",
-    "scraped_at": "2026-12-12T00:18:18+00:00",
+    "scraped_at": "2026-12-12T22:58:44+00:00",
     "event_types": [
       "performance"
     ],
@@ -11159,7 +11077,7 @@
     "artists": [],
     "location_override": null,
     "source": "laphil.com",
-    "scraped_at": "2026-12-12T00:18:41+00:00",
+    "scraped_at": "2026-12-12T22:59:08+00:00",
     "event_types": [
       "performance"
     ],
@@ -11182,7 +11100,7 @@
     "artists": [],
     "location_override": null,
     "source": "carpenterarts.org",
-    "scraped_at": "2026-12-12T00:19:11+00:00",
+    "scraped_at": "2026-12-12T22:59:52+00:00",
     "event_types": [
       "performance"
     ],
@@ -11205,7 +11123,7 @@
     "artists": [],
     "location_override": null,
     "source": "carpenterarts.org",
-    "scraped_at": "2026-12-12T00:19:11+00:00",
+    "scraped_at": "2026-12-12T22:59:52+00:00",
     "event_types": [
       "performance"
     ],
@@ -11218,7 +11136,7 @@
     "id": "cap_ucla-2027-03-27-andrew-yee-and-caroline-shaw-aa1c670a71",
     "venue_id": "cap_ucla",
     "title": "Andrew Yee and Caroline Shaw",
-    "description": "Andrew Yee and Caroline Shaw perform Or, The Whale at The Nimoy.",
+    "description": "Or, The Whale, live performance at The Nimoy.",
     "event_type": "performance",
     "start": "2027-03-27T20:00:00-07:00",
     "end": null,
@@ -11228,7 +11146,7 @@
     "artists": [],
     "location_override": null,
     "source": "cap.ucla.edu+llm",
-    "scraped_at": "2026-12-12T00:19:12+00:00",
+    "scraped_at": "2026-12-12T23:00:06+00:00",
     "event_types": [
       "performance"
     ],
@@ -11251,7 +11169,7 @@
     "artists": [],
     "location_override": null,
     "source": "laphil.com",
-    "scraped_at": "2026-12-12T00:18:41+00:00",
+    "scraped_at": "2026-12-12T22:59:08+00:00",
     "event_types": [
       "performance"
     ],
@@ -11274,7 +11192,7 @@
     "artists": [],
     "location_override": "Getty Villa",
     "source": "getty.edu",
-    "scraped_at": "2026-12-12T00:17:39+00:00",
+    "scraped_at": "2026-12-12T22:58:09+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -11297,7 +11215,7 @@
     "artists": [],
     "location_override": null,
     "source": "laphil.com",
-    "scraped_at": "2026-12-12T00:18:41+00:00",
+    "scraped_at": "2026-12-12T22:59:08+00:00",
     "event_types": [
       "performance"
     ],
@@ -11315,6 +11233,29 @@
     "recurrence_note": "3 performances · Apr 2 – Apr 4"
   },
   {
+    "id": "corita_art_center-2027-04-03-tour-close-looking-copy-189c73573f",
+    "venue_id": "corita_art_center",
+    "title": "Tour: Close Looking Copy",
+    "description": "",
+    "event_type": "tour",
+    "start": "2027-04-03T13:00:00-07:00",
+    "end": "2027-04-03",
+    "all_day": false,
+    "url": "https://www.corita.org/event/tour-close-looking-april3",
+    "image": "https://cdn.prod.website-files.com/5f3ec06747cffd9ff9dffdbd/69d59c9e66810034560ed9e3_corita-unordinarydays-004.jpg",
+    "artists": [],
+    "location_override": null,
+    "source": "corita.org+llm",
+    "scraped_at": "2026-12-12T22:58:54+00:00",
+    "event_types": [
+      "tour"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other"
+  },
+  {
     "id": "la_plaza-2027-04-03-urban-milpa-series-spring-planting-969f939559",
     "venue_id": "la_plaza",
     "title": "Urban Milpa Series – Spring Planting",
@@ -11328,7 +11269,7 @@
     "artists": [],
     "location_override": null,
     "source": "https://lapca.org/upcoming-programs/",
-    "scraped_at": "2026-12-12T00:18:18+00:00",
+    "scraped_at": "2026-12-12T22:58:44+00:00",
     "event_types": [
       "performance"
     ],
@@ -11352,7 +11293,7 @@
     "artists": [],
     "location_override": null,
     "source": "18thstreet.org",
-    "scraped_at": "2026-12-10T23:50:05+00:00",
+    "scraped_at": "2026-12-12T22:58:12+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -11375,7 +11316,7 @@
     "artists": [],
     "location_override": null,
     "source": "laphil.com",
-    "scraped_at": "2026-12-12T00:18:41+00:00",
+    "scraped_at": "2026-12-12T22:59:08+00:00",
     "event_types": [
       "performance"
     ],
@@ -11398,7 +11339,7 @@
     "artists": [],
     "location_override": null,
     "source": "https://lapca.org/upcoming-programs/",
-    "scraped_at": "2026-12-12T00:18:18+00:00",
+    "scraped_at": "2026-12-12T22:58:44+00:00",
     "event_types": [
       "performance"
     ],
@@ -11422,7 +11363,7 @@
     "artists": [],
     "location_override": null,
     "source": "laphil.com",
-    "scraped_at": "2026-12-12T00:18:41+00:00",
+    "scraped_at": "2026-12-12T22:59:08+00:00",
     "event_types": [
       "performance"
     ],
@@ -11453,7 +11394,7 @@
     "artists": [],
     "location_override": null,
     "source": "nortonsimon.org+llm",
-    "scraped_at": "2026-12-12T00:18:20+00:00",
+    "scraped_at": "2026-12-12T22:58:47+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -11467,7 +11408,7 @@
     "id": "cap_ucla-2027-04-10-nadia-sirota-ffbe737350",
     "venue_id": "cap_ucla",
     "title": "Nadia Sirota",
-    "description": "Nadia Sirota performs Music for Violas at The Nimoy.",
+    "description": "Music for Violas, live performance at The Nimoy.",
     "event_type": "performance",
     "start": "2027-04-10T20:00:00-07:00",
     "end": null,
@@ -11477,7 +11418,7 @@
     "artists": [],
     "location_override": null,
     "source": "cap.ucla.edu+llm",
-    "scraped_at": "2026-12-12T00:19:12+00:00",
+    "scraped_at": "2026-12-12T23:00:06+00:00",
     "event_types": [
       "performance"
     ],
@@ -11500,7 +11441,7 @@
     "artists": [],
     "location_override": null,
     "source": "fulcrumarts.org",
-    "scraped_at": "2026-12-12T00:18:45+00:00",
+    "scraped_at": "2026-12-12T22:59:20+00:00",
     "event_types": [
       "other"
     ],
@@ -11549,7 +11490,7 @@
     "artists": [],
     "location_override": null,
     "source": "pasadenaplayhouse.org",
-    "scraped_at": "2026-12-12T00:19:09+00:00",
+    "scraped_at": "2026-12-12T22:59:51+00:00",
     "event_types": [
       "performance"
     ],
@@ -11597,7 +11538,7 @@
     "artists": [],
     "location_override": null,
     "source": "laphil.com",
-    "scraped_at": "2026-12-12T00:18:41+00:00",
+    "scraped_at": "2026-12-12T22:59:08+00:00",
     "event_types": [
       "performance"
     ],
@@ -11620,7 +11561,7 @@
     "artists": [],
     "location_override": null,
     "source": "laphil.com",
-    "scraped_at": "2026-12-12T00:18:41+00:00",
+    "scraped_at": "2026-12-12T22:59:08+00:00",
     "event_types": [
       "performance"
     ],
@@ -11638,9 +11579,9 @@
     "recurrence_note": "3 performances · Apr 16 – Apr 18"
   },
   {
-    "id": "cap_ucla-2027-04-16-varijashree-venugopal-837329cbd7",
+    "id": "cap_ucla-2027-04-16-design-sharing-varijashree-venugopal-16975cbe69",
     "venue_id": "cap_ucla",
-    "title": "Varijashree Venugopal",
+    "title": "Design Sharing: Varijashree Venugopal",
     "description": "School matinee performance for grades 6-12.",
     "event_type": "screening",
     "start": "2027-04-16T10:45:00-07:00",
@@ -11651,9 +11592,32 @@
     "artists": [],
     "location_override": null,
     "source": "cap.ucla.edu+llm",
-    "scraped_at": "2026-12-12T00:19:12+00:00",
+    "scraped_at": "2026-12-12T23:00:06+00:00",
     "event_types": [
       "screening",
+      "performance"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "performance"
+  },
+  {
+    "id": "cap_ucla-2027-04-16-varijashree-venugopal-837329cbd7",
+    "venue_id": "cap_ucla",
+    "title": "Varijashree Venugopal",
+    "description": "Vari - Live at The Nimoy.",
+    "event_type": "performance",
+    "start": "2027-04-16T20:00:00-07:00",
+    "end": null,
+    "all_day": false,
+    "url": "https://cap.ucla.edu/event/varijashree-venugopal",
+    "image": "https://cap.ucla.edu/sites/default/files/styles/event_teaser/public/2026-06/900x600_vari.jpg?itok=EWG1rhkD",
+    "artists": [],
+    "location_override": null,
+    "source": "cap.ucla.edu+llm",
+    "scraped_at": "2026-12-12T23:00:06+00:00",
+    "event_types": [
       "performance"
     ],
     "is_free": null,
@@ -11675,7 +11639,7 @@
     "artists": [],
     "location_override": null,
     "source": "laopera.org",
-    "scraped_at": "2026-12-12T00:18:44+00:00",
+    "scraped_at": "2026-12-12T22:59:20+00:00",
     "event_types": [
       "performance"
     ],
@@ -11700,7 +11664,7 @@
     "artists": [],
     "location_override": null,
     "source": "laphil.com",
-    "scraped_at": "2026-12-12T00:18:41+00:00",
+    "scraped_at": "2026-12-12T22:59:08+00:00",
     "event_types": [
       "performance"
     ],
@@ -11723,7 +11687,7 @@
     "artists": [],
     "location_override": null,
     "source": "laphil.com",
-    "scraped_at": "2026-12-12T00:18:41+00:00",
+    "scraped_at": "2026-12-12T22:59:08+00:00",
     "event_types": [
       "performance",
       "screening",
@@ -11749,7 +11713,7 @@
     "artists": [],
     "location_override": null,
     "source": "laphil.com",
-    "scraped_at": "2026-12-12T00:18:41+00:00",
+    "scraped_at": "2026-12-12T22:59:08+00:00",
     "event_types": [
       "performance"
     ],
@@ -11772,7 +11736,7 @@
     "artists": [],
     "location_override": null,
     "source": "laopera.org",
-    "scraped_at": "2026-12-12T00:18:44+00:00",
+    "scraped_at": "2026-12-12T22:59:20+00:00",
     "event_types": [
       "performance"
     ],
@@ -11795,7 +11759,7 @@
     "artists": [],
     "location_override": null,
     "source": "laphil.com",
-    "scraped_at": "2026-12-12T00:18:41+00:00",
+    "scraped_at": "2026-12-12T22:59:08+00:00",
     "event_types": [
       "performance"
     ],
@@ -11818,7 +11782,7 @@
     "artists": [],
     "location_override": null,
     "source": "laphil.com",
-    "scraped_at": "2026-12-12T00:18:41+00:00",
+    "scraped_at": "2026-12-12T22:59:08+00:00",
     "event_types": [
       "performance"
     ],
@@ -11849,7 +11813,7 @@
     "artists": [],
     "location_override": null,
     "source": "eastwestplayers.org",
-    "scraped_at": "2026-12-12T00:19:09+00:00",
+    "scraped_at": "2026-12-12T22:59:49+00:00",
     "event_types": [
       "performance"
     ],
@@ -11872,7 +11836,7 @@
     "artists": [],
     "location_override": null,
     "source": "laphil.com",
-    "scraped_at": "2026-12-12T00:18:41+00:00",
+    "scraped_at": "2026-12-12T22:59:08+00:00",
     "event_types": [
       "performance"
     ],
@@ -11885,7 +11849,7 @@
     "id": "cap_ucla-2027-04-24-dorian-wood-f20fdce524",
     "venue_id": "cap_ucla",
     "title": "Dorian Wood",
-    "description": "Dorian Wood performs I Do Not Want What I Haven't Got at The Nimoy.",
+    "description": "I Do Not Want What I Haven't Got, live performance at The Nimoy.",
     "event_type": "performance",
     "start": "2027-04-24T20:00:00-07:00",
     "end": null,
@@ -11895,7 +11859,7 @@
     "artists": [],
     "location_override": null,
     "source": "cap.ucla.edu+llm",
-    "scraped_at": "2026-12-12T00:19:12+00:00",
+    "scraped_at": "2026-12-12T23:00:06+00:00",
     "event_types": [
       "performance"
     ],
@@ -11918,7 +11882,7 @@
     "artists": [],
     "location_override": null,
     "source": "https://lapca.org/upcoming-programs/",
-    "scraped_at": "2026-12-12T00:18:18+00:00",
+    "scraped_at": "2026-12-12T22:58:44+00:00",
     "event_types": [
       "performance",
       "fair"
@@ -11945,7 +11909,7 @@
     "artists": [],
     "location_override": null,
     "source": "laphil.com",
-    "scraped_at": "2026-12-12T00:18:41+00:00",
+    "scraped_at": "2026-12-12T22:59:08+00:00",
     "event_types": [
       "performance"
     ],
@@ -11968,7 +11932,7 @@
     "artists": [],
     "location_override": null,
     "source": "laphil.com",
-    "scraped_at": "2026-12-12T00:18:41+00:00",
+    "scraped_at": "2026-12-12T22:59:08+00:00",
     "event_types": [
       "performance"
     ],
@@ -11998,7 +11962,7 @@
     "artists": [],
     "location_override": null,
     "source": "anoisewithin.org+llm",
-    "scraped_at": "2026-12-12T00:19:15+00:00",
+    "scraped_at": "2026-12-12T22:59:58+00:00",
     "event_types": [
       "performance"
     ],
@@ -12023,7 +11987,7 @@
     "artists": [],
     "location_override": null,
     "source": "carpenterarts.org",
-    "scraped_at": "2026-12-12T00:19:11+00:00",
+    "scraped_at": "2026-12-12T22:59:52+00:00",
     "event_types": [
       "performance"
     ],
@@ -12046,7 +12010,7 @@
     "artists": [],
     "location_override": null,
     "source": "carpenterarts.org",
-    "scraped_at": "2026-12-12T00:19:11+00:00",
+    "scraped_at": "2026-12-12T22:59:52+00:00",
     "event_types": [
       "performance"
     ],
@@ -12069,7 +12033,7 @@
     "artists": [],
     "location_override": null,
     "source": "laphil.com",
-    "scraped_at": "2026-12-12T00:18:41+00:00",
+    "scraped_at": "2026-12-12T22:59:08+00:00",
     "event_types": [
       "performance"
     ],
@@ -12126,7 +12090,7 @@
     "artists": [],
     "location_override": null,
     "source": "18thstreet.org",
-    "scraped_at": "2026-12-10T23:50:05+00:00",
+    "scraped_at": "2026-12-12T22:58:12+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -12149,7 +12113,7 @@
     "artists": [],
     "location_override": null,
     "source": "vincentpriceartmuseum.org+llm",
-    "scraped_at": "2026-12-12T00:17:44+00:00",
+    "scraped_at": "2026-12-12T22:58:14+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -12173,7 +12137,7 @@
     "artists": [],
     "location_override": null,
     "source": "eastwestplayers.org",
-    "scraped_at": "2026-12-12T00:19:09+00:00",
+    "scraped_at": "2026-12-12T22:59:49+00:00",
     "event_types": [
       "performance"
     ],
@@ -12203,7 +12167,7 @@
     "artists": [],
     "location_override": null,
     "source": "eastwestplayers.org",
-    "scraped_at": "2026-12-12T00:19:09+00:00",
+    "scraped_at": "2026-12-12T22:59:49+00:00",
     "event_types": [
       "performance"
     ],
@@ -12233,7 +12197,7 @@
     "artists": [],
     "location_override": null,
     "source": "laopera.org",
-    "scraped_at": "2026-12-12T00:18:44+00:00",
+    "scraped_at": "2026-12-12T22:59:20+00:00",
     "event_types": [
       "performance"
     ],
@@ -12256,7 +12220,7 @@
     "artists": [],
     "location_override": null,
     "source": "https://lapca.org/upcoming-programs/",
-    "scraped_at": "2026-12-12T00:18:18+00:00",
+    "scraped_at": "2026-12-12T22:58:44+00:00",
     "event_types": [
       "performance"
     ],
@@ -12280,7 +12244,7 @@
     "artists": [],
     "location_override": null,
     "source": "wendemuseum.org",
-    "scraped_at": "2026-12-12T00:17:43+00:00",
+    "scraped_at": "2026-12-12T22:58:14+00:00",
     "event_types": [
       "performance"
     ],
@@ -12304,7 +12268,7 @@
     "artists": [],
     "location_override": null,
     "source": "vincentpriceartmuseum.org",
-    "scraped_at": "2026-12-12T00:17:43+00:00",
+    "scraped_at": "2026-12-12T22:58:14+00:00",
     "event_types": [
       "opening",
       "performance",
@@ -12329,7 +12293,7 @@
     "artists": [],
     "location_override": null,
     "source": "laphil.com",
-    "scraped_at": "2026-12-12T00:18:41+00:00",
+    "scraped_at": "2026-12-12T22:59:08+00:00",
     "event_types": [
       "performance"
     ],
@@ -12361,7 +12325,7 @@
     "artists": [],
     "location_override": null,
     "source": "https://lapca.org/upcoming-programs/",
-    "scraped_at": "2026-12-12T00:18:18+00:00",
+    "scraped_at": "2026-12-12T22:58:44+00:00",
     "event_types": [
       "performance"
     ],
@@ -12385,7 +12349,7 @@
     "artists": [],
     "location_override": null,
     "source": "eastwestplayers.org",
-    "scraped_at": "2026-12-12T00:19:09+00:00",
+    "scraped_at": "2026-12-12T22:59:49+00:00",
     "event_types": [
       "performance"
     ],
@@ -12405,7 +12369,7 @@
     "id": "cap_ucla-2027-05-15-caleb-teicher-and-nic-gareiss-2aef2615dc",
     "venue_id": "cap_ucla",
     "title": "Caleb Teicher and Nic Gareiss",
-    "description": "Caleb Teicher and Nic Gareiss perform Ear to the Ground at The Nimoy.",
+    "description": "Ear to the Ground, live performance at The Nimoy.",
     "event_type": "performance",
     "start": "2027-05-15T20:00:00-07:00",
     "end": null,
@@ -12415,7 +12379,7 @@
     "artists": [],
     "location_override": null,
     "source": "cap.ucla.edu+llm",
-    "scraped_at": "2026-12-12T00:19:12+00:00",
+    "scraped_at": "2026-12-12T23:00:06+00:00",
     "event_types": [
       "performance"
     ],
@@ -12438,7 +12402,7 @@
     "artists": [],
     "location_override": null,
     "source": "laphil.com",
-    "scraped_at": "2026-12-12T00:18:41+00:00",
+    "scraped_at": "2026-12-12T22:59:08+00:00",
     "event_types": [
       "performance"
     ],
@@ -12461,7 +12425,7 @@
     "artists": [],
     "location_override": null,
     "source": "theford.com",
-    "scraped_at": "2026-12-12T00:18:42+00:00",
+    "scraped_at": "2026-12-12T22:59:12+00:00",
     "event_types": [
       "performance"
     ],
@@ -12484,7 +12448,7 @@
     "artists": [],
     "location_override": null,
     "source": "laphil.com",
-    "scraped_at": "2026-12-12T00:18:41+00:00",
+    "scraped_at": "2026-12-12T22:59:08+00:00",
     "event_types": [
       "performance"
     ],
@@ -12507,7 +12471,7 @@
     "artists": [],
     "location_override": null,
     "source": "laphil.com",
-    "scraped_at": "2026-12-12T00:18:41+00:00",
+    "scraped_at": "2026-12-12T22:59:08+00:00",
     "event_types": [
       "performance"
     ],
@@ -12538,7 +12502,7 @@
     "artists": [],
     "location_override": null,
     "source": "laopera.org",
-    "scraped_at": "2026-12-12T00:18:44+00:00",
+    "scraped_at": "2026-12-12T22:59:20+00:00",
     "event_types": [
       "performance"
     ],
@@ -12563,7 +12527,7 @@
     "artists": [],
     "location_override": null,
     "source": "theautry.org+llm",
-    "scraped_at": "2026-12-12T00:17:59+00:00",
+    "scraped_at": "2026-12-12T22:58:27+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -12577,7 +12541,7 @@
     "id": "cap_ucla-2027-05-22-eucademix-074e19c66b",
     "venue_id": "cap_ucla",
     "title": "eucademix",
-    "description": "eucademix performs A Mouth Full of Dirt at The Nimoy.",
+    "description": "A Mouth Full of Dirt, live performance at The Nimoy.",
     "event_type": "performance",
     "start": "2027-05-22T20:00:00-07:00",
     "end": null,
@@ -12587,7 +12551,7 @@
     "artists": [],
     "location_override": null,
     "source": "cap.ucla.edu+llm",
-    "scraped_at": "2026-12-12T00:19:12+00:00",
+    "scraped_at": "2026-12-12T23:00:06+00:00",
     "event_types": [
       "performance"
     ],
@@ -12610,7 +12574,7 @@
     "artists": [],
     "location_override": null,
     "source": "laphil.com",
-    "scraped_at": "2026-12-12T00:18:41+00:00",
+    "scraped_at": "2026-12-12T22:59:08+00:00",
     "event_types": [
       "performance"
     ],
@@ -12658,7 +12622,7 @@
     "artists": [],
     "location_override": null,
     "source": "laphil.com",
-    "scraped_at": "2026-12-12T00:18:41+00:00",
+    "scraped_at": "2026-12-12T22:59:08+00:00",
     "event_types": [
       "performance"
     ],
@@ -12689,7 +12653,7 @@
     "artists": [],
     "location_override": null,
     "source": "laopera.org",
-    "scraped_at": "2026-12-12T00:18:44+00:00",
+    "scraped_at": "2026-12-12T22:59:20+00:00",
     "event_types": [
       "performance"
     ],
@@ -12714,7 +12678,7 @@
     "artists": [],
     "location_override": null,
     "source": "laphil.com",
-    "scraped_at": "2026-12-12T00:18:41+00:00",
+    "scraped_at": "2026-12-12T22:59:08+00:00",
     "event_types": [
       "performance"
     ],
@@ -12737,7 +12701,7 @@
     "artists": [],
     "location_override": null,
     "source": "https://lapca.org/upcoming-programs/",
-    "scraped_at": "2026-12-12T00:18:18+00:00",
+    "scraped_at": "2026-12-12T22:58:44+00:00",
     "event_types": [
       "performance"
     ],
@@ -12761,7 +12725,7 @@
     "artists": [],
     "location_override": null,
     "source": "nortonsimon.org+llm",
-    "scraped_at": "2026-12-12T00:18:20+00:00",
+    "scraped_at": "2026-12-12T22:58:47+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -12810,7 +12774,7 @@
     "artists": [],
     "location_override": null,
     "source": "https://lapca.org/upcoming-programs/",
-    "scraped_at": "2026-12-12T00:18:18+00:00",
+    "scraped_at": "2026-12-12T22:58:44+00:00",
     "event_types": [
       "performance"
     ],
@@ -12834,7 +12798,7 @@
     "artists": [],
     "location_override": null,
     "source": "theford.com",
-    "scraped_at": "2026-12-12T00:18:42+00:00",
+    "scraped_at": "2026-12-12T22:59:12+00:00",
     "event_types": [
       "performance",
       "tour"
@@ -12859,7 +12823,7 @@
     "artists": [],
     "location_override": null,
     "source": "https://lapca.org/upcoming-programs/",
-    "scraped_at": "2026-12-12T00:18:18+00:00",
+    "scraped_at": "2026-12-12T22:58:44+00:00",
     "event_types": [
       "performance"
     ],
@@ -12933,7 +12897,7 @@
     "artists": [],
     "location_override": null,
     "source": "theford.com",
-    "scraped_at": "2026-12-12T00:18:42+00:00",
+    "scraped_at": "2026-12-12T22:59:12+00:00",
     "event_types": [
       "performance"
     ],
@@ -12956,7 +12920,7 @@
     "artists": [],
     "location_override": null,
     "source": "theautry.org+llm",
-    "scraped_at": "2026-12-12T00:17:59+00:00",
+    "scraped_at": "2026-12-12T22:58:27+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -12980,7 +12944,7 @@
     "artists": [],
     "location_override": null,
     "source": "craftcontemporary.org",
-    "scraped_at": "2026-12-12T00:17:41+00:00",
+    "scraped_at": "2026-12-12T22:58:11+00:00",
     "event_types": [
       "exhibition"
     ],
@@ -13004,7 +12968,7 @@
     "artists": [],
     "location_override": null,
     "source": "skirball.org",
-    "scraped_at": "2026-12-12T00:18:09+00:00",
+    "scraped_at": "2026-12-12T22:58:32+00:00",
     "event_types": [
       "other"
     ],
