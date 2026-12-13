@@ -300,3 +300,21 @@ def test_a_new_venue_is_not_uncovered_on_day_one():
     r = assess_venue("new", produced=[], published=[],
                      health={"zero_streak": 1}, expectation={}, dates_on_page=0)
     assert r["uncovered"] is False
+
+
+def test_a_calendar_page_that_says_page_not_found_is_red():
+    """The Wallis's events address answered 'Page Not Found' for weeks. A moved
+    page is our fix to make, so it must alert — not sit as 'site down'."""
+    r = assess_venue("the_wallis", produced=[], published=[],
+                     health={"zero_streak": 41, "last_success": None},
+                     expectation={}, dates_on_page=None, page_missing=True)
+    assert r["verdict"] == RED
+    assert r["unreachable"] is False
+    assert "page not found" in " ".join(r["reasons"])
+
+
+def test_not_found_detection_reads_title_and_heading():
+    from bs4 import BeautifulSoup
+    from scrapers.monitor import _looks_not_found
+    assert _looks_not_found(BeautifulSoup("<title>Page Not Found</title><h1>404</h1>", "lxml"))
+    assert not _looks_not_found(BeautifulSoup("<title>What's On | The Soraya</title><h1>Calendar</h1>", "lxml"))

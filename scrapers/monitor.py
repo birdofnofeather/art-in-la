@@ -77,6 +77,19 @@ def _worst(*verdicts: str) -> str:
 
 # ── Witness 1: what the venue's own page appears to offer ─────────────────
 
+# Events pages that answered "page not found" (a real 404/410, or a 200 page
+# whose title says so — The Wallis's /whats-on did this for weeks). That is OUR
+# problem: the address in venues.json is stale. Filled by
+# count_future_dates_on_page; read by assess().
+MISSING_PAGES: set[str] = set()
+_NOT_FOUND = re.compile(r"\b(page not found|404|not found|page (?:cannot|can't|could not) be found|no longer exists)\b", re.I)
+
+
+def _looks_not_found(soup) -> bool:
+    heads = [soup.title.get_text(" ", strip=True) if soup.title else ""]
+    heads += [h.get_text(" ", strip=True) for h in soup.find_all(["h1"], limit=3)]
+    return any(_NOT_FOUND.search(h or "") for h in heads)
+
 def count_future_dates_on_page(url: str) -> int | None:
     """How many distinct FUTURE dates the events page advertises. None if unreachable.
 
@@ -93,11 +106,17 @@ def count_future_dates_on_page(url: str) -> int | None:
     if not url:
         return None
     resp = get(url)
+    if resp is not None and getattr(resp, "status_code", None) in (404, 410):
+        MISSING_PAGES.add(url)
+        return None
     if resp is None or not resp.ok:
         return None
     try:
         soup = BeautifulSoup(resp.text, "lxml")
     except Exception:
+        return None
+    if _looks_not_found(soup):
+        MISSING_PAGES.add(url)
         return None
     for tag in soup(["script", "style", "noscript", "svg", "header", "footer", "nav"]):
         tag.decompose()
@@ -162,7 +181,8 @@ def _llm_found_nothing_upcoming(venue_id: str) -> bool:
 
 def assess_venue(venue_id: str, produced: list[dict], published: list[dict],
                  health: dict, expectation: dict, dates_on_page: int | None,
-                 unreachable: bool = False, harvest_known: bool = True) -> dict:
+                 unreachable: bool = False, harvest_known: bool = True,
+                 page_missing: bool = False) -> dict:
     """Three witnesses, one verdict, and the reasons in plain English.
 
     `unreachable` means the page probe could not fetch the venue's site at all.
@@ -249,6 +269,11 @@ def assess_venue(venue_id: str, produced: list[dict], published: list[dict],
     # `uncovered`, listed on the status page and in the alert.
     uncovered = (streak >= 3 and not health.get("last_success")
                  and n_harvested == 0 and n_total == 0)
+    if page_missing and n_total == 0:
+        # The calendar address itself is gone: always fixable on our side.
+        verdict = RED
+        reasons.append("its calendar page says \"page not found\" — the venue moved it, "
+                       "so the address we use needs updating")
     if uncovered:
         verdict = _worst(verdict, YELLOW)
         reasons.append(
@@ -360,6 +385,7 @@ def assess_venue(venue_id: str, produced: list[dict], published: list[dict],
         "venue_id": venue_id,
         "verdict": verdict,
         "unreachable": unreachable,
+        "page_missing": page_missing,
         "events": len(events),
         "exhibitions": len(exhibitions),
         "dates_on_page": dates_on_page,
@@ -408,8 +434,10 @@ def assess(published: list[dict], health: dict, venues: list[dict],
             health=health.get(vid) or {},
             expectation=expectations.get(vid) or {},
             dates_on_page=page_dates.get(vid),
-            unreachable=(vid in probed and page_dates.get(vid) is None),
+            unreachable=(vid in probed and page_dates.get(vid) is None
+                         and venue_meta[vid].get("events_url") not in MISSING_PAGES),
             harvest_known=harvested is not None,
+            page_missing=venue_meta[vid].get("events_url") in MISSING_PAGES,
         )
         for vid in targets
     ]

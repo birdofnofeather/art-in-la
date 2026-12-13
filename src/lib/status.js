@@ -4,8 +4,8 @@
 export const GROUPS = [
   {
     key: "broken",
-    title: "Stopped working",
-    blurb: "These venues used to show listings and stopped. They need a fix on our side.",
+    title: "Needs a fix",
+    blurb: "Something on our side needs fixing: the reader stopped finding listings, or the venue moved its calendar page.",
     tone: "border-red-300 bg-red-50",
     test: (v) => v.verdict === "red",
   },
@@ -21,7 +21,8 @@ export const GROUPS = [
     title: "Their website was down or blocked us",
     blurb: "Usually temporary, and not a fault in our reader.",
     tone: "border-black/10 bg-white",
-    test: (v) => v.unreachable,
+    // Only when it shows nothing: a venue still listing things is not "down".
+    test: (v) => v.unreachable && !v.events && !v.exhibitions,
   },
   {
     key: "warn",
