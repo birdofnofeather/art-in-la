@@ -158,8 +158,8 @@
   "items": []
  },
  "v2|artcenter|events|https://www.artcenter.edu/about/exhibitions/overview.html": {
-  "at": "2026-12-12T22:59:08+00:00",
-  "hash": "9512d7628d567d5f6db1",
+  "at": "2026-12-13T22:42:42+00:00",
+  "hash": "1b4f7eb41ac2808153e9",
   "items": [
    {
     "description": "Created in collaboration with artist collective, Torolab. The unique exhibition examines the dynamics of life across the political and physical boundaries of the US/Mexico border.",
@@ -247,31 +247,9 @@
   ]
  },
  "v2|beyond_baroque|events|https://www.beyondbaroque.org/": {
-  "at": "2026-12-10T23:50:35+00:00",
-  "hash": "0f2652068793263f2dbb",
+  "at": "2026-12-13T22:42:16+00:00",
+  "hash": "67870990557c28774e2c",
   "items": [
-   {
-    "description": "The West Coast's longest-running free poetry workshop welcomes new and seasoned poets to share new work and provide feedback.",
-    "end_date": null,
-    "image": "https://images.squarespace-cdn.com/content/v1/6962a4f3a17cc84c40eccde8/1785369848490-QVZMWQH30W2370CU9IJ0/IG_rooja.jpg",
-    "kind": "event",
-    "price_text": "Free",
-    "start_date": "2026-12-09",
-    "start_time": null,
-    "title": "Wednesday Night Poetry Workshop with Rooja Mohassessy",
-    "url": "https://www.beyondbaroque.org/calendar/wednesday-night-poetry-workshop8-17-dd9xz-mztaz-ybd4y-gpmej-55jw5-6t324-4tafx-xkzd6-4jwfx-a3t9b-ag9hr-4pb2k-kmrpg-23mre-7z7hk-brnkf"
-   },
-   {
-    "description": null,
-    "end_date": null,
-    "image": "https://images.squarespace-cdn.com/content/v1/6962a4f3a17cc84c40eccde8/1794183588935-N2NB0W8DS96YZAFII1P3/dec11.jpg",
-    "kind": "event",
-    "price_text": null,
-    "start_date": "2026-12-11",
-    "start_time": null,
-    "title": "¡LA DI DADA! 13 with Three Rooms Press",
-    "url": "https://www.beyondbaroque.org/calendar/la-di-dada"
-   },
    {
     "description": null,
     "end_date": null,
@@ -339,7 +317,7 @@
     "url": "https://www.beyondbaroque.org/calendar/wednesday-night-poetry-workshop8-17-dd9xz-mztaz-ybd4y-gpmej-55jw5-6t324-4tafx-xkzd6-4jwfx-a3t9b-ag9hr-4pb2k-kmrpg-23mre-7z7hk-brnkf-6kblf"
    },
    {
-    "description": "Join us for a session of careful, attentive live reading and interpretation of \"What is Authority\" by Hannah Arendt and The School of Public Life by the late Fred Dewey.",
+    "description": "Join us for a session of careful, attentive live reading and interpretation of “What is Authority” by Hannah Arendt and The School of Public Life by the late Fred Dewey.",
     "end_date": null,
     "image": "https://images.squarespace-cdn.com/content/v1/6962a4f3a17cc84c40eccde8/1796515406505-RPYW0GI1TC7BZ9Y6CL4W/TableReaddec19+%281%29.jpg",
     "kind": "event",
@@ -348,6 +326,28 @@
     "start_time": null,
     "title": "Table Reading",
     "url": "https://www.beyondbaroque.org/calendar/tablereadingwhatisautority"
+   },
+   {
+    "description": null,
+    "end_date": null,
+    "image": "https://images.squarespace-cdn.com/content/v1/6962a4f3a17cc84c40eccde8/1768084968743-SSGDEN17AUDESV6L70C8/1.png",
+    "kind": "event",
+    "price_text": null,
+    "start_date": "2027-01-04",
+    "start_time": null,
+    "title": "Monday Night Fiction Workshop with Raquel Baker",
+    "url": "https://www.beyondbaroque.org/calendar/monday-night-workshop8-17-tk445-6d8ng-ent4e-66gd3-fxsal-kgry5-5ngr3-zj4bm-nyrac-pdxhb-hbp2n-9n336-98ehr-3kr7k-88a5d-x83kc-dcnw9"
+   },
+   {
+    "description": null,
+    "end_date": null,
+    "image": "https://images.squarespace-cdn.com/content/v1/6962a4f3a17cc84c40eccde8/1785369848490-QVZMWQH30W2370CU9IJ0/IG_rooja.jpg",
+    "kind": "event",
+    "price_text": "Free",
+    "start_date": "2027-01-06",
+    "start_time": null,
+    "title": "Wednesday Night Poetry Workshop with Rooja Mohassessy",
+    "url": "https://www.beyondbaroque.org/calendar/wednesday-night-poetry-workshop8-17-dd9xz-mztaz-ybd4y-gpmej-55jw5-6t324-4tafx-xkzd6-4jwfx-a3t9b-ag9hr-4pb2k-kmrpg-23mre-7z7hk-brnkf-6kblf-374ff"
    },
    {
     "description": "Mike Kelley Gallery exhibition on view November 7, 2026 - January 16, 2027.",
@@ -434,23 +434,73 @@
    }
   ]
  },
- "v2|cap_ucla|events|https://cap.ucla.edu/calendar": {
-  "at": "2026-12-12T22:59:54+00:00",
-  "hash": "dfe50d4201e9facdd25b",
+ "v2|calarts|events|https://calarts.edu/calarts-events": {
+  "at": "2026-12-13T22:42:32+00:00",
+  "hash": "7161c39407187a002c15",
   "items": [
    {
-    "description": "The Unknown Exalted, live performance at The Nimoy.",
-    "end_date": null,
-    "image": "https://cap.ucla.edu/sites/default/files/styles/event_teaser/public/2026-06/900x600_spellling.jpg?itok=98-JM1ih",
-    "kind": "event",
+    "description": "Flesh Witness brings together contemporary artists whose work examines global histories and ongoing conditions of militarism across Asia and the Pacific.",
+    "end_date": "2026-12-13",
+    "image": "https://calarts.edu/sites/default/files/styles/x600/public/2026-08/Jane%20Jin%20Kaisen%20Burial%20of%20this%20Order2.png.webp?itok=JKg6kkEQ",
+    "kind": "exhibition",
     "price_text": null,
-    "start_date": "2026-12-12",
-    "start_time": "20:00",
-    "title": "SPELLLING",
-    "url": "https://cap.ucla.edu/event/spellling"
+    "start_date": "2026-09-12",
+    "start_time": "15:00",
+    "title": "Flesh Witness",
+    "url": "https://www.redcat.org/events/flesh-witness"
    },
    {
-    "description": "Written by Kathy Acker and the Mekons, live performance at The Nimoy.",
+    "description": "The third uninstructed open life drawing session for the CalArts alum, current students, animation, professionals, and the local community.",
+    "end_date": null,
+    "image": "https://calarts.edu/sites/default/files/styles/x600/public/2026-10/Open%20Drawing_Page%20Image%20%281%29_1.png.webp?itok=EOjl3z9i",
+    "kind": "event",
+    "price_text": "First session FREE with discount code (OPENDRAW)",
+    "start_date": "2027-01-03",
+    "start_time": "11:00",
+    "title": "3rd Open Drawing Session",
+    "url": "https://extendedstudies.calarts.edu/contentManagement.do?method=load&code=CM000021"
+   },
+   {
+    "description": "Participants explore ecstatic singing and listening as ritual practice with guest artist Fahad Siadat; no previous singing experience is required.",
+    "end_date": null,
+    "image": "https://calarts.edu/sites/default/files/styles/x600/public/2026-12/HOV27_Email%20Attachment.png.webp?itok=AuPW2KZF",
+    "kind": "event",
+    "price_text": null,
+    "start_date": "2027-01-12",
+    "start_time": "09:00",
+    "title": "10th Anniversary of House of Voices - Ritual Practice through the Extended Voice",
+    "url": "https://calartshouseofvoices.com/"
+   },
+   {
+    "description": "Prepare for common questions posed in job and career interview scenarios, and learn approaches for in-person, phone, and virtual interviews.",
+    "end_date": null,
+    "image": "https://calarts.edu/sites/default/files/styles/x600/public/2026-11/clw-thumb_2.png.webp?itok=9On7sDsQ",
+    "kind": "event",
+    "price_text": null,
+    "start_date": "2027-01-13",
+    "start_time": "12:00",
+    "title": "Career Café: Job Application and Interview Questions Workshop",
+    "url": "https://calarts-csm.symplicity.com/students/?s=event&ss=ws&mode=form&id=b32d54636aad9e79cb73d1864decf224"
+   },
+   {
+    "description": "An immersive evening of new music for percussion and electronics, using 3D audio to turn the hall into a living, three-dimensional instrument.",
+    "end_date": null,
+    "image": "https://calarts.edu/sites/default/files/styles/x600/public/2026-12/Aiyun%20Huang%20x%20Shahrokh%20Yadegari_0.jpg.webp?itok=QjU2fSQa",
+    "kind": "event",
+    "price_text": null,
+    "start_date": "2027-01-15",
+    "start_time": "20:00",
+    "title": "School of Music Visiting Artist - Aiyun Huang & Shahrokh Yadegari",
+    "url": "https://calarts.edu/calarts-events/school-music-visiting-artist-aiyun-huang-shahrokh-yadegari"
+   }
+  ]
+ },
+ "v2|cap_ucla|events|https://cap.ucla.edu/calendar": {
+  "at": "2026-12-13T22:44:07+00:00",
+  "hash": "089d2da07a03cf4faac3",
+  "items": [
+   {
+    "description": "Written by Kathy Acker and the Mekons.",
     "end_date": "2027-01-09",
     "image": "https://cap.ucla.edu/sites/default/files/styles/event_teaser/public/2026-06/900x600_kingofpirates.jpg?itok=sJkbooa0",
     "kind": "event",
@@ -461,29 +511,29 @@
     "url": "https://cap.ucla.edu/event/pussy-king-pirates"
    },
    {
-    "description": "School matinee performance for grades 6-12 at The Nimoy.",
+    "description": "School Matinee Performance Grades 6-12.",
     "end_date": null,
     "image": "https://cap.ucla.edu/sites/default/files/styles/event_teaser/public/2026-08/900x600_DFSjennifervijay.jpg?itok=7q8yqpoz",
     "kind": "event",
     "price_text": null,
     "start_date": "2027-01-15",
     "start_time": "10:45",
-    "title": "Design Sharing: Jennifer Koh and Vijay Iyer",
+    "title": "JENNIFER KOH, violin",
     "url": "https://cap.ucla.edu/event/design-sharing-jennifer-koh-and-vijay-iyer"
    },
    {
-    "description": "Music from Scenes of Living and Dying at The Nimoy.",
+    "description": "Music from Scenes of Living and Dying.",
     "end_date": null,
     "image": "https://cap.ucla.edu/sites/default/files/styles/event_teaser/public/2026-06/900x600_vijayjennifer.jpg?itok=rdmh-LQI",
     "kind": "event",
     "price_text": null,
     "start_date": "2027-01-16",
     "start_time": "20:00",
-    "title": "Jennifer Koh and Vijay Iyer",
+    "title": "JENNIFER KOH, violin",
     "url": "https://cap.ucla.edu/event/jennifer-koh-and-vijay-iyer"
    },
    {
-    "description": "La Comète Films and Théâtre Aleph live performance at The Nimoy.",
+    "description": "La Comète Films and Théâtre Aleph.",
     "end_date": "2027-01-23",
     "image": "https://cap.ucla.edu/sites/default/files/styles/event_teaser/public/2026-06/900x600_cuervo.jpg?itok=LhWMcCe0",
     "kind": "event",
@@ -494,7 +544,7 @@
     "url": "https://cap.ucla.edu/event/cuervo"
    },
    {
-    "description": "Live performance at Freud Playhouse.",
+    "description": null,
     "end_date": null,
     "image": "https://cap.ucla.edu/sites/default/files/styles/event_teaser/public/2026-06/900x600_kronos.jpg?itok=ghlWh2Rh",
     "kind": "event",
@@ -505,40 +555,40 @@
     "url": "https://cap.ucla.edu/event/kronos-quartet-2026-27"
    },
    {
-    "description": "School matinee performance for grades 4-8 at Freud Playhouse.",
+    "description": "School Matinee Performance Grades 4-8.",
     "end_date": null,
     "image": "https://cap.ucla.edu/sites/default/files/styles/event_teaser/public/2026-08/900x600_DFSkronos.jpg?itok=kWs0qQrh",
     "kind": "event",
     "price_text": null,
     "start_date": "2027-02-01",
     "start_time": "10:45",
-    "title": "Design Sharing: Kronos Quartet",
+    "title": "Kronos Quartet",
     "url": "https://cap.ucla.edu/event/design-sharing-kronos-quartet"
    },
    {
-    "description": "Tiago Rodrigues live performance at Freud Playhouse.",
+    "description": "Catarina.",
     "end_date": "2027-02-06",
     "image": "https://cap.ucla.edu/sites/default/files/styles/event_teaser/public/2026-06/900x600_catarina.jpg?itok=6XA5yTzb",
     "kind": "event",
     "price_text": null,
     "start_date": "2027-02-05",
     "start_time": "20:00",
-    "title": "Catarina",
+    "title": "Tiago Rodrigues",
     "url": "https://cap.ucla.edu/event/catarina"
    },
    {
-    "description": "School matinee performance for grades 5-8 at The Nimoy.",
+    "description": "School Matinee Performance Grades 5-8.",
     "end_date": null,
     "image": "https://cap.ucla.edu/sites/default/files/styles/event_teaser/public/2026-08/SO_2884_%28c%29Anja%20Schutz_banner_900x600.png.jpg?itok=ehl4DLKy",
     "kind": "event",
     "price_text": null,
     "start_date": "2027-02-10",
     "start_time": "10:45",
-    "title": "Design Sharing: Sō Percussion",
+    "title": "Sō Percussion",
     "url": "https://cap.ucla.edu/event/design-sharing-so-percussion"
    },
    {
-    "description": "Just Like the World, live performance at The Nimoy.",
+    "description": "Just Like the World.",
     "end_date": null,
     "image": "https://cap.ucla.edu/sites/default/files/styles/event_teaser/public/2026-06/So-Percussion-and-Roberto-Carlos-Lange-Helado-Negro-by-Edwina-Hay-9416.jpg?itok=mY_6tUkE",
     "kind": "event",
@@ -549,7 +599,7 @@
     "url": "https://cap.ucla.edu/event/helado-negro-kate-stables-and-so-percussion"
    },
    {
-    "description": "Live performance at The Nimoy.",
+    "description": null,
     "end_date": null,
     "image": "https://cap.ucla.edu/sites/default/files/styles/event_teaser/public/2026-06/900x600_pianospheresrundfunk.jpg?itok=7Kmt3CyD",
     "kind": "event",
@@ -560,7 +610,7 @@
     "url": "https://cap.ucla.edu/event/piano-spheres-performs-enno-poppes-rundfunk"
    },
    {
-    "description": "after it's over, it's gone in the air, live performance at The Nimoy.",
+    "description": "after it's over, it's gone in the air.",
     "end_date": null,
     "image": "https://cap.ucla.edu/sites/default/files/styles/event_teaser/public/2026-06/900x600_wildup3.jpg?itok=E6aXyCMY",
     "kind": "event",
@@ -571,7 +621,7 @@
     "url": "https://cap.ucla.edu/event/wild-nimoy-2026-27"
    },
    {
-    "description": "Marks of RED, live performance at Royce Hall.",
+    "description": "Marks of RED.",
     "end_date": null,
     "image": "https://cap.ucla.edu/sites/default/files/styles/event_teaser/public/2026-06/900x600_shamel.jpg?itok=HXIbtZzM",
     "kind": "event",
@@ -582,7 +632,7 @@
     "url": "https://cap.ucla.edu/event/shamel-pitts-tribe"
    },
    {
-    "description": "La Vie Secrète des Vieux, live performance at The Nimoy.",
+    "description": "La Vie Secrète des Vieux.",
     "end_date": "2027-03-05",
     "image": "https://cap.ucla.edu/sites/default/files/styles/event_teaser/public/2026-06/900x600_mohamed.jpg?itok=spa7QD53",
     "kind": "event",
@@ -593,7 +643,7 @@
     "url": "https://cap.ucla.edu/event/mohamed-el-khatib"
    },
    {
-    "description": "Live performance at The Nimoy.",
+    "description": null,
     "end_date": null,
     "image": "https://cap.ucla.edu/sites/default/files/styles/event_teaser/public/2026-06/900x600_roomful.jpg?itok=NcWL02lF",
     "kind": "event",
@@ -604,7 +654,7 @@
     "url": "https://cap.ucla.edu/event/roomful-teeth"
    },
    {
-    "description": "Or, The Whale, live performance at The Nimoy.",
+    "description": "Or, The Whale.",
     "end_date": null,
     "image": "https://cap.ucla.edu/sites/default/files/styles/event_teaser/public/2026-06/900x600_andrewcaroline.jpg?itok=RBlReg5-",
     "kind": "event",
@@ -615,7 +665,7 @@
     "url": "https://cap.ucla.edu/event/andrew-yee-and-caroline-shaw"
    },
    {
-    "description": "Music for Violas, live performance at The Nimoy.",
+    "description": "Music for Violas.",
     "end_date": null,
     "image": "https://cap.ucla.edu/sites/default/files/styles/event_teaser/public/2026-06/900x600_nadia2.jpg?itok=zzWGTtZt",
     "kind": "event",
@@ -626,18 +676,18 @@
     "url": "https://cap.ucla.edu/event/nadia-sirota"
    },
    {
-    "description": "School matinee performance for grades 6-12.",
+    "description": "School Matinee Performance Grades 6-12.",
     "end_date": null,
     "image": "https://cap.ucla.edu/sites/default/files/styles/event_teaser/public/2026-08/900x600_DFSvari.jpg?itok=Q_A5Jmk7",
     "kind": "event",
     "price_text": null,
     "start_date": "2027-04-16",
     "start_time": "10:45",
-    "title": "Design Sharing: Varijashree Venugopal",
+    "title": "Varijashree Venugopal",
     "url": "https://cap.ucla.edu/event/design-sharing-varijashree-venugopal"
    },
    {
-    "description": "Vari - Live at The Nimoy.",
+    "description": "Vari - Live.",
     "end_date": null,
     "image": "https://cap.ucla.edu/sites/default/files/styles/event_teaser/public/2026-06/900x600_vari.jpg?itok=EWG1rhkD",
     "kind": "event",
@@ -648,7 +698,7 @@
     "url": "https://cap.ucla.edu/event/varijashree-venugopal"
    },
    {
-    "description": "I Do Not Want What I Haven't Got, live performance at The Nimoy.",
+    "description": "I Do Not Want What I Haven't Got.",
     "end_date": null,
     "image": "https://cap.ucla.edu/sites/default/files/styles/event_teaser/public/2026-06/900x600_dorianwood.jpg?itok=25iriNBb",
     "kind": "event",
@@ -659,7 +709,7 @@
     "url": "https://cap.ucla.edu/event/dorian-wood"
    },
    {
-    "description": "Ear to the Ground, live performance at The Nimoy.",
+    "description": "Ear to the Ground.",
     "end_date": null,
     "image": "https://cap.ucla.edu/sites/default/files/styles/event_teaser/public/2026-06/900x600_calebnic.jpg?itok=MtaqmdLB",
     "kind": "event",
@@ -670,7 +720,7 @@
     "url": "https://cap.ucla.edu/event/ear-ground"
    },
    {
-    "description": "A Mouth Full of Dirt, live performance at The Nimoy.",
+    "description": "A Mouth Full of Dirt.",
     "end_date": null,
     "image": "https://cap.ucla.edu/sites/default/files/styles/event_teaser/public/2026-06/900x600_yukahonda.jpg?itok=njd2GpwL",
     "kind": "event",
@@ -849,285 +899,9 @@
   "items": []
  },
  "v2|corita_art_center|events|https://www.corita.org/events": {
-  "at": "2026-12-12T22:58:42+00:00",
-  "hash": "374175e453555eed16a4",
-  "items": [
-   {
-    "description": "Panel discussion at Palo Alto Art Center.",
-    "end_date": "2026-12-12",
-    "image": "https://cdn.prod.website-files.com/5f3ec06747cffd9ff9dffdbd/6ae3e5897dc0f57eac1a478b_2026_Executive%20Directior_Nellie%20Scott%20(1).jpg",
-    "kind": "event",
-    "price_text": null,
-    "start_date": "2026-12-12",
-    "start_time": "14:00",
-    "title": "Corita's Legacy: A Panel Discussion",
-    "url": "https://www.corita.org/event/coritas-legacy-a-panel-discussion"
-   },
-   {
-    "description": null,
-    "end_date": "2027-01-16",
-    "image": "https://cdn.prod.website-files.com/5f3ec06747cffd9ff9dffdbd/69d59c9e66810034560ed9e3_corita-unordinarydays-004.jpg",
-    "kind": "event",
-    "price_text": null,
-    "start_date": "2027-01-16",
-    "start_time": "13:00",
-    "title": "Tour: Close Looking",
-    "url": "https://www.corita.org/event/tour-close-looking-january16"
-   },
-   {
-    "description": null,
-    "end_date": "2027-01-16",
-    "image": "https://cdn.prod.website-files.com/5f3ec06747cffd9ff9dffdbd/6a47fe1e382b64230af569d8_BDF-Collage%20Cubed%20Mark%20Murphy-Angela%20Grabowska-100626-24.jpeg",
-    "kind": "event",
-    "price_text": null,
-    "start_date": "2027-01-16",
-    "start_time": "15:00",
-    "title": "Workshop: Connect and Create",
-    "url": "https://www.corita.org/event/workshop-connect-and-create-january16"
-   },
-   {
-    "description": null,
-    "end_date": "2027-01-23",
-    "image": "https://cdn.prod.website-files.com/5f3ec06747cffd9ff9dffdbd/69d59c9e66810034560ed9e3_corita-unordinarydays-004.jpg",
-    "kind": "event",
-    "price_text": null,
-    "start_date": "2027-01-23",
-    "start_time": "13:00",
-    "title": "Tour: Close Looking",
-    "url": "https://www.corita.org/event/tour-close-looking-january23"
-   },
-   {
-    "description": null,
-    "end_date": "2027-01-23",
-    "image": "https://cdn.prod.website-files.com/5f3ec06747cffd9ff9dffdbd/6a48007f27961ef3d89c8165_IMG_4959.jpeg",
-    "kind": "event",
-    "price_text": null,
-    "start_date": "2027-01-23",
-    "start_time": "15:00",
-    "title": "Workshop: Connect and Create",
-    "url": "https://www.corita.org/event/workshop-connect-and-create-january23"
-   },
-   {
-    "description": null,
-    "end_date": "2027-01-30",
-    "image": "https://cdn.prod.website-files.com/5f3ec06747cffd9ff9dffdbd/69d59c9e66810034560ed9e3_corita-unordinarydays-004.jpg",
-    "kind": "event",
-    "price_text": null,
-    "start_date": "2027-01-30",
-    "start_time": "13:00",
-    "title": "Tour: Close Looking",
-    "url": "https://www.corita.org/event/tour-close-looking-january30"
-   },
-   {
-    "description": null,
-    "end_date": "2027-01-30",
-    "image": "https://cdn.prod.website-files.com/5f3ec06747cffd9ff9dffdbd/6a287a690116cbe0dcfded9e_2026_Button-Making(1)%20copy.jpeg",
-    "kind": "event",
-    "price_text": null,
-    "start_date": "2027-01-30",
-    "start_time": "15:00",
-    "title": "Workshop: Connect and Create",
-    "url": "https://www.corita.org/event/workshop-connect-and-create-january30"
-   },
-   {
-    "description": null,
-    "end_date": "2027-02-06",
-    "image": "https://cdn.prod.website-files.com/5f3ec06747cffd9ff9dffdbd/69d59c9e66810034560ed9e3_corita-unordinarydays-004.jpg",
-    "kind": "event",
-    "price_text": null,
-    "start_date": "2027-02-06",
-    "start_time": "13:00",
-    "title": "Tour: Close Looking",
-    "url": "https://www.corita.org/event/tour-close-looking-february6"
-   },
-   {
-    "description": null,
-    "end_date": "2027-02-06",
-    "image": "https://cdn.prod.website-files.com/5f3ec06747cffd9ff9dffdbd/6a48045e91dbf22e3593245b_ZineMaking_Website.jpeg",
-    "kind": "event",
-    "price_text": null,
-    "start_date": "2027-02-06",
-    "start_time": "15:00",
-    "title": "Workshop: Connect and Create",
-    "url": "https://www.corita.org/event/workshop-connect-and-create-february6"
-   },
-   {
-    "description": null,
-    "end_date": "2027-02-13",
-    "image": "https://cdn.prod.website-files.com/5f3ec06747cffd9ff9dffdbd/69d59c9e66810034560ed9e3_corita-unordinarydays-004.jpg",
-    "kind": "event",
-    "price_text": null,
-    "start_date": "2027-02-13",
-    "start_time": "13:00",
-    "title": "Tour: Close Looking",
-    "url": "https://www.corita.org/event/tour-close-looking-february13"
-   },
-   {
-    "description": null,
-    "end_date": "2027-02-13",
-    "image": "https://cdn.prod.website-files.com/5f3ec06747cffd9ff9dffdbd/6a47fe1e382b64230af569d8_BDF-Collage%20Cubed%20Mark%20Murphy-Angela%20Grabowska-100626-24.jpeg",
-    "kind": "event",
-    "price_text": null,
-    "start_date": "2027-02-13",
-    "start_time": "15:00",
-    "title": "Workshop: Connect and Create",
-    "url": "https://www.corita.org/event/workshop-connect-and-create-february13"
-   },
-   {
-    "description": null,
-    "end_date": "2027-02-20",
-    "image": "https://cdn.prod.website-files.com/5f3ec06747cffd9ff9dffdbd/69d59c9e66810034560ed9e3_corita-unordinarydays-004.jpg",
-    "kind": "event",
-    "price_text": null,
-    "start_date": "2027-02-20",
-    "start_time": "13:00",
-    "title": "Tour: Close Looking",
-    "url": "https://www.corita.org/event/tour-close-looking-february20"
-   },
-   {
-    "description": null,
-    "end_date": "2027-02-20",
-    "image": "https://cdn.prod.website-files.com/5f3ec06747cffd9ff9dffdbd/6a48007f27961ef3d89c8165_IMG_4959.jpeg",
-    "kind": "event",
-    "price_text": null,
-    "start_date": "2027-02-20",
-    "start_time": "15:00",
-    "title": "Workshop: Connect and Create",
-    "url": "https://www.corita.org/event/workshop-connect-and-create-february20"
-   },
-   {
-    "description": null,
-    "end_date": "2027-02-27",
-    "image": "https://cdn.prod.website-files.com/5f3ec06747cffd9ff9dffdbd/69d59c9e66810034560ed9e3_corita-unordinarydays-004.jpg",
-    "kind": "event",
-    "price_text": null,
-    "start_date": "2027-02-27",
-    "start_time": "13:00",
-    "title": "Tour: Close Looking",
-    "url": "https://www.corita.org/event/tour-close-looking-ferbruary27"
-   },
-   {
-    "description": null,
-    "end_date": "2027-02-27",
-    "image": "https://cdn.prod.website-files.com/5f3ec06747cffd9ff9dffdbd/6a287a690116cbe0dcfded9e_2026_Button-Making(1)%20copy.jpeg",
-    "kind": "event",
-    "price_text": null,
-    "start_date": "2027-02-27",
-    "start_time": "15:00",
-    "title": "Workshop: Connect and Create",
-    "url": "https://www.corita.org/event/workshop-connect-and-create-february27"
-   },
-   {
-    "description": null,
-    "end_date": "2027-03-06",
-    "image": "https://cdn.prod.website-files.com/5f3ec06747cffd9ff9dffdbd/69d59c9e66810034560ed9e3_corita-unordinarydays-004.jpg",
-    "kind": "event",
-    "price_text": null,
-    "start_date": "2027-03-06",
-    "start_time": "13:00",
-    "title": "Tour: Close Looking",
-    "url": "https://www.corita.org/event/tour-close-looking-march6"
-   },
-   {
-    "description": null,
-    "end_date": "2027-03-06",
-    "image": "https://cdn.prod.website-files.com/5f3ec06747cffd9ff9dffdbd/6a48045e91dbf22e3593245b_ZineMaking_Website.jpeg",
-    "kind": "event",
-    "price_text": null,
-    "start_date": "2027-03-06",
-    "start_time": "15:00",
-    "title": "Workshop: Connect and Create",
-    "url": "https://www.corita.org/event/workshop-connect-and-create-march6"
-   },
-   {
-    "description": null,
-    "end_date": "2027-03-13",
-    "image": "https://cdn.prod.website-files.com/5f3ec06747cffd9ff9dffdbd/69d59c9e66810034560ed9e3_corita-unordinarydays-004.jpg",
-    "kind": "event",
-    "price_text": null,
-    "start_date": "2027-03-13",
-    "start_time": "13:00",
-    "title": "Tour: Close Looking",
-    "url": "https://www.corita.org/event/tour-close-looking-march13"
-   },
-   {
-    "description": null,
-    "end_date": "2027-03-13",
-    "image": "https://cdn.prod.website-files.com/5f3ec06747cffd9ff9dffdbd/6a47fe1e382b64230af569d8_BDF-Collage%20Cubed%20Mark%20Murphy-Angela%20Grabowska-100626-24.jpeg",
-    "kind": "event",
-    "price_text": null,
-    "start_date": "2027-03-13",
-    "start_time": "15:00",
-    "title": "Workshop: Connect and Create",
-    "url": "https://www.corita.org/event/workshop-connect-and-create-march13"
-   },
-   {
-    "description": null,
-    "end_date": "2027-03-20",
-    "image": "https://cdn.prod.website-files.com/5f3ec06747cffd9ff9dffdbd/69d59c9e66810034560ed9e3_corita-unordinarydays-004.jpg",
-    "kind": "event",
-    "price_text": null,
-    "start_date": "2027-03-20",
-    "start_time": "13:00",
-    "title": "Tour: Close Looking",
-    "url": "https://www.corita.org/event/tour-close-looking-march20"
-   },
-   {
-    "description": null,
-    "end_date": "2027-03-20",
-    "image": "https://cdn.prod.website-files.com/5f3ec06747cffd9ff9dffdbd/6a48007f27961ef3d89c8165_IMG_4959.jpeg",
-    "kind": "event",
-    "price_text": null,
-    "start_date": "2027-03-20",
-    "start_time": "15:00",
-    "title": "Workshop: Connect and Create",
-    "url": "https://www.corita.org/event/workshop-connect-and-create-march20"
-   },
-   {
-    "description": null,
-    "end_date": "2027-03-27",
-    "image": "https://cdn.prod.website-files.com/5f3ec06747cffd9ff9dffdbd/69d59c9e66810034560ed9e3_corita-unordinarydays-004.jpg",
-    "kind": "event",
-    "price_text": null,
-    "start_date": "2027-03-27",
-    "start_time": "13:00",
-    "title": "Tour: Close Looking",
-    "url": "https://www.corita.org/event/tour-close-looking-march27"
-   },
-   {
-    "description": null,
-    "end_date": "2027-03-27",
-    "image": "https://cdn.prod.website-files.com/5f3ec06747cffd9ff9dffdbd/6a287a690116cbe0dcfded9e_2026_Button-Making(1)%20copy.jpeg",
-    "kind": "event",
-    "price_text": null,
-    "start_date": "2027-03-27",
-    "start_time": "15:00",
-    "title": "Workshop: Connect and Create",
-    "url": "https://www.corita.org/event/workshop-connect-and-create-march27"
-   },
-   {
-    "description": null,
-    "end_date": "2027-04-03",
-    "image": "https://cdn.prod.website-files.com/5f3ec06747cffd9ff9dffdbd/69d59c9e66810034560ed9e3_corita-unordinarydays-004.jpg",
-    "kind": "event",
-    "price_text": null,
-    "start_date": "2027-04-03",
-    "start_time": "13:00",
-    "title": "Tour: Close Looking Copy",
-    "url": "https://www.corita.org/event/tour-close-looking-april3"
-   },
-   {
-    "description": null,
-    "end_date": "2027-04-03",
-    "image": "https://cdn.prod.website-files.com/5f3ec06747cffd9ff9dffdbd/6a48045e91dbf22e3593245b_ZineMaking_Website.jpeg",
-    "kind": "event",
-    "price_text": null,
-    "start_date": "2027-04-03",
-    "start_time": "15:00",
-    "title": "Workshop: Connect and Create",
-    "url": "https://www.corita.org/event/workshop-connect-and-create-april3"
-   }
-  ]
+  "at": "2026-12-13T22:42:15+00:00",
+  "hash": "756beeb260c8bb5ee0d2",
+  "items": []
  },
  "v2|craft_contemporary|events|https://www.craftcontemporary.org/exhibitions/|rendered": {
   "at": "2026-11-23T19:05:00+00:00",
@@ -2152,8 +1926,8 @@
   "items": []
  },
  "v2|mona|events|https://www.neonmona.org/events/": {
-  "at": "2026-12-12T22:59:40+00:00",
-  "hash": "5a8c428b01e3e10dce14",
+  "at": "2026-12-13T22:43:24+00:00",
+  "hash": "54b4c3e69727e8d488db",
   "items": []
  },
  "v2|mona|events|https://www.neonmona.org/events/|rendered": {
@@ -2184,16 +1958,16 @@
   "items": []
  },
  "v2|natural_history_museum|events|https://nhm.org/calendar": {
-  "at": "2026-12-12T00:18:59+00:00",
-  "hash": "67b526157d6c2fc0240e",
+  "at": "2026-12-13T22:43:15+00:00",
+  "hash": "804615d3af0a36952e57",
   "items": [
    {
-    "description": "Behind-the-scenes tour of the La Brea Tar Pits, offered weekly through 02/07/27.",
+    "description": "Ever pictured yourself reflected in bubbling asphalt? Wished you could meet the iconic mammoth family of Wilshire Boulevard? Now's your chance! Sink your saber teeth into this exclusive behind-the-scenes tour.",
     "end_date": "2027-02-07",
     "image": "https://nhm.org/sites/default/files/styles/link_tile_slider/public/2026-02/Cholick-lbtp-tours1474_2502x1462_web.jpg?h=18906c29",
     "kind": "event",
     "price_text": null,
-    "start_date": "2026-12-12",
+    "start_date": "2026-12-13",
     "start_time": "11:00",
     "title": "La Brea Tar Pits Insider Tour",
     "url": "https://tarpits.org/tar-pits-insider-museum-tour"
@@ -2218,8 +1992,8 @@
   ]
  },
  "v2|natural_history_museum|exhibitions|https://nhm.org/experience-nhm/exhibitions-natural-history-museum": {
-  "at": "2026-12-12T22:59:43+00:00",
-  "hash": "f76da3765ce602f38a72",
+  "at": "2026-12-13T22:43:17+00:00",
+  "hash": "21731b215540e46e51ec",
   "items": []
  },
  "v2|natural_history_museum|exhibitions|https://nhm.org/experience-nhm/exhibitions-natural-history-museum|rendered": {
@@ -2385,6 +2159,16 @@
  "v2|self_help_graphics|events|https://www.selfhelpgraphics.com/events-calendar|rendered": {
   "at": "2026-12-02T04:11:39+00:00",
   "hash": "aebcf26eea493912811e",
+  "items": []
+ },
+ "v2|side_street|events|https://www.sidestreet.org/calendar": {
+  "at": "2026-12-13T22:42:54+00:00",
+  "hash": "13bf629ab7ba47d10e70",
+  "items": []
+ },
+ "v2|side_street|events|https://www.sidestreet.org/calendar|rendered": {
+  "at": "2026-12-13T22:43:01+00:00",
+  "hash": "e45be66c91e6c191163b",
   "items": []
  },
  "v2|sparc|events|https://sparcinla.org/calendar/|rendered": {

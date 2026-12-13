@@ -6,8 +6,19 @@ METHOD:PUBLISH
 X-WR-CALNAME:Art in LA — Performing arts
 X-WR-TIMEZONE:America/Los_Angeles
 BEGIN:VEVENT
+UID:odyssey_theatre-2026-11-06-the-farce-awakens-feydeau-x-2-5d6d9e8119@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20270117
+SUMMARY:The Farce Awakens: Feydeau x 2
+LOCATION:2055 S Sepulveda Blvd\, Los Angeles\, CA 90025
+URL:https://odysseytheatre.com/whats-on/the-farce-awakens-feydeau-x-2/
+DESCRIPTION:Odyssey Theatre Ensemble · https://odysseytheatre.com/whats-o
+ n/the-farce-awakens-feydeau-x-2/
+END:VEVENT
+BEGIN:VEVENT
 UID:center_theatre_group-2026-11-11-destiny-of-desire-5fb1d38194@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART;VALUE=DATE:20261111
 DTEND;VALUE=DATE:20261220
 SUMMARY:Destiny of Desire
@@ -20,7 +31,7 @@ DESCRIPTION:Center Theatre Group · https://www.centertheatregroup.org/sho
 END:VEVENT
 BEGIN:VEVENT
 UID:geffen_playhouse-2026-11-11-purpose-7644e2a1cf@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART;VALUE=DATE:20261111
 DTEND;VALUE=DATE:20261220
 SUMMARY:Purpose
@@ -30,7 +41,7 @@ DESCRIPTION:Geffen Playhouse · https://www.geffenplayhouse.org/tickets/
 END:VEVENT
 BEGIN:VEVENT
 UID:la_opera-2026-11-21-candide-81020612e4@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261213
 SUMMARY:Candide
@@ -41,7 +52,7 @@ DESCRIPTION:LA Opera (Dorothy Chandler Pavilion) · https://www.laopera.or
 END:VEVENT
 BEGIN:VEVENT
 UID:la_phil-2026-12-10-dudamel-conducts-the-fifth-symphony-and-a6af5445cf@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261213
 SUMMARY:Dudamel Conducts the Fifth Symphony and Piano Concerto No. 4
@@ -53,18 +64,8 @@ DESCRIPTION:Los Angeles Philharmonic (Walt Disney Concert Hall) · https:/
  amel-conducts-the-fifth-symphony-and-piano-concerto-no-4
 END:VEVENT
 BEGIN:VEVENT
-UID:redcat-2026-12-11-a-recital-of-citations-mindy-seu-10b84bebef@art-in-la
-DTSTAMP:20261212T230945Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:A Recital of Citations — Mindy Seu
-LOCATION:631 W 2nd St\, Los Angeles\, CA 90012
-URL:https://www.redcat.org/events/recital-citations
-DESCRIPTION:REDCAT · https://www.redcat.org/events/recital-citations
-END:VEVENT
-BEGIN:VEVENT
 UID:center_theatre_group-2026-12-12-christmas-carol-goes-wrong-1fdd455fba@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20270110
 SUMMARY:Christmas Carol Goes Wrong
@@ -76,50 +77,8 @@ DESCRIPTION:Center Theatre Group · https://www.centertheatregroup.org/sho
  ateur Drama Society tackle Charles Dickens' classic\, A Christmas Carol.
 END:VEVENT
 BEGIN:VEVENT
-UID:highways-2026-12-12-jpeg-productions-the-martini-hour-prinst-544731a171@art-in-la
-DTSTAMP:20261212T230945Z
-DTSTART;VALUE=DATE:20261212
-SUMMARY:jpeg Productions - The Martini Hour: Prinston's Christmas Wish
-LOCATION:1651 18th St\, Santa Monica\, CA 90404
-URL:https://www.highwaysperformance.org/events/jpeg-productions-the-martin
- i-hour-prinstons-christmas-wish
-DESCRIPTION:Highways Performance Space · https://www.highwaysperformance.
- org/events/jpeg-productions-the-martini-hour-prinstons-christmas-wish
-END:VEVENT
-BEGIN:VEVENT
-UID:pieter-2026-12-12-brave-sounds-the-ride-with-ben-weber-6d8e4ca60c@art-in-la
-DTSTAMP:20261212T230945Z
-DTSTART:20261212T230000Z
-DTEND:20261213T010000Z
-SUMMARY:Brave Sounds: The Ride with Ben Weber
-LOCATION:Pieter Performance Space\, 2701 North Broadway
-URL:https://pieterpasd.com/programs/brave-sounds-with-ben-weber
-DESCRIPTION:Pieter Performance Space · https://pieterpasd.com/programs/br
- ave-sounds-with-ben-weber\n\nBrave Sounds: The Ride with Ben Weber
-END:VEVENT
-BEGIN:VEVENT
-UID:carpenter_center-2026-12-12-david-benoit-a-tribute-to-charlie-brown-2b4081c81f@art-in-la
-DTSTAMP:20261212T230945Z
-DTSTART:20261213T040000Z
-SUMMARY:David Benoit - A Tribute to Charlie Brown Christmas
-LOCATION:6200 E Atherton St\, Long Beach\, CA 90815
-URL:https://www.carpenterarts.org/event/david-benoit
-DESCRIPTION:Carpenter Performing Arts Center · https://www.carpenterarts.
- org/event/david-benoit
-END:VEVENT
-BEGIN:VEVENT
-UID:cap_ucla-2026-12-12-spellling-91c7d00d91@art-in-la
-DTSTAMP:20261212T230945Z
-DTSTART:20261213T040000Z
-SUMMARY:SPELLLING
-LOCATION:340 Royce Dr\, Los Angeles\, CA 90095
-URL:https://cap.ucla.edu/event/spellling
-DESCRIPTION:CAP UCLA (Royce Hall) · https://cap.ucla.edu/event/spellling\
- n\nThe Unknown Exalted\, live performance at The Nimoy.
-END:VEVENT
-BEGIN:VEVENT
 UID:highways-2026-12-13-nihilist-film-festival-2026-32f4a46bd9@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART;VALUE=DATE:20261213
 SUMMARY:Nihilist Film Festival 2026
 LOCATION:1651 18th St\, Santa Monica\, CA 90404
@@ -128,8 +87,24 @@ DESCRIPTION:Highways Performance Space · https://www.highwaysperformance.
  org/events/nihilist-film-festival-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:colburn-2026-12-13-community-school-winter-honors-recital-c9d1b6cd5d@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20261213T210000Z
+DTEND:20261213T230000Z
+SUMMARY:Community School Winter Honors Recital
+LOCATION:Zipper Hall\, 200 S Grand Ave\, Los Angeles\, CA\, 90012\, United
+  States
+URL:https://colburnschool.edu/calendar/events/community-school-winter-hono
+ rs-recital-5/
+DESCRIPTION:Colburn School · https://colburnschool.edu/calendar/events/co
+ mmunity-school-winter-honors-recital-5/\n\nSelected through a rigorous an
+ d competitive audition process\, top students from the Community School t
+ ake the stage in a recital showcasing solo and chamber music. This perfor
+ mance will be livestreamed.
+END:VEVENT
+BEGIN:VEVENT
 UID:cerritos_center-2026-12-13-a-nostalgic-night-with-macaulay-culkin-f-85e4617bea@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART:20261214T020000Z
 SUMMARY:A Nostalgic Night With Macaulay Culkin Following a Screening of Ho
  me Alone
@@ -139,8 +114,38 @@ DESCRIPTION:Cerritos Center for the Performing Arts · https://www.ticketm
  aster.com/event/0B006536B5814B29
 END:VEVENT
 BEGIN:VEVENT
+UID:grammy_museum-2026-12-14-spotlight-alex-isley-6fd9235721@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20261215T033000Z
+SUMMARY:Spotlight: Alex Isley
+LOCATION:800 W Olympic Blvd\, Los Angeles\, CA 90015
+URL:https://grammymuseum.org/event/spotlight-alex-isley
+DESCRIPTION:GRAMMY Museum · https://grammymuseum.org/event/spotlight-alex
+ -isley
+END:VEVENT
+BEGIN:VEVENT
+UID:broad_stage-2026-12-15-dance-hall-of-fame-ea1256b03a@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART;VALUE=DATE:20261215
+SUMMARY:Dance Hall of Fame
+LOCATION:1310 11th St\, Santa Monica\, CA 90401
+URL:https://broadstage.org/tickets-shows
+DESCRIPTION:The Broad Stage · https://broadstage.org/tickets-shows
+END:VEVENT
+BEGIN:VEVENT
+UID:odyssey_theatre-2026-12-15-the-value-of-names-e65d43ca3c@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261215
+SUMMARY:The Value of Names
+LOCATION:2055 S Sepulveda Blvd\, Los Angeles\, CA 90025
+URL:https://odysseytheatre.com/whats-on/the-value-of-names/
+DESCRIPTION:Odyssey Theatre Ensemble · https://odysseytheatre.com/whats-o
+ n/the-value-of-names/
+END:VEVENT
+BEGIN:VEVENT
 UID:la_phil-2026-12-15-handels-messiah-with-le-concert-dastre-2bde43aada@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART:20261216T030000Z
 SUMMARY:Handel’s Messiah with Le Concert d’Astrée
 LOCATION:111 S Grand Ave\, Los Angeles\, CA 90012
@@ -151,8 +156,53 @@ DESCRIPTION:Los Angeles Philharmonic (Walt Disney Concert Hall) · https:/
  -le-concert-d-astree\n\nColburn Visiting Orchestras
 END:VEVENT
 BEGIN:VEVENT
+UID:grammy_museum-2026-12-15-the-drop-the-power-of-3-3c1d46fe4b@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20261216T033000Z
+SUMMARY:The Drop: The Power of 3 +
+LOCATION:800 W Olympic Blvd\, Los Angeles\, CA 90015
+URL:https://grammymuseum.org/event/the-drop-the-power-of-3
+DESCRIPTION:GRAMMY Museum · https://grammymuseum.org/event/the-drop-the-p
+ ower-of-3
+END:VEVENT
+BEGIN:VEVENT
+UID:colburn-2026-12-16-suzuki-holiday-celebration-0b4ce79bfa@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20261217T020000Z
+DTEND:20261217T040000Z
+SUMMARY:Suzuki Holiday Celebration
+LOCATION:Zipper Hall\, 200 S Grand Ave\, Los Angeles\, CA\, 90012\, United
+  States
+URL:https://colburnschool.edu/calendar/events/suzuki-holiday-celebration-6
+ /
+DESCRIPTION:Colburn School · https://colburnschool.edu/calendar/events/su
+ zuki-holiday-celebration-6/\n\nJoin the Community School’s Suzuki violi
+ n and cello students\, who will perform a festive program of holiday favo
+ rites and other selections. This performance will be livestreamed.
+END:VEVENT
+BEGIN:VEVENT
+UID:grammy_museum-2026-12-16-a-new-york-evening-with-sara-bareilles-95a44f7f35@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20261217T033000Z
+SUMMARY:A New York Evening with Sara Bareilles
+LOCATION:800 W Olympic Blvd\, Los Angeles\, CA 90015
+URL:https://grammymuseum.org/event/a-new-york-evening-with-sara-bareilles
+DESCRIPTION:GRAMMY Museum · https://grammymuseum.org/event/a-new-york-eve
+ ning-with-sara-bareilles
+END:VEVENT
+BEGIN:VEVENT
+UID:grammy_museum-2026-12-16-an-evening-with-jeff-ross-dc616ae5f5@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20261217T033000Z
+SUMMARY:An Evening with Jeff Ross
+LOCATION:800 W Olympic Blvd\, Los Angeles\, CA 90015
+URL:https://grammymuseum.org/event/an-evening-with-jeff-ross
+DESCRIPTION:GRAMMY Museum · https://grammymuseum.org/event/an-evening-wit
+ h-jeff-ross
+END:VEVENT
+BEGIN:VEVENT
 UID:la_phil-2026-12-16-chanticleer-6d0894a381@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART:20261217T040000Z
 SUMMARY:Chanticleer
 LOCATION:111 S Grand Ave\, Los Angeles\, CA 90012
@@ -163,7 +213,7 @@ DESCRIPTION:Los Angeles Philharmonic (Walt Disney Concert Hall) · https:/
 END:VEVENT
 BEGIN:VEVENT
 UID:cerritos_center-2026-12-16-home-for-the-holidays-2a4de6cec2@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART:20261217T040000Z
 SUMMARY:Home for the Holidays
 LOCATION:18000 Park Plaza Dr\, Cerritos\, CA 90703
@@ -172,8 +222,29 @@ DESCRIPTION:Cerritos Center for the Performing Arts · https://www.ticketm
  aster.com/event/0B006497EE078A20
 END:VEVENT
 BEGIN:VEVENT
+UID:the_wallis-2026-12-17-contratiempo-azcar-6f26d3a0a6@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261219
+SUMMARY:CONTRA-TIEMPO: ¡azúcar!
+LOCATION:9390 N Santa Monica Blvd\, Beverly Hills\, CA 90210
+URL:https://thewallis.org/show-details/contra-tiempo-azucar
+DESCRIPTION:The Wallis · https://thewallis.org/show-details/contra-tiempo
+ -azucar
+END:VEVENT
+BEGIN:VEVENT
+UID:grammy_museum-2026-12-17-the-drop-mickey-guyton-e1ea1fba42@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20261218T033000Z
+SUMMARY:The Drop: Mickey Guyton +
+LOCATION:800 W Olympic Blvd\, Los Angeles\, CA 90015
+URL:https://grammymuseum.org/event/the-drop-mickey-guyton
+DESCRIPTION:GRAMMY Museum · https://grammymuseum.org/event/the-drop-micke
+ y-guyton
+END:VEVENT
+BEGIN:VEVENT
 UID:la_phil-2026-12-18-celebrating-christmas-with-handel-vivald-b4c148ff18@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261220
 SUMMARY:Celebrating Christmas with Handel & Vivaldi
@@ -185,8 +256,36 @@ DESCRIPTION:Los Angeles Philharmonic (Walt Disney Concert Hall) · https:/
  s-with-handel-and-vivaldi
 END:VEVENT
 BEGIN:VEVENT
+UID:grand_annex-2026-12-18-saigon-oi-cafe-038-grand-vision-present-82e44bc721@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20261219T010000Z
+DTEND:20261219T050000Z
+SUMMARY:Saigon Oi Cafe & Grand Vision present Mahjong Night
+LOCATION:434 W 6th St\, San Pedro\, CA 90731
+URL:https://grandvision.org/event/saigon-oi-cafe-grand-vision-present-mahj
+ ong-night-2/
+DESCRIPTION:The Grand Annex · https://grandvision.org/event/saigon-oi-caf
+ e-grand-vision-present-mahjong-night-2/\n\nGrand Vision is proud to annou
+ nce a special collaboration with our neighbor Saigon Oi Cafe: Mahjong Nig
+ ht at the Grand Annex! Learn\, play and eat! 6 PM Mahjong Lesson Taught b
+ y Janet Li 7 PM Open Play (Mahjong sets provided) Your Ticket Includes: D
+ inner from Saigon Oi Cafe (appetizer\, entree and drink) Mahjong lesson f
+ rom Janet Li Open play with provided Mahjong tiles The evening also inclu
+ des mus
+END:VEVENT
+BEGIN:VEVENT
+UID:the_soraya-2026-12-18-nochebuena-a-christmas-spectacular-with-b8a6295c37@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20261219T030000Z
+SUMMARY:Nochebuena: A Christmas Spectacular with Special Guest Aida Cuevas
+  Featuring Ballet Folklórico de Los Ángeles and Mariachi Pueblo Viejo
+LOCATION:18111 Nordhoff St\, Northridge\, CA 91330
+URL:https://thesoraya.org/en/whats-on-search/
+DESCRIPTION:The Soraya · https://thesoraya.org/en/whats-on-search/
+END:VEVENT
+BEGIN:VEVENT
 UID:cerritos_center-2026-12-18-dave-koz-christmas-tour-2026-eb6b08c72d@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART:20261219T040000Z
 SUMMARY:Dave Koz Christmas Tour 2026
 LOCATION:18000 Park Plaza Dr\, Cerritos\, CA 90703
@@ -195,8 +294,17 @@ DESCRIPTION:Cerritos Center for the Performing Arts · https://www.ticketm
  aster.com/explore/dave-koz-christmas-tour-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:broad_stage-2026-12-19-the-hot-sardines-holiday-stomp-78f36b3494@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART;VALUE=DATE:20261219
+SUMMARY:The Hot Sardines: Holiday Stomp!
+LOCATION:1310 11th St\, Santa Monica\, CA 90401
+URL:https://broadstage.org/tickets-shows
+DESCRIPTION:The Broad Stage · https://broadstage.org/tickets-shows
+END:VEVENT
+BEGIN:VEVENT
 UID:highways-2026-12-19-vow-the-la-sisters-of-perpetual-indulgen-71e4d637fc@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART;VALUE=DATE:20261219
 SUMMARY:VOW: The L.A. Sisters of Perpetual Indulgence’s Profession Ritua
  l & Holy Fundraiser for Highways
@@ -209,7 +317,7 @@ DESCRIPTION:Highways Performance Space · https://www.highwaysperformance.
 END:VEVENT
 BEGIN:VEVENT
 UID:la_phil-2026-12-19-holiday-singalong-1cf07f4b5d@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART:20261219T193000Z
 SUMMARY:Holiday Sing-Along
 LOCATION:111 S Grand Ave\, Los Angeles\, CA 90012
@@ -220,8 +328,30 @@ DESCRIPTION:Los Angeles Philharmonic (Walt Disney Concert Hall) · https:/
  026
 END:VEVENT
 BEGIN:VEVENT
+UID:grammy_museum-2026-12-20-a-christmas-crafternoon-inspired-by-oliv-2d891360e0@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART;VALUE=DATE:20261220
+SUMMARY:A Christmas Crafternoon: Inspired by Olivia Rodrigo
+LOCATION:800 W Olympic Blvd\, Los Angeles\, CA 90015
+URL:https://grammymuseum.org/event/a-christmas-crafternoon-inspired-by-oli
+ via-rodrigo
+DESCRIPTION:GRAMMY Museum · https://grammymuseum.org/event/a-christmas-cr
+ afternoon-inspired-by-olivia-rodrigo
+END:VEVENT
+BEGIN:VEVENT
+UID:the_wallis-2026-12-20-los-angeles-chamber-orchestra-bach-the-c-70498a3bf6@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART;VALUE=DATE:20261220
+SUMMARY:Los Angeles Chamber Orchestra: Bach: The Christmas Oratorio
+LOCATION:9390 N Santa Monica Blvd\, Beverly Hills\, CA 90210
+URL:https://thewallis.org/show-details/los-angeles-chamber-orchestra-bach-
+ the-christmas-oratorio
+DESCRIPTION:The Wallis · https://thewallis.org/show-details/los-angeles-c
+ hamber-orchestra-bach-the-christmas-oratorio
+END:VEVENT
+BEGIN:VEVENT
 UID:la_phil-2026-12-31-a-yacht-rock-nye-with-christopher-cross-3fb43f506a@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART:20270101T030000Z
 SUMMARY:A Yacht Rock NYE with Christopher Cross
 LOCATION:111 S Grand Ave\, Los Angeles\, CA 90012
@@ -232,8 +362,26 @@ DESCRIPTION:Los Angeles Philharmonic (Walt Disney Concert Hall) · https:/
  h-christopher-cross
 END:VEVENT
 BEGIN:VEVENT
+UID:grand_annex-2026-12-31-sold-out-andy-038-renee-038-hard-rain-ne-387efa6ee0@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270101T043000Z
+DTEND:20270101T043000Z
+SUMMARY:SOLD OUT Andy & Renee & Hard Rain New Year’s Party
+LOCATION:434 W 6th St\, San Pedro\, CA 90731
+URL:https://grandvision.org/event/new-years-party-andy-renee-hard-rain-202
+ 6/
+DESCRIPTION:The Grand Annex · https://grandvision.org/event/new-years-par
+ ty-andy-renee-hard-rain-2026/\n\n[et_pb_section fb_built=”1″ _builder
+ _version=”4.27.4″ custom_margin=”0px|0px|0px|0px|false|false” cus
+ tom_padding=”0px|0px|0px|0px|false|false” da_disable_devices=”off|o
+ ff|off” global_colors_info=”{}” da_is_popup=”off” da_exit_inten
+ t=”off” da_has_close=”on” da_alt_close=”off” da_dark_close=
+ ”off” da_not_modal=”on” da_is_singular=”off” da_with_loader=
+ ”off” da_has_shadow=”on”][et_pb_row _builder_versi
+END:VEVENT
+BEGIN:VEVENT
 UID:cerritos_center-2027-01-02-smokey-robinson-legacy-of-love-tour-0383778685@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART:20270103T040000Z
 SUMMARY:Smokey Robinson Legacy of Love Tour
 LOCATION:18000 Park Plaza Dr\, Cerritos\, CA 90703
@@ -242,8 +390,39 @@ DESCRIPTION:Cerritos Center for the Performing Arts · https://www.ticketm
  aster.com/event/0B0064FCAAE33926
 END:VEVENT
 BEGIN:VEVENT
+UID:grammy_museum-2027-01-05-an-evening-with-charley-crockett-89c1a0cad3@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270106T033000Z
+SUMMARY:An Evening with Charley Crockett +
+LOCATION:800 W Olympic Blvd\, Los Angeles\, CA 90015
+URL:https://grammymuseum.org/event/an-evening-with-charley-crockett
+DESCRIPTION:GRAMMY Museum · https://grammymuseum.org/event/an-evening-wit
+ h-charley-crockett
+END:VEVENT
+BEGIN:VEVENT
+UID:grammy_museum-2027-01-06-a-new-york-evening-celebrating-the-music-0d7b114c58@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270107T020000Z
+SUMMARY:A New York Evening Celebrating the Music of CHESS
+LOCATION:800 W Olympic Blvd\, Los Angeles\, CA 90015
+URL:https://grammymuseum.org/event/a-new-york-evening-celebrating-the-musi
+ c-of-chess
+DESCRIPTION:GRAMMY Museum · https://grammymuseum.org/event/a-new-york-eve
+ ning-celebrating-the-music-of-chess
+END:VEVENT
+BEGIN:VEVENT
+UID:grammy_museum-2027-01-07-reel-to-reel-gunna-910b8443d3@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270108T030000Z
+SUMMARY:Reel to Reel: Gunna +
+LOCATION:800 W Olympic Blvd\, Los Angeles\, CA 90015
+URL:https://grammymuseum.org/event/reel-to-reel-gunna
+DESCRIPTION:GRAMMY Museum · https://grammymuseum.org/event/reel-to-reel-g
+ unna
+END:VEVENT
+BEGIN:VEVENT
 UID:la_phil-2027-01-08-daniel-harding-leads-strauss-be8cdb548b@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270110
 SUMMARY:Daniel Harding Leads Strauss
@@ -255,19 +434,57 @@ DESCRIPTION:Los Angeles Philharmonic (Walt Disney Concert Hall) · https:/
  -strauss
 END:VEVENT
 BEGIN:VEVENT
+UID:the_wallis-2027-01-08-rita-rudner-75aef4edf5@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART;VALUE=DATE:20270108
+SUMMARY:Rita Rudner
+LOCATION:9390 N Santa Monica Blvd\, Beverly Hills\, CA 90210
+URL:https://thewallis.org/show-details/rita-rudner
+DESCRIPTION:The Wallis · https://thewallis.org/show-details/rita-rudner
+END:VEVENT
+BEGIN:VEVENT
 UID:cap_ucla-2027-01-08-pussy-king-of-the-pirates-5bf36b5c62@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART:20270109T040000Z
 SUMMARY:Pussy\, King of the Pirates
 LOCATION:340 Royce Dr\, Los Angeles\, CA 90095
 URL:https://cap.ucla.edu/event/pussy-king-pirates
 DESCRIPTION:CAP UCLA (Royce Hall) · https://cap.ucla.edu/event/pussy-king
- -pirates\n\nWritten by Kathy Acker and the Mekons\, live performance at T
- he Nimoy.
+ -pirates\n\nWritten by Kathy Acker and the Mekons.
+END:VEVENT
+BEGIN:VEVENT
+UID:odyssey_theatre-2027-01-09-music-at-the-odyssey-greenwich-village-a-8d7f4954cc@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Music at the Odyssey – Greenwich Village and the 60s
+LOCATION:2055 S Sepulveda Blvd\, Los Angeles\, CA 90025
+URL:https://odysseytheatre.com/whats-on/music-at-the-odyssey-greenwich-vil
+ lage-and-the-60s-2/
+DESCRIPTION:Odyssey Theatre Ensemble · https://odysseytheatre.com/whats-o
+ n/music-at-the-odyssey-greenwich-village-and-the-60s-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:colburn-2027-01-09-early-childhood-open-house-fca61c8b0f@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270109T190000Z
+DTEND:20270109T210000Z
+SUMMARY:Early Childhood Open House
+LOCATION:Colburn School Campus\, 200 S Grand Ave\, Los Angeles\, CA\, 9001
+ 2\, United States
+URL:https://colburnschool.edu/calendar/events/early-childhood-open-house-2
+ /
+DESCRIPTION:Colburn School · https://colburnschool.edu/calendar/events/ea
+ rly-childhood-open-house-2/\n\nCome and explore the Early Childhood Music
+  Program at the Colburn Community School of Performing Arts! Our sequenti
+ al curriculum helps support key developmental milestones in children ages
+  7 months to 6 years while instilling them with a love of music\, dance\,
+  singing\, and more. Take a sample class\, meet faculty and the Early Chi
+ ldhood Department Chair\, Dr. Nita Baxani\, and attend an orientation at
 END:VEVENT
 BEGIN:VEVENT
 UID:la_phil-2027-01-09-saintsans-the-carnival-of-the-animals-7ba2902822@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART:20270109T190000Z
 SUMMARY:Saint-Saëns & The Carnival of the Animals
 LOCATION:111 S Grand Ave\, Los Angeles\, CA 90012
@@ -278,8 +495,34 @@ DESCRIPTION:Los Angeles Philharmonic (Walt Disney Concert Hall) · https:/
  carnival-of-the-animals
 END:VEVENT
 BEGIN:VEVENT
+UID:colburn-2027-01-09-laco-presents-pulse-precision-b948ba1503@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270110T033000Z
+DTEND:20270110T050000Z
+SUMMARY:LACO Presents: Pulse & Precision
+LOCATION:200 S Grand Ave\, Los Angeles\, CA 90012
+URL:https://colburnschool.edu/calendar/events/laco-presents-pulse-precisio
+ n/
+DESCRIPTION:Colburn School · https://colburnschool.edu/calendar/events/la
+ co-presents-pulse-precision/\n\nMusic from Spain\, Brazil\, and Argentina
+  unfolds with a strong sense of rhythm\, gesture\, and place\, moving bet
+ ween folkloric roots and modernist edge\, where dance forms and lyrical w
+ riting sit side by side.
+END:VEVENT
+BEGIN:VEVENT
+UID:the_wallis-2027-01-10-los-angeles-chamber-orchestra-pulse-prec-da1c815448@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART;VALUE=DATE:20270110
+SUMMARY:Los Angeles Chamber Orchestra: Pulse & Precision
+LOCATION:9390 N Santa Monica Blvd\, Beverly Hills\, CA 90210
+URL:https://thewallis.org/show-details/los-angeles-chamber-orchestra-pulse
+ -precision
+DESCRIPTION:The Wallis · https://thewallis.org/show-details/los-angeles-c
+ hamber-orchestra-pulse-precision
+END:VEVENT
+BEGIN:VEVENT
 UID:la_phil-2027-01-10-michael-hey-958d8a22a1@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART:20270111T033000Z
 SUMMARY:Michael Hey
 LOCATION:111 S Grand Ave\, Los Angeles\, CA 90012
@@ -290,8 +533,28 @@ DESCRIPTION:Los Angeles Philharmonic (Walt Disney Concert Hall) · https:/
   Recital
 END:VEVENT
 BEGIN:VEVENT
+UID:the_wallis-2027-01-11-screening-the-audience-f33d9ac71b@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART;VALUE=DATE:20270111
+SUMMARY:Screening: The Audience
+LOCATION:9390 N Santa Monica Blvd\, Beverly Hills\, CA 90210
+URL:https://thewallis.org/show-details/screening-the-audience
+DESCRIPTION:The Wallis · https://thewallis.org/show-details/screening-the
+ -audience
+END:VEVENT
+BEGIN:VEVENT
+UID:grammy_museum-2027-01-12-an-evening-with-edgar-barrera-7f919deacc@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270113T033000Z
+SUMMARY:An Evening with Edgar Barrera +
+LOCATION:800 W Olympic Blvd\, Los Angeles\, CA 90015
+URL:https://grammymuseum.org/event/an-evening-with-edgar-barrera
+DESCRIPTION:GRAMMY Museum · https://grammymuseum.org/event/an-evening-wit
+ h-edgar-barrera
+END:VEVENT
+BEGIN:VEVENT
 UID:la_phil-2027-01-12-mozart-beethoven-schubert-e347fd2d4c@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART:20270113T040000Z
 SUMMARY:Mozart\, Beethoven & Schubert
 LOCATION:111 S Grand Ave\, Los Angeles\, CA 90012
@@ -304,7 +567,7 @@ DESCRIPTION:Los Angeles Philharmonic (Walt Disney Concert Hall) · https:/
 END:VEVENT
 BEGIN:VEVENT
 UID:la_phil-2027-01-14-the-emperor-concerto-and-symphony-no-4-64964eabaf@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270117
 SUMMARY:The “Emperor” Concerto and Symphony No. 4
@@ -316,19 +579,54 @@ DESCRIPTION:Los Angeles Philharmonic (Walt Disney Concert Hall) · https:/
  -emperor-concerto-and-symphony-no-4
 END:VEVENT
 BEGIN:VEVENT
-UID:cap_ucla-2027-01-15-design-sharing-jennifer-koh-and-vijay-iy-c04cb33234@art-in-la
-DTSTAMP:20261212T230945Z
-DTSTART:20270115T184500Z
-SUMMARY:Design Sharing: Jennifer Koh and Vijay Iyer
+UID:colburn-2027-01-14-camerata-pacifica-presents-beethoven-sho-7ca16481ca@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270115T040000Z
+DTEND:20270115T053000Z
+SUMMARY:Camerata Pacifica Presents Beethoven & Shostakovich
+LOCATION:200 S Grand Ave\, Los Angeles\, CA 90012
+URL:https://colburnschool.edu/calendar/events/camerata-pacifica-beethoven-
+ shostakovich/
+DESCRIPTION:Colburn School · https://colburnschool.edu/calendar/events/ca
+ merata-pacifica-beethoven-shostakovich/\n\nCamerata Pacifica — High Def
+ inition Chamber Music at Zipper Hall
+END:VEVENT
+BEGIN:VEVENT
+UID:cap_ucla-2027-01-15-jennifer-koh-violin-e76d951dba@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:JENNIFER KOH\, violin
 LOCATION:340 Royce Dr\, Los Angeles\, CA 90095
 URL:https://cap.ucla.edu/event/design-sharing-jennifer-koh-and-vijay-iyer
 DESCRIPTION:CAP UCLA (Royce Hall) · https://cap.ucla.edu/event/design-sha
- ring-jennifer-koh-and-vijay-iyer\n\nSchool matinee performance for grades
-  6-12 at The Nimoy.
+ ring-jennifer-koh-and-vijay-iyer\n\nSchool Matinee Performance Grades 6-1
+ 2.
+END:VEVENT
+BEGIN:VEVENT
+UID:odyssey_theatre-2027-01-16-dance-at-the-odyssey-61ed365614@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270227
+SUMMARY:Dance at the Odyssey
+LOCATION:2055 S Sepulveda Blvd\, Los Angeles\, CA 90025
+URL:https://odysseytheatre.com/whats-on/dance-at-the-odyssey-2027/
+DESCRIPTION:Odyssey Theatre Ensemble · https://odysseytheatre.com/whats-o
+ n/dance-at-the-odyssey-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:the_wallis-2027-01-16-scott-dunn-orchestra-the-eighties-3ed1e90474@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART;VALUE=DATE:20270116
+SUMMARY:Scott Dunn Orchestra: The Eighties
+LOCATION:9390 N Santa Monica Blvd\, Beverly Hills\, CA 90210
+URL:https://thewallis.org/show-details/scott-dunn-orchestra-the-eighties
+DESCRIPTION:The Wallis · https://thewallis.org/show-details/scott-dunn-or
+ chestra-the-eighties
 END:VEVENT
 BEGIN:VEVENT
 UID:la_phil-2027-01-16-saintsans-the-carnival-of-the-animals-107d7fff58@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART:20270116T190000Z
 SUMMARY:Saint-Saëns & The Carnival of the Animals
 LOCATION:111 S Grand Ave\, Los Angeles\, CA 90012
@@ -339,18 +637,42 @@ DESCRIPTION:Los Angeles Philharmonic (Walt Disney Concert Hall) · https:/
  carnival-of-the-animals
 END:VEVENT
 BEGIN:VEVENT
-UID:cap_ucla-2027-01-16-jennifer-koh-and-vijay-iyer-936fb8ed35@art-in-la
-DTSTAMP:20261212T230945Z
-DTSTART:20270117T040000Z
-SUMMARY:Jennifer Koh and Vijay Iyer
-LOCATION:340 Royce Dr\, Los Angeles\, CA 90095
-URL:https://cap.ucla.edu/event/jennifer-koh-and-vijay-iyer
-DESCRIPTION:CAP UCLA (Royce Hall) · https://cap.ucla.edu/event/jennifer-k
- oh-and-vijay-iyer\n\nMusic from Scenes of Living and Dying at The Nimoy.
+UID:colburn-2027-01-16-dance-camera-west-2027-opening-night-la-a6b93d217c@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270117T030000Z
+DTEND:20270117T050000Z
+SUMMARY:Dance Camera West 2027 Opening Night: LA POPS UP
+LOCATION:Zipper Hall\, 200 S Grand Ave\, Los Angeles\, CA\, 90012\, United
+  States
+URL:https://colburnschool.edu/calendar/events/la-pops-up/
+DESCRIPTION:Colburn School · https://colburnschool.edu/calendar/events/la
+ -pops-up/\n\nSpearheaded by Kitty McNamee and Kelly Hargreaves of Dance C
+ amera West\, and co-curated by Colburn’s Janie Taylor\, the program fea
+ tures nine captivating short films by LA creators\, paired with the world
+ -premiere of the first-ever film adaptation of Martha Graham’s Lamentat
+ ion Variations\, produced through DCW's Visibility program\, directed by 
+ Kitty McNamee and featuring choreography by Nina McNeely 
+END:VEVENT
+BEGIN:VEVENT
+UID:colburn-2027-01-17-faculty-recital-fiato-quartet-and-micah-2801241489@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270117T200000Z
+DTEND:20270117T220000Z
+SUMMARY:Faculty Recital: Fiato Quartet and Micah Yui\, Piano
+LOCATION:Thayer Hall\, 200 S Grand Ave\, Los Angeles\, CA\, 90012\, United
+  States
+URL:https://colburnschool.edu/calendar/events/faculty-recital-fiato-quarte
+ t-and-micah-yui-piano-2/
+DESCRIPTION:Colburn School · https://colburnschool.edu/calendar/events/fa
+ culty-recital-fiato-quartet-and-micah-yui-piano-2/\n\nDiscover the creati
+ ve spirit of Colburn through performances programed by our distinguished 
+ faculty. This concert of quartet and quintet works boasts a roster of all
+  female composers: Fanny Mendelssohn Hensel\, Caroline Shaw\, and Amy Bea
+ ch.
 END:VEVENT
 BEGIN:VEVENT
 UID:la_phil-2027-01-17-gil-shaham-akira-eguchi-435a4f44f2@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART:20270118T033000Z
 SUMMARY:Gil Shaham Akira Eguchi
 LOCATION:111 S Grand Ave\, Los Angeles\, CA 90012
@@ -361,8 +683,27 @@ DESCRIPTION:Los Angeles Philharmonic (Walt Disney Concert Hall) · https:/
  chi\n\nColburn Celebrity Recital
 END:VEVENT
 BEGIN:VEVENT
+UID:colburn-2027-01-20-chamber-music-society-of-lincoln-center-4e59beac8a@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270121T030000Z
+DTEND:20270121T050000Z
+SUMMARY:Chamber Music Society of Lincoln Center: Masters of the Piano Quar
+ tet
+LOCATION:Zipper Hall\, 200 S Grand Ave\, Los Angeles\, CA\, 90012\, United
+  States
+URL:https://colburnschool.edu/calendar/events/chamber-music-society-of-lin
+ coln-center-masters-of-the-piano-quartet/
+DESCRIPTION:Colburn School · https://colburnschool.edu/calendar/events/ch
+ amber-music-society-of-lincoln-center-masters-of-the-piano-quartet/\n\nTh
+ is program of landmark piano quartets hails from the Romantic era: Schuma
+ nn contributing the first great piano quartet of the 19th century\; Brahm
+ s stoking the fire to create new heights of passion\; and the young Gusta
+ v Mahler dipping his toe into the chamber music genre only once with this
+  surprisingly powerful single-movement work.
+END:VEVENT
+BEGIN:VEVENT
 UID:la_phil-2027-01-21-mitsuko-uchida-esapekka-salonen-615c9d3c81@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270124
 SUMMARY:Mitsuko Uchida & Esa-Pekka Salonen
@@ -374,18 +715,27 @@ DESCRIPTION:Los Angeles Philharmonic (Walt Disney Concert Hall) · https:/
  sa-pekka-salonen
 END:VEVENT
 BEGIN:VEVENT
+UID:broad_stage-2027-01-22-keyon-harrold-bb88798c9b@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART;VALUE=DATE:20270122
+SUMMARY:Keyon Harrold
+LOCATION:1310 11th St\, Santa Monica\, CA 90401
+URL:https://broadstage.org/tickets-shows
+DESCRIPTION:The Broad Stage · https://broadstage.org/tickets-shows
+END:VEVENT
+BEGIN:VEVENT
 UID:cap_ucla-2027-01-22-cuervo-d25c30ce99@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART:20270123T040000Z
 SUMMARY:Cuervo
 LOCATION:340 Royce Dr\, Los Angeles\, CA 90095
 URL:https://cap.ucla.edu/event/cuervo
 DESCRIPTION:CAP UCLA (Royce Hall) · https://cap.ucla.edu/event/cuervo\n\n
- La Comète Films and Théâtre Aleph live performance at The Nimoy.
+ La Comète Films and Théâtre Aleph.
 END:VEVENT
 BEGIN:VEVENT
 UID:carpenter_center-2027-01-22-how-to-survive-menopause-38cf158269@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART:20270123T040000Z
 SUMMARY:How to Survive Menopause
 LOCATION:6200 E Atherton St\, Long Beach\, CA 90815
@@ -394,8 +744,37 @@ DESCRIPTION:Carpenter Performing Arts Center · https://www.carpenterarts.
  org/event/samantha-bee
 END:VEVENT
 BEGIN:VEVENT
+UID:broad_stage-2027-01-23-brian-stokes-mitchell-9e7d090130@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART;VALUE=DATE:20270123
+SUMMARY:Brian Stokes Mitchell
+LOCATION:1310 11th St\, Santa Monica\, CA 90401
+URL:https://broadstage.org/tickets-shows
+DESCRIPTION:The Broad Stage · https://broadstage.org/tickets-shows
+END:VEVENT
+BEGIN:VEVENT
+UID:the_wallis-2027-01-23-family-fest-lunar-new-year-f7586814a2@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART;VALUE=DATE:20270123
+SUMMARY:Family Fest | Lunar New Year
+LOCATION:9390 N Santa Monica Blvd\, Beverly Hills\, CA 90210
+URL:https://thewallis.org/show-details/family-fest-lunar-new-year-2027
+DESCRIPTION:The Wallis · https://thewallis.org/show-details/family-fest-l
+ unar-new-year-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:the_soraya-2027-01-23-national-symphony-orchestra-of-ukraine-v-ca736e08e2@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270124T040000Z
+SUMMARY:National Symphony Orchestra of Ukraine Volodymyr Sirenko\, artisti
+ c director and chief conductor Antonii Baryshevskyi\, piano
+LOCATION:18111 Nordhoff St\, Northridge\, CA 91330
+URL:https://thesoraya.org/en/whats-on-search/
+DESCRIPTION:The Soraya · https://thesoraya.org/en/whats-on-search/
+END:VEVENT
+BEGIN:VEVENT
 UID:carpenter_center-2027-01-24-splintered-sunlight-a-tribute-to-the-gra-f177e01543@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART:20270124T230000Z
 SUMMARY:Splintered Sunlight: A Tribute to the Grateful Dead
 LOCATION:6200 E Atherton St\, Long Beach\, CA 90815
@@ -404,8 +783,24 @@ DESCRIPTION:Carpenter Performing Arts Center · https://www.carpenterarts.
  org/event/splintered-sunlight
 END:VEVENT
 BEGIN:VEVENT
+UID:colburn-2027-01-24-winter-musical-theatre-performance-8c4e55e182@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270125T010000Z
+DTEND:20270125T020000Z
+SUMMARY:Winter Musical Theatre Performance
+LOCATION:Zipper Hall\, 200 S Grand Ave\, Los Angeles\, CA\, 90012\, United
+  States
+URL:https://colburnschool.edu/calendar/events/winter-musical-theatre-perfo
+ rmance/
+DESCRIPTION:Colburn School · https://colburnschool.edu/calendar/events/wi
+ nter-musical-theatre-performance/\n\nColburn’s Musical Theatre students
+  have been singing\, dancing and acting their way through beloved musical
+ s while also deepening skills in solos and duets from the musical theatre
+  cannon. See the product of their hard work and talent!
+END:VEVENT
+BEGIN:VEVENT
 UID:la_phil-2027-01-26-a-day-in-the-life-07e21368ef@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART:20270127T040000Z
 SUMMARY:A Day in the Life
 LOCATION:111 S Grand Ave\, Los Angeles\, CA 90012
@@ -417,7 +812,7 @@ DESCRIPTION:Los Angeles Philharmonic (Walt Disney Concert Hall) · https:/
 END:VEVENT
 BEGIN:VEVENT
 UID:la_phil-2027-01-27-kodo-112423db4a@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART:20270128T040000Z
 SUMMARY:KODO
 LOCATION:111 S Grand Ave\, Los Angeles\, CA 90012
@@ -427,8 +822,28 @@ DESCRIPTION:Los Angeles Philharmonic (Walt Disney Concert Hall) · https:/
  s
 END:VEVENT
 BEGIN:VEVENT
+UID:broad_stage-2027-01-29-a-night-of-comedy-and-music-with-michael-434abb3d35@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART;VALUE=DATE:20270129
+SUMMARY:A Night of Comedy and Music with Michael Winslow
+LOCATION:1310 11th St\, Santa Monica\, CA 90401
+URL:https://broadstage.org/tickets-shows
+DESCRIPTION:The Broad Stage · https://broadstage.org/tickets-shows
+END:VEVENT
+BEGIN:VEVENT
+UID:the_wallis-2027-01-29-passing-the-crown-celebrating-the-queens-33fb76e844@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART;VALUE=DATE:20270129
+SUMMARY:Passing The Crown: Celebrating The Queens Of Hip Hop
+LOCATION:9390 N Santa Monica Blvd\, Beverly Hills\, CA 90210
+URL:https://thewallis.org/show-details/passing-the-crown-celebrating-the-q
+ ueens-of-hip-hop
+DESCRIPTION:The Wallis · https://thewallis.org/show-details/passing-the-c
+ rown-celebrating-the-queens-of-hip-hop
+END:VEVENT
+BEGIN:VEVENT
 UID:la_phil-2027-01-29-salonen-leads-smith-sibelius-9f3a612367@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270131
 SUMMARY:Salonen Leads Smith & Sibelius
@@ -440,8 +855,60 @@ DESCRIPTION:Los Angeles Philharmonic (Walt Disney Concert Hall) · https:/
  and-sibelius
 END:VEVENT
 BEGIN:VEVENT
+UID:broad_stage-2027-01-30-perla-batalla-in-concert-404958efe9@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART;VALUE=DATE:20270130
+SUMMARY:Perla Batalla in Concert
+LOCATION:1310 11th St\, Santa Monica\, CA 90401
+URL:https://broadstage.org/tickets-shows
+DESCRIPTION:The Broad Stage · https://broadstage.org/tickets-shows
+END:VEVENT
+BEGIN:VEVENT
+UID:the_soraya-2027-01-30-ballet-folklrico-de-mxico-de-amalia-hern-ce51225203@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270130T230000Z
+SUMMARY:Ballet Folklórico de México de Amalia Hernández
+LOCATION:18111 Nordhoff St\, Northridge\, CA 91330
+URL:https://thesoraya.org/en/whats-on-search/
+DESCRIPTION:The Soraya · https://thesoraya.org/en/whats-on-search/
+END:VEVENT
+BEGIN:VEVENT
+UID:colburn-2027-01-30-community-school-winter-string-concert-17a02f0758@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270131T030000Z
+DTEND:20270131T050000Z
+SUMMARY:Community School Winter String Concert
+LOCATION:Zipper Hall\, 200 S Grand Ave\, Los Angeles\, CA\, 90012\, United
+  States
+URL:https://colburnschool.edu/calendar/events/community-school-winter-stri
+ ng-concert-6/
+DESCRIPTION:Colburn School · https://colburnschool.edu/calendar/events/co
+ mmunity-school-winter-string-concert-6/\n\nJoin the Community School’s 
+ Cello Choir\, Cello Ensemble\, Violin Ensemble\, String Ensemble\, and St
+ ring Orchestra for their annual spring performance.
+END:VEVENT
+BEGIN:VEVENT
+UID:colburn-2027-01-30-expressive-soundscapes-shostakovichs-sym-c1802f1f3a@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270131T030000Z
+DTEND:20270131T050000Z
+SUMMARY:Expressive Soundscapes: Shostakovich’s Symphony No. 10
+LOCATION:Ambassador Auditorium\, 131 S St John Ave\, Pasadena\, CA\, 91105
+ \, United States
+URL:https://colburnschool.edu/calendar/events/expressive-soundscapes-shost
+ akovichs-symphony-no-10/
+DESCRIPTION:Colburn School · https://colburnschool.edu/calendar/events/ex
+ pressive-soundscapes-shostakovichs-symphony-no-10/\n\nThis emotionally ch
+ arged concert begins with the jubilant melodies and exhilarating orchestr
+ ation of Mozart’s The Marriage of Figaro Overture. The mood then turns 
+ wistful and richly Romantic in a rarely performed violin concerto by Miec
+ zysław Karłowicz. The tone shifts for a final time as Shostakovich’s 
+ poignant 10th Symphony brims with turmoil and tension until its propulsiv
+ e conclusion.
+END:VEVENT
+BEGIN:VEVENT
 UID:carpenter_center-2027-01-30-an-evening-with-adam-kinzinger-fa5328fbe5@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART:20270131T040000Z
 SUMMARY:An Evening with Adam Kinzinger
 LOCATION:6200 E Atherton St\, Long Beach\, CA 90815
@@ -450,8 +917,28 @@ DESCRIPTION:Carpenter Performing Arts Center · https://www.carpenterarts.
  org/event/adam-kinzinger
 END:VEVENT
 BEGIN:VEVENT
+UID:broad_stage-2027-01-31-delirium-musicum-e4dbf76ea5@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART;VALUE=DATE:20270131
+SUMMARY:Delirium Musicum
+LOCATION:1310 11th St\, Santa Monica\, CA 90401
+URL:https://broadstage.org/tickets-shows
+DESCRIPTION:The Broad Stage · https://broadstage.org/tickets-shows
+END:VEVENT
+BEGIN:VEVENT
+UID:cap_ucla-2027-01-31-kronos-quartet-c45a65851a@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Kronos Quartet
+LOCATION:340 Royce Dr\, Los Angeles\, CA 90095
+URL:https://cap.ucla.edu/event/design-sharing-kronos-quartet
+DESCRIPTION:CAP UCLA (Royce Hall) · https://cap.ucla.edu/event/design-sha
+ ring-kronos-quartet\n\nSchool Matinee Performance Grades 4-8.
+END:VEVENT
+BEGIN:VEVENT
 UID:pieter-2027-01-31-intro-to-tango-with-jennifer-borcea-gabr-d538481ffb@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART:20270131T210000Z
 DTEND:20270131T230000Z
 SUMMARY:Intro To Tango with Jennifer Borcea & Gabriel Magni
@@ -463,18 +950,20 @@ DESCRIPTION:Pieter Performance Space · https://pieterpasd.com/programs/in
  ith Jennifer Borcea & Gabriel Magni
 END:VEVENT
 BEGIN:VEVENT
-UID:cap_ucla-2027-01-31-kronos-quartet-c45a65851a@art-in-la
-DTSTAMP:20261212T230945Z
+UID:grand_annex-2027-01-31-cecilia-tsan-038-tim-durkovic-brcello-03-a57faedfb6@art-in-la
+DTSTAMP:20261213T225414Z
 DTSTART:20270201T000000Z
-SUMMARY:Kronos Quartet
-LOCATION:340 Royce Dr\, Los Angeles\, CA 90095
-URL:https://cap.ucla.edu/event/kronos-quartet-2026-27
-DESCRIPTION:CAP UCLA (Royce Hall) · https://cap.ucla.edu/event/kronos-qua
- rtet-2026-27\n\nLive performance at Freud Playhouse.
+DTEND:20270201T000000Z
+SUMMARY:Cecilia Tsan & Tim Durkovic Cello & Piano Chamber Music
+LOCATION:434 W 6th St\, San Pedro\, CA 90731
+URL:https://grandvision.org/event/cecilia-tsan-tim-durkovic-an-up-close-cl
+ assical-concert/
+DESCRIPTION:The Grand Annex · https://grandvision.org/event/cecilia-tsan-
+ tim-durkovic-an-up-close-classical-concert/\n\nMore info coming soon!
 END:VEVENT
 BEGIN:VEVENT
 UID:carpenter_center-2027-01-31-featuring-kate-kortum-and-david-marino-aef8ebea7e@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART:20270201T020000Z
 SUMMARY:Featuring Kate Kortum and David Marino
 LOCATION:6200 E Atherton St\, Long Beach\, CA 90815
@@ -483,19 +972,26 @@ DESCRIPTION:Carpenter Performing Arts Center · https://www.carpenterarts.
  org/event/jazz-at-lincoln-center-presents
 END:VEVENT
 BEGIN:VEVENT
-UID:cap_ucla-2027-02-01-design-sharing-kronos-quartet-68fc562859@art-in-la
-DTSTAMP:20261212T230945Z
-DTSTART:20270201T184500Z
-SUMMARY:Design Sharing: Kronos Quartet
-LOCATION:340 Royce Dr\, Los Angeles\, CA 90095
-URL:https://cap.ucla.edu/event/design-sharing-kronos-quartet
-DESCRIPTION:CAP UCLA (Royce Hall) · https://cap.ucla.edu/event/design-sha
- ring-kronos-quartet\n\nSchool matinee performance for grades 4-8 at Freud
-  Playhouse.
+UID:colburn-2027-02-01-celebrate-colburn-gala-2027-6924743801@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270202T010000Z
+DTEND:20270202T070000Z
+SUMMARY:Celebrate Colburn Gala 2027
+LOCATION:Zipper Hall and Colburn Plaza\, 200 S Grand Ave\, Los Angeles\, C
+ A\, 90012\, United States
+URL:https://colburnschool.edu/calendar/events/celebrate-colburn-gala-2026-
+ 2/
+DESCRIPTION:Colburn School · https://colburnschool.edu/calendar/events/ce
+ lebrate-colburn-gala-2026-2/\n\nYour enthusiastic company and philanthrop
+ ic support are requested for Celebrate Colburn Gala 2027\, our hallmark a
+ nnual event that raises vital funds to provide students with access to ex
+ cellence through scholarships and academic programs. The evening will cel
+ ebrate globally recognized singer and art song educator Frederica “Flic
+ ka” von Stade as our Artistic Honoree. Join us as we celebrate extraor
 END:VEVENT
 BEGIN:VEVENT
 UID:pasadena_playhouse-2027-02-03-dead-as-a-dodo-d1dde69a19@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270228
 SUMMARY:Dead as a Dodo
@@ -505,8 +1001,30 @@ DESCRIPTION:Pasadena Playhouse · https://www.pasadenaplayhouse.org/show_e
  vent/dead-as-a-dodo/
 END:VEVENT
 BEGIN:VEVENT
+UID:the_soraya-2027-02-03-chamber-orchestra-of-america-joshua-bell-4930850bed@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270204T040000Z
+SUMMARY:Chamber Orchestra of America Joshua Bell\, music director and viol
+ in
+LOCATION:18111 Nordhoff St\, Northridge\, CA 91330
+URL:https://thesoraya.org/en/whats-on-search/
+DESCRIPTION:The Soraya · https://thesoraya.org/en/whats-on-search/
+END:VEVENT
+BEGIN:VEVENT
+UID:the_wallis-2027-02-04-los-angeles-ballet-movers-and-shakers-c561b361fc@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270206
+SUMMARY:Los Angeles Ballet: Movers And Shakers
+LOCATION:9390 N Santa Monica Blvd\, Beverly Hills\, CA 90210
+URL:https://thewallis.org/show-details/los-angeles-ballet-movers-and-shake
+ rs
+DESCRIPTION:The Wallis · https://thewallis.org/show-details/los-angeles-b
+ allet-movers-and-shakers
+END:VEVENT
+BEGIN:VEVENT
 UID:la_phil-2027-02-05-one-morning-turns-into-an-eternity-with-d27bc1f185@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270207
 SUMMARY:One Morning Turns Into an Eternity with Esa-Pekka Salonen
@@ -518,18 +1036,44 @@ DESCRIPTION:Los Angeles Philharmonic (Walt Disney Concert Hall) · https:/
  to-an-eternity-with-esa-pekka-salonen
 END:VEVENT
 BEGIN:VEVENT
-UID:cap_ucla-2027-02-05-catarina-a3ece38199@art-in-la
-DTSTAMP:20261212T230945Z
+UID:cap_ucla-2027-02-05-tiago-rodrigues-997f1fd55e@art-in-la
+DTSTAMP:20261213T225414Z
 DTSTART:20270206T040000Z
-SUMMARY:Catarina
+SUMMARY:Tiago Rodrigues
 LOCATION:340 Royce Dr\, Los Angeles\, CA 90095
 URL:https://cap.ucla.edu/event/catarina
 DESCRIPTION:CAP UCLA (Royce Hall) · https://cap.ucla.edu/event/catarina\n
- \nTiago Rodrigues live performance at Freud Playhouse.
+ \nCatarina.
+END:VEVENT
+BEGIN:VEVENT
+UID:broad_stage-2027-02-06-rickey-pageot-classic-black-9ba7f1dbb6@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART;VALUE=DATE:20270206
+SUMMARY:Ric'key Pageot Classic Black
+LOCATION:1310 11th St\, Santa Monica\, CA 90401
+URL:https://broadstage.org/tickets-shows
+DESCRIPTION:The Broad Stage · https://broadstage.org/tickets-shows
+END:VEVENT
+BEGIN:VEVENT
+UID:colburn-2027-02-06-opening-notes-discover-the-magic-of-musi-570ea21324@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270206T180000Z
+DTEND:20270206T200000Z
+SUMMARY:Opening Notes: Discover the Magic of Music
+LOCATION:Zipper Hall\, 200 S Grand Ave\, Los Angeles\, CA\, 90012\, United
+  States
+URL:https://colburnschool.edu/calendar/events/discover-the-magic-of-music/
+DESCRIPTION:Colburn School · https://colburnschool.edu/calendar/events/di
+ scover-the-magic-of-music/\n\nDesigned for children ages 13 and under but
+  open to all\, these concerts spark imagination and make learning about m
+ usic feel easy and exciting. Led by Conservatory students\, this lively 4
+ 0-minute performance combines music\, storytelling\, and theatrical adven
+ ture as performers bring characters and an engaging story to life onstage
+ . These performances feature lighting effects and sudden noises. A se
 END:VEVENT
 BEGIN:VEVENT
 UID:la_phil-2027-02-06-making-meaning-ritual-in-contemporary-li-7df549d0f1@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART:20270206T220000Z
 SUMMARY:Making Meaning: Ritual in Contemporary Life
 LOCATION:111 S Grand Ave\, Los Angeles\, CA 90012
@@ -540,8 +1084,17 @@ DESCRIPTION:Los Angeles Philharmonic (Walt Disney Concert Hall) · https:/
  day of ideas at REDCAT
 END:VEVENT
 BEGIN:VEVENT
+UID:the_soraya-2027-02-06-step-afrika-the-fruits-of-our-labor-e4e67378cb@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270206T230000Z
+SUMMARY:Step Afrika! The Fruits of Our Labor
+LOCATION:18111 Nordhoff St\, Northridge\, CA 91330
+URL:https://thesoraya.org/en/whats-on-search/
+DESCRIPTION:The Soraya · https://thesoraya.org/en/whats-on-search/
+END:VEVENT
+BEGIN:VEVENT
 UID:carpenter_center-2027-02-06-les-ballets-trockadero-de-monte-carlo-df4289d7be@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART:20270207T040000Z
 SUMMARY:Les Ballets Trockadero de Monte Carlo
 LOCATION:6200 E Atherton St\, Long Beach\, CA 90815
@@ -551,7 +1104,7 @@ DESCRIPTION:Carpenter Performing Arts Center · https://www.carpenterarts.
 END:VEVENT
 BEGIN:VEVENT
 UID:a_noise_within-2027-02-07-as-you-like-it-33ed9c4a68@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270307
 SUMMARY:AS YOU LIKE IT
@@ -562,8 +1115,19 @@ DESCRIPTION:A Noise Within · https://www.anoisewithin.org/play/as-you-lik
  edy exploring love\, identity\, and the freedom to redefine oneself.
 END:VEVENT
 BEGIN:VEVENT
+UID:the_wallis-2027-02-09-pacific-jazz-orchestra-feat-kandace-spri-396c7ec737@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART;VALUE=DATE:20270209
+SUMMARY:Pacific Jazz Orchestra Feat. Kandace Springs
+LOCATION:9390 N Santa Monica Blvd\, Beverly Hills\, CA 90210
+URL:https://thewallis.org/show-details/pacific-jazz-orchestra-feat-kandace
+ -springs
+DESCRIPTION:The Wallis · https://thewallis.org/show-details/pacific-jazz-
+ orchestra-feat-kandace-springs
+END:VEVENT
+BEGIN:VEVENT
 UID:la_phil-2027-02-09-lunar-new-year-5ee7b58465@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART:20270210T040000Z
 SUMMARY:Lunar New Year
 LOCATION:111 S Grand Ave\, Los Angeles\, CA 90012
@@ -574,19 +1138,43 @@ DESCRIPTION:Los Angeles Philharmonic (Walt Disney Concert Hall) · https:/
  er-music\n\nChamber Music with Members of the Los Angeles Philharmonic
 END:VEVENT
 BEGIN:VEVENT
+UID:cap_ucla-2027-02-10-s-percussion-3c93bc12ce@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270210T184500Z
+SUMMARY:Sō Percussion
+LOCATION:340 Royce Dr\, Los Angeles\, CA 90095
+URL:https://cap.ucla.edu/event/design-sharing-so-percussion
+DESCRIPTION:CAP UCLA (Royce Hall) · https://cap.ucla.edu/event/design-sha
+ ring-so-percussion\n\nSchool Matinee Performance Grades 5-8.
+END:VEVENT
+BEGIN:VEVENT
+UID:colburn-2027-02-10-laco-master-class-series-richard-goode-p-1b08b4fe16@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270210T190000Z
+DTEND:20270210T210000Z
+SUMMARY:LACO Master Class Series: Richard Goode\, Piano
+LOCATION:Thayer Hall\, 200 S Grand Ave\, Los Angeles\, CA\, 90012\, United
+  States
+URL:https://colburnschool.edu/calendar/events/laco-master-class-series-ric
+ hard-goode-piano/
+DESCRIPTION:Colburn School · https://colburnschool.edu/calendar/events/la
+ co-master-class-series-richard-goode-piano/\n\nPianist Richard Goode lead
+ s an in-depth masterclass with Colburn students\, offering a rare glimpse
+  into the artistic\, creative\, and learning process of their instrument.
+END:VEVENT
+BEGIN:VEVENT
 UID:cap_ucla-2027-02-10-helado-negro-kate-stables-and-s-percussi-741b36d288@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART:20270211T040000Z
 SUMMARY:Helado Negro\, Kate Stables and Sō Percussion
 LOCATION:340 Royce Dr\, Los Angeles\, CA 90095
 URL:https://cap.ucla.edu/event/helado-negro-kate-stables-and-so-percussion
 DESCRIPTION:CAP UCLA (Royce Hall) · https://cap.ucla.edu/event/helado-neg
- ro-kate-stables-and-so-percussion\n\nJust Like the World\, live performan
- ce at The Nimoy.
+ ro-kate-stables-and-so-percussion\n\nJust Like the World.
 END:VEVENT
 BEGIN:VEVENT
 UID:la_phil-2027-02-11-requiem-esapekka-salonen-conducts-mozart-c44e8b1677@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270214
 SUMMARY:Requiem Esa-Pekka Salonen Conducts Mozart and Ligeti
@@ -598,8 +1186,27 @@ DESCRIPTION:Los Angeles Philharmonic (Walt Disney Concert Hall) · https:/
  lonen-conducts-mozart-and-ligeti
 END:VEVENT
 BEGIN:VEVENT
+UID:the_soraya-2027-02-11-terence-blanchard-ravi-coltrane-miles-da-eb98e9b75c@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270212T040000Z
+SUMMARY:Terence Blanchard & Ravi Coltrane Miles Davis and John Coltrane Ce
+ ntennial
+LOCATION:18111 Nordhoff St\, Northridge\, CA 91330
+URL:https://thesoraya.org/en/whats-on-search/
+DESCRIPTION:The Soraya · https://thesoraya.org/en/whats-on-search/
+END:VEVENT
+BEGIN:VEVENT
+UID:broad_stage-2027-02-12-nella-3078e0de5d@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART;VALUE=DATE:20270212
+SUMMARY:Nella
+LOCATION:1310 11th St\, Santa Monica\, CA 90401
+URL:https://broadstage.org/tickets-shows
+DESCRIPTION:The Broad Stage · https://broadstage.org/tickets-shows
+END:VEVENT
+BEGIN:VEVENT
 UID:center_theatre_group-2027-02-13-fiddler-on-the-roof-9d0a8192b9@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270314
 SUMMARY:Fiddler on the Roof
@@ -611,18 +1218,154 @@ DESCRIPTION:Center Theatre Group · https://www.centertheatregroup.org/sho
  ing production presented in Yiddish with English and Russian supertitles.
 END:VEVENT
 BEGIN:VEVENT
+UID:pasadena_symphony-2027-02-13-rachmaninoff-piano-concerto-no-2-664e8a953f@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270213
+SUMMARY:Rachmaninoff Piano Concerto No. 2
+LOCATION:131 S St John Ave\, Pasadena\, CA 91105
+URL:https://pasadenasymphony-pops.org/concert/rachmaninoff-concerto-2/
+DESCRIPTION:Pasadena Symphony and POPS · https://pasadenasymphony-pops.or
+ g/concert/rachmaninoff-concerto-2/\n\n[vc_row][vc_column][vc_row_inner][v
+ c_column_inner width=”1/2″][vc_single_image image=”32989″ img_siz
+ e=”full”][/vc_column_inner][vc_column_inner width=”1/2″] Ambassad
+ or Auditorium [vc_empty_space height=”15px”][vc_column_text] February
+  13\, 2027 2:00pm & 8:00pm[/vc_column_text][vc_column_text] Brett Mitchel
+ l\, conductor Clayton Stephenson \, piano Jennifer Higdon blue cathedral 
+ Stravinsky Suite from T
+END:VEVENT
+BEGIN:VEVENT
+UID:colburn-2027-02-13-dance-dialogues-with-katherine-cowgill-m-debbdb0b0b@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270213T190000Z
+DTEND:20270213T210000Z
+SUMMARY:Dance Dialogues with Katherine Cowgill: Music and Dance—The Perf
+ ect Pairing
+LOCATION:Thayer Hall\, 200 S Grand Ave\, Los Angeles\, CA\, 90012\, United
+  States
+URL:https://colburnschool.edu/calendar/events/dance-dialogues-with-katheri
+ ne-cowgill-music-and-dance-the-perfect-pairing/
+DESCRIPTION:Colburn School · https://colburnschool.edu/calendar/events/da
+ nce-dialogues-with-katherine-cowgill-music-and-dance-the-perfect-pairing/
+ \n\nJoin Dance faculty Katherine Cowgill and a guest from the world of cl
+ assical music for a conversation about how music and dance inform and ins
+ pire each other and what happens when musicians and dancers truly listen.
+END:VEVENT
+BEGIN:VEVENT
+UID:colburn-2027-02-13-laco-presents-stravinsky-mozart-goode-9b5fb3ea4c@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270214T033000Z
+DTEND:20270214T050000Z
+SUMMARY:LACO Presents: Stravinsky\, Mozart\, Goode
+LOCATION:200 S Grand Ave\, Los Angeles\, CA 90012
+URL:https://colburnschool.edu/calendar/events/laco-presents-stravinsky-moz
+ art-goode/
+DESCRIPTION:Colburn School · https://colburnschool.edu/calendar/events/la
+ co-presents-stravinsky-mozart-goode/\n\nMozart’s Piano Concerto No. 25 
+ comes to life in the hands of pianist Richard Goode\, one of today’s mo
+ st insightful interpreters of the Classical repertoire. With a touch that
+  balances clarity and warmth\, Goode draws out the concerto’s elegance\
+ , emotional depth\, and flashes of wit\, revealing Mozart at his most exp
+ ressive and human.
+END:VEVENT
+BEGIN:VEVENT
 UID:cap_ucla-2027-02-13-piano-spheres-performs-enno-poppes-rundf-52d670b669@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART:20270214T040000Z
 SUMMARY:Piano Spheres performs Enno Poppe's Rundfunk
 LOCATION:340 Royce Dr\, Los Angeles\, CA 90095
 URL:https://cap.ucla.edu/event/piano-spheres-performs-enno-poppes-rundfunk
 DESCRIPTION:CAP UCLA (Royce Hall) · https://cap.ucla.edu/event/piano-sphe
- res-performs-enno-poppes-rundfunk\n\nLive performance at The Nimoy.
+ res-performs-enno-poppes-rundfunk
+END:VEVENT
+BEGIN:VEVENT
+UID:the_soraya-2027-02-13-the-best-is-yet-to-come-a-tribute-to-fra-f247637453@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270214T040000Z
+SUMMARY:The Best is Yet to Come A Tribute to Frank Sinatra José James and
+  the Clayton-Hamilton Jazz Orchestra
+LOCATION:18111 Nordhoff St\, Northridge\, CA 91330
+URL:https://thesoraya.org/en/whats-on-search/
+DESCRIPTION:The Soraya · https://thesoraya.org/en/whats-on-search/
+END:VEVENT
+BEGIN:VEVENT
+UID:the_wallis-2027-02-14-los-angeles-chamber-orchestra-stravinsky-4f87c5289f@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART;VALUE=DATE:20270214
+SUMMARY:Los Angeles Chamber Orchestra: Stravinsky\, Mozart\, Goode
+LOCATION:9390 N Santa Monica Blvd\, Beverly Hills\, CA 90210
+URL:https://thewallis.org/show-details/los-angeles-chamber-orchestra-strav
+ insky-mozart-goode
+DESCRIPTION:The Wallis · https://thewallis.org/show-details/los-angeles-c
+ hamber-orchestra-stravinsky-mozart-goode
+END:VEVENT
+BEGIN:VEVENT
+UID:colburn-2027-02-14-faculty-recital-fabio-bidini-piano-d4435cf24a@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270214T210000Z
+DTEND:20270214T230000Z
+SUMMARY:Faculty Recital: Fabio Bidini\, Piano
+LOCATION:Thayer Hall\, 200 S Grand Ave\, Los Angeles\, CA\, 90012\, United
+  States
+URL:https://colburnschool.edu/calendar/events/faculty-recital-fabio-bidini
+ -piano-2/
+DESCRIPTION:Colburn School · https://colburnschool.edu/calendar/events/fa
+ culty-recital-fabio-bidini-piano-2/\n\nThe incredible talent of Colburn
+ ’s esteemed faculty is on full display as Carol Colburn Grigor Piano Ch
+ air Fabio Bidini is joined by Conservatory students for a double feature 
+ of Brahms symphonies arranged for two pianos.
+END:VEVENT
+BEGIN:VEVENT
+UID:colburn-2027-02-16-the-piano-sonatas-jonathan-biss-on-beeth-4275a7599c@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270217T030000Z
+DTEND:20270217T050000Z
+SUMMARY:The Piano Sonatas: Jonathan Biss on Beethoven
+LOCATION:Thayer Hall\, 200 S Grand Ave\, Los Angeles\, CA\, 90012\, United
+  States
+URL:https://colburnschool.edu/calendar/events/the-piano-sonatas-jonathan-b
+ iss-on-beethoven/
+DESCRIPTION:Colburn School · https://colburnschool.edu/calendar/events/th
+ e-piano-sonatas-jonathan-biss-on-beethoven/\n\nJoin globally acclaimed pi
+ anist Jonathan Biss for an evening of Beethoven and beyond. Praised for h
+ is “impeccable taste and formidable technique” (The New Yorker)\, Bis
+ s is a leading scholar and interpreter of Beethoven’s piano music\, who
+  will bring to life a program spanning the composer’s middle and late s
+ onatas. Works by Tyshawn Sorey and Kaija Saariaho offer modern contrasts\
+ , creating a compell
+END:VEVENT
+BEGIN:VEVENT
+UID:colburn-2027-02-17-jonathan-biss-piano-beethoven-and-beyond-3199d4787c@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270218T030000Z
+DTEND:20270218T050000Z
+SUMMARY:Jonathan Biss\, Piano: Beethoven and Beyond
+LOCATION:Zipper Hall\, 200 S Grand Ave\, Los Angeles\, CA\, 90012\, United
+  States
+URL:https://colburnschool.edu/calendar/events/jonathan-biss-piano-beethove
+ n-and-beyond/
+DESCRIPTION:Colburn School · https://colburnschool.edu/calendar/events/jo
+ nathan-biss-piano-beethoven-and-beyond/\n\nJoin globally acclaimed pianis
+ t Jonathan Biss for an evening of Beethoven and beyond. Praised for his 
+ “impeccable taste and formidable technique” (The New Yorker)\, Biss i
+ s a leading scholar and interpreter of Beethoven’s piano music\, who wi
+ ll bring to life a program spanning the composer’s middle and late sona
+ tas. Works by Tyshawn Sorey and Kaija Saariaho offer modern contrasts\, c
+ reating a compell
+END:VEVENT
+BEGIN:VEVENT
+UID:the_soraya-2027-02-17-alfredo-rodriguez-band-featuring-pedrito-b1f5e5d7fc@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270218T040000Z
+SUMMARY:Alfredo Rodriguez Band Featuring Pedrito Martinez With Special Gue
+ st the Hamilton de Holanda Trio Jazz Club
+LOCATION:18111 Nordhoff St\, Northridge\, CA 91330
+URL:https://thesoraya.org/en/whats-on-search/
+DESCRIPTION:The Soraya · https://thesoraya.org/en/whats-on-search/
 END:VEVENT
 BEGIN:VEVENT
 UID:la_phil-2027-02-18-fountains-and-pines-of-rome-5e08e585ec@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270221
 SUMMARY:Fountains and Pines of Rome
@@ -635,7 +1378,7 @@ DESCRIPTION:Los Angeles Philharmonic (Walt Disney Concert Hall) · https:/
 END:VEVENT
 BEGIN:VEVENT
 UID:east_west_players-2027-02-18-kristina-wong-foodbankinfluencer-0166a5c891@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270307
 SUMMARY:KRISTINA WONG #FoodBankInfluencer
@@ -646,8 +1389,36 @@ DESCRIPTION:East West Players · https://www.eastwestplayers.org/events/kr
  istina-wong-foodbankinfluencer-yc9y2-yynnz-4edfn-xy9h2-a4n7l
 END:VEVENT
 BEGIN:VEVENT
+UID:colburn-2027-02-18-master-class-jonathan-biss-piano-491a439ca5@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270218T220000Z
+DTEND:20270219T000000Z
+SUMMARY:Master Class: Jonathan Biss\, Piano
+LOCATION:Thayer Hall\, 200 S Grand Ave\, Los Angeles\, CA\, 90012\, United
+  States
+URL:https://colburnschool.edu/calendar/events/master-class-jonathan-biss-p
+ iano/
+DESCRIPTION:Colburn School · https://colburnschool.edu/calendar/events/ma
+ ster-class-jonathan-biss-piano/\n\nPianist Jonathan Biss leads an in-dept
+ h masterclass with Colburn students\, offering a rare glimpse into the ar
+ tistic\, creative\, and learning process of their instrument.
+END:VEVENT
+BEGIN:VEVENT
+UID:colburn-2027-02-18-camerata-pacifica-presents-beethoven-har-e9ff4cc419@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270219T040000Z
+DTEND:20270219T053000Z
+SUMMARY:Camerata Pacifica Presents Beethoven & Harbison
+LOCATION:200 S Grand Ave\, Los Angeles\, CA 90012
+URL:https://colburnschool.edu/calendar/events/camerata-pacifica-presents-b
+ eethoven-harbison/
+DESCRIPTION:Colburn School · https://colburnschool.edu/calendar/events/ca
+ merata-pacifica-presents-beethoven-harbison/\n\nCamerata Pacifica — Hig
+ h Definition Chamber Music at Zipper Hall
+END:VEVENT
+BEGIN:VEVENT
 UID:la_phil-2027-02-19-miles-davis-at-100-cool-beyond-273ea3dcb9@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART:20270220T040000Z
 SUMMARY:Miles Davis at 100: Cool & Beyond
 LOCATION:111 S Grand Ave\, Los Angeles\, CA 90012
@@ -659,7 +1430,7 @@ DESCRIPTION:Los Angeles Philharmonic (Walt Disney Concert Hall) · https:/
 END:VEVENT
 BEGIN:VEVENT
 UID:la_phil-2027-02-20-beethovens-fifth-2b700b9d9c@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270303
 SUMMARY:Beethoven’s Fifth
@@ -671,7 +1442,7 @@ DESCRIPTION:Los Angeles Philharmonic (Walt Disney Concert Hall) · https:/
 END:VEVENT
 BEGIN:VEVENT
 UID:east_west_players-2027-02-20-kristina-wong-foodbankinfluencer-artist-96e0d1eb5a@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART;VALUE=DATE:20270220
 SUMMARY:KRISTINA WONG #FoodBankInfluencer • Artist Conversation
 LOCATION:120 Judge John Aiso St\, Los Angeles\, CA 90012
@@ -681,19 +1452,67 @@ DESCRIPTION:East West Players · https://www.eastwestplayers.org/events/kr
  istina-wong-foodbankinfluencer-2-20-8pm
 END:VEVENT
 BEGIN:VEVENT
+UID:the_wallis-2027-02-20-the-adventures-of-tortoise-and-hare-the-ecc2b87d6d@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART;VALUE=DATE:20270220
+SUMMARY:The Adventures Of Tortoise And Hare: The Next Generation
+LOCATION:9390 N Santa Monica Blvd\, Beverly Hills\, CA 90210
+URL:https://thewallis.org/show-details/the-adventures-of-tortoise-and-hare
+ -the-next-generation
+DESCRIPTION:The Wallis · https://thewallis.org/show-details/the-adventure
+ s-of-tortoise-and-hare-the-next-generation
+END:VEVENT
+BEGIN:VEVENT
+UID:colburn-2027-02-20-master-class-jonathan-biss-chamber-music-31cfcb8dda@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270220T210000Z
+DTEND:20270220T230000Z
+SUMMARY:Master Class: Jonathan Biss\, Chamber Music
+LOCATION:Thayer Hall\, 200 S Grand Ave\, Los Angeles\, CA\, 90012\, United
+  States
+URL:https://colburnschool.edu/calendar/events/master-class-jonathan-biss-c
+ hamber-music/
+DESCRIPTION:Colburn School · https://colburnschool.edu/calendar/events/ma
+ ster-class-jonathan-biss-chamber-music/\n\nPianist Jonathan Biss leads an
+  in-depth masterclass with Colburn students\, offering a rare glimpse int
+ o the artistic\, creative\, and learning process of their instrument.
+END:VEVENT
+BEGIN:VEVENT
+UID:colburn-2027-02-20-tapfest-d8933c3f21@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270221T030000Z
+DTEND:20270221T050000Z
+SUMMARY:TapFest
+LOCATION:Zipper Hall\, 200 S Grand Ave\, Los Angeles\, CA\, 90012\, United
+  States
+URL:https://colburnschool.edu/calendar/events/tapfest/
+DESCRIPTION:Colburn School · https://colburnschool.edu/calendar/events/ta
+ pfest/\n\nStars from the world of tap dance are joined by Colburn Dance s
+ tudents and faculty for an inspired performance showcasing the dynamism a
+ nd vitality of the art form.
+END:VEVENT
+BEGIN:VEVENT
+UID:the_soraya-2027-02-20-emmet-cohen-trio-featuring-ekep-nkwelle-dd430c057e@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270221T040000Z
+SUMMARY:Emmet Cohen Trio Featuring Ekep Nkwelle Jazz Club
+LOCATION:18111 Nordhoff St\, Northridge\, CA 91330
+URL:https://thesoraya.org/en/whats-on-search/
+DESCRIPTION:The Soraya · https://thesoraya.org/en/whats-on-search/
+END:VEVENT
+BEGIN:VEVENT
 UID:cap_ucla-2027-02-20-wild-up-at-the-nimoy-0a7480068f@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART:20270221T040000Z
 SUMMARY:Wild Up at The Nimoy
 LOCATION:340 Royce Dr\, Los Angeles\, CA 90095
 URL:https://cap.ucla.edu/event/wild-nimoy-2026-27
 DESCRIPTION:CAP UCLA (Royce Hall) · https://cap.ucla.edu/event/wild-nimoy
- -2026-27\n\nafter it's over\, it's gone in the air\, live performance at 
- The Nimoy.
+ -2026-27\n\nafter it's over\, it's gone in the air.
 END:VEVENT
 BEGIN:VEVENT
 UID:east_west_players-2027-02-21-kristina-wong-foodbankinfluencer-talkbac-92cb10a4e4@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART;VALUE=DATE:20270221
 SUMMARY:KRISTINA WONG #FoodBankInfluencer • Talkback on Food Access in t
  he AAPI Community
@@ -704,8 +1523,27 @@ DESCRIPTION:East West Players · https://www.eastwestplayers.org/events/kr
  istina-wong-foodbankinfluencer-yc9y2-yynnz-4edfn-xy9h2
 END:VEVENT
 BEGIN:VEVENT
+UID:colburn-2027-02-21-echoes-of-beethoven-with-jonathan-biss-p-5f3db2ee07@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270222T000000Z
+DTEND:20270222T020000Z
+SUMMARY:Echoes of Beethoven\, with Jonathan Biss\, Piano
+LOCATION:Thayer Hall\, 200 S Grand Ave\, Los Angeles\, CA\, 90012\, United
+  States
+URL:https://colburnschool.edu/calendar/events/echoes-of-beethoven-with-jon
+ athan-biss-piano/
+DESCRIPTION:Colburn School · https://colburnschool.edu/calendar/events/ec
+ hoes-of-beethoven-with-jonathan-biss-piano/\n\nDescribed by San Francisco
+  Classical Voice as “a pianist whose probing\, incisive\, and deeply co
+ nsidered performances are consistently challenging and rewarding\,” Jon
+ athan Biss\, joined by students of the Conservatory\, brings a career-def
+ ining relationship with Beethoven to the Colburn stage. The spirited Quin
+ tet for Piano and Winds crackles with invention\, while the towering "Arc
+ hduke" Trio command
+END:VEVENT
+BEGIN:VEVENT
 UID:la_phil-2027-02-24-vkingur-lafsson-e7a53d4dc9@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART:20270225T040000Z
 SUMMARY:Víkingur Ólafsson
 LOCATION:111 S Grand Ave\, Los Angeles\, CA 90012
@@ -717,7 +1555,7 @@ DESCRIPTION:Los Angeles Philharmonic (Walt Disney Concert Hall) · https:/
 END:VEVENT
 BEGIN:VEVENT
 UID:la_phil-2027-02-25-wolfe-mattingly-ea2400e649@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART:20270226T040000Z
 SUMMARY:Wolfe & Mattingly
 LOCATION:111 S Grand Ave\, Los Angeles\, CA 90012
@@ -729,7 +1567,7 @@ DESCRIPTION:Los Angeles Philharmonic (Walt Disney Concert Hall) · https:/
 END:VEVENT
 BEGIN:VEVENT
 UID:la_phil-2027-02-26-vasks-prt-grecki-0e4141b4dd@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:Vasks\, Pärt & Górecki
@@ -741,8 +1579,36 @@ DESCRIPTION:Los Angeles Philharmonic (Walt Disney Concert Hall) · https:/
  cki
 END:VEVENT
 BEGIN:VEVENT
+UID:colburn-2027-02-26-front-and-center-emerging-artists-with-t-4013c6162b@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270227T030000Z
+DTEND:20270227T050000Z
+SUMMARY:Front and Center: Emerging Artists with the Colburn Orchestra
+LOCATION:Zipper Hall\, 200 S Grand Ave\, Los Angeles\, CA\, 90012\, United
+  States
+URL:https://colburnschool.edu/calendar/events/front-and-center-emerging-ar
+ tists-with-the-colburn-orchestra-2/
+DESCRIPTION:Colburn School · https://colburnschool.edu/calendar/events/fr
+ ont-and-center-emerging-artists-with-the-colburn-orchestra-2/\n\nUnder th
+ e baton of Salonen Fellow Mert Yalniz\, the Colburn Orchestra spotlights 
+ the next generation of virtuoso soloists in a program of vibrant and vari
+ ed concerto works. The talent demonstrated by the conservatory-trained mu
+ sicians in this ensemble—soloists and conductors included—indicates t
+ hat the future of classical music is bright. Be among the first to experi
+ ence their artistry! This perfor
+END:VEVENT
+BEGIN:VEVENT
+UID:broad_stage-2027-02-27-children-of-dharma-a92395f55f@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART;VALUE=DATE:20270227
+SUMMARY:Children of Dharma
+LOCATION:1310 11th St\, Santa Monica\, CA 90401
+URL:https://broadstage.org/tickets-shows
+DESCRIPTION:The Broad Stage · https://broadstage.org/tickets-shows
+END:VEVENT
+BEGIN:VEVENT
 UID:la_opera-2027-02-27-nabucco-f971c12b3e@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270321
 SUMMARY:Nabucco
@@ -752,18 +1618,35 @@ DESCRIPTION:LA Opera (Dorothy Chandler Pavilion) · https://www.laopera.or
  g/performances/2026-27/nabucco
 END:VEVENT
 BEGIN:VEVENT
+UID:colburn-2027-02-27-adrian-dunn-singers-7ab1897da3@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270228T030000Z
+DTEND:20270228T050000Z
+SUMMARY:Adrian Dunn Singers
+LOCATION:Zipper Hall\, 200 S Grand Ave\, Los Angeles\, CA\, 90012\, United
+  States
+URL:https://colburnschool.edu/calendar/events/adrian-dunn-singers-2/
+DESCRIPTION:Colburn School · https://colburnschool.edu/calendar/events/ad
+ rian-dunn-singers-2/\n\nAdrian Dunn\, Colburn’s Director of Choral Prog
+ rams\, leads a joyous musical celebration of Black History Month featurin
+ g a capella spirituals and original compositions for chorus. The program 
+ will be performed by the Adrian Dunn Singers\, an all-Black professional 
+ ensemble founded by Dunn and dedicated to transforming classical music an
+ d the music industry at large. This performance will be livestre
+END:VEVENT
+BEGIN:VEVENT
 UID:cap_ucla-2027-02-27-shamel-pitts-tribe-98842ac442@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART:20270228T040000Z
 SUMMARY:Shamel Pitts | TRIBE
 LOCATION:340 Royce Dr\, Los Angeles\, CA 90095
 URL:https://cap.ucla.edu/event/shamel-pitts-tribe
 DESCRIPTION:CAP UCLA (Royce Hall) · https://cap.ucla.edu/event/shamel-pit
- ts-tribe\n\nMarks of RED\, live performance at Royce Hall.
+ ts-tribe\n\nMarks of RED.
 END:VEVENT
 BEGIN:VEVENT
 UID:la_phil-2027-02-28-london-symphony-orchestra-with-antonio-p-d82baa12ba@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART:20270301T033000Z
 SUMMARY:London Symphony Orchestra with Antonio Pappano
 LOCATION:111 S Grand Ave\, Los Angeles\, CA 90012
@@ -774,8 +1657,26 @@ DESCRIPTION:Los Angeles Philharmonic (Walt Disney Concert Hall) · https:/
  estra-with-antonio-pappano\n\nColburn Visiting Orchestras
 END:VEVENT
 BEGIN:VEVENT
+UID:colburn-2027-03-01-the-language-of-jazz-donald-vega-trio-fa9348c796@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270302T030000Z
+DTEND:20270302T050000Z
+SUMMARY:The Language of Jazz: Donald Vega Trio
+LOCATION:Zipper Hall\, 200 S Grand Ave\, Los Angeles\, CA\, 90012\, United
+  States
+URL:https://colburnschool.edu/calendar/events/the-language-of-jazz-donald-
+ vega-trio/
+DESCRIPTION:Colburn School · https://colburnschool.edu/calendar/events/th
+ e-language-of-jazz-donald-vega-trio/\n\nGrammy-nominated jazz pianist and
+  Colburn alumnus Donald Vega—“one of the most exciting pianists on th
+ e scene today” (BeBop Spoken Here)—brings his Latin-infused jazz comp
+ ositions to the Colburn stage. Joined by his trio\, he’ll treat audienc
+ es to a night of sparkling swing rhythms\, inventive improvisation\, and 
+ vivid musical storytelling.
+END:VEVENT
+BEGIN:VEVENT
 UID:la_opera-2027-03-02-les-talens-lyriques-24e67d9c58@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART;VALUE=DATE:20270302
 SUMMARY:Les Talens Lyriques
 LOCATION:135 N Grand Ave\, Los Angeles\, CA 90012
@@ -785,7 +1686,7 @@ DESCRIPTION:LA Opera (Dorothy Chandler Pavilion) · https://www.laopera.or
 END:VEVENT
 BEGIN:VEVENT
 UID:la_phil-2027-03-03-seongjin-cho-46c7bfee94@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART:20270304T040000Z
 SUMMARY:Seong-Jin Cho
 LOCATION:111 S Grand Ave\, Los Angeles\, CA 90012
@@ -797,7 +1698,7 @@ DESCRIPTION:Los Angeles Philharmonic (Walt Disney Concert Hall) · https:/
 END:VEVENT
 BEGIN:VEVENT
 UID:la_phil-2027-03-04-introducing-beethoven-221bbd378a@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
 SUMMARY:Introducing Beethoven
@@ -810,17 +1711,51 @@ DESCRIPTION:Los Angeles Philharmonic (Walt Disney Concert Hall) · https:/
 END:VEVENT
 BEGIN:VEVENT
 UID:cap_ucla-2027-03-04-mohamed-el-khatib-c09f666390@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART:20270305T040000Z
 SUMMARY:Mohamed El Khatib
 LOCATION:340 Royce Dr\, Los Angeles\, CA 90095
 URL:https://cap.ucla.edu/event/mohamed-el-khatib
 DESCRIPTION:CAP UCLA (Royce Hall) · https://cap.ucla.edu/event/mohamed-el
- -khatib\n\nLa Vie Secrète des Vieux\, live performance at The Nimoy.
+ -khatib\n\nLa Vie Secrète des Vieux.
+END:VEVENT
+BEGIN:VEVENT
+UID:colburn-2027-03-05-faculty-recital-keum-hwa-cha-violin-hyer-2df612998e@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270306T030000Z
+DTEND:20270306T050000Z
+SUMMARY:Faculty Recital: Keum Hwa Cha\, Violin\; Hyeree Yu\, Viola\; Henry
+  Chen\, Cello\; and So-Mang Jeagal\, Piano
+LOCATION:Thayer Hall\, 200 S Grand Ave\, Los Angeles\, CA\, 90012\, United
+  States
+URL:https://colburnschool.edu/calendar/events/faculty-recital-keum-hwa-cha
+ -violin-hyeree-yu-viola-henry-chen-cello-and-so-mang-jeagal-piano/
+DESCRIPTION:Colburn School · https://colburnschool.edu/calendar/events/fa
+ culty-recital-keum-hwa-cha-violin-hyeree-yu-viola-henry-chen-cello-and-so
+ -mang-jeagal-piano/\n\nExperience the talent and creativity of Colburn’
+ s distinguished faculty artists as they perform their own curated program
+ s. This concert features string and piano works by Liszt\, Brahms\, Dvoř
+ ák\, and more.
+END:VEVENT
+BEGIN:VEVENT
+UID:colburn-2027-03-06-dance-dialogues-with-katherine-cowgill-l-7ba0677b92@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270306T190000Z
+DTEND:20270306T210000Z
+SUMMARY:Dance Dialogues with Katherine Cowgill: Love Your Differences
+LOCATION:South Plaza\, 200 S Grand Ave\, Los Angeles\, CA\, 90012\, United
+  States
+URL:https://colburnschool.edu/calendar/events/dance-dialogues-with-katheri
+ ne-cowgill-love-your-differences/
+DESCRIPTION:Colburn School · https://colburnschool.edu/calendar/events/da
+ nce-dialogues-with-katherine-cowgill-love-your-differences/\n\nJoin Dance
+  faculty Katherine Cowgill and guests from the LA dance world for a conve
+ rsation about embracing what makes each dancer unique\, and how differenc
+ es can be a source of strength rather than something to overcome.
 END:VEVENT
 BEGIN:VEVENT
 UID:la_phil-2027-03-06-with-film-minimalist-sound-minimalist-ci-29a1f9c784@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART:20270307T010000Z
 SUMMARY:WITH FILM: Minimalist Sound — Minimalist Cinema
 LOCATION:111 S Grand Ave\, Los Angeles\, CA 90012
@@ -832,8 +1767,27 @@ DESCRIPTION:Los Angeles Philharmonic (Walt Disney Concert Hall) · https:/
  oundation
 END:VEVENT
 BEGIN:VEVENT
+UID:colburn-2027-03-06-laco-presents-shostakovich-hamelin-fd10b3215a@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270307T033000Z
+DTEND:20270307T050000Z
+SUMMARY:LACO Presents: Shostakovich & Hamelin
+LOCATION:Zipper Hall\, 200 S Grand Ave\, Los Angeles\, CA\, 90012\, United
+  States
+URL:https://colburnschool.edu/calendar/events/laco-presents-shostakovich-h
+ amelin/
+DESCRIPTION:Colburn School · https://colburnschool.edu/calendar/events/la
+ co-presents-shostakovich-hamelin/\n\nComposer-virtuoso and frequent LACO 
+ collaborator\, Marc-André Hamelin returns to LACO for his own highly vir
+ tuosic and introspective Piano Quintet. Joined by LACO principal strings\
+ , the program pairs this centerpiece with Shostakovich’s G minor Piano 
+ Quintet\, a work of exuberance and brilliance. Colburn Conservatory stude
+ nt Yanyan Bao\, who has already established herself as a name to watch am
+ ong th
+END:VEVENT
+BEGIN:VEVENT
 UID:la_phil-2027-03-06-jensen-mcrae-af032f0145@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART:20270307T040000Z
 SUMMARY:Jensen McRae
 LOCATION:111 S Grand Ave\, Los Angeles\, CA 90012
@@ -844,8 +1798,19 @@ DESCRIPTION:Los Angeles Philharmonic (Walt Disney Concert Hall) · https:/
   Series
 END:VEVENT
 BEGIN:VEVENT
+UID:the_wallis-2027-03-07-los-angeles-chamber-orchestra-shostakovi-cfb1f378e6@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART;VALUE=DATE:20270307
+SUMMARY:Los Angeles Chamber Orchestra: Shostakovich & Hamelin
+LOCATION:9390 N Santa Monica Blvd\, Beverly Hills\, CA 90210
+URL:https://thewallis.org/show-details/los-angeles-chamber-orchestra-shost
+ akovich-hamelin
+DESCRIPTION:The Wallis · https://thewallis.org/show-details/los-angeles-c
+ hamber-orchestra-shostakovich-hamelin
+END:VEVENT
+BEGIN:VEVENT
 UID:la_phil-2027-03-07-steve-reich-9702245bb2@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART:20270307T220000Z
 SUMMARY:Steve Reich
 LOCATION:111 S Grand Ave\, Los Angeles\, CA 90012
@@ -856,7 +1821,7 @@ DESCRIPTION:Los Angeles Philharmonic (Walt Disney Concert Hall) · https:/
 END:VEVENT
 BEGIN:VEVENT
 UID:la_phil-2027-03-07-olivier-latry-ac77cdf5b2@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART:20270308T033000Z
 SUMMARY:Olivier Latry
 LOCATION:111 S Grand Ave\, Los Angeles\, CA 90012
@@ -867,8 +1832,58 @@ DESCRIPTION:Los Angeles Philharmonic (Walt Disney Concert Hall) · https:/
  an Recital
 END:VEVENT
 BEGIN:VEVENT
+UID:colburn-2027-03-09-master-class-jaemin-han-cello-canceled-a45419fbd2@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270309T180000Z
+DTEND:20270309T200000Z
+SUMMARY:Master Class: Jaemin Han\, Cello - Canceled
+LOCATION:Thayer Hall\, 200 S Grand Ave\, Los Angeles\, CA\, 90012\, United
+  States
+URL:https://colburnschool.edu/calendar/events/master-class-jaemin-han-cell
+ o/
+DESCRIPTION:Colburn School · https://colburnschool.edu/calendar/events/ma
+ ster-class-jaemin-han-cello/\n\nCellist Jaemin Han leads an in-depth mast
+ erclass with Colburn students\, offering a rare glimpse into the artistic
+ \, creative\, and learning process of their instrument. This event has be
+ en cancelled.
+END:VEVENT
+BEGIN:VEVENT
+UID:colburn-2027-03-09-master-class-david-fung-piano-960c831e6f@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270309T210000Z
+DTEND:20270309T230000Z
+SUMMARY:Master Class: David Fung\, Piano
+LOCATION:Thayer Hall\, 200 S Grand Ave\, Los Angeles\, CA\, 90012\, United
+  States
+URL:https://colburnschool.edu/calendar/events/master-class-david-fung-pian
+ o/
+DESCRIPTION:Colburn School · https://colburnschool.edu/calendar/events/ma
+ ster-class-david-fung-piano/\n\nPianist David Fung leads an in-depth mast
+ erclass with Colburn students\, offering a rare glimpse into the artistic
+ \, creative\, and learning process of their instrument.
+END:VEVENT
+BEGIN:VEVENT
+UID:colburn-2027-03-09-jaemin-han-cello-and-david-fung-piano-a396e7c866@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270310T030000Z
+DTEND:20270310T050000Z
+SUMMARY:Jaemin Han\, Cello and David Fung\, Piano
+LOCATION:Zipper Hall\, 200 S Grand Ave\, Los Angeles\, CA\, 90012\, United
+  States
+URL:https://colburnschool.edu/calendar/events/jaemin-han-cello-and-david-f
+ ung-piano/
+DESCRIPTION:Colburn School · https://colburnschool.edu/calendar/events/ja
+ emin-han-cello-and-david-fung-piano/\n\nAt just 20\, rising star cellist 
+ Jaemin Han brings joy and spontaneity to a program that highlights the ce
+ llo’s unique voice: lyrical\, poignant\, and intimately connected to th
+ e human experience. He is joined by pianist and Colburn alumnus David Fun
+ g\, praised by The Washington Post for his “poetic and exquisitely scul
+ pted interpretations.” Together\, they create a richly expressive music
+ al dialogue f
+END:VEVENT
+BEGIN:VEVENT
 UID:la_phil-2027-03-09-daniil-trifonov-5624b7d5cc@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART:20270310T040000Z
 SUMMARY:Daniil Trifonov
 LOCATION:111 S Grand Ave\, Los Angeles\, CA 90012
@@ -879,8 +1894,26 @@ DESCRIPTION:Los Angeles Philharmonic (Walt Disney Concert Hall) · https:/
  olburn Celebrity Recital
 END:VEVENT
 BEGIN:VEVENT
+UID:grand_annex-2027-03-10-pageant-of-the-arts-scholarship-competit-e1cab64806@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270311T010000Z
+DTEND:20270311T040000Z
+SUMMARY:Pageant of the Arts Scholarship Competition by Rotary
+LOCATION:434 W 6th St\, San Pedro\, CA 90731
+URL:https://grandvision.org/event/rotary-club-of-san-pedro-presents-pagean
+ t-of-the-arts-27/
+DESCRIPTION:The Grand Annex · https://grandvision.org/event/rotary-club-o
+ f-san-pedro-presents-pageant-of-the-arts-27/\n\nApplications will open so
+ on! Once applications open\, students can apply by submitting a completed
+  form to Christa@grandvision.org The sign-up form will be available here:
+  RotarySanPedro.org/page/ pageant-of-the-arts The Pageant of the Arts Hig
+ h School Scholarship Competition will take place on Wednesday\, March 10\
+ , 2027\, from 5 to 8 PM at the Grand Annex Music Hall in San Pedro . This
+  competition i
+END:VEVENT
+BEGIN:VEVENT
 UID:carpenter_center-2027-03-10-bria-skonberg-quintet-a23ea28cda@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART:20270311T030000Z
 SUMMARY:Bria Skonberg Quintet
 LOCATION:6200 E Atherton St\, Long Beach\, CA 90815
@@ -889,8 +1922,28 @@ DESCRIPTION:Carpenter Performing Arts Center · https://www.carpenterarts.
  org/event/bria-skonberg-quintet
 END:VEVENT
 BEGIN:VEVENT
+UID:broad_stage-2027-03-11-academy-of-st-martin-in-the-fields-with-d8bf1931eb@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART;VALUE=DATE:20270311
+SUMMARY:Academy of St Martin in the Fields with Conrad Tao\, Piano
+LOCATION:1310 11th St\, Santa Monica\, CA 90401
+URL:https://broadstage.org/tickets-shows
+DESCRIPTION:The Broad Stage · https://broadstage.org/tickets-shows
+END:VEVENT
+BEGIN:VEVENT
+UID:the_wallis-2027-03-11-hershey-felder-the-piano-and-me-82f70ee9eb@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270321
+SUMMARY:Hershey Felder: The Piano And Me
+LOCATION:9390 N Santa Monica Blvd\, Beverly Hills\, CA 90210
+URL:https://thewallis.org/show-details/hershey-felder-the-piano-and-me
+DESCRIPTION:The Wallis · https://thewallis.org/show-details/hershey-felde
+ r-the-piano-and-me
+END:VEVENT
+BEGIN:VEVENT
 UID:la_phil-2027-03-12-anna-handler-conducts-philip-glass-ab0a6da554@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
 SUMMARY:Anna Handler Conducts Philip Glass
@@ -902,8 +1955,34 @@ DESCRIPTION:Los Angeles Philharmonic (Walt Disney Concert Hall) · https:/
  s-philip-glass\n\nCasual Fridays
 END:VEVENT
 BEGIN:VEVENT
+UID:colburn-2027-03-12-new-music-showcase-5d0191bfed@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270313T030000Z
+DTEND:20270313T050000Z
+SUMMARY:New Music Showcase
+LOCATION:Thayer Hall\, 200 S Grand Ave\, Los Angeles\, CA\, 90012\, United
+  States
+URL:https://colburnschool.edu/calendar/events/new-music-showcase-2/
+DESCRIPTION:Colburn School · https://colburnschool.edu/calendar/events/ne
+ w-music-showcase-2/\n\nStep into the world of contemporary music with thi
+ s concert of works by living composers\, performed by Conservatory studen
+ ts and curated by composer Jordan Nelson\, Colburn Conservatory Chair of 
+ Music Theory and Aural Skills. Featuring music written by Colburn faculty
+ \, students\, and staff\, the concert celebrates the imagination and inno
+ vation that keep the artform alive and evolving.
+END:VEVENT
+BEGIN:VEVENT
+UID:broad_stage-2027-03-13-luca-c02be49251@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART;VALUE=DATE:20270313
+SUMMARY:LUCÍA
+LOCATION:1310 11th St\, Santa Monica\, CA 90401
+URL:https://broadstage.org/tickets-shows
+DESCRIPTION:The Broad Stage · https://broadstage.org/tickets-shows
+END:VEVENT
+BEGIN:VEVENT
 UID:la_opera-2027-03-13-saturday-mornings-at-the-opera-mozart-op-242fc89a09@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270410
 SUMMARY:Saturday Mornings at the Opera: Mozart Opera Tales
@@ -915,7 +1994,7 @@ DESCRIPTION:LA Opera (Dorothy Chandler Pavilion) · https://www.laopera.or
 END:VEVENT
 BEGIN:VEVENT
 UID:east_west_players-2027-03-13-when-yuri-met-malcolm-at-canoga-park-bra-bd4a8da2a0@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART;VALUE=DATE:20270313
 SUMMARY:WHEN YURI MET MALCOLM at Canoga Park Branch Library
 LOCATION:120 Judge John Aiso St\, Los Angeles\, CA 90012
@@ -925,8 +2004,42 @@ DESCRIPTION:East West Players · https://www.eastwestplayers.org/events/jc
  ekghnwm7my8n4xuu3347pruk66j8-82nfd-wekg9-6ch44-7brar-wyl7w-xgew7-mx2r2
 END:VEVENT
 BEGIN:VEVENT
+UID:colburn-2027-03-14-colburn-band-day-eaff180f3e@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270314T160000Z
+DTEND:20270315T000000Z
+SUMMARY:Colburn Band Day
+LOCATION:200 S Grand Ave\, Los Angeles\, CA 90012
+URL:https://colburnschool.edu/calendar/events/colburn-band-day-4/
+DESCRIPTION:Colburn School · https://colburnschool.edu/calendar/events/co
+ lburn-band-day-4/\n\nJoin the annual Colburn Band Day! This daylong event
+  features rehearsals with Rafael & Luisa DMH Foundation Director of Bands
+ \, Eleanor Núñez and Director of Wind Ensemble\, Emma Johnson\, master 
+ classes with Colburn’s renowned faculty\, and a culminating performance
+  in Zipper Hall.
+END:VEVENT
+BEGIN:VEVENT
+UID:colburn-2027-03-14-faculty-recital-connie-sheu-guitar-nita-f26483a783@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270314T220000Z
+DTEND:20270315T000000Z
+SUMMARY:Faculty Recital: Connie Sheu\, Guitar\; Nita Baxani\, Soprano\; Ja
+ son Lippman\, Cello\; and Keren Schweitzer\, Flute
+LOCATION:Thayer Hall\, 200 S Grand Ave\, Los Angeles\, CA\, 90012\, United
+  States
+URL:https://colburnschool.edu/calendar/events/faculty-recital-connie-sheu-
+ guitar-nita-baxani-soprano-jason-lippman-cello-and-keren-schweitzer-flute
+ /
+DESCRIPTION:Colburn School · https://colburnschool.edu/calendar/events/fa
+ culty-recital-connie-sheu-guitar-nita-baxani-soprano-jason-lippman-cello-
+ and-keren-schweitzer-flute/\n\nDiscover the creative spirit of Colburn th
+ rough performances programed by our distinguished faculty. Full of intern
+ ational flavor\, this concert includes works for unique combinations of g
+ uitar\, voice\, flute\, and cello.
+END:VEVENT
+BEGIN:VEVENT
 UID:carpenter_center-2027-03-14-the-all-new-wizard-of-oz-on-ice-5eb459ed72@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART:20270314T220000Z
 SUMMARY:The All New Wizard of Oz on Ice
 LOCATION:6200 E Atherton St\, Long Beach\, CA 90815
@@ -936,7 +2049,7 @@ DESCRIPTION:Carpenter Performing Arts Center · https://www.carpenterarts.
 END:VEVENT
 BEGIN:VEVENT
 UID:la_phil-2027-03-14-allbeethoven-with-anna-handler-11eb48c9c6@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART:20270315T023000Z
 SUMMARY:All-Beethoven with Anna Handler
 LOCATION:111 S Grand Ave\, Los Angeles\, CA 90012
@@ -949,7 +2062,7 @@ DESCRIPTION:Los Angeles Philharmonic (Walt Disney Concert Hall) · https:/
 END:VEVENT
 BEGIN:VEVENT
 UID:la_phil-2027-03-16-john-adamsrhythmic-lines-c4f8c2fc60@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART:20270317T030000Z
 SUMMARY:John Adams/Rhythmic Lines
 LOCATION:111 S Grand Ave\, Los Angeles\, CA 90012
@@ -961,7 +2074,7 @@ DESCRIPTION:Los Angeles Philharmonic (Walt Disney Concert Hall) · https:/
 END:VEVENT
 BEGIN:VEVENT
 UID:center_theatre_group-2027-03-17-john-proctor-is-the-villain-522e32fc76@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270425
 SUMMARY:John Proctor is the Villain
@@ -975,7 +2088,7 @@ DESCRIPTION:Center Theatre Group · https://www.centertheatregroup.org/sho
 END:VEVENT
 BEGIN:VEVENT
 UID:la_phil-2027-03-18-mozart-brahms-738055bef6@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270320
 SUMMARY:Mozart & Brahms
@@ -987,7 +2100,7 @@ DESCRIPTION:Los Angeles Philharmonic (Walt Disney Concert Hall) · https:/
 END:VEVENT
 BEGIN:VEVENT
 UID:carpenter_center-2027-03-18-songs-from-a-hat-fe727bd355@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART:20270319T030000Z
 SUMMARY:Songs From a Hat
 LOCATION:6200 E Atherton St\, Long Beach\, CA 90815
@@ -997,7 +2110,7 @@ DESCRIPTION:Carpenter Performing Arts Center · https://www.carpenterarts.
 END:VEVENT
 BEGIN:VEVENT
 UID:la_phil-2027-03-19-hiroshi-yoshimura-flora-green-4fa3b20b7e@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:Hiroshi Yoshimura: Flora / Green
@@ -1010,7 +2123,7 @@ DESCRIPTION:Los Angeles Philharmonic (Walt Disney Concert Hall) · https:/
 END:VEVENT
 BEGIN:VEVENT
 UID:la_phil-2027-03-20-body-live-live-music-topanga-tower-7edaf7e6dd@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:BODY LIVE LIVE MUSIC: Topanga Tower
@@ -1022,8 +2135,54 @@ DESCRIPTION:Los Angeles Philharmonic (Walt Disney Concert Hall) · https:/
  -topanga-tower\n\nPerformances at Topanga Tower
 END:VEVENT
 BEGIN:VEVENT
+UID:the_wallis-2027-03-20-family-fest-nowruz-cd8ec223c6@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART;VALUE=DATE:20270320
+SUMMARY:Family Fest | Nowruz
+LOCATION:9390 N Santa Monica Blvd\, Beverly Hills\, CA 90210
+URL:https://thewallis.org/show-details/family-fest-nowruz
+DESCRIPTION:The Wallis · https://thewallis.org/show-details/family-fest-n
+ owruz
+END:VEVENT
+BEGIN:VEVENT
+UID:broad_stage-2027-03-20-selwyn-birchwood-7265187d68@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART;VALUE=DATE:20270320
+SUMMARY:Selwyn Birchwood
+LOCATION:1310 11th St\, Santa Monica\, CA 90401
+URL:https://broadstage.org/tickets-shows
+DESCRIPTION:The Broad Stage · https://broadstage.org/tickets-shows
+END:VEVENT
+BEGIN:VEVENT
+UID:broad_stage-2027-03-20-tribute-guardians-of-street-dance-0cf44c9f23@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Tribute: Guardians of Street Dance
+LOCATION:1310 11th St\, Santa Monica\, CA 90401
+URL:https://broadstage.org/tickets-shows
+DESCRIPTION:The Broad Stage · https://broadstage.org/tickets-shows
+END:VEVENT
+BEGIN:VEVENT
+UID:pasadena_symphony-2027-03-20-vivaldi-four-seasons-df2310e318@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270320
+SUMMARY:Vivaldi Four Seasons
+LOCATION:131 S St John Ave\, Pasadena\, CA 91105
+URL:https://pasadenasymphony-pops.org/concert/vivaldi-four-seasons-3/
+DESCRIPTION:Pasadena Symphony and POPS · https://pasadenasymphony-pops.or
+ g/concert/vivaldi-four-seasons-3/\n\n[vc_row][vc_column][vc_row_inner][vc
+ _column_inner width=”1/2″][vc_single_image image=”33259″ img_size
+ =”full”][/vc_column_inner][vc_column_inner width=”1/2″] Ambassado
+ r Auditorium [vc_empty_space height=”15px”][vc_column_text] March 20\
+ , 2027 2:00pm & 8:00pm[/vc_column_text][vc_column_text] Brett Mitchell\, 
+ conductor Simone Porter \, violin Bach Brandenburg Concerto No. 3 Stravin
+ sky Dumbarton Oaks Viv
+END:VEVENT
+BEGIN:VEVENT
 UID:east_west_players-2027-03-20-when-yuri-met-malcolm-at-monterey-park-b-52efd1eb27@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART;VALUE=DATE:20270320
 SUMMARY:WHEN YURI MET MALCOLM at Monterey Park Bruggemeyer Library
 LOCATION:120 Judge John Aiso St\, Los Angeles\, CA 90012
@@ -1035,7 +2194,7 @@ DESCRIPTION:East West Players · https://www.eastwestplayers.org/events/jc
 END:VEVENT
 BEGIN:VEVENT
 UID:carpenter_center-2027-03-20-flamenco-vivo-carlota-santana-quinto-ele-a64798a99c@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART:20270321T030000Z
 SUMMARY:Flamenco Vivo Carlota Santana: Quinto Elemento
 LOCATION:6200 E Atherton St\, Long Beach\, CA 90815
@@ -1045,17 +2204,17 @@ DESCRIPTION:Carpenter Performing Arts Center · https://www.carpenterarts.
 END:VEVENT
 BEGIN:VEVENT
 UID:cap_ucla-2027-03-20-roomful-of-teeth-b79b11e5fc@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART:20270321T030000Z
 SUMMARY:Roomful of Teeth
 LOCATION:340 Royce Dr\, Los Angeles\, CA 90095
 URL:https://cap.ucla.edu/event/roomful-teeth
 DESCRIPTION:CAP UCLA (Royce Hall) · https://cap.ucla.edu/event/roomful-te
- eth\n\nLive performance at The Nimoy.
+ eth
 END:VEVENT
 BEGIN:VEVENT
 UID:a_noise_within-2027-03-21-great-expectations-508d5ff900@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270418
 SUMMARY:GREAT EXPECTATIONS
@@ -1066,8 +2225,24 @@ DESCRIPTION:A Noise Within · https://www.anoisewithin.org/play/great-expe
  n Neil Bartlett’s bold and theatrical adaptation.
 END:VEVENT
 BEGIN:VEVENT
+UID:colburn-2027-03-21-counterpointe-bbf0168790@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270321T210000Z
+DTEND:20270321T230000Z
+SUMMARY:Counterpointe
+LOCATION:2245. L.A. Dance Project's studio and performance space\, 2245 E.
+  Washington Blvd\, Los Angeles\, CA\, 90021\, United States
+URL:https://colburnschool.edu/calendar/events/counterpointe-8/
+DESCRIPTION:Colburn School · https://colburnschool.edu/calendar/events/co
+ unterpointe-8/\n\nMusic Academy and Dance Academy students perform celebr
+ ated choreography paired with musical masterworks. The performance will a
+ lso feature original works created by Dance Academy artists that showcase
+  the improvisation and composition skills essential for a professional ca
+ reer in dance.
+END:VEVENT
+BEGIN:VEVENT
 UID:carpenter_center-2027-03-21-the-music-of-paul-mccartney-03f2b182c0@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART:20270321T220000Z
 SUMMARY:The Music of Paul McCartney
 LOCATION:6200 E Atherton St\, Long Beach\, CA 90815
@@ -1076,8 +2251,26 @@ DESCRIPTION:Carpenter Performing Arts Center · https://www.carpenterarts.
  org/event/live-and-let-die
 END:VEVENT
 BEGIN:VEVENT
+UID:colburn-2027-03-21-a-symphony-of-soloists-bartks-concerto-f-f0a3c8ff01@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270322T020000Z
+DTEND:20270322T040000Z
+SUMMARY:A Symphony of Soloists: Bartók’s Concerto for Orchestra
+LOCATION:Ambassador Auditorium\, 131 S St John Ave\, Pasadena\, CA\, 91105
+ \, United States
+URL:https://colburnschool.edu/calendar/events/a-symphony-of-soloists-barto
+ ks-concerto-for-orchestra/
+DESCRIPTION:Colburn School · https://colburnschool.edu/calendar/events/a-
+ symphony-of-soloists-bartoks-concerto-for-orchestra/\n\nThis concert of t
+ wo weighty masterworks explores the ever-evolving relationship between so
+ loist and orchestra. In Concerto for Orchestra\, Bartók treats each orch
+ estral section as a virtuosic soloist\, passing the spotlight between ins
+ truments. In Elgar’s Violin Concerto\, a single musician soars above th
+ e ensemble\, amplified by the supporting orchestration.
+END:VEVENT
+BEGIN:VEVENT
 UID:la_phil-2027-03-25-dvoks-new-world-f8b9541ab4@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270327
 SUMMARY:Dvořák’s “New World”
@@ -1088,8 +2281,40 @@ DESCRIPTION:Los Angeles Philharmonic (Walt Disney Concert Hall) · https:/
  /www.laphil.com/events/instances/bexyk8q2/2027-03-25/dvoraks-new-world
 END:VEVENT
 BEGIN:VEVENT
+UID:broad_stage-2027-03-25-saving-natures-symphony-6f4bce877b@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART;VALUE=DATE:20270325
+SUMMARY:Saving Nature's Symphony
+LOCATION:1310 11th St\, Santa Monica\, CA 90401
+URL:https://broadstage.org/tickets-shows
+DESCRIPTION:The Broad Stage · https://broadstage.org/tickets-shows
+END:VEVENT
+BEGIN:VEVENT
+UID:colburn-2027-03-25-camerata-pacifica-presents-beethoven-pia-b4fe0c2827@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270326T030000Z
+DTEND:20270326T043000Z
+SUMMARY:Camerata Pacifica Presents Beethoven Piano Sonatas
+LOCATION:200 S Grand Ave\, Los Angeles\, CA 90012
+URL:https://colburnschool.edu/calendar/events/camerata-pacifica-presents-b
+ eethoven-piano-sonatas/
+DESCRIPTION:Colburn School · https://colburnschool.edu/calendar/events/ca
+ merata-pacifica-presents-beethoven-piano-sonatas/\n\nCamerata Pacifica 
+ — High Definition Chamber Music at Zipper Hall
+END:VEVENT
+BEGIN:VEVENT
+UID:the_wallis-2027-03-26-preacher-lawson-cbe6689143@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART;VALUE=DATE:20270326
+SUMMARY:Preacher Lawson
+LOCATION:9390 N Santa Monica Blvd\, Beverly Hills\, CA 90210
+URL:https://thewallis.org/show-details/preacher-lawson
+DESCRIPTION:The Wallis · https://thewallis.org/show-details/preacher-laws
+ on
+END:VEVENT
+BEGIN:VEVENT
 UID:la_phil-2027-03-26-herbie-hancock-046406d1a4@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART:20270327T030000Z
 SUMMARY:Herbie Hancock
 LOCATION:111 S Grand Ave\, Los Angeles\, CA 90012
@@ -1101,7 +2326,7 @@ DESCRIPTION:Los Angeles Philharmonic (Walt Disney Concert Hall) · https:/
 END:VEVENT
 BEGIN:VEVENT
 UID:carpenter_center-2027-03-26-tien-hsieh-7addf79f87@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART:20270327T030000Z
 SUMMARY:Tien Hsieh
 LOCATION:6200 E Atherton St\, Long Beach\, CA 90815
@@ -1110,8 +2335,36 @@ DESCRIPTION:Carpenter Performing Arts Center · https://www.carpenterarts.
  org/event/tien-hsieh-2027
 END:VEVENT
 BEGIN:VEVENT
+UID:broad_stage-2027-03-27-an-evening-with-sierra-boggess-dafba8cd9e@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART;VALUE=DATE:20270327
+SUMMARY:An Evening with Sierra Boggess
+LOCATION:1310 11th St\, Santa Monica\, CA 90401
+URL:https://broadstage.org/tickets-shows
+DESCRIPTION:The Broad Stage · https://broadstage.org/tickets-shows
+END:VEVENT
+BEGIN:VEVENT
+UID:colburn-2027-03-27-opening-notes-interactive-chamber-concer-571a037ca8@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270327T170000Z
+DTEND:20270327T190000Z
+SUMMARY:Opening Notes: Interactive Chamber Concert
+LOCATION:Zipper Hall\, 200 S Grand Ave\, Los Angeles\, CA\, 90012\, United
+  States
+URL:https://colburnschool.edu/calendar/events/opening-notes-sensory-friend
+ ly-concert-2/
+DESCRIPTION:Colburn School · https://colburnschool.edu/calendar/events/op
+ ening-notes-sensory-friendly-concert-2/\n\nColburn invites audiences of a
+ ll ages and abilities to join us for a new series where music and listene
+ rs are set free from traditional concert expectations. These concerts cel
+ ebrate music as a space where everyone belongs\, featuring sensory-friend
+ ly elements and a supportive environment that encourages connection\, exp
+ ression\, and fun. Join us for a free\, 40 minute musical experience wher
+ e familie
+END:VEVENT
+BEGIN:VEVENT
 UID:carpenter_center-2027-03-27-an-evening-with-jen-hatmaker-98afe7ba87@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART:20270328T030000Z
 SUMMARY:An Evening with Jen Hatmaker
 LOCATION:6200 E Atherton St\, Long Beach\, CA 90815
@@ -1121,17 +2374,31 @@ DESCRIPTION:Carpenter Performing Arts Center · https://www.carpenterarts.
 END:VEVENT
 BEGIN:VEVENT
 UID:cap_ucla-2027-03-27-andrew-yee-and-caroline-shaw-aa1c670a71@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART:20270328T030000Z
 SUMMARY:Andrew Yee and Caroline Shaw
 LOCATION:340 Royce Dr\, Los Angeles\, CA 90095
 URL:https://cap.ucla.edu/event/andrew-yee-and-caroline-shaw
 DESCRIPTION:CAP UCLA (Royce Hall) · https://cap.ucla.edu/event/andrew-yee
- -and-caroline-shaw\n\nOr\, The Whale\, live performance at The Nimoy.
+ -and-caroline-shaw\n\nOr\, The Whale.
+END:VEVENT
+BEGIN:VEVENT
+UID:colburn-2027-03-29-student-chamber-ensemble-performances-4ae45c4858@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270330T020000Z
+DTEND:20270330T030000Z
+SUMMARY:Student Chamber Ensemble Performances
+LOCATION:Mayman Hall\, 200 S Grand Ave\, Los Angeles\, CA\, 90012\, United
+  States
+URL:https://colburnschool.edu/calendar/events/student-chamber-ensemble-per
+ formances-6/
+DESCRIPTION:Colburn School · https://colburnschool.edu/calendar/events/st
+ udent-chamber-ensemble-performances-6/\n\nStudents from the Conservatory 
+ of Music perform artfully curated programs of dynamic chamber works.
 END:VEVENT
 BEGIN:VEVENT
 UID:la_phil-2027-03-30-prokofiev-shostakovich-more-0e67895aa9@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART:20270331T030000Z
 SUMMARY:Prokofiev\, Shostakovich & More
 LOCATION:111 S Grand Ave\, Los Angeles\, CA 90012
@@ -1143,8 +2410,18 @@ DESCRIPTION:Los Angeles Philharmonic (Walt Disney Concert Hall) · https:/
  s Philharmonic
 END:VEVENT
 BEGIN:VEVENT
+UID:the_wallis-2027-04-01-gallim-380b43e2c9@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270403
+SUMMARY:Gallim
+LOCATION:9390 N Santa Monica Blvd\, Beverly Hills\, CA 90210
+URL:https://thewallis.org/show-details/gallim
+DESCRIPTION:The Wallis · https://thewallis.org/show-details/gallim
+END:VEVENT
+BEGIN:VEVENT
 UID:la_phil-2027-04-02-nicola-benedetti-plays-mendelssohn-2e9a775e41@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270404
 SUMMARY:Nicola Benedetti Plays Mendelssohn
@@ -1156,8 +2433,45 @@ DESCRIPTION:Los Angeles Philharmonic (Walt Disney Concert Hall) · https:/
  ys-mendelssohn
 END:VEVENT
 BEGIN:VEVENT
+UID:colburn-2027-04-02-colburn-baroque-ensemble-with-shunske-sa-57cc3b23bc@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270403T020000Z
+DTEND:20270403T040000Z
+SUMMARY:Colburn Baroque Ensemble\, with Shunske Sato: Music Worth a 1000 W
+ ords
+LOCATION:Zipper Hall\, 200 S Grand Ave\, Los Angeles\, CA\, 90012\, United
+  States
+URL:https://colburnschool.edu/calendar/events/colburn-baroque-ensemble-10/
+DESCRIPTION:Colburn School · https://colburnschool.edu/calendar/events/co
+ lburn-baroque-ensemble-10/\n\nRenowned Baroque violinist Shunske Sato gue
+ st directs the Colburn Baroque Ensemble and Tesserae Baroque in works by 
+ Telemann\, Zelenka\, Boccherini\, and Haydn. This will be Colburn Baroque
+  Ensemble's third collaboration with Tesserae. This performance will be l
+ ivestreamed.
+END:VEVENT
+BEGIN:VEVENT
+UID:colburn-2027-04-04-music-at-the-edge-the-worlds-of-stravins-ca0164f79b@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270404T230000Z
+DTEND:20270405T010000Z
+SUMMARY:Music at the Edge: The Worlds of Stravinsky\, Smetana\, Ortiz\, an
+ d Ravel
+LOCATION:Thayer Hall\, 200 S Grand Ave\, Los Angeles\, CA\, 90012\, United
+  States
+URL:https://colburnschool.edu/calendar/events/music-at-the-edge-the-worlds
+ -of-stravinsky-smetana-ortiz-and-ravel/
+DESCRIPTION:Colburn School · https://colburnschool.edu/calendar/events/mu
+ sic-at-the-edge-the-worlds-of-stravinsky-smetana-ortiz-and-ravel/\n\nGrie
+ f becomes melody. Exile becomes rhythm. Reinvention becomes art. Across f
+ our works and more than a century\, this program traces the alchemy at ch
+ amber music's heart: the transformation of lived experience into somethin
+ g that outlasts it. Stravinsky dazzles with wit and invention. Smetana de
+ vastates with loss made audible. Gabriela Ortiz gives exile a voice that 
+ burns with color and urgency\, an
+END:VEVENT
+BEGIN:VEVENT
 UID:la_phil-2027-04-06-meredith-monk-indras-net-b35513293a@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART:20270407T030000Z
 SUMMARY:Meredith Monk Indra’s Net
 LOCATION:111 S Grand Ave\, Los Angeles\, CA 90012
@@ -1168,8 +2482,17 @@ DESCRIPTION:Los Angeles Philharmonic (Walt Disney Concert Hall) · https:/
  -net
 END:VEVENT
 BEGIN:VEVENT
+UID:broad_stage-2027-04-09-aga-khan-master-musicians-with-vincent-p-9d5574e605@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART;VALUE=DATE:20270409
+SUMMARY:Aga Khan Master Musicians with Vincent Peirani & Vincent Ségal
+LOCATION:1310 11th St\, Santa Monica\, CA 90401
+URL:https://broadstage.org/tickets-shows
+DESCRIPTION:The Broad Stage · https://broadstage.org/tickets-shows
+END:VEVENT
+BEGIN:VEVENT
 UID:la_phil-2027-04-09-schumanns-piano-concerto-3db3de04a8@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART;VALUE=DATE:20270409
 DTEND;VALUE=DATE:20270411
 SUMMARY:Schumann’s Piano Concerto
@@ -1181,18 +2504,107 @@ DESCRIPTION:Los Angeles Philharmonic (Walt Disney Concert Hall) · https:/
  erto
 END:VEVENT
 BEGIN:VEVENT
+UID:colburn-2027-04-09-a-night-at-the-opera-with-the-galvin-cel-7652318b68@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270410T020000Z
+DTEND:20270410T040000Z
+SUMMARY:A Night at the Opera with the Galvin Cello Quartet
+LOCATION:Thayer Hall\, 200 S Grand Ave\, Los Angeles\, CA\, 90012\, United
+  States
+URL:https://colburnschool.edu/calendar/events/a-night-at-the-opera-with-th
+ e-galvin-cello-quartet/
+DESCRIPTION:Colburn School · https://colburnschool.edu/calendar/events/a-
+ night-at-the-opera-with-the-galvin-cello-quartet/\n\n“A Night at the Op
+ era” puts a fresh\, playful spin on operatic favorites\, using just fou
+ r cellos to bring big drama to an intimate setting. Iconic works such as 
+ Mozart’s The Marriage of Figaro and Bizet’s Carmen are reimagined alo
+ ngside lyrical and virtuosic showpieces. Remarkable solo artists on their
+  own\, as a quartet the Galvin Cello Quartet delivers a program that’s 
+ vibrant\, engaging\, and full 
+END:VEVENT
+BEGIN:VEVENT
+UID:colburn-2027-04-10-master-class-galvin-cello-quartet-298782b137@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270410T180000Z
+DTEND:20270410T200000Z
+SUMMARY:Master Class: Galvin Cello Quartet
+LOCATION:Thayer Hall\, 200 S Grand Ave\, Los Angeles\, CA\, 90012\, United
+  States
+URL:https://colburnschool.edu/calendar/events/master-class-galvin-cello-qu
+ artet/
+DESCRIPTION:Colburn School · https://colburnschool.edu/calendar/events/ma
+ ster-class-galvin-cello-quartet/\n\nThe Galvin Cello Quartet leads an in-
+ depth masterclass with Colburn students\, offering a rare glimpse into th
+ e artistic\, creative\, and learning process of their instrument.
+END:VEVENT
+BEGIN:VEVENT
+UID:colburn-2027-04-10-library-live-student-chamber-ensemble-pe-e76509a8dc@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270410T200000Z
+DTEND:20270410T220000Z
+SUMMARY:Library Live: Student Chamber Ensemble Performances
+LOCATION:Colburn Library\, 200 South Grand Avenue\, Los Angeles\, CA\, 900
+ 12\, United States
+URL:https://colburnschool.edu/calendar/events/library-live-student-chamber
+ -ensemble-performances-3/
+DESCRIPTION:Colburn School · https://colburnschool.edu/calendar/events/li
+ brary-live-student-chamber-ensemble-performances-3/\n\nLibrary Live invit
+ es audiences into the Colburn Library to enjoy intimate programs of chamb
+ er music performed by Colburn students. This series creates a close\, imm
+ ersive experience that brings you nearer to the music and the musicians w
+ ho bring it to life.
+END:VEVENT
+BEGIN:VEVENT
+UID:colburn-2027-04-10-contemporary-voices-with-esapekka-salone-abc5fef825@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270411T020000Z
+DTEND:20270411T040000Z
+SUMMARY:Contemporary Voices with Esa-Pekka Salonen
+LOCATION:Zipper Hall\, 200 S Grand Ave\, Los Angeles\, CA\, 90012\, United
+  States
+URL:https://colburnschool.edu/calendar/events/contemporary-voices-with-esa
+ -pekka-salonen/
+DESCRIPTION:Colburn School · https://colburnschool.edu/calendar/events/co
+ ntemporary-voices-with-esa-pekka-salonen/\n\nIn a rare Zipper Hall appear
+ ance\, Esa-Pekka Salonen\, Maestro Ernst H. Katz Chair of Conducting Stud
+ ies at Colburn\, curates and conducts an exploration of dynamic and darin
+ g contemporary chamber music. Salonen\, who will be joined by Salonen Con
+ ducting Fellow Mert Yalniz\, will lead Colburn’s talented Conservatory 
+ musicians in electrifying contemporary masterworks from the 20th century 
+ and beyond. Do
+END:VEVENT
+BEGIN:VEVENT
 UID:cap_ucla-2027-04-10-nadia-sirota-ffbe737350@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART:20270411T030000Z
 SUMMARY:Nadia Sirota
 LOCATION:340 Royce Dr\, Los Angeles\, CA 90095
 URL:https://cap.ucla.edu/event/nadia-sirota
 DESCRIPTION:CAP UCLA (Royce Hall) · https://cap.ucla.edu/event/nadia-siro
- ta\n\nMusic for Violas\, live performance at The Nimoy.
+ ta\n\nMusic for Violas.
+END:VEVENT
+BEGIN:VEVENT
+UID:broad_stage-2027-04-11-nates-world-a04e284fe3@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART;VALUE=DATE:20270411
+SUMMARY:Nate's World
+LOCATION:1310 11th St\, Santa Monica\, CA 90401
+URL:https://broadstage.org/tickets-shows
+DESCRIPTION:The Broad Stage · https://broadstage.org/tickets-shows
+END:VEVENT
+BEGIN:VEVENT
+UID:the_wallis-2027-04-11-the-shot-dbdae2d46f@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270502
+SUMMARY:The Shot
+LOCATION:9390 N Santa Monica Blvd\, Beverly Hills\, CA 90210
+URL:https://thewallis.org/show-details/the-shot
+DESCRIPTION:The Wallis · https://thewallis.org/show-details/the-shot
 END:VEVENT
 BEGIN:VEVENT
 UID:center_theatre_group-2027-04-13-riverdance-30-the-new-generation-46d512ac39@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART;VALUE=DATE:20270413
 DTEND;VALUE=DATE:20270418
 SUMMARY:Riverdance 30: The New Generation
@@ -1206,7 +2618,7 @@ DESCRIPTION:Center Theatre Group · https://www.centertheatregroup.org/sho
 END:VEVENT
 BEGIN:VEVENT
 UID:pasadena_playhouse-2027-04-14-real-women-have-curves-the-musical-af567d66e9@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART;VALUE=DATE:20270414
 DTEND;VALUE=DATE:20270509
 SUMMARY:Real Women Have Curves: The Musical
@@ -1217,8 +2629,50 @@ DESCRIPTION:Pasadena Playhouse · https://www.pasadenaplayhouse.org/show_e
  vent/real-women-have-curves-the-musical/
 END:VEVENT
 BEGIN:VEVENT
+UID:colburn-2027-04-14-trio-azura-ensembleinresidence-finale-887bd05c13@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270415T020000Z
+DTEND:20270415T040000Z
+SUMMARY:Trio Azura: Ensemble-in-Residence Finale
+LOCATION:Zipper Hall\, 200 S Grand Ave\, Los Angeles\, CA\, 90012\, United
+  States
+URL:https://colburnschool.edu/calendar/events/trio-azura-ensemble-in-resid
+ ence-finale/
+DESCRIPTION:Colburn School · https://colburnschool.edu/calendar/events/tr
+ io-azura-ensemble-in-residence-finale/\n\nThe award-winning Trio Azura gi
+ ves their final performance as Colburn Ensemble-in-Residence. Hailed for 
+ their “intelligence and imagination” and “profound emotion” (Gram
+ ophone)\, the ensemble has captivated audiences since forming at the Scho
+ ol in 2022. Now award-winning YCA Jacobs Fellows\, they conclude their re
+ sidency with a program of striking artistry\, seamless chemistry\, and ex
+ pressive depth t
+END:VEVENT
+BEGIN:VEVENT
+UID:broad_stage-2027-04-15-lost-lear-64af0f67f4@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270418
+SUMMARY:Lost Lear
+LOCATION:1310 11th St\, Santa Monica\, CA 90401
+URL:https://broadstage.org/tickets-shows
+DESCRIPTION:The Broad Stage · https://broadstage.org/tickets-shows
+END:VEVENT
+BEGIN:VEVENT
+UID:colburn-2027-04-15-camerata-pacifica-presents-music-for-har-bc7d480e5b@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270416T030000Z
+DTEND:20270416T043000Z
+SUMMARY:Camerata Pacifica Presents Music for Harp
+LOCATION:200 S Grand Ave\, Los Angeles\, CA 90012
+URL:https://colburnschool.edu/calendar/events/camerata-pacifica-presents-m
+ usic-for-harp/
+DESCRIPTION:Colburn School · https://colburnschool.edu/calendar/events/ca
+ merata-pacifica-presents-music-for-harp/\n\nCamerata Pacifica — High De
+ finition Chamber Music at Zipper Hall
+END:VEVENT
+BEGIN:VEVENT
 UID:la_phil-2027-04-15-evgeny-kissin-fc0cc749d0@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART:20270416T030000Z
 SUMMARY:Evgeny Kissin
 LOCATION:111 S Grand Ave\, Los Angeles\, CA 90012
@@ -1230,7 +2684,7 @@ DESCRIPTION:Los Angeles Philharmonic (Walt Disney Concert Hall) · https:/
 END:VEVENT
 BEGIN:VEVENT
 UID:la_phil-2027-04-16-john-adams-79d62b2769@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270418
 SUMMARY:John Adams
@@ -1240,28 +2694,28 @@ DESCRIPTION:Los Angeles Philharmonic (Walt Disney Concert Hall) · https:/
  /www.laphil.com/events/instances/r5c63hjh/2027-04-16/john-adams
 END:VEVENT
 BEGIN:VEVENT
-UID:cap_ucla-2027-04-16-design-sharing-varijashree-venugopal-16975cbe69@art-in-la
-DTSTAMP:20261212T230945Z
+UID:cap_ucla-2027-04-16-varijashree-venugopal-837329cbd7@art-in-la
+DTSTAMP:20261213T225414Z
 DTSTART:20270416T174500Z
-SUMMARY:Design Sharing: Varijashree Venugopal
+SUMMARY:Varijashree Venugopal
 LOCATION:340 Royce Dr\, Los Angeles\, CA 90095
 URL:https://cap.ucla.edu/event/design-sharing-varijashree-venugopal
 DESCRIPTION:CAP UCLA (Royce Hall) · https://cap.ucla.edu/event/design-sha
- ring-varijashree-venugopal\n\nSchool matinee performance for grades 6-12.
+ ring-varijashree-venugopal\n\nSchool Matinee Performance Grades 6-12.
 END:VEVENT
 BEGIN:VEVENT
-UID:cap_ucla-2027-04-16-varijashree-venugopal-837329cbd7@art-in-la
-DTSTAMP:20261212T230945Z
-DTSTART:20270417T030000Z
-SUMMARY:Varijashree Venugopal
-LOCATION:340 Royce Dr\, Los Angeles\, CA 90095
-URL:https://cap.ucla.edu/event/varijashree-venugopal
-DESCRIPTION:CAP UCLA (Royce Hall) · https://cap.ucla.edu/event/varijashre
- e-venugopal\n\nVari - Live at The Nimoy.
+UID:the_wallis-2027-04-17-an-evening-with-isaac-mizrahi-62d1c0f1a8@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART;VALUE=DATE:20270417
+SUMMARY:An Evening With Isaac Mizrahi
+LOCATION:9390 N Santa Monica Blvd\, Beverly Hills\, CA 90210
+URL:https://thewallis.org/show-details/an-evening-with-isaac-mizrahi-2027
+DESCRIPTION:The Wallis · https://thewallis.org/show-details/an-evening-wi
+ th-isaac-mizrahi-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:la_opera-2027-04-17-turandot-a982042318@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270509
 SUMMARY:Turandot
@@ -1272,7 +2726,7 @@ DESCRIPTION:LA Opera (Dorothy Chandler Pavilion) · https://www.laopera.or
 END:VEVENT
 BEGIN:VEVENT
 UID:la_phil-2027-04-17-carlos-simons-dreaming-together-ad9b3a2ce4@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART:20270417T180000Z
 SUMMARY:Carlos Simon’s Dreaming Together
 LOCATION:111 S Grand Ave\, Los Angeles\, CA 90012
@@ -1284,7 +2738,7 @@ DESCRIPTION:Los Angeles Philharmonic (Walt Disney Concert Hall) · https:/
 END:VEVENT
 BEGIN:VEVENT
 UID:la_phil-2027-04-17-with-music-minimalist-cinema-minimalist-2787bc8303@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART:20270417T190000Z
 SUMMARY:WITH MUSIC: Minimalist Cinema — Minimalist Sound
 LOCATION:111 S Grand Ave\, Los Angeles\, CA 90012
@@ -1295,8 +2749,44 @@ DESCRIPTION:Los Angeles Philharmonic (Walt Disney Concert Hall) · https:/
  t-cinema-minimalist-sound\n\nMini Film Festival at Now Instant
 END:VEVENT
 BEGIN:VEVENT
+UID:colburn-2027-04-17-orchestral-choreography-ravel-prokofiev-66e96d41bb@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270418T020000Z
+DTEND:20270418T040000Z
+SUMMARY:Orchestral Choreography: Ravel\, Prokofiev\, Turina\, and Strauss
+LOCATION:Royce Hall\, UCLA\, 340 Royce Drive\, Los Angeles\, \, CA\, 90095
+ \, United States
+URL:https://colburnschool.edu/calendar/events/orchestral-choreography-rave
+ l-prokofiev-turina-and-strauss/
+DESCRIPTION:Colburn School · https://colburnschool.edu/calendar/events/or
+ chestral-choreography-ravel-prokofiev-turina-and-strauss/\n\nMovement is 
+ the central theme for this exhilarating concert of programmatic works. Tu
+ rina’s vivid Danzas fantásticas incorporates Spanish dance melodies. T
+ he sensual “Dance of the Seven Veils” from Strauss’s opera Salome d
+ epicts a frantic final dance while Ravel’s Daphnis et Chloé ballet sui
+ te illustrates a happier ending. Prokofiev’s Piano Concerto No. 3 round
+ s out the program with its dance-like
+END:VEVENT
+BEGIN:VEVENT
+UID:colburn-2027-04-18-faculty-recital-joan-kwuon-violin-benjam-439ba6ba7d@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270418T220000Z
+DTEND:20270419T000000Z
+SUMMARY:Faculty Recital: Joan Kwuon\, Violin\; Benjamin Lash\, Cello\; and
+  Rodolfo Leone\, Piano
+LOCATION:Thayer Hall\, 200 S Grand Ave\, Los Angeles\, CA\, 90012\, United
+  States
+URL:https://colburnschool.edu/calendar/events/faculty-recital-joan-kwuon-v
+ iolin-benjamin-lash-cello-and-rodolfo-leone-piano/
+DESCRIPTION:Colburn School · https://colburnschool.edu/calendar/events/fa
+ culty-recital-joan-kwuon-violin-benjamin-lash-cello-and-rodolfo-leone-pia
+ no/\n\nJoin us for an evening of artistry and inspiration as Colburn’s 
+ acclaimed faculty take the stage to perform Debussy and Enescu duets and 
+ a Schubert piano trio.
+END:VEVENT
+BEGIN:VEVENT
 UID:la_phil-2027-04-20-bartk-dvok-51f6af6b5a@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART:20270421T030000Z
 SUMMARY:Bartók & Dvořák
 LOCATION:111 S Grand Ave\, Los Angeles\, CA 90012
@@ -1308,7 +2798,7 @@ DESCRIPTION:Los Angeles Philharmonic (Walt Disney Concert Hall) · https:/
 END:VEVENT
 BEGIN:VEVENT
 UID:la_opera-2027-04-22-erin-morley-lawrence-brownlee-76877653ef@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART;VALUE=DATE:20270422
 SUMMARY:Erin Morley & Lawrence Brownlee
 LOCATION:135 N Grand Ave\, Los Angeles\, CA 90012
@@ -1318,8 +2808,36 @@ DESCRIPTION:LA Opera (Dorothy Chandler Pavilion) · https://www.laopera.or
  g/performances/2026-27/erin-morley-lawrence-brownlee
 END:VEVENT
 BEGIN:VEVENT
+UID:the_wallis-2027-04-22-la-opera-erin-morley-lawrence-brownlee-5f06250cf0@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART;VALUE=DATE:20270422
+SUMMARY:LA Opera: Erin Morley & Lawrence Brownlee
+LOCATION:9390 N Santa Monica Blvd\, Beverly Hills\, CA 90210
+URL:https://thewallis.org/show-details/la-opera-erin-morley-lawrence-brown
+ lee
+DESCRIPTION:The Wallis · https://thewallis.org/show-details/la-opera-erin
+ -morley-lawrence-brownlee
+END:VEVENT
+BEGIN:VEVENT
+UID:colburn-2027-04-22-music-restored-echoes-of-exile-4aa94496af@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270423T020000Z
+DTEND:20270423T040000Z
+SUMMARY:Music Restored: Echoes of Exile
+LOCATION:Thayer Hall\, 200 S Grand Ave\, Los Angeles\, CA\, 90012\, United
+  States
+URL:https://colburnschool.edu/calendar/events/music-restored-echoes-of-exi
+ le/
+DESCRIPTION:Colburn School · https://colburnschool.edu/calendar/events/mu
+ sic-restored-echoes-of-exile/\n\nPresented as part of Music Restored: The
+  Ziering-Conlon Center for Exiled and Suppressed Composers\, this perform
+ ance shines a light on extraordinary chamber works silenced by the Nazi r
+ egime. Arrive early to enjoy a pre-concert talk with James Conlon and Ada
+ m Millstein. This performance will be livestreamed.
+END:VEVENT
+BEGIN:VEVENT
 UID:la_phil-2027-04-22-yuja-wang-d9acdee050@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART:20270423T030000Z
 SUMMARY:Yuja Wang
 LOCATION:111 S Grand Ave\, Los Angeles\, CA 90012
@@ -1331,7 +2849,7 @@ DESCRIPTION:Los Angeles Philharmonic (Walt Disney Concert Hall) · https:/
 END:VEVENT
 BEGIN:VEVENT
 UID:la_phil-2027-04-23-rachmaninoffs-third-piano-concerto-ce4b3bd89a@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270425
 SUMMARY:Rachmaninoff’s Third Piano Concerto
@@ -1343,8 +2861,63 @@ DESCRIPTION:Los Angeles Philharmonic (Walt Disney Concert Hall) · https:/
  piano-concerto\n\nCasual Fridays
 END:VEVENT
 BEGIN:VEVENT
+UID:colburn-2027-04-23-an-evening-at-la-fine-violins-c51ab5f114@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270424T020000Z
+DTEND:20270424T040000Z
+SUMMARY:An Evening at LA Fine Violins
+LOCATION:LA Fine Violins\, 225 S Olive St\, Suite 101\, Los Angeles\, CA\,
+  90012\, United States
+URL:https://colburnschool.edu/calendar/events/an-evening-at-la-fine-violin
+ s-2/
+DESCRIPTION:Colburn School · https://colburnschool.edu/calendar/events/an
+ -evening-at-la-fine-violins-2/\n\nExperience an evening of exceptional ch
+ amber music performed by students from the Colburn Conservatory of Music.
+  Set in LA Fine Violins’s new exhibition and performance space\, this r
+ ecital offers an opportunity to hear rising young artists in an intimate 
+ setting where every detail\, gesture\, and musical conversation can be fu
+ lly appreciated.
+END:VEVENT
+BEGIN:VEVENT
+UID:colburn-2027-04-23-laco-presents-haydn-mozart-kalhor-83c3e04df3@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270424T023000Z
+DTEND:20270424T040000Z
+SUMMARY:LACO Presents: Haydn\, Mozart\, Kalhor
+LOCATION:200 S Grand Ave\, Los Angeles\, CA 90012
+URL:https://colburnschool.edu/calendar/events/laco-presents-haydn-mozart-k
+ alhor/
+DESCRIPTION:Colburn School · https://colburnschool.edu/calendar/events/la
+ co-presents-haydn-mozart-kalhor/\n\nMatthias Pintscher returns to lead LA
+ CO in a program that moves from darkness to light. Haydn‘s “Trauer”
+  Symphony opens with an intensity and emotional gravity unusual for its t
+ ime. Its nickname “Mourning” was earned by a slow movement of such be
+ auty that Haydn reportedly requested it be played at his own funeral.
+END:VEVENT
+BEGIN:VEVENT
+UID:the_wallis-2027-04-24-scott-dunn-orchestra-by-george-the-briti-fe45fa796e@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART;VALUE=DATE:20270424
+SUMMARY:Scott Dunn Orchestra: By George!: The British Are Coming
+LOCATION:9390 N Santa Monica Blvd\, Beverly Hills\, CA 90210
+URL:https://thewallis.org/show-details/scott-dunn-orchestra-by-george-the-
+ british-are-coming
+DESCRIPTION:The Wallis · https://thewallis.org/show-details/scott-dunn-or
+ chestra-by-george-the-british-are-coming
+END:VEVENT
+BEGIN:VEVENT
+UID:broad_stage-2027-04-24-ten-thousand-hours-8ef13dc557@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:Ten Thousand Hours
+LOCATION:1310 11th St\, Santa Monica\, CA 90401
+URL:https://broadstage.org/tickets-shows
+DESCRIPTION:The Broad Stage · https://broadstage.org/tickets-shows
+END:VEVENT
+BEGIN:VEVENT
 UID:east_west_players-2027-04-24-when-yuri-met-malcolm-at-sierra-madre-pl-dcd945cf1d@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART;VALUE=DATE:20270424
 SUMMARY:WHEN YURI MET MALCOLM at Sierra Madre Playhouse
 LOCATION:120 Judge John Aiso St\, Los Angeles\, CA 90012
@@ -1356,7 +2929,7 @@ DESCRIPTION:East West Players · https://www.eastwestplayers.org/events/jc
 END:VEVENT
 BEGIN:VEVENT
 UID:la_phil-2027-04-24-carlos-simons-dreaming-together-1f05522741@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART:20270424T180000Z
 SUMMARY:Carlos Simon’s Dreaming Together
 LOCATION:111 S Grand Ave\, Los Angeles\, CA 90012
@@ -1367,18 +2940,75 @@ DESCRIPTION:Los Angeles Philharmonic (Walt Disney Concert Hall) · https:/
  ng-together
 END:VEVENT
 BEGIN:VEVENT
+UID:colburn-2027-04-24-community-school-youth-wind-ensemble-and-6db96b95d2@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270425T010000Z
+DTEND:20270425T030000Z
+SUMMARY:Community School Youth Wind Ensemble and Youth Wind Symphony
+LOCATION:Zipper Hall\, 200 S Grand Ave\, Los Angeles\, CA\, 90012\, United
+  States
+URL:https://colburnschool.edu/calendar/events/community-school-youth-wind-
+ ensemble-and-youth-wind-symphony/
+DESCRIPTION:Colburn School · https://colburnschool.edu/calendar/events/co
+ mmunity-school-youth-wind-ensemble-and-youth-wind-symphony/\n\nThe Commun
+ ity School’s Youth Wind Symphony\, led by Eleanor Núñez\, Rafael and 
+ Luisa DMH Foundation Director of Bands\, and the Youth Wind Ensemble\, le
+ d by Emma Johnson\, perform thrilling works for brass\, winds\, and percu
+ ssion.
+END:VEVENT
+BEGIN:VEVENT
+UID:colburn-2027-04-24-studio-recital-brass-and-percussion-conc-4ee9d8a5c3@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270425T020000Z
+DTEND:20270425T040000Z
+SUMMARY:Studio Recital: Brass and Percussion Concert
+LOCATION:Zipper Hall\, 200 S Grand Ave\, Los Angeles\, CA\, 90012\, United
+  States
+URL:https://colburnschool.edu/calendar/events/studio-recital-brass-and-per
+ cussion-concert-2/
+DESCRIPTION:Colburn School · https://colburnschool.edu/calendar/events/st
+ udio-recital-brass-and-percussion-concert-2/\n\nBrass and Percussion stud
+ ents from the Conservatory of Music show off their talents in this intima
+ te recital featuring a delightful mix of repertoire.
+END:VEVENT
+BEGIN:VEVENT
 UID:cap_ucla-2027-04-24-dorian-wood-f20fdce524@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART:20270425T030000Z
 SUMMARY:Dorian Wood
 LOCATION:340 Royce Dr\, Los Angeles\, CA 90095
 URL:https://cap.ucla.edu/event/dorian-wood
 DESCRIPTION:CAP UCLA (Royce Hall) · https://cap.ucla.edu/event/dorian-woo
- d\n\nI Do Not Want What I Haven't Got\, live performance at The Nimoy.
+ d\n\nI Do Not Want What I Haven't Got.
+END:VEVENT
+BEGIN:VEVENT
+UID:the_wallis-2027-04-25-los-angeles-chamber-orchestra-haydn-moza-f7ccaf9cff@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART;VALUE=DATE:20270425
+SUMMARY:Los Angeles Chamber Orchestra: Haydn\, Mozart\, Kalhor
+LOCATION:9390 N Santa Monica Blvd\, Beverly Hills\, CA 90210
+URL:https://thewallis.org/show-details/los-angeles-chamber-orchestra-haydn
+ -mozart-kalhor
+DESCRIPTION:The Wallis · https://thewallis.org/show-details/los-angeles-c
+ hamber-orchestra-haydn-mozart-kalhor
+END:VEVENT
+BEGIN:VEVENT
+UID:colburn-2027-04-25-student-chamber-ensemble-performances-40504f677e@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:Student Chamber Ensemble Performances
+LOCATION:Mayman Hall\, 200 S Grand Ave\, Los Angeles\, CA\, 90012\, United
+  States
+URL:https://colburnschool.edu/calendar/events/student-chamber-ensemble-per
+ formances-7/
+DESCRIPTION:Colburn School · https://colburnschool.edu/calendar/events/st
+ udent-chamber-ensemble-performances-7/\n\nStudents from the Conservatory 
+ of Music perform artfully curated programs of dynamic chamber works.
 END:VEVENT
 BEGIN:VEVENT
 UID:la_phil-2027-04-27-james-mcvinnies-power-switch-2b2778ae40@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART:20270428T030000Z
 SUMMARY:James McVinnie’s Power Switch
 LOCATION:111 S Grand Ave\, Los Angeles\, CA 90012
@@ -1390,7 +3020,7 @@ DESCRIPTION:Los Angeles Philharmonic (Walt Disney Concert Hall) · https:/
 END:VEVENT
 BEGIN:VEVENT
 UID:la_phil-2027-04-29-schumanns-third-symphony-5373129ffd@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART;VALUE=DATE:20270429
 DTEND;VALUE=DATE:20270501
 SUMMARY:Schumann’s Third Symphony
@@ -1402,8 +3032,78 @@ DESCRIPTION:Los Angeles Philharmonic (Walt Disney Concert Hall) · https:/
  hony
 END:VEVENT
 BEGIN:VEVENT
+UID:the_wallis-2027-04-29-screening-les-liaisons-dangereuses-04c1c05cda@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART;VALUE=DATE:20270429
+SUMMARY:Screening: Les Liaisons Dangereuses
+LOCATION:9390 N Santa Monica Blvd\, Beverly Hills\, CA 90210
+URL:https://thewallis.org/show-details/screening-les-liaisons-dangereuses
+DESCRIPTION:The Wallis · https://thewallis.org/show-details/screening-les
+ -liaisons-dangereuses
+END:VEVENT
+BEGIN:VEVENT
+UID:the_wallis-2027-05-01-noche-in-la-6e25bd60f7@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART;VALUE=DATE:20270501
+SUMMARY:Noche In LA
+LOCATION:9390 N Santa Monica Blvd\, Beverly Hills\, CA 90210
+URL:https://thewallis.org/show-details/noche-in-la
+DESCRIPTION:The Wallis · https://thewallis.org/show-details/noche-in-la
+END:VEVENT
+BEGIN:VEVENT
+UID:pasadena_symphony-2027-05-01-tchaikovsky-038-shostakovich-6bee725f53@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270501
+SUMMARY:Tchaikovsky & Shostakovich
+LOCATION:131 S St John Ave\, Pasadena\, CA 91105
+URL:https://pasadenasymphony-pops.org/concert/tchaikovsky-shostakovich/
+DESCRIPTION:Pasadena Symphony and POPS · https://pasadenasymphony-pops.or
+ g/concert/tchaikovsky-shostakovich/\n\n[vc_row][vc_column][vc_row_inner][
+ vc_column_inner width=”1/2″][vc_single_image image=”32998″ img_si
+ ze=”full”][/vc_column_inner][vc_column_inner width=”1/2″] Ambassa
+ dor Auditorium [vc_empty_space height=”15px”][vc_column_text] May 1\,
+  2027 2:00pm & 8:00pm[/vc_column_text][vc_column_text] Brett Mitchell\, c
+ onductor Paul Huang \, violin Kevin Puts Millennium Canons Tchaikovsky Vi
+ olin Concerto Shostakovi
+END:VEVENT
+BEGIN:VEVENT
+UID:colburn-2027-05-01-dance-dialogues-with-katherine-cowgill-m-55823bad2a@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270501T180000Z
+DTEND:20270501T200000Z
+SUMMARY:Dance Dialogues with Katherine Cowgill: Maintaining Your Commitmen
+ t
+LOCATION:South Plaza\, 200 S Grand Ave\, Los Angeles\, CA\, 90012\, United
+  States
+URL:https://colburnschool.edu/calendar/events/dance-dialogues-with-katheri
+ ne-cowgill-maintaining-your-commitment/
+DESCRIPTION:Colburn School · https://colburnschool.edu/calendar/events/da
+ nce-dialogues-with-katherine-cowgill-maintaining-your-commitment/\n\nThe 
+ end of the year brings exhaustion\, change\, and goodbyes\, and it's ofte
+ n when commitment is hardest to hold onto. Join Dance faculty Katherine C
+ owgill and guests from the LA dance world for a conversation about what i
+ t means to finish strong\, how our choices affect those around us\, and h
+ ow a community carries each other through to the end.
+END:VEVENT
+BEGIN:VEVENT
+UID:colburn-2027-05-01-community-school-spring-choral-concert-e4b1e4144c@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270502T010000Z
+DTEND:20270502T030000Z
+SUMMARY:Community School Spring Choral Concert
+LOCATION:Zipper Hall\, 200 S Grand Ave\, Los Angeles\, CA\, 90012\, United
+  States
+URL:https://colburnschool.edu/calendar/events/community-school-spring-chor
+ al-concert-4/
+DESCRIPTION:Colburn School · https://colburnschool.edu/calendar/events/co
+ mmunity-school-spring-choral-concert-4/\n\nLed by director Adrian Dunn\, 
+ the Community School’s choral program presents an evening of vibrant wo
+ rks for voice. This performance will be livestreamed.
+END:VEVENT
+BEGIN:VEVENT
 UID:a_noise_within-2027-05-02-trouble-in-mind-eda810df86@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270530
 SUMMARY:TROUBLE IN MIND
@@ -1414,8 +3114,52 @@ DESCRIPTION:A Noise Within · https://www.anoisewithin.org/play/trouble-in
  ramatic comedy set behind the scenes of a Broadway rehearsal room.
 END:VEVENT
 BEGIN:VEVENT
+UID:colburn-2027-05-02-community-school-string-festival-concert-d8e20f5e13@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270502T210000Z
+DTEND:20270502T230000Z
+SUMMARY:Community School String Festival Concert
+LOCATION:Zipper Hall\, 200 S Grand Ave\, Los Angeles\, CA\, 90012\, United
+  States
+URL:https://colburnschool.edu/calendar/events/community-school-string-fest
+ ival-concert/
+DESCRIPTION:Colburn School · https://colburnschool.edu/calendar/events/co
+ mmunity-school-string-festival-concert/\n\nJoin the Community School’s 
+ String Ensemble and String Orchestra for their annual spring performance.
+END:VEVENT
+BEGIN:VEVENT
+UID:colburn-2027-05-02-adrian-daly-senior-recital-014e0796b0@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270502T230000Z
+DTEND:20270503T010000Z
+SUMMARY:Adrian Daly Senior Recital
+LOCATION:Thayer Hall\, 200 S Grand Ave\, Los Angeles\, CA\, 90012\, United
+  States
+URL:https://colburnschool.edu/calendar/events/adrian-daly-senior-recital-4
+ /
+DESCRIPTION:Colburn School · https://colburnschool.edu/calendar/events/ad
+ rian-daly-senior-recital-4/\n\nYears of dedicated practice and performanc
+ e culminate in a dazzling display by graduating Music Academy students. J
+ oin the Community School’s Suzuki violin and cello students for their S
+ pring Festival. This performance will be livestreamed.
+END:VEVENT
+BEGIN:VEVENT
+UID:colburn-2027-05-02-suzuki-spring-festival-9b65acd6a5@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270502T230000Z
+DTEND:20270503T010000Z
+SUMMARY:Suzuki Spring Festival
+LOCATION:Zipper Hall\, 200 S Grand Ave\, Los Angeles\, CA\, 90012\, United
+  States
+URL:https://colburnschool.edu/calendar/events/suzuki-spring-festival-7/
+DESCRIPTION:Colburn School · https://colburnschool.edu/calendar/events/su
+ zuki-spring-festival-7/\n\nJoin the Community School’s Suzuki violin an
+ d cello students for their Spring Festival. This performance will be live
+ streamed.
+END:VEVENT
+BEGIN:VEVENT
 UID:carpenter_center-2027-05-02-momix-botanica-1e16a101de@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART:20270503T010000Z
 SUMMARY:MOMIX: Botanica
 LOCATION:6200 E Atherton St\, Long Beach\, CA 90815
@@ -1424,8 +3168,21 @@ DESCRIPTION:Carpenter Performing Arts Center · https://www.carpenterarts.
  org/event/momix-botanica
 END:VEVENT
 BEGIN:VEVENT
+UID:colburn-2027-05-03-adult-flute-choir-b4263f04c4@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270504T020000Z
+DTEND:20270504T040000Z
+SUMMARY:Adult Flute Choir
+LOCATION:Thayer Hall\, 200 S Grand Ave\, Los Angeles\, CA\, 90012\, United
+  States
+URL:https://colburnschool.edu/calendar/events/adult-flute-choir-8/
+DESCRIPTION:Colburn School · https://colburnschool.edu/calendar/events/ad
+ ult-flute-choir-8/\n\nFlute students from the Community School will perfo
+ rm repertoire especially composed and arranged for the instrument.
+END:VEVENT
+BEGIN:VEVENT
 UID:carpenter_center-2027-05-05-ann-hampton-callaway-and-niki-haris-broa-43e15553cb@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART:20270506T020000Z
 SUMMARY:Ann Hampton Callaway and Niki Haris: Broad Appeal
 LOCATION:6200 E Atherton St\, Long Beach\, CA 90815
@@ -1436,7 +3193,7 @@ DESCRIPTION:Carpenter Performing Arts Center · https://www.carpenterarts.
 END:VEVENT
 BEGIN:VEVENT
 UID:la_phil-2027-05-06-dudamel-leads-prokofiev-stravinsky-c449897165@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART;VALUE=DATE:20270506
 DTEND;VALUE=DATE:20270509
 SUMMARY:Dudamel Leads Prokofiev & Stravinsky
@@ -1449,7 +3206,7 @@ DESCRIPTION:Los Angeles Philharmonic (Walt Disney Concert Hall) · https:/
 END:VEVENT
 BEGIN:VEVENT
 UID:center_theatre_group-2027-05-06-the-babysitters-club-a-new-musical-5e5a013866@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART;VALUE=DATE:20270506
 DTEND;VALUE=DATE:20270613
 SUMMARY:The Baby-sitters Club: A New Musical
@@ -1461,8 +3218,18 @@ DESCRIPTION:Center Theatre Group · https://www.centertheatregroup.org/sho
  nging Kristy\, Mary Anne\, Claudia\, and Stacey's world to life onstage.
 END:VEVENT
 BEGIN:VEVENT
+UID:the_wallis-2027-05-08-la-opera-sondra-radvanovsky-137bd0ed8c@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART;VALUE=DATE:20270508
+SUMMARY:LA Opera: Sondra Radvanovsky
+LOCATION:9390 N Santa Monica Blvd\, Beverly Hills\, CA 90210
+URL:https://thewallis.org/show-details/la-opera-sondra-radvanovsky
+DESCRIPTION:The Wallis · https://thewallis.org/show-details/la-opera-sond
+ ra-radvanovsky
+END:VEVENT
+BEGIN:VEVENT
 UID:east_west_players-2027-05-08-redpoint-my-heart-b5602d0bb5@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:REDPOINT MY HEART
@@ -1474,7 +3241,7 @@ DESCRIPTION:East West Players · https://www.eastwestplayers.org/events/re
 END:VEVENT
 BEGIN:VEVENT
 UID:east_west_players-2027-05-08-stone-maiden-b4dc72c784@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:STONE MAIDEN
@@ -1486,7 +3253,7 @@ DESCRIPTION:East West Players · https://www.eastwestplayers.org/events/st
 END:VEVENT
 BEGIN:VEVENT
 UID:la_opera-2027-05-08-sondra-radvanovsky-1c2d2eaf06@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART;VALUE=DATE:20270508
 SUMMARY:Sondra Radvanovsky
 LOCATION:135 N Grand Ave\, Los Angeles\, CA 90012
@@ -1495,8 +3262,74 @@ DESCRIPTION:LA Opera (Dorothy Chandler Pavilion) · https://www.laopera.or
  g/performances/2026-27/sondra-radvanovsky
 END:VEVENT
 BEGIN:VEVENT
+UID:colburn-2027-05-08-community-school-orchestras-in-concert-y-c24461284f@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270509T010000Z
+DTEND:20270509T023000Z
+SUMMARY:Community School Orchestras in Concert: Youth Orchestra and Youth 
+ Chamber Orchestra
+LOCATION:Zipper Hall\, 200 S Grand Ave\, Los Angeles\, CA\, 90012\, United
+  States
+URL:https://colburnschool.edu/calendar/events/community-school-youth-orche
+ stra-and-youth-chamber-orchestra/
+DESCRIPTION:Colburn School · https://colburnschool.edu/calendar/events/co
+ mmunity-school-youth-orchestra-and-youth-chamber-orchestra/\n\nThe Colbur
+ n Youth Orchestra and Colburn Youth Chamber Orchestra\, led by Director o
+ f Orchestras Camilo Téllez\, present a rich program of varied work.
+END:VEVENT
+BEGIN:VEVENT
+UID:colburn-2027-05-08-faculty-recital-webern-quartet-bdbace9c8f@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270509T020000Z
+DTEND:20270509T040000Z
+SUMMARY:Faculty Recital: Webern Quartet
+LOCATION:Thayer Hall\, 200 S Grand Ave\, Los Angeles\, CA\, 90012\, United
+  States
+URL:https://colburnschool.edu/calendar/events/faculty-recital-webern-quart
+ et-2/
+DESCRIPTION:Colburn School · https://colburnschool.edu/calendar/events/fa
+ culty-recital-webern-quartet-2/\n\nCelebrate the artistry of Colburn’s 
+ faculty as they present a personally curated concert of Mendelssohn chamb
+ er works. Students from the Community School’s chamber music program wi
+ ll join the Webern Quartet for the second half of the concert.
+END:VEVENT
+BEGIN:VEVENT
+UID:colburn-2027-05-09-spring-musical-theatre-performance-49b635c0d3@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270510T000000Z
+DTEND:20270510T010000Z
+SUMMARY:Spring Musical Theatre Performance
+LOCATION:Zipper Hall\, 200 S Grand Ave\, Los Angeles\, CA\, 90012\, United
+  States
+URL:https://colburnschool.edu/calendar/events/spring-musical-theatre-perfo
+ rmance/
+DESCRIPTION:Colburn School · https://colburnschool.edu/calendar/events/sp
+ ring-musical-theatre-performance/\n\nColburn’s Musical Theatre students
+  have been singing\, dancing and acting their way through beloved musical
+ s while also deepening skills in solos and duets from the musical theatre
+  cannon. See the product of their hard work and talent!
+END:VEVENT
+BEGIN:VEVENT
+UID:colburn-2027-05-12-laco-presents-fazil-say-ed161ca315@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270513T023000Z
+DTEND:20270513T040000Z
+SUMMARY:LACO Presents: Fazil Say
+LOCATION:Zipper Hall\, 200 S Grand Ave\, Los Angeles\, CA\, 90012\, United
+  States
+URL:https://colburnschool.edu/calendar/events/laco-presents-fazil-say/
+DESCRIPTION:Colburn School · https://colburnschool.edu/calendar/events/la
+ co-presents-fazil-say/\n\nInternationally acclaimed pianist and composer 
+ Fazıl Say brings a recital shaped by intensity\, virtuosity\, and invent
+ ion. Beethoven’s “Pathétique” and “Appassionata” sonatas push 
+ the piano to its emotional and technical limits\, while Say’s own works
+  blend Western classical with Turkish traditions. LACO Principal Flute Be
+ njamin Smolen joins on Bosphorus Romance\, adding another layer of color 
+ and ly
+END:VEVENT
+BEGIN:VEVENT
 UID:la_phil-2027-05-13-the-rite-of-spring-with-salonen-e6db054658@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270516
 SUMMARY:The Rite of Spring with Salonen
@@ -1508,8 +3341,30 @@ DESCRIPTION:Los Angeles Philharmonic (Walt Disney Concert Hall) · https:/
  ith-salonen
 END:VEVENT
 BEGIN:VEVENT
+UID:broad_stage-2027-05-13-weird-world-of-frogs-31d2943450@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART;VALUE=DATE:20270513
+SUMMARY:Weird World of Frogs
+LOCATION:1310 11th St\, Santa Monica\, CA 90401
+URL:https://broadstage.org/tickets-shows
+DESCRIPTION:The Broad Stage · https://broadstage.org/tickets-shows
+END:VEVENT
+BEGIN:VEVENT
+UID:colburn-2027-05-13-camerata-pacifica-presents-beethoven-bar-8f62fb778d@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270514T030000Z
+DTEND:20270514T043000Z
+SUMMARY:Camerata Pacifica Presents Beethoven\, Barber & Shostakovich
+LOCATION:200 S Grand Ave\, Los Angeles\, CA 90012
+URL:https://colburnschool.edu/calendar/events/camerata-pacifica-presents-b
+ eethoven-barber-shostakovich/
+DESCRIPTION:Colburn School · https://colburnschool.edu/calendar/events/ca
+ merata-pacifica-presents-beethoven-barber-shostakovich/\n\nCamerata Pacif
+ ica — High Definition Chamber Music at Zipper Hall
+END:VEVENT
+BEGIN:VEVENT
 UID:east_west_players-2027-05-15-soft-magical-tofu-boys-a393f24cbc@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:SOFT MAGICAL TOFU BOY(S)
@@ -1520,18 +3375,111 @@ DESCRIPTION:East West Players · https://www.eastwestplayers.org/events/sm
  tb-new-works-festival-t923z-5n5l9
 END:VEVENT
 BEGIN:VEVENT
+UID:colburn-2027-05-15-community-school-chamber-concert-00e413c317@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270515T200000Z
+DTEND:20270515T220000Z
+SUMMARY:Community School Chamber Concert
+LOCATION:Thayer Hall\, 200 S Grand Ave\, Los Angeles\, CA\, 90012\, United
+  States
+URL:https://colburnschool.edu/calendar/events/community-school-chamber-con
+ cert-17/
+DESCRIPTION:Colburn School · https://colburnschool.edu/calendar/events/co
+ mmunity-school-chamber-concert-17/\n\nStudents from the Ed and Mari Edelm
+ an Chamber Music Institute perform dazzling chamber works.
+END:VEVENT
+BEGIN:VEVENT
+UID:colburn-2027-05-15-laco-presents-brahms-beethoven-ravaei-55c88c18c4@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270516T023000Z
+DTEND:20270516T040000Z
+SUMMARY:LACO Presents: Brahms\, Beethoven\, Ravaei
+LOCATION:Zipper Hall\, 200 S Grand Ave\, Los Angeles\, CA\, 90012\, United
+  States
+URL:https://colburnschool.edu/calendar/events/laco-presents-brahms-beethov
+ en-ravaei/
+DESCRIPTION:Colburn School · https://colburnschool.edu/calendar/events/la
+ co-presents-brahms-beethoven-ravaei/\n\nIn his final concert as Music Dir
+ ector\, Jaime Martín brings the Orchestral Series to a powerful and deep
+ ly personal close. The program opens with a world premiere by 2026/27 Sou
+ nd Investment Composer Kian Ravaei.
+END:VEVENT
+BEGIN:VEVENT
 UID:cap_ucla-2027-05-15-caleb-teicher-and-nic-gareiss-2aef2615dc@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART:20270516T030000Z
 SUMMARY:Caleb Teicher and Nic Gareiss
 LOCATION:340 Royce Dr\, Los Angeles\, CA 90095
 URL:https://cap.ucla.edu/event/ear-ground
 DESCRIPTION:CAP UCLA (Royce Hall) · https://cap.ucla.edu/event/ear-ground
- \n\nEar to the Ground\, live performance at The Nimoy.
+ \n\nEar to the Ground.
+END:VEVENT
+BEGIN:VEVENT
+UID:colburn-2027-05-16-master-class-geneva-lewis-violin-9b7b101d27@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270516T170000Z
+DTEND:20270516T190000Z
+SUMMARY:Master Class: Geneva Lewis\, Violin
+LOCATION:Thayer Hall\, 200 S Grand Ave\, Los Angeles\, CA\, 90012\, United
+  States
+URL:https://colburnschool.edu/calendar/events/master-class-geneva-lewis-vi
+ olin/
+DESCRIPTION:Colburn School · https://colburnschool.edu/calendar/events/ma
+ ster-class-geneva-lewis-violin/\n\nViolinist Geneva Lewis leads an in-dep
+ th master class with Colburn students\, offering a rare glimpse into the 
+ artistic\, creative\, and learning processes.
+END:VEVENT
+BEGIN:VEVENT
+UID:colburn-2027-05-16-mcallister-honors-recital-4eb37b109f@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270516T200000Z
+DTEND:20270516T220000Z
+SUMMARY:McAllister Honors Recital
+LOCATION:Zipper Hall\, 200 S Grand Ave\, Los Angeles\, CA\, 90012\, United
+  States
+URL:https://colburnschool.edu/calendar/events/mcallister-honors-recital-6/
+DESCRIPTION:Colburn School · https://colburnschool.edu/calendar/events/mc
+ allister-honors-recital-6/\n\nSelected through a rigorous and competitive
+  audition process\, top students from the Community School take the stage
+  in a recital showcasing solo and chamber music. This performance will be
+  livestreamed.
+END:VEVENT
+BEGIN:VEVENT
+UID:colburn-2027-05-16-student-choreography-workshop-981daff121@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270516T210000Z
+DTEND:20270516T223000Z
+SUMMARY:Student Choreography Workshop
+LOCATION:2245. L.A. Dance Project's studio and performance space\, 2245 E.
+  Washington Blvd\, Los Angeles\, CA\, 90021\, United States
+URL:https://colburnschool.edu/calendar/events/student-choreography-worksho
+ p-3/
+DESCRIPTION:Colburn School · https://colburnschool.edu/calendar/events/st
+ udent-choreography-workshop-3/\n\nStudent creativity takes center stage a
+ s Colburn Dance Academy artists present a program of their original works
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:colburn-2027-05-16-geneva-lewis-violin-joshua-mhoon-piano-i-32848eae0e@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270516T220000Z
+DTEND:20270517T000000Z
+SUMMARY:Geneva Lewis\, Violin & Joshua Mhoon\, Piano\, in Recital
+LOCATION:Thayer Hall\, 200 S Grand Ave\, Los Angeles\, CA\, 90012\, United
+  States
+URL:https://colburnschool.edu/calendar/events/geneva-lewis-violin-joshua-m
+ hoon-piano-in-recital/
+DESCRIPTION:Colburn School · https://colburnschool.edu/calendar/events/ge
+ neva-lewis-violin-joshua-mhoon-piano-in-recital/\n\nJoined by pianist Jos
+ hua Mhoon\, violinist and Colburn alumna Geneva Lewis makes a triumphant 
+ return to the Colburn stage with a program of 19th and 20th-century violi
+ n sonatas. An emerging talent praised for the “remarkable mastery of he
+ r instrument” (CVNC)\, Lewis has been hailed as “clearly one to watch
+ ” (Musical America).
 END:VEVENT
 BEGIN:VEVENT
 UID:la_phil-2027-05-16-nathaniel-gumbs-e27a4bfd14@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART:20270517T023000Z
 SUMMARY:Nathaniel Gumbs
 LOCATION:111 S Grand Ave\, Los Angeles\, CA 90012
@@ -1543,7 +3491,7 @@ DESCRIPTION:Los Angeles Philharmonic (Walt Disney Concert Hall) · https:/
 END:VEVENT
 BEGIN:VEVENT
 UID:ford_theatres-2027-05-18-agnes-obel-6eebd7f42b@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART:20270519T030000Z
 SUMMARY:Agnes Obel
 LOCATION:2580 Cahuenga Blvd E\, Los Angeles\, CA 90068
@@ -1554,7 +3502,7 @@ DESCRIPTION:The Ford · https://www.theford.com/events/instances/dfe9ywaw/
 END:VEVENT
 BEGIN:VEVENT
 UID:la_phil-2027-05-18-british-chamber-music-2a737b37ef@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART:20270519T030000Z
 SUMMARY:British Chamber Music
 LOCATION:111 S Grand Ave\, Los Angeles\, CA 90012
@@ -1566,7 +3514,7 @@ DESCRIPTION:Los Angeles Philharmonic (Walt Disney Concert Hall) · https:/
 END:VEVENT
 BEGIN:VEVENT
 UID:la_phil-2027-05-20-chopins-first-piano-concerto-with-hayato-00229c4df4@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART;VALUE=DATE:20270520
 DTEND;VALUE=DATE:20270523
 SUMMARY:Chopin’s First Piano Concerto with Hayato Sumino
@@ -1578,8 +3526,20 @@ DESCRIPTION:Los Angeles Philharmonic (Walt Disney Concert Hall) · https:/
  concerto-with-hayato-sumino
 END:VEVENT
 BEGIN:VEVENT
+UID:the_wallis-2027-05-20-la-opera-beth-morrison-projects-the-old-a158af2070@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270523
+SUMMARY:LA Opera & Beth Morrison Projects: The Old Man & The Sea
+LOCATION:9390 N Santa Monica Blvd\, Beverly Hills\, CA 90210
+URL:https://thewallis.org/show-details/la-opera-beth-morrison-projects-the
+ -old-man-the-sea
+DESCRIPTION:The Wallis · https://thewallis.org/show-details/la-opera-beth
+ -morrison-projects-the-old-man-the-sea
+END:VEVENT
+BEGIN:VEVENT
 UID:la_opera-2027-05-20-the-old-man-and-the-sea-fdafed2888@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART;VALUE=DATE:20270520
 DTEND;VALUE=DATE:20270523
 SUMMARY:The Old Man and the Sea
@@ -1589,18 +3549,48 @@ DESCRIPTION:LA Opera (Dorothy Chandler Pavilion) · https://www.laopera.or
  g/performances/2026-27/the-old-man-and-the-sea
 END:VEVENT
 BEGIN:VEVENT
+UID:colburn-2027-05-22-community-school-senior-recognition-1f6fb735bf@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270522T200000Z
+DTEND:20270522T220000Z
+SUMMARY:Community School Senior Recognition
+LOCATION:Thayer Hall\, 200 S Grand Ave\, Los Angeles\, CA\, 90012\, United
+  States
+URL:https://colburnschool.edu/calendar/events/community-school-senior-reco
+ gnition-6/
+DESCRIPTION:Colburn School · https://colburnschool.edu/calendar/events/co
+ mmunity-school-senior-recognition-6/\n\nJoin us as we celebrate the Commu
+ nity School of Performing Arts’ graduating high school seniors. The eve
+ nt will feature student performances and remarks.
+END:VEVENT
+BEGIN:VEVENT
+UID:colburn-2027-05-22-tapworks-featuring-jazz-and-hip-hop-8eebe2827c@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270522T210000Z
+DTEND:20270522T230000Z
+SUMMARY:TapWorks\, featuring Jazz and Hip Hop
+LOCATION:Zipper Hall\, 200 S Grand Ave\, Los Angeles\, CA\, 90012\, United
+  States
+URL:https://colburnschool.edu/calendar/events/tapworks-featuring-jazz-and-
+ hip-hop-3/
+DESCRIPTION:Colburn School · https://colburnschool.edu/calendar/events/ta
+ pworks-featuring-jazz-and-hip-hop-3/\n\nColburn’s talented tap\, hip ho
+ p\, and jazz students show off their skills in this vibrant spring showca
+ se.
+END:VEVENT
+BEGIN:VEVENT
 UID:cap_ucla-2027-05-22-eucademix-074e19c66b@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART:20270523T030000Z
 SUMMARY:eucademix
 LOCATION:340 Royce Dr\, Los Angeles\, CA 90095
 URL:https://cap.ucla.edu/event/eucademix
 DESCRIPTION:CAP UCLA (Royce Hall) · https://cap.ucla.edu/event/eucademix\
- n\nA Mouth Full of Dirt\, live performance at The Nimoy.
+ n\nA Mouth Full of Dirt.
 END:VEVENT
 BEGIN:VEVENT
 UID:la_phil-2027-05-25-water-dreams-and-air-songs-9a6e645669@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART:20270526T030000Z
 SUMMARY:Water Dreams and Air Songs
 LOCATION:111 S Grand Ave\, Los Angeles\, CA 90012
@@ -1612,7 +3602,7 @@ DESCRIPTION:Los Angeles Philharmonic (Walt Disney Concert Hall) · https:/
 END:VEVENT
 BEGIN:VEVENT
 UID:center_theatre_group-2027-05-26-fences-fdbe152182@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART;VALUE=DATE:20270526
 DTEND;VALUE=DATE:20270703
 SUMMARY:Fences
@@ -1624,7 +3614,7 @@ DESCRIPTION:Center Theatre Group · https://www.centertheatregroup.org/sho
 END:VEVENT
 BEGIN:VEVENT
 UID:la_phil-2027-05-27-john-williams-mahler-with-anna-handler-ef6df43bea@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART;VALUE=DATE:20270527
 DTEND;VALUE=DATE:20270530
 SUMMARY:John Williams & Mahler with Anna Handler
@@ -1637,7 +3627,7 @@ DESCRIPTION:Los Angeles Philharmonic (Walt Disney Concert Hall) · https:/
 END:VEVENT
 BEGIN:VEVENT
 UID:la_opera-2027-05-29-marriage-of-figaro-f99f2ece34@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART;VALUE=DATE:20270529
 DTEND;VALUE=DATE:20270620
 SUMMARY:Marriage of Figaro
@@ -1647,8 +3637,30 @@ DESCRIPTION:LA Opera (Dorothy Chandler Pavilion) · https://www.laopera.or
  g/performances/2026-27/marriage-of-figaro
 END:VEVENT
 BEGIN:VEVENT
+UID:broad_stage-2027-05-29-rj-mischo-8dd11171c8@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART;VALUE=DATE:20270529
+SUMMARY:R.J. Mischo
+LOCATION:1310 11th St\, Santa Monica\, CA 90401
+URL:https://broadstage.org/tickets-shows
+DESCRIPTION:The Broad Stage · https://broadstage.org/tickets-shows
+END:VEVENT
+BEGIN:VEVENT
+UID:colburn-2027-05-29-spring-dance-festival-156ed99750@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270529T210000Z
+DTEND:20270529T230000Z
+SUMMARY:Spring Dance Festival
+LOCATION:Luckman Theatre\, Cal State LA\, 5151 State University Dr\, Los A
+ ngeles\, CA\, 90032\, United States
+URL:https://colburnschool.edu/calendar/events/spring-dance/
+DESCRIPTION:Colburn School · https://colburnschool.edu/calendar/events/sp
+ ring-dance/\n\nColburn’s talented tap\, hip hop\, and jazz students sho
+ w off their skills in this vibrant spring showcase.
+END:VEVENT
+BEGIN:VEVENT
 UID:la_phil-2027-05-29-bernadette-peters-dc8b5b30fe@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART:20270530T030000Z
 SUMMARY:Bernadette Peters
 LOCATION:111 S Grand Ave\, Los Angeles\, CA 90012
@@ -1659,8 +3671,62 @@ DESCRIPTION:Los Angeles Philharmonic (Walt Disney Concert Hall) · https:/
  y-29\n\nSongbook series
 END:VEVENT
 BEGIN:VEVENT
+UID:the_wallis-2027-06-03-alonzo-king-lines-ballet-f01d0bd224@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270605
+SUMMARY:Alonzo King Lines Ballet
+LOCATION:9390 N Santa Monica Blvd\, Beverly Hills\, CA 90210
+URL:https://thewallis.org/show-details/alonzo-king-lines-ballet-2027
+DESCRIPTION:The Wallis · https://thewallis.org/show-details/alonzo-king-l
+ ines-ballet-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:colburn-2027-06-05-colburn-school-open-house-b77abbbb27@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART:20270605T170000Z
+DTEND:20270605T230000Z
+SUMMARY:Colburn School Open House
+LOCATION:Colburn School Campus\, 200 S Grand Ave\, Los Angeles\, CA\, 9001
+ 2\, United States
+URL:https://colburnschool.edu/calendar/events/colburn-school-open-house-5/
+DESCRIPTION:Colburn School · https://colburnschool.edu/calendar/events/co
+ lburn-school-open-house-5/\n\nExplore everything our Community School of 
+ Performing Arts and Trudl Zipper Dance Institute have to offer before fal
+ l classes begin! Take a class\, watch a performance\, and meet the facult
+ y at this fun-filled family event.
+END:VEVENT
+BEGIN:VEVENT
+UID:the_wallis-2027-06-11-queerlarious-6e6afe699b@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART;VALUE=DATE:20270611
+SUMMARY:Queerlarious
+LOCATION:9390 N Santa Monica Blvd\, Beverly Hills\, CA 90210
+URL:https://thewallis.org/show-details/queerlarious
+DESCRIPTION:The Wallis · https://thewallis.org/show-details/queerlarious
+END:VEVENT
+BEGIN:VEVENT
+UID:the_wallis-2027-06-12-family-fest-pride-6c42e3e3e1@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART;VALUE=DATE:20270612
+SUMMARY:Family Fest | Pride
+LOCATION:9390 N Santa Monica Blvd\, Beverly Hills\, CA 90210
+URL:https://thewallis.org/show-details/family-fest-pride-2027
+DESCRIPTION:The Wallis · https://thewallis.org/show-details/family-fest-p
+ ride-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:broad_stage-2027-06-12-lagrime-di-san-pietro-35e7af5e73@art-in-la
+DTSTAMP:20261213T225414Z
+DTSTART;VALUE=DATE:20270612
+SUMMARY:Lagrime di San Pietro
+LOCATION:1310 11th St\, Santa Monica\, CA 90401
+URL:https://broadstage.org/tickets-shows
+DESCRIPTION:The Broad Stage · https://broadstage.org/tickets-shows
+END:VEVENT
+BEGIN:VEVENT
 UID:center_theatre_group-2027-07-06-boop-the-musical-effa36326a@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART;VALUE=DATE:20270706
 DTEND;VALUE=DATE:20270801
 SUMMARY:BOOP!® The Musical
@@ -1673,7 +3739,7 @@ DESCRIPTION:Center Theatre Group · https://www.centertheatregroup.org/sho
 END:VEVENT
 BEGIN:VEVENT
 UID:ford_theatres-2027-08-18-yacht-rock-revue-801184ca4b@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART:20270819T030000Z
 SUMMARY:Yacht Rock Revue
 LOCATION:2580 Cahuenga Blvd E\, Los Angeles\, CA 90068
@@ -1685,7 +3751,7 @@ DESCRIPTION:The Ford · https://www.theford.com/events/instances/8sjkn4za/
 END:VEVENT
 BEGIN:VEVENT
 UID:center_theatre_group-2027-09-02-spirited-away-b950d7fa99@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART;VALUE=DATE:20270902
 DTEND;VALUE=DATE:20271024
 SUMMARY:Spirited Away
@@ -1699,7 +3765,7 @@ DESCRIPTION:Center Theatre Group · https://www.centertheatregroup.org/sho
 END:VEVENT
 BEGIN:VEVENT
 UID:center_theatre_group-2027-09-08-the-turning-8cf0241122@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART;VALUE=DATE:20270908
 DTEND;VALUE=DATE:20271017
 SUMMARY:The Turning
@@ -1712,7 +3778,7 @@ DESCRIPTION:Center Theatre Group · https://www.centertheatregroup.org/sho
 END:VEVENT
 BEGIN:VEVENT
 UID:ford_theatres-2027-09-16-attack-of-the-space-people-cd70f17a61@art-in-la
-DTSTAMP:20261212T230945Z
+DTSTAMP:20261213T225414Z
 DTSTART:20270917T030000Z
 SUMMARY:Attack of the Space People!
 LOCATION:2580 Cahuenga Blvd E\, Los Angeles\, CA 90068
