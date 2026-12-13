@@ -257,6 +257,13 @@ has never had a successful run is flagged `uncovered` (YELLOW, its own bucket in
 status.json and on the Venue health page) — before 2026-12-13 ~40 such venues
 sat silently in yellow for weeks.
 
+**Dates on the venue's page** (witness 1) are counted with their year. Before
+2026-12-13 the year was dropped, so "February 9, 2023" counted as an upcoming
+date and quiet venues (Crenshaw Dairy Mart, Grand Performances, TSA) were
+flagged red as broken. A bare "January 9" still counts as next year's only if
+that is within 120 days. A calendar page that says "page not found" is RED
+(the address in venues.json needs updating).
+
 Output: `public/data/status.json` + a GitHub Actions step summary table + the
 site's Venue health page (`#tab=status`, `src/components/StatusPage.jsx`).
 

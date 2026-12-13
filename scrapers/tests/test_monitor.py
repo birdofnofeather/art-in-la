@@ -318,3 +318,20 @@ def test_not_found_detection_reads_title_and_heading():
     from scrapers.monitor import _looks_not_found
     assert _looks_not_found(BeautifulSoup("<title>Page Not Found</title><h1>404</h1>", "lxml"))
     assert not _looks_not_found(BeautifulSoup("<title>What's On | The Soraya</title><h1>Calendar</h1>", "lxml"))
+
+
+def test_past_dates_with_a_year_are_not_counted_as_upcoming():
+    """'On view February 9, 2023 - March 11, 2023' is history, not a calendar.
+    Before Dec 2026 the year was ignored and these rolled forward a year,
+    which turned quiet venues red as 'broken'."""
+    from datetime import date
+    from bs4 import BeautifulSoup
+    from scrapers.monitor import count_future_dates_in_soup
+    html = """<main>
+      <p>On View February 9, 2023 - March 11, 2023</p>
+      <p>October 17 - November 15th, 2026</p>
+      <p>Next: January 9 at 7pm, and Jan 23rd, 2027</p>
+    </main>"""
+    today = date(2026, 12, 13)
+    # Only January 9 (bare, soon) and Jan 23, 2027 are upcoming.
+    assert count_future_dates_in_soup(BeautifulSoup(html, "lxml"), today) == 2

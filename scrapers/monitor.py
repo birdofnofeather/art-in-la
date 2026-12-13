@@ -49,7 +49,10 @@ _RANK = {GREEN: 0, YELLOW: 1, RED: 2}
 # A date written the way a venue writes one: "September 12", "Sep 12, 2026",
 # "9/12/2026", "2026-09-12".
 _DATE_ON_PAGE = re.compile(
-    r"\b(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?\s+\d{1,2}\b"
+    # The year is part of the match: without it "February 9, 2023" was read
+    # as a bare "February 9" and rolled forward to next year, so pages listing
+    # PAST shows looked full of upcoming dates (Dec 2026 fix).
+    r"\b(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?\s+\d{1,2}(?:st|nd|rd|th)?\b(?:,?\s+\d{4}\b)?"
     r"|\b\d{1,2}/\d{1,2}/\d{2,4}\b"
     r"|\b\d{4}-\d{2}-\d{2}\b",
     re.IGNORECASE,
@@ -58,6 +61,10 @@ _DATE_ON_PAGE = re.compile(
 # Below this many FUTURE dates a page is too sparse to judge — it may genuinely
 # have nothing coming up, and calling that a break would cry wolf daily.
 MIN_DATES_TO_JUDGE = 6
+
+# A date printed without a year that has already passed this year is read as
+# next year's only if that lands within this many days.
+BARE_DATE_ROLL_DAYS = 120
 
 # A page this rich in future dates, from which we harvested almost nothing,
 # is a strong signal even short of zero.
@@ -118,11 +125,15 @@ def count_future_dates_on_page(url: str) -> int | None:
     if _looks_not_found(soup):
         MISSING_PAGES.add(url)
         return None
+    return count_future_dates_in_soup(soup, datetime.now(timezone.utc).date())
+
+
+def count_future_dates_in_soup(soup, today) -> int:
+    """The counting half of count_future_dates_on_page (no network; tested)."""
     for tag in soup(["script", "style", "noscript", "svg", "header", "footer", "nav"]):
         tag.decompose()
     text = (soup.find("main") or soup.body or soup).get_text(" ", strip=True)
 
-    today = datetime.now(timezone.utc).date()
     horizon = today.replace(year=today.year + 2)
     future = set()
     for raw in set(_DATE_ON_PAGE.findall(text)):
@@ -136,10 +147,16 @@ def _parse_loose_date(raw: str, today):
     """Parse a date fragment as a venue would write it. None if it isn't one."""
     try:
         from dateutil import parser as dateparser
-        # A bare "September 12" has no year; assume the next such date.
+        # A bare "September 12" has no year. Assume the next such date only
+        # when that is soon: in December, "January 9" is next month, but
+        # "October 17" is almost always this year's (past) date — typically the
+        # start of a range like "October 17 – November 15, 2026". Rolling those
+        # a year ahead made finished shows look like upcoming ones, and turned
+        # quiet venues (Crenshaw Dairy Mart, Dec 2026) red as "broken".
         parsed = dateparser.parse(raw, default=datetime(today.year, 1, 1)).date()
         if parsed < today and not re.search(r"\d{4}", raw):
-            parsed = parsed.replace(year=today.year + 1)
+            rolled = parsed.replace(year=today.year + 1)
+            return rolled if (rolled - today).days <= BARE_DATE_ROLL_DAYS else None
         return parsed
     except Exception:
         return None
