@@ -13,8 +13,9 @@ Actions cron and commit fresh JSON data.
 - Repo: `github.com/birdofnofeather/art-in-la`, default branch `main`.
 - Live site: `https://birdofnofeather.github.io/art-in-la/`
 - Scope: **nonprofit art AND performing-arts institutions** (Round 11). Commercial
-  galleries and for-profit promoters are excluded. **114 venues** (92 art /
-  22 performing), each with exactly one scraper: 56 bespoke modules in
+  galleries and for-profit promoters are excluded. **119 venues** (94 art /
+  25 performing; Getty Villa and MJT are listed but read through other
+  venues' scrapers), each with at most one scraper: 64 bespoke modules in
   `scrapers/venues/` + config-driven ones from `scrapers/generic_venues.yaml`.
 
 ## Layout

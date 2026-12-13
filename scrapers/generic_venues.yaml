@@ -8,6 +8,8 @@
 #                          (it is reliable on some sites, wrong on others).
 #   url_must_contain: ...  keep only items whose link contains this text
 #                          (multi-city organisations).
+#   tribe_venue_contains:  keep only Tribe-calendar events whose venue name
+#                          contains this text (one calendar, several halls).
 #   default_event_type:    type when the title gives no clue (e.g. performance
 #                          at a theater, exhibition for a gallery page).
 #
@@ -72,9 +74,8 @@ venues:
   a_noise_within: {default_event_type: performance}
 
   # ── Added Dec 2026 (pages checked from GitHub's runners) ───────────────
-  antaeus: {heuristic: true, default_event_type: performance}
   colburn: {heuristic: true, default_event_type: performance}
   odyssey_theatre: {heuristic: true, default_event_type: performance}
   grammy_museum: {heuristic: true, default_event_type: performance}
   pasadena_symphony: {heuristic: true, url_must_contain: "/concert/", default_event_type: performance}
-  grand_annex: {default_event_type: performance}   # WordPress Tribe calendar
+  grand_annex: {default_event_type: performance, tribe_venue_contains: "Annex"}   # Tribe calendar shared with the Warner Grand

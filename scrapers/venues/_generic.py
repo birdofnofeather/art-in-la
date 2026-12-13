@@ -24,7 +24,7 @@ from ..base import BaseScraper
 CONFIG = Path(__file__).resolve().parents[1] / "generic_venues.yaml"
 _FIELDS = ("events_url", "exhibitions_url", "ical_url", "feed_url", "wp_root",
            "eventbrite_url", "default_event_type", "heuristic", "url_must_contain",
-           "llm_fallback", "squarespace")
+           "llm_fallback", "squarespace", "tribe_venue_contains")
 
 
 VENUES = Path(__file__).resolve().parents[2] / "public" / "data" / "venues.json"

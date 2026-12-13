@@ -379,10 +379,18 @@ class BaseScraper:
         items = data.get("events") or []
         if not isinstance(items, list):
             return
+        only_here = (getattr(self, "tribe_venue_contains", None) or "").lower()
         for it in items:
             title = (it.get("title") or "").strip()
             if not title:
                 continue
+            if only_here:
+                # One calendar shared by several halls (e.g. Grand Vision runs
+                # both the Grand Annex and the Warner Grand): keep this hall's.
+                v = it.get("venue")
+                vname = (v.get("venue") or "") if isinstance(v, dict) else ""
+                if only_here not in vname.lower():
+                    continue
             desc_html = it.get("description") or ""
             desc = _strip_html(desc_html)
             start = self._tribe_to_la_iso(it.get("start_date"))

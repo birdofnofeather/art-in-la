@@ -88,3 +88,29 @@ def test_squarespace_ignores_a_page_that_is_not_an_event_collection():
     assert not sqs.is_event_collection({})
     assert not sqs.is_event_collection({"upcoming": [], "past": []})
     assert sqs.is_event_collection({"upcoming": [{"title": "x"}], "past": []})
+
+
+def test_tribe_venue_filter_keeps_only_this_hall(monkeypatch):
+    """One Tribe calendar shared by two halls: tribe_venue_contains keeps one."""
+    from scrapers import base
+
+    class _Resp:
+        status_code = 200
+        def json(self):
+            mk = lambda t, hall: {"title": t, "start_date": "2027-01-31 16:00:00",
+                                  "end_date": "2027-01-31 18:00:00", "url": "https://x/" + t,
+                                  "venue": {"venue": hall}}
+            return {"events": [mk("Cello night", "The Grand Annex"),
+                               mk("Film night", "Warner Grand Theatre"),
+                               {"title": "No venue", "start_date": "2027-02-01 19:00:00"}]}
+
+    monkeypatch.setattr(base, "get", lambda url, **k: _Resp())
+
+    class S(base.BaseScraper):
+        venue_id = "grand_annex"
+        events_url = "https://grandvision.org/events/"
+        tribe_venue_contains = "Annex"
+
+    assert [e.title for e in S()._strategy_wp_tribe()] == ["Cello night"]
+    S.tribe_venue_contains = None
+    assert len(list(S()._strategy_wp_tribe())) == 3

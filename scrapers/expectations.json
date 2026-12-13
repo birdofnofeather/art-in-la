@@ -379,5 +379,69 @@
     "source": "generated",
     "updated": "2026-08-30",
     "note": "Williamson"
+  },
+  "the_wallis": {
+    "min_events": 10,
+    "max_events": 80,
+    "min_exhibitions": 0,
+    "source": "human",
+    "updated": "2026-12-13",
+    "note": "The Wallis — season page lists 25+ shows"
+  },
+  "broad_stage": {
+    "min_events": 5,
+    "max_events": 60,
+    "min_exhibitions": 0,
+    "source": "human",
+    "updated": "2026-12-13",
+    "note": "Broad Stage — tickets page lists 20+ shows"
+  },
+  "the_soraya": {
+    "min_events": 3,
+    "max_events": 40,
+    "min_exhibitions": 0,
+    "source": "human",
+    "updated": "2026-12-13",
+    "note": "The Soraya — list view"
+  },
+  "colburn": {
+    "min_events": 10,
+    "max_events": 120,
+    "min_exhibitions": 0,
+    "source": "human",
+    "updated": "2026-12-13",
+    "note": "Colburn School — many public recitals each month"
+  },
+  "odyssey_theatre": {
+    "min_events": 1,
+    "max_events": 20,
+    "min_exhibitions": 0,
+    "source": "human",
+    "updated": "2026-12-13",
+    "note": "Odyssey Theatre — a few productions and series at a time"
+  },
+  "grammy_museum": {
+    "min_events": 5,
+    "max_events": 60,
+    "min_exhibitions": 0,
+    "source": "human",
+    "updated": "2026-12-13",
+    "note": "GRAMMY Museum — several programs a week"
+  },
+  "pasadena_symphony": {
+    "min_events": 1,
+    "max_events": 15,
+    "min_exhibitions": 0,
+    "source": "human",
+    "updated": "2026-12-13",
+    "note": "Pasadena Symphony — a handful of concerts per season"
+  },
+  "grand_annex": {
+    "min_events": 2,
+    "max_events": 40,
+    "min_exhibitions": 0,
+    "source": "human",
+    "updated": "2026-12-13",
+    "note": "Grand Annex — Tribe calendar, Annex events only"
   }
 }
