@@ -1999,7 +1999,7 @@
     "discipline": "performing",
     "description": "Wallis Annenberg Center for the Performing Arts: theater, dance, and music in Beverly Hills.",
     "website": "https://thewallis.org",
-    "events_url": "https://thewallis.org/whats-on",
+    "events_url": "https://thewallis.org/season2627",
     "address": "9390 N Santa Monica Blvd, Beverly Hills, CA 90210",
     "lat": 34.0699,
     "lng": -118.4004,
@@ -2073,7 +2073,7 @@
     "discipline": "performing",
     "description": "CSUN's performing arts center presenting dance, music, and theater in the San Fernando Valley.",
     "website": "https://thesoraya.org",
-    "events_url": "https://thesoraya.org/en/whats-on-calendar/",
+    "events_url": "https://thesoraya.org/en/whats-on-search/",
     "address": "18111 Nordhoff St, Northridge, CA 91330",
     "lat": 34.2364,
     "lng": -118.5301,
@@ -2110,8 +2110,8 @@
     "type": "center",
     "discipline": "performing",
     "description": "Santa Monica College's performing arts center presenting music, theater, and dance.",
-    "website": "https://www.thebroadstage.org",
-    "events_url": "https://www.thebroadstage.org/events",
+    "website": "https://broadstage.org",
+    "events_url": "https://broadstage.org/tickets-shows",
     "address": "1310 11th St, Santa Monica, CA 90401",
     "lat": 34.02246,
     "lng": -118.49032,
@@ -2252,6 +2252,127 @@
     "aliases": [
       "LA Opera",
       "Dorothy Chandler Pavilion"
+    ]
+  },
+  {
+    "id": "antaeus",
+    "name": "Antaeus Theatre Company",
+    "short_name": "Antaeus",
+    "type": "theater",
+    "discipline": "performing",
+    "description": "Classical theater company in downtown Glendale staging Shakespeare, classics, and new work, plus acting classes.",
+    "website": "https://antaeus.org",
+    "events_url": "https://antaeus.org/shows",
+    "address": "110 E Broadway, Glendale, CA 91205",
+    "lat": 34.14614,
+    "lng": -118.25432,
+    "region": "eastside",
+    "neighborhood": "Glendale",
+    "socials": {},
+    "aliases": [
+      "Antaeus Theatre",
+      "Kiki & David Gindler Performing Arts Center"
+    ]
+  },
+  {
+    "id": "colburn",
+    "name": "Colburn School",
+    "short_name": "Colburn",
+    "type": "music",
+    "discipline": "performing",
+    "description": "Performing arts school on Bunker Hill with frequent public concerts, recitals, and dance performances, many of them free.",
+    "website": "https://www.colburnschool.edu",
+    "events_url": "https://www.colburnschool.edu/calendar/",
+    "address": "200 S Grand Ave, Los Angeles, CA 90012",
+    "lat": 34.05411,
+    "lng": -118.2499,
+    "region": "downtown",
+    "neighborhood": "Bunker Hill",
+    "socials": {},
+    "aliases": [
+      "Colburn",
+      "Zipper Hall",
+      "Thayer Hall",
+      "Terri and Jerry Kohl Mainstage"
+    ]
+  },
+  {
+    "id": "odyssey_theatre",
+    "name": "Odyssey Theatre Ensemble",
+    "short_name": "Odyssey Theatre",
+    "type": "theater",
+    "discipline": "performing",
+    "description": "Nonprofit theater in West LA, founded in 1969, producing plays plus music and dance series.",
+    "website": "https://odysseytheatre.com",
+    "events_url": "https://odysseytheatre.com/whats-on/",
+    "address": "2055 S Sepulveda Blvd, Los Angeles, CA 90025",
+    "lat": 34.04165,
+    "lng": -118.43953,
+    "region": "westside",
+    "neighborhood": "West LA",
+    "socials": {},
+    "aliases": [
+      "Odyssey Theatre"
+    ]
+  },
+  {
+    "id": "grammy_museum",
+    "name": "GRAMMY Museum",
+    "short_name": "GRAMMY Museum",
+    "type": "museum",
+    "discipline": "performing",
+    "description": "Nonprofit music museum downtown with frequent artist conversations, intimate performances, and family programs in its Clive Davis Theater.",
+    "website": "https://grammymuseum.org",
+    "events_url": "https://grammymuseum.org/programs/",
+    "address": "800 W Olympic Blvd, Los Angeles, CA 90015",
+    "lat": 34.04466,
+    "lng": -118.26464,
+    "region": "downtown",
+    "neighborhood": "South Park",
+    "socials": {},
+    "aliases": [
+      "Grammy Museum",
+      "Clive Davis Theater"
+    ]
+  },
+  {
+    "id": "pasadena_symphony",
+    "name": "Pasadena Symphony and POPS",
+    "short_name": "Pasadena Symphony",
+    "type": "music",
+    "discipline": "performing",
+    "description": "Pasadena's orchestra, playing its classical season at Ambassador Auditorium and a summer POPS series.",
+    "website": "https://pasadenasymphony-pops.org",
+    "events_url": "https://pasadenasymphony-pops.org/",
+    "address": "131 S St John Ave, Pasadena, CA 91105",
+    "lat": 34.14338,
+    "lng": -118.15654,
+    "region": "pasadena",
+    "neighborhood": "Pasadena",
+    "socials": {},
+    "aliases": [
+      "Pasadena Symphony",
+      "Pasadena POPS",
+      "Ambassador Auditorium"
+    ]
+  },
+  {
+    "id": "grand_annex",
+    "name": "The Grand Annex",
+    "short_name": "Grand Annex",
+    "type": "music",
+    "discipline": "performing",
+    "description": "Intimate nonprofit music hall in San Pedro run by the Grand Vision Foundation, presenting jazz, folk, Americana, and world music.",
+    "website": "https://grandvision.org/grand-annex/",
+    "events_url": "https://grandvision.org/events/category/the-grand-annex/",
+    "address": "434 W 6th St, San Pedro, CA 90731",
+    "lat": 33.73888,
+    "lng": -118.28658,
+    "region": "southbay",
+    "neighborhood": "San Pedro",
+    "socials": {},
+    "aliases": [
+      "Grand Annex Music Hall"
     ]
   }
 ]

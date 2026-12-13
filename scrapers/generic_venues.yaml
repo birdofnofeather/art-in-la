@@ -64,10 +64,17 @@ venues:
   carpenter_center: {heuristic: true, default_event_type: performance}
   pasadena_playhouse: {default_event_type: performance}   # WordPress Tribe feed
   center_theatre_group: {default_event_type: performance}
-  the_wallis: {default_event_type: performance}
-  the_soraya: {default_event_type: performance}
+  the_soraya: {heuristic: true, default_event_type: performance}   # list view /en/whats-on-search/ (checked Dec 2026)
   cap_ucla: {default_event_type: performance}
-  broad_stage: {default_event_type: performance}
+  broad_stage: {heuristic: true, default_event_type: performance}  # moved to broadstage.org/tickets-shows (checked Dec 2026)
   fountain_theatre: {default_event_type: performance}
   grand_performances: {default_event_type: performance}
   a_noise_within: {default_event_type: performance}
+
+  # ── Added Dec 2026 (pages checked from GitHub's runners) ───────────────
+  antaeus: {heuristic: true, default_event_type: performance}
+  colburn: {heuristic: true, default_event_type: performance}
+  odyssey_theatre: {heuristic: true, default_event_type: performance}
+  grammy_museum: {heuristic: true, default_event_type: performance}
+  pasadena_symphony: {heuristic: true, url_must_contain: "/concert/", default_event_type: performance}
+  grand_annex: {default_event_type: performance}   # WordPress Tribe calendar

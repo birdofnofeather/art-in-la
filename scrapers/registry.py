@@ -168,6 +168,11 @@ from .venues.cerritos_center import Scraper as CerritosCenter
 
 SCRAPERS += [LAPhil, FordTheatres, LAOpera, GeffenPlayhouse, CerritosCenter]
 
+# --- Dec 2026: venues whose generic reader found nothing ---
+from .venues.the_wallis import Scraper as TheWallis
+
+SCRAPERS += [TheWallis]
+
 # --- Round 11: config-driven venues (scrapers/generic_venues.yaml) ---
 # Venues without a bespoke module. A venue id must appear only once overall;
 # a bespoke module always wins over a generic entry.
