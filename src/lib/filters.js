@@ -77,6 +77,20 @@ export function matchesDiscipline(v, discipline) {
   return !discipline || discipline === "all" || disciplineOf(v) === discipline;
 }
 
+// An event's own kind can cross the venue's line: a concert or play at an
+// art venue (Hammer, Human Resources, JACCC…) also lists under Performing
+// arts, and a gallery show at a performing venue (Luckman, REDCAT) also lists
+// under Art. Venues themselves keep one discipline.
+const CROSS_LIST = {
+  performing: new Set(["performance"]),
+  visual: new Set(["exhibition", "opening", "closing"]),
+};
+export function eventMatchesDiscipline(ev, venue, discipline) {
+  if (matchesDiscipline(venue, discipline)) return true;
+  const kinds = CROSS_LIST[discipline];
+  return !!kinds && eventTypesOf(ev).some((t) => kinds.has(t));
+}
+
 /** Apply org-level filters (discipline, type, region, eventful). */
 export function filterVenues(venues, { discipline, types, regions, eventful, eventfulIds }) {
   return venues.filter((v) => {
@@ -174,7 +188,7 @@ export function filterEvents(events, venuesById, {
   return events.filter((ev) => {
     const venue = venuesById[ev.venue_id];
     if (!venue) return false;
-    if (!matchesDiscipline(venue, discipline)) return false;
+    if (!eventMatchesDiscipline(ev, venue, discipline)) return false;
     if (venueTypes && venueTypes.size > 0 && !venueTypes.has(venue.type)) return false;
     if (rawEventTypes && !eventTypesOf(ev).some((t) => rawEventTypes.has(t))) return false;
     if (regions && regions.size > 0 && !regions.has(venue.region)) return false;

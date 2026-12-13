@@ -9,6 +9,10 @@ on:
 
 permissions:
   contents: write
+  # Needed to open/comment on the "Scraper health alert" issue. Without it
+  # every alert since Nov 2026 failed with "Resource not accessible by
+  # integration" — silently, because the step was continue-on-error.
+  issues: write
 
 concurrency:
   group: daily-scrape
@@ -146,6 +150,17 @@ jobs:
                                 f"{v['verdict']} | {v['events']} | {v['exhibitions']} | {why} |\n")
           EOF
 
+      - name: Decide whether to alert the owner
+        id: decide
+        if: always()
+        # Writes the message and remembers what was last reported
+        # (scrapers/state/alert_state.json), so you hear about NEW breakage
+        # plus a Monday summary — not the same complaint every day.
+        run: |
+          action=$(python -m scrapers.alerts --out /tmp/alert_body.md | tail -n 1)
+          echo "action=$action" >> "$GITHUB_OUTPUT"
+          echo "Alert decision: $action"
+
       - name: Commit updated data
         if: always()
         run: |
@@ -165,53 +180,35 @@ jobs:
           git pull --rebase origin main
           git push
 
-      - name: Alert when venues need attention
-        if: always()
-        continue-on-error: true
+      - name: Trigger deploy
+        if: always() && steps.scrape.outcome == 'success'
+        # Pushes made with GITHUB_TOKEN don't fire `push` workflows, so tell
+        # deploy.yml directly via the repository_dispatch event it listens for.
+        run: |
+          curl -sS --fail -X POST \
+            -H "Authorization: Bearer ${{ secrets.GITHUB_TOKEN }}" \
+            -H "Accept: application/vnd.github+json" \
+            "https://api.github.com/repos/${{ github.repository }}/dispatches" \
+            -d '{"event_type":"data-updated"}'
+
+      - name: Send the alert
+        if: always() && (steps.decide.outputs.action == 'notify' || steps.decide.outputs.action == 'close')
+        # NOT continue-on-error: if the alert cannot be posted, the run turns
+        # red, and GitHub emails a failed scheduled run to the account owner.
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ACTION: ${{ steps.decide.outputs.action }}
         run: |
-          python - <<'EOF' > /tmp/alert_body.md
-          import json, pathlib
-          f = pathlib.Path("public/data/status.json")
-          if not f.exists():
-              raise SystemExit
-          s = json.loads(f.read_text())
-          red = [v for v in s["venues"] if v["verdict"] == "red"]
-          refused = not s.get("published", True)
-          if not red and not refused:
-              raise SystemExit
-          print("@birdofnofeather — the daily scrape needs attention.\n")
-          if refused:
-              print("**The run refused to publish**, so the site is still showing "
-                    "the previous data:\n")
-              for r in (s.get("fleet_checks") or {}).get("blocking", []):
-                  print(f"- {r}")
-              print()
-          if red:
-              print(f"**{len(red)} venue(s) are broken.** These are ours to fix — "
-                    f"venues whose own website is unreachable are listed as yellow "
-                    f"instead, because that is their problem.\n")
-              print("| Venue | Events | Shows | What is wrong |")
-              print("|---|--:|--:|---|")
-              for v in red:
-                  why = "; ".join(v["reasons"]).replace("|", "\\|")
-                  print(f"| `{v['venue_id']}` | {v['events']} | {v['exhibitions']} | {why} |")
-          print("\nFull report: `public/data/status.json`")
-          EOF
-          if [ -s /tmp/alert_body.md ]; then
-            existing=$(gh issue list --state open --search "Scraper health alert in:title" --json number --jq '.[0].number' 2>/dev/null || echo "")
+          existing=$(gh issue list --state open --search "Scraper health alert in:title" --json number --jq '.[0].number')
+          if [ "$ACTION" = "notify" ]; then
             if [ -n "$existing" ]; then
               gh issue comment "$existing" --body-file /tmp/alert_body.md
             else
               gh issue create --title "Scraper health alert" --body-file /tmp/alert_body.md
             fi
-          else
-            existing=$(gh issue list --state open --search "Scraper health alert in:title" --json number --jq '.[0].number' 2>/dev/null || echo "")
-            if [ -n "$existing" ]; then
-              gh issue comment "$existing" --body "Everything is green again — closing."
-              gh issue close "$existing"
-            fi
+          elif [ -n "$existing" ]; then
+            gh issue comment "$existing" --body-file /tmp/alert_body.md
+            gh issue close "$existing"
           fi
 
       - name: Alert on job failure (creates an issue → emails you)
@@ -221,14 +218,3 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           gh issue create --title "Daily scrape FAILED $(date -u +'%Y-%m-%d')"             --body "@birdofnofeather — the daily scrape workflow failed. Check the run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
-
-      - name: Trigger deploy
-        if: success()
-        # Pushes made with GITHUB_TOKEN don't fire `push` workflows, so tell
-        # deploy.yml directly via the repository_dispatch event it listens for.
-        run: |
-          curl -sS --fail -X POST \
-            -H "Authorization: Bearer ${{ secrets.GITHUB_TOKEN }}" \
-            -H "Accept: application/vnd.github+json" \
-            "https://api.github.com/repos/${{ github.repository }}/dispatches" \
-            -d '{"event_type":"data-updated"}'

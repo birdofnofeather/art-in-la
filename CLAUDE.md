@@ -40,7 +40,10 @@ facility and core programme: performing = its main purpose is staging
 music, theater, dance or opera productions (REDCAT, Pieter, Luckman, Highways,
 LA Phil, CTG…); everything else is visual/"Art" — including cultural centers
 (JACCC) and literary centers (Beyond Baroque), corrected by the owner
-2026-11-12. Their talks, screenings and concerts still count. The header switch Art · Performing arts ·
+2026-11-12. Their talks, screenings and concerts still count: an event's own
+kind can cross the line (`eventMatchesDiscipline` in src/lib/filters.js) — a
+`performance` at an art venue also lists under Performing arts, and an
+exhibition/opening/closing at a performing venue also lists under Art. The header switch Art · Performing arts ·
 All filters everything by it (default Art). Venue `type` values:
 `museum | community | alternative | academic | theater | music | center`.
 Regions were consolidated 11→9 (see `src/lib/constants.js` REGION_LABEL).
@@ -90,7 +93,9 @@ stable. Set `SCRAPE_WORKERS=1` to debug sequentially.
 
 ### Frontend (Round 11)
 Tabs: **Events / Exhibitions / Map / Venues / Saved** (+ About; Archive via
-`#tab=archive`). Default tab Events, default date preset Next 7 days.
+`#tab=archive`; Venue health via `#tab=status` or the footer link). Default tab Events,
+default date preset **This weekend**, events **grouped by venue** by default (owner
+request 2026-12-13; the visitor's own toggle is kept until Reset/Home).
 Exhibitions tab is hidden in the Performing view. ONE shared filter set across
 tabs (`filters` in App.jsx). FilterBar: search + Filters button always visible;
 date chips + Free + Family in one swipeable row; event type / area / venue type
@@ -233,6 +238,8 @@ green only when all three agree:
    date count marks healthy venues broken daily.
 2. **Recent history.** `health.json` keeps `recent_counts` (last 14 runs). A
    collapse short of zero (armory 44 → 4) never trips a zero check.
+   `recent_counts` stores HARVEST counts, so today's harvest is compared with
+   them — never today's published count (Getty harvests ~360, publishes ~20).
 3. **A written expectation.** `scrapers/expectations.json` — regenerate with
    `python -m scrapers.baseline`. Entries marked `"source": "human"` are never
    overwritten. **21 museums have a hand-set `min_exhibitions`**, which is what
@@ -244,7 +251,13 @@ problem"), not RED. Several venues block datacenter IPs and work from GitHub
 runners; pointing an automated repair at those produces confident wrong changes
 to code that was never broken.
 
-Output: `public/data/status.json` + a GitHub Actions step summary table.
+**Never read = uncovered.** A venue that has produced nothing in ≥3 runs and
+has never had a successful run is flagged `uncovered` (YELLOW, its own bucket in
+status.json and on the Venue health page) — before 2026-12-13 ~40 such venues
+sat silently in yellow for weeks.
+
+Output: `public/data/status.json` + a GitHub Actions step summary table + the
+site's Venue health page (`#tab=status`, `src/components/StatusPage.jsx`).
 
 ## The fleet gate: a bad run never reaches the site
 
@@ -288,9 +301,15 @@ local run), these two scrapers no-op and the rest of the pipeline is unaffected.
 
 
 ### Alerts
-daily-scrape.yml opens/updates a "Scraper health alert" issue (emails the
-owner) when a venue is RED or the run refused to publish, and a failure issue
-if the job fails.
+`scrapers/alerts.py` decides; daily-scrape.yml sends. One comment on the open
+"Scraper health alert" issue (it @-mentions the owner, so GitHub emails them)
+when a venue NEWLY turns red or a run refuses to publish — not every day for the
+same breakage (state in `scrapers/state/alert_state.json`). Every Monday it
+posts a digest (still broken, never read, sites down). When everything is fixed
+it says so and closes the issue. The job needs `issues: write`: without it the
+step failed silently every day until 2026-12-13 ("Resource not accessible by
+integration"), so the owner never heard about anything. The send step is NOT
+continue-on-error, so a failure to alert now fails the run visibly.
 
 ## Reading tiers and self-healing (Round 11 — do not regress)
 Strategy chain per URL: wp_tribe → squarespace → ical → jsonld → eventbrite →

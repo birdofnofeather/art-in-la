@@ -48,3 +48,22 @@ jobs:
         # If this fails, events.json has drifted away from what the rules
         # actually produce — meaning something wrote to it outside the pipeline.
         run: python -m scrapers.reclassify --dry-run
+
+  site:
+    # The website's own logic (date windows, Art/Performing split, Venue
+    # health grouping) and a production build. Run in LA time, like visitors.
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: "npm"
+      - run: npm ci --no-audit --no-fund
+      - name: Site logic tests
+        run: npm test
+        env:
+          TZ: America/Los_Angeles
+      - name: Site builds
+        run: npm run build

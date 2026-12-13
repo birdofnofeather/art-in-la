@@ -104,7 +104,7 @@ export default function FilterBar({
   if (showDates && datePreset === "custom" && (customStart || customEnd)) {
     pills.push({
       label: `${customStart || "…"} → ${customEnd || "…"}`,
-      remove: () => { setCustomStart(""); setCustomEnd(""); setDatePreset("next7"); },
+      remove: () => { setCustomStart(""); setCustomEnd(""); setDatePreset("weekend"); },
     });
   }
   const moreCount = pills.length;

@@ -269,3 +269,34 @@ def test_a_venue_that_publishes_events_is_unaffected():
     r = assess_venue("lacma", produced=published, published=published, health={},
                      expectation={}, dates_on_page=None)
     assert r["verdict"] == GREEN
+
+
+# ── Dec 2026 fixes ─────────────────────────────────────────────────────────
+
+def test_drift_compares_harvest_with_harvest_not_published_with_harvest():
+    """Getty harvests ~360 and publishes ~22 after curation, every day.
+    Comparing published (22) against the harvest history (360) flagged it —
+    and 14 other healthy venues — as collapsing."""
+    produced = [_ev("getty_center") for _ in range(360)]
+    published = produced[:22]
+    r = assess_venue("getty_center", produced=produced, published=published,
+                     health={"recent_counts": [350, 360, 355, 365]},
+                     expectation={}, dates_on_page=None)
+    assert r["verdict"] == GREEN, r["reasons"]
+
+
+def test_a_venue_that_has_never_produced_is_flagged_as_uncovered():
+    """The Wallis sat empty for 41 runs described as 'a quiet period',
+    because the streak check required a past success."""
+    r = assess_venue("the_wallis", produced=[], published=[],
+                     health={"zero_streak": 41, "last_success": None},
+                     expectation={}, dates_on_page=0)
+    assert r["uncovered"] is True
+    assert "never been able to read" in " ".join(r["reasons"])
+    assert "quiet period" not in " ".join(r["reasons"])
+
+
+def test_a_new_venue_is_not_uncovered_on_day_one():
+    r = assess_venue("new", produced=[], published=[],
+                     health={"zero_streak": 1}, expectation={}, dates_on_page=0)
+    assert r["uncovered"] is False

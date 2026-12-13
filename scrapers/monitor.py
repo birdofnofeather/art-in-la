@@ -162,7 +162,7 @@ def _llm_found_nothing_upcoming(venue_id: str) -> bool:
 
 def assess_venue(venue_id: str, produced: list[dict], published: list[dict],
                  health: dict, expectation: dict, dates_on_page: int | None,
-                 unreachable: bool = False) -> dict:
+                 unreachable: bool = False, harvest_known: bool = True) -> dict:
     """Three witnesses, one verdict, and the reasons in plain English.
 
     `unreachable` means the page probe could not fetch the venue's site at all.
@@ -217,23 +217,45 @@ def assess_venue(venue_id: str, produced: list[dict], published: list[dict],
     # A "recent average" built from one or two runs is not an average, it is
     # noise. Twelve venues were flagged for drifting from a history that was
     # two days old. Wait for a real baseline before judging movement.
+    #
+    # The history (record_history) stores what each run HARVESTED, so today
+    # must be measured the same way. Comparing the PUBLISHED count against a
+    # harvest history (as this did until Dec 2026) flagged every well-curated
+    # venue as collapsing — Getty "22 vs 360", Hammer "12 vs 106", AMOCA
+    # "10 vs 149" — 15 false yellows a day that buried the real ones.
     history = [v for v in (health.get("recent_counts") or []) if isinstance(v, int)]
     average = _recent_average(history) if len(history) >= MIN_HISTORY_FOR_DRIFT else None
-    if average and average >= 3:
-        change = (n_total - average) / average
+    if harvest_known and average and average >= 3:
+        change = (n_harvested - average) / average
         if change <= -DRIFT_TOLERANCE:
             verdict = _worst(verdict, YELLOW)
             reasons.append(
-                f"produced {n_total}, well below its recent average of {average:.0f}"
+                f"found {n_harvested} listings, well below its recent average of {average:.0f}"
             )
         elif change >= DRIFT_TOLERANCE * 3:
             verdict = _worst(verdict, YELLOW)
             reasons.append(
-                f"produced {n_total}, far above its recent average of {average:.0f} — "
+                f"found {n_harvested} listings, far above its recent average of {average:.0f} — "
                 f"possibly picking up navigation or a different page"
             )
 
     streak = int(health.get("zero_streak") or 0)
+    # A venue that has NEVER produced anything is not "quiet" and not a
+    # regression: we simply have no working way to read its calendar. Until
+    # Dec 2026 this case fell through every check (the streak test required a
+    # past success), so ~40 venues — The Wallis, The Soraya, the Broad Stage,
+    # the Natural History Museum… — sat on the site empty for weeks, described
+    # as "may simply be a quiet period". They are now their own bucket,
+    # `uncovered`, listed on the status page and in the alert.
+    uncovered = (streak >= 3 and not health.get("last_success")
+                 and n_harvested == 0 and n_total == 0)
+    if uncovered:
+        verdict = _worst(verdict, YELLOW)
+        reasons.append(
+            "we have never been able to read this venue's calendar "
+            + ("(its website could not be reached)" if unreachable
+               else f"— nothing found in {streak} daily runs")
+        )
     if streak >= 3 and health.get("last_success"):
         if dates_on_page is not None and dates_on_page < MIN_DATES_TO_JUDGE and not unreachable:
             # Gone quiet, but the venue's own page shows no upcoming dates
@@ -342,6 +364,7 @@ def assess_venue(venue_id: str, produced: list[dict], published: list[dict],
         "exhibitions": len(exhibitions),
         "dates_on_page": dates_on_page,
         "zero_streak": streak,
+        "uncovered": uncovered,
         "reasons": reasons,
         "known_gaps": known_gaps,
     }
@@ -386,6 +409,7 @@ def assess(published: list[dict], health: dict, venues: list[dict],
             expectation=expectations.get(vid) or {},
             dates_on_page=page_dates.get(vid),
             unreachable=(vid in probed and page_dates.get(vid) is None),
+            harvest_known=harvested is not None,
         )
         for vid in targets
     ]
@@ -397,6 +421,7 @@ def assess(published: list[dict], health: dict, venues: list[dict],
     unreachable = [r["venue_id"] for r in venues_report if r.get("unreachable")]
     exhibition_gap = [r["venue_id"] for r in venues_report
                       if "exhibitions" in (r.get("known_gaps") or [])]
+    uncovered = [r["venue_id"] for r in venues_report if r.get("uncovered")]
 
     # The fleet verdict. One broken venue out of sixty is a yellow day, not a
     # red one; several at once means something systemic.
@@ -424,6 +449,9 @@ def assess(published: list[dict], health: dict, venues: list[dict],
         # Reported once, as a number, instead of as a fresh complaint against
         # each venue every day. See evals/WATCHLIST.md for the full story.
         "known_exhibition_gap": exhibition_gap,
+        # Venues we list but have never managed to read — a coverage backlog,
+        # not a regression. Shown on the status page and in the alert digest.
+        "uncovered": uncovered,
         "venues": venues_report,
     }
 

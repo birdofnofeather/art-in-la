@@ -8,12 +8,13 @@ import ExhibitionsByVenue from "./components/ExhibitionsByVenue.jsx";
 import VenueList from "./components/VenueList.jsx";
 import VenueDetail from "./components/VenueDetail.jsx";
 import AboutDialog from "./components/AboutDialog.jsx";
+import StatusPage from "./components/StatusPage.jsx";
 import { loadAll } from "./lib/data.js";
 import { useFavorites } from "./lib/useFavorites.js";
 import {
   indexVenues, filterVenues, filterEvents, sortEvents,
   eventfulVenueIds, isUpcoming, partitionByMode, liveExhibitionsOnView,
-  sortByEndingSoonest, searchEvents, searchVenues, matchesDiscipline,
+  sortByEndingSoonest, searchEvents, searchVenues, matchesDiscipline, eventMatchesDiscipline,
 } from "./lib/filters.js";
 
 // Art / Performing arts / All — remembered per visitor (a convenience only;
@@ -76,9 +77,10 @@ const EMPTY_FILTERS = Object.freeze({
   free: false, family: false,
 });
 
-// Landing default for the "When" filter: the next seven days.
+// Landing default for the "When" filter: this weekend (Friday to Sunday;
+// from Monday to Thursday, the coming weekend). Owner decision 2026-12-13.
 function defaultDatePreset() {
-  return "next7";
+  return "weekend";
 }
 
 // ─────────────────────────────────────────────────────────────────────────────
@@ -109,7 +111,7 @@ export default function App() {
   const setTypes       = (v) => patchFilters({ types: v });
   const setRegions     = (v) => patchFilters({ regions: v });
   const setEventTypes  = (v) => patchFilters({ eventTypes: v });
-  const setDatePreset  = (v) => { patchFilters({ datePreset: v }); setStackByVenue(null); };
+  const setDatePreset  = (v) => patchFilters({ datePreset: v });
   const setCustomStart = (v) => patchFilters({ customStart: v });
   const setCustomEnd   = (v) => patchFilters({ customEnd: v });
   const setQuery       = (v) => patchFilters({ query: v });
@@ -129,8 +131,8 @@ export default function App() {
   const [archiveMode, setArchiveMode] = useState("events");
 
   // Events tab: collapse each venue's events into one stacked card (e.g. Academy
-  // Museum's near-daily screenings). null = auto: on small screens with the
-  // "Today" preset, stacking is the default.
+  // Museum's near-daily screenings). null = the default, which is stacked
+  // (owner decision 2026-12-13); an explicit choice is kept until reset.
   const [stackByVenue, setStackByVenue] = useState(null);
   const [isMobile, setIsMobile] = useState(false);
   useEffect(() => {
@@ -355,11 +357,12 @@ export default function App() {
 
   // ── Callbacks ─────────────────────────────────────────────────────────────
   // Reset clears only the current tab's filters.
-  const onReset = () => setFilters({ ...EMPTY_FILTERS, datePreset: defaultDatePreset() });
+  const onReset = () => { setFilters({ ...EMPTY_FILTERS, datePreset: defaultDatePreset() }); setStackByVenue(null); };
   const plural = (n, w) => `${n} ${w}${n === 1 ? "" : "s"}`;
 
   const onHome = () => {
     setFilters({ ...EMPTY_FILTERS, datePreset: defaultDatePreset() });
+    setStackByVenue(null);
     setMapOnlyEventful(true);
     setFocusedVenueId(null);
     setDetailVenueId(null);
@@ -378,16 +381,13 @@ export default function App() {
     setTab("events");
   };
 
-  // Stack-by-venue: explicit user choice wins; otherwise auto-on for
-  // mobile + Today (dense same-day listings read better stacked).
-  // Grouping by venue is the default for "Today" (dense same-day listings),
-  // on every device; an explicit choice wins until the date preset changes.
-  const effectiveStack = stackByVenue ?? (datePreset === "today");
+  // Stack-by-venue: stacked unless the visitor turns it off.
+  const effectiveStack = stackByVenue ?? true;
 
   const onViewExhibitions = useMemo(
     () => liveExhibitionsOnView(liveExhibitions), [liveExhibitions]
   );
-  const inDisc = (ev) => matchesDiscipline(venuesById[ev.venue_id], discipline);
+  const inDisc = (ev) => eventMatchesDiscipline(ev, venuesById[ev.venue_id], discipline);
   const stats = {
     venues:      data.venues.filter((v) => matchesDiscipline(v, discipline)).length,
     events:      upcomingEvents.filter(inDisc).length,
@@ -425,8 +425,8 @@ export default function App() {
           </div>
         )}
 
-        {/* FilterBar always visible (even while loading) */}
-        <FilterBar
+        {/* FilterBar visible on every listing tab (even while loading) */}
+        {tab !== "status" && <FilterBar
           tab={tab}
           query={query} setQuery={setQuery}
           types={types} setTypes={setTypes} typeOptions={typeOptions}
@@ -441,7 +441,7 @@ export default function App() {
           resultLabel={resultLabel}
           groupByVenue={tab === "events" ? effectiveStack : null}
           setGroupByVenue={(v) => setStackByVenue(v)}
-        />
+        />}
 
         {loading ? (
           <SkeletonGrid count={tab === "map" ? 0 : 6} />
@@ -523,6 +523,10 @@ export default function App() {
                   onToggleFav={toggleFav}
                 />
               </>
+            )}
+
+            {tab === "status" && (
+              <StatusPage venuesById={venuesById} onShowDetail={setDetailVenueId} />
             )}
 
             {tab === "archive" && (
@@ -624,7 +628,11 @@ export default function App() {
       <footer className="mx-auto max-w-7xl px-4 pb-10 pt-4 text-xs text-ink/65 md:px-6">
         <p>
           Listings are bot-maintained — confirm times with the venue before heading out.
-          Map data © OpenStreetMap contributors.
+          Map data © OpenStreetMap contributors.{" "}
+          <button type="button" className="underline underline-offset-2 hover:text-ink"
+            onClick={() => { setTab("status"); window.scrollTo({ top: 0 }); }}>
+            Venue health
+          </button>
         </p>
       </footer>
 
