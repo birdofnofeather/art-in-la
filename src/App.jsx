@@ -156,7 +156,17 @@ export default function App() {
   useEffect(() => {
     if (hashInit.current) return;
     hashInit.current = true;
-    const p = readHash();
+    applyHash(readHash());
+    // A link to this page with a different #… (for example the "Venue health"
+    // link in an alert, opened while the site is already open in that tab)
+    // changes only the hash. Our own updates use replaceState, which does not
+    // fire this event, so this only reacts to the reader's own navigation.
+    const onHashChange = () => applyHash(readHash());
+    window.addEventListener("hashchange", onHashChange);
+    return () => window.removeEventListener("hashchange", onHashChange);
+  }, []);
+
+  function applyHash(p) {
     const initTab = p.get("mode") === "exhibitions" ? "exhibitions" : (p.get("tab") || "events");
     // Hydrate the shared filter set from the URL (falling back to the landing
     // default for the date preset when the URL doesn't pin one).
@@ -170,13 +180,13 @@ export default function App() {
     if (p.get("q"))       slice.query = p.get("q");
     if (p.get("free"))    slice.free = p.get("free") === "1";
     if (p.get("family"))  slice.family = p.get("family") === "1";
-    if (DISCIPLINES.some((d) => d.key === p.get("d"))) setDisciplineState(p.get("d"));
+    setDisciplineState(DISCIPLINES.some((d) => d.key === p.get("d")) ? p.get("d") : (storedDiscipline() || DEFAULT_DISCIPLINE));
     setFilters(slice);
     setTab(initTab);
-    if (p.get("map"))   setMapOnlyEventful(p.get("map") !== "all");
-    if (p.get("venue")) setDetailVenueId(p.get("venue"));
+    setMapOnlyEventful(p.get("map") !== "all");
+    setDetailVenueId(p.get("venue") || null);
     if (p.get("event")) setSharedId(p.get("event"));
-  }, []);
+  }
 
   // ── URL hash: write the ACTIVE tab's filters ──────────────────────────────
   useEffect(() => {
@@ -480,7 +490,19 @@ export default function App() {
                   onToggleFav={toggleFav}
                   stackByVenue={effectiveStack}
                   highlightId={sharedId}
+                  emptyAction={datePreset === "weekend" ? { label: "Show next weekend", onClick: () => setDatePreset("nextweekend") } : null}
                 />
+                {datePreset === "weekend" && filteredEvents.length > 0 && (
+                  <div className="pt-2 text-center">
+                    <button
+                      type="button"
+                      onClick={() => setDatePreset("nextweekend")}
+                      className="font-medium text-accent underline underline-offset-2 hover:text-ink"
+                    >
+                      Next weekend →
+                    </button>
+                  </div>
+                )}
                 {discipline !== "performing" && onViewInDisc.length > 0 && (
                   <div className="pt-2 text-center">
                     <button

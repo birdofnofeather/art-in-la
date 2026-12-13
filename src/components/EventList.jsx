@@ -462,11 +462,14 @@ function VenueStackCard({ venueId, events, venuesById, onShowOnMap, favs, onTogg
  * render a single flat grid in the order given (sorted by closing date), since
  * grouping by start date would scatter the ending-soonest ordering.
  */
-export default function EventList({ events, venuesById, onShowOnMap, onReset, grouped = true, favs, onToggleFav, stackByVenue = false, highlightId = null }) {
+export default function EventList({ events, venuesById, onShowOnMap, onReset, emptyAction = null, grouped = true, favs, onToggleFav, stackByVenue = false, highlightId = null }) {
   if (events.length === 0) {
     return (
       <div className="panel space-y-3 p-6 text-center text-sm text-ink/65">
         <div>No events match these filters.</div>
+        {emptyAction && (
+          <button type="button" onClick={emptyAction.onClick} className="chip">{emptyAction.label}</button>
+        )}
         {onReset && (
           <button type="button" onClick={onReset} className="chip">Clear filters & search</button>
         )}
