@@ -9,8 +9,13 @@ on:
   workflow_dispatch:
     inputs:
       venues:
-        description: "Comma-separated venue ids from venues.json"
-        required: true
+        description: "Comma-separated venue ids from venues.json (may be blank)"
+        required: false
+        default: ""
+      urls:
+        description: "Extra pages, comma-separated name=https://… (for venues not yet listed)"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -30,6 +35,7 @@ jobs:
       - name: Fetch pages
         env:
           VENUES: ${{ inputs.venues }}
+          URLS: ${{ inputs.urls }}
         run: |
           mkdir -p /tmp/snap
           python - <<'PY'
@@ -51,6 +57,13 @@ jobs:
                   if r is not None:
                       (out / f"{vid}.{kind}.html").write_text(r.text)
                   urls[u] = f"{vid}.{kind}"
+          for item in [x.strip() for x in os.environ.get("URLS", "").split(",") if "=" in x]:
+              name, u = item.split("=", 1)
+              r = get(u)
+              report.append(f"{name} url {u} -> {getattr(r, 'status_code', None)} {getattr(r,'url','')} {len(getattr(r,'text','') or '')}b")
+              if r is not None:
+                  (out / f"{name}.html").write_text(r.text)
+              urls[u] = name
           for u, html in render_pages(list(urls), timeout=600).items():
               report.append(f"render {urls[u]} -> {len(html or '')}b")
               if html:

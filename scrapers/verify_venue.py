@@ -19,7 +19,11 @@ import os
 import sys
 from datetime import date, timedelta
 
-os.environ.setdefault("ART_IN_LA_DRY_RUN", "1")
+# A trial with ART_IN_LA_TRIAL_LLM=1 (trial.yml, "use the AI reader" ticked)
+# also lets the LLM tier read the page, to check config-only venues. It writes
+# nothing back, and its spend is not metered, so it is for a handful of venues.
+if not os.environ.get("ART_IN_LA_TRIAL_LLM"):
+    os.environ.setdefault("ART_IN_LA_DRY_RUN", "1")
 
 
 def check(venue_id: str) -> tuple[bool, list[str]]:
@@ -65,7 +69,19 @@ def check(venue_id: str) -> tuple[bool, list[str]]:
 
 
 if __name__ == "__main__":
-    ok, lines = check(sys.argv[1])
-    print("\n".join(lines))
-    print("VERDICT:", "PASS" if ok else "FAIL")
-    sys.exit(0 if ok else 1)
+    # One or more venue ids; exit 1 if any fails.
+    failed = []
+    for vid in sys.argv[1:]:
+        try:
+            ok, lines = check(vid)
+        except Exception as exc:  # a crash is a failure, not the end of the trial
+            ok, lines = False, [f"crashed: {exc!r}"]
+        if len(sys.argv) > 2:
+            print(f"\n=== {vid}")
+        print("\n".join(lines))
+        print("VERDICT:", "PASS" if ok else "FAIL")
+        if not ok:
+            failed.append(vid)
+    if len(sys.argv) > 2:
+        print(f"\n{len(sys.argv) - 1 - len(failed)} passed, {len(failed)} failed: {', '.join(failed)}")
+    sys.exit(1 if failed else 0)
