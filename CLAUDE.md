@@ -41,10 +41,9 @@ facility and core programme: performing = its main purpose is staging
 music, theater, dance or opera productions (REDCAT, Pieter, Luckman, Highways,
 LA Phil, CTG…); everything else is visual/"Art" — including cultural centers
 (JACCC) and literary centers (Beyond Baroque), corrected by the owner
-2026-11-12. Their talks, screenings and concerts still count: an event's own
-kind can cross the line (`eventMatchesDiscipline` in src/lib/filters.js) — a
-`performance` at an art venue also lists under Performing arts, and an
-exhibition/opening/closing at a performing venue also lists under Art. The header switch Art · Performing arts ·
+2026-11-12. Their talks, screenings and concerts still count, but only under
+Art: the owner decided 2026-12-13 that the two tabs stay SEPARATE — an event
+lists only under its venue's discipline (no cross-listing). The header switch Art · Performing arts ·
 All filters everything by it (default Art). Venue `type` values:
 `museum | community | alternative | academic | theater | music | center`.
 Regions were consolidated 11→9 (see `src/lib/constants.js` REGION_LABEL).

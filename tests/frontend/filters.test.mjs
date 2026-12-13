@@ -1,7 +1,7 @@
 // Frontend logic checks. Run with: npm test
 import test from "node:test";
 import assert from "node:assert/strict";
-import { resolveDatePreset, eventMatchesDiscipline, filterEvents } from "../../src/lib/filters.js";
+import { resolveDatePreset, matchesDiscipline, filterEvents } from "../../src/lib/filters.js";
 import { groupVenues } from "../../src/lib/status.js";
 
 const at = (s) => new Date(s); // local wall-clock
@@ -30,38 +30,34 @@ test("weekend on a Sunday is still the current weekend", () => {
 const art = { id: "hammer", discipline: "visual", type: "museum", region: "westside" };
 const stage = { id: "luckman", discipline: "performing", type: "academic", region: "eastside" };
 
-test("a concert at an art venue also lists under Performing arts", () => {
-  const ev = { event_type: "performance", event_types: ["performance"] };
-  assert.equal(eventMatchesDiscipline(ev, art, "performing"), true);
-  assert.equal(eventMatchesDiscipline(ev, art, "visual"), true);
+test("a concert at an art venue stays under Art only", () => {
+  assert.equal(matchesDiscipline(art, "performing"), false);
+  assert.equal(matchesDiscipline(art, "visual"), true);
 });
 
-test("a talk at an art venue stays under Art only", () => {
-  const ev = { event_type: "lecture" };
-  assert.equal(eventMatchesDiscipline(ev, art, "performing"), false);
-  assert.equal(eventMatchesDiscipline(ev, art, "visual"), true);
-});
-
-test("a gallery show at a performing venue also lists under Art", () => {
-  const ev = { event_type: "exhibition" };
-  assert.equal(eventMatchesDiscipline(ev, stage, "visual"), true);
-  assert.equal(eventMatchesDiscipline(ev, stage, "performing"), true);
+test("a gallery show at a performing venue stays under Performing arts only", () => {
+  assert.equal(matchesDiscipline(stage, "visual"), false);
+  assert.equal(matchesDiscipline(stage, "performing"), true);
 });
 
 test("All shows everything", () => {
-  assert.equal(eventMatchesDiscipline({ event_type: "lecture" }, stage, "all"), true);
+  assert.equal(matchesDiscipline(stage, "all"), true);
+  assert.equal(matchesDiscipline(art, "all"), true);
 });
 
-test("filterEvents applies the cross-listing", () => {
+test("filterEvents keeps Art and Performing arts separate", () => {
   const venuesById = { hammer: art, luckman: stage };
   const far = "2099-01-01T19:00:00-08:00";
   const events = [
     { id: "a", venue_id: "hammer", event_type: "performance", start: far },
     { id: "b", venue_id: "hammer", event_type: "lecture", start: far },
     { id: "c", venue_id: "luckman", event_type: "performance", start: far },
+    { id: "d", venue_id: "luckman", event_type: "exhibition", start: far },
   ];
-  const ids = filterEvents(events, venuesById, { discipline: "performing", datePreset: "all" }).map((e) => e.id);
-  assert.deepEqual(ids.sort(), ["a", "c"]);
+  const ids = (d) => filterEvents(events, venuesById, { discipline: d, datePreset: "all" }).map((e) => e.id).sort();
+  assert.deepEqual(ids("performing"), ["c", "d"]);
+  assert.deepEqual(ids("visual"), ["a", "b"]);
+  assert.deepEqual(ids("all"), ["a", "b", "c", "d"]);
 });
 
 test("venue health groups put each venue in exactly one place", () => {

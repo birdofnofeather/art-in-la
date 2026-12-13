@@ -14,7 +14,7 @@ import { useFavorites } from "./lib/useFavorites.js";
 import {
   indexVenues, filterVenues, filterEvents, sortEvents,
   eventfulVenueIds, isUpcoming, partitionByMode, liveExhibitionsOnView,
-  sortByEndingSoonest, searchEvents, searchVenues, matchesDiscipline, eventMatchesDiscipline,
+  sortByEndingSoonest, searchEvents, searchVenues, matchesDiscipline,
 } from "./lib/filters.js";
 
 // Art / Performing arts / All — remembered per visitor (a convenience only;
@@ -397,7 +397,7 @@ export default function App() {
   const onViewExhibitions = useMemo(
     () => liveExhibitionsOnView(liveExhibitions), [liveExhibitions]
   );
-  const inDisc = (ev) => eventMatchesDiscipline(ev, venuesById[ev.venue_id], discipline);
+  const inDisc = (ev) => matchesDiscipline(venuesById[ev.venue_id], discipline);
   const stats = {
     venues:      data.venues.filter((v) => matchesDiscipline(v, discipline)).length,
     events:      upcomingEvents.filter(inDisc).length,
