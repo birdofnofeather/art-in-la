@@ -1,21 +1,22 @@
 {
-  "generated_at": "2026-12-13T22:54:14.458311+00:00",
+  "generated_at": "2026-12-15T03:32:38.473583+00:00",
   "verdict": "yellow",
   "totals": {
-    "events": 570,
-    "exhibitions": 110,
-    "venues_producing": 80,
+    "events": 562,
+    "exhibitions": 112,
+    "venues_producing": 77,
     "venues_checked": 117,
     "unpublishable_records": 0
   },
   "counts": {
     "red": 0,
-    "yellow": 53,
-    "green": 64
+    "yellow": 61,
+    "green": 56
   },
   "unreachable": [
     "art_practice",
     "bridge_projects",
+    "calarts",
     "esmoa",
     "human_resources",
     "la_plaza",
@@ -25,7 +26,6 @@
     "ucla_broad",
     "amoca",
     "beyond_baroque",
-    "calarts",
     "corita_art_center",
     "fulcrum",
     "huntington",
@@ -33,12 +33,12 @@
     "sciarc"
   ],
   "known_exhibition_gap": [
+    "molaa",
     "usc_fisher",
     "armory_pasadena",
     "huntington",
     "janm",
     "moah",
-    "molaa",
     "skirball"
   ],
   "uncovered": [
@@ -75,7 +75,7 @@
       "events": 4,
       "exhibitions": 4,
       "dates_on_page": 0,
-      "zero_streak": 1,
+      "zero_streak": 2,
       "uncovered": false,
       "reasons": [
         "found 0 listings, well below its recent average of 10"
@@ -87,7 +87,7 @@
       "verdict": "yellow",
       "unreachable": false,
       "page_missing": false,
-      "events": 109,
+      "events": 104,
       "exhibitions": 0,
       "dates_on_page": 0,
       "zero_streak": 0,
@@ -105,10 +105,10 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 0,
-      "zero_streak": 42,
+      "zero_streak": 43,
       "uncovered": true,
       "reasons": [
-        "we have never been able to read this venue's calendar — nothing found in 42 daily runs"
+        "we have never been able to read this venue's calendar — nothing found in 43 daily runs"
       ],
       "known_gaps": []
     },
@@ -120,11 +120,11 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 1,
-      "zero_streak": 21,
+      "zero_streak": 22,
       "uncovered": false,
       "reasons": [],
       "known_gaps": [
-        "no events for 21 runs, and the venue's page currently shows no upcoming dates either (nothing scheduled, or a bot wall)"
+        "no events for 22 runs, and the venue's page currently shows no upcoming dates either (nothing scheduled, or a bot wall)"
       ]
     },
     {
@@ -180,10 +180,40 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": null,
-      "zero_streak": 42,
+      "zero_streak": 43,
       "uncovered": true,
       "reasons": [
         "we have never been able to read this venue's calendar (its website could not be reached)"
+      ],
+      "known_gaps": []
+    },
+    {
+      "venue_id": "broad_stage",
+      "verdict": "yellow",
+      "unreachable": false,
+      "page_missing": false,
+      "events": 23,
+      "exhibitions": 0,
+      "dates_on_page": 20,
+      "zero_streak": 0,
+      "uncovered": false,
+      "reasons": [
+        "found 23 listings, far above its recent average of 3 — possibly picking up navigation or a different page"
+      ],
+      "known_gaps": []
+    },
+    {
+      "venue_id": "calarts",
+      "verdict": "yellow",
+      "unreachable": true,
+      "page_missing": false,
+      "events": 10,
+      "exhibitions": 2,
+      "dates_on_page": null,
+      "zero_streak": 0,
+      "uncovered": false,
+      "reasons": [
+        "10 events, more than the expected 6"
       ],
       "known_gaps": []
     },
@@ -195,10 +225,10 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 0,
-      "zero_streak": 42,
+      "zero_streak": 43,
       "uncovered": true,
       "reasons": [
-        "we have never been able to read this venue's calendar — nothing found in 42 daily runs"
+        "we have never been able to read this venue's calendar — nothing found in 43 daily runs"
       ],
       "known_gaps": []
     },
@@ -210,11 +240,11 @@
       "events": 10,
       "exhibitions": 0,
       "dates_on_page": 0,
-      "zero_streak": 40,
+      "zero_streak": 41,
       "uncovered": false,
       "reasons": [],
       "known_gaps": [
-        "no events for 40 runs, and the venue's page currently shows no upcoming dates either (nothing scheduled, or a bot wall)"
+        "no events for 41 runs, and the venue's page currently shows no upcoming dates either (nothing scheduled, or a bot wall)"
       ]
     },
     {
@@ -225,10 +255,10 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 2,
-      "zero_streak": 42,
+      "zero_streak": 43,
       "uncovered": true,
       "reasons": [
-        "we have never been able to read this venue's calendar — nothing found in 42 daily runs"
+        "we have never been able to read this venue's calendar — nothing found in 43 daily runs"
       ],
       "known_gaps": []
     },
@@ -240,10 +270,10 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 0,
-      "zero_streak": 42,
+      "zero_streak": 43,
       "uncovered": true,
       "reasons": [
-        "we have never been able to read this venue's calendar — nothing found in 42 daily runs"
+        "we have never been able to read this venue's calendar — nothing found in 43 daily runs"
       ],
       "known_gaps": []
     },
@@ -255,11 +285,11 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 1,
-      "zero_streak": 26,
+      "zero_streak": 27,
       "uncovered": false,
       "reasons": [],
       "known_gaps": [
-        "no events for 26 runs, and the venue's page currently shows no upcoming dates either (nothing scheduled, or a bot wall)"
+        "no events for 27 runs, and the venue's page currently shows no upcoming dates either (nothing scheduled, or a bot wall)"
       ]
     },
     {
@@ -270,10 +300,10 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 0,
-      "zero_streak": 42,
+      "zero_streak": 43,
       "uncovered": true,
       "reasons": [
-        "we have never been able to read this venue's calendar — nothing found in 42 daily runs"
+        "we have never been able to read this venue's calendar — nothing found in 43 daily runs"
       ],
       "known_gaps": []
     },
@@ -285,10 +315,10 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 0,
-      "zero_streak": 42,
+      "zero_streak": 43,
       "uncovered": true,
       "reasons": [
-        "we have never been able to read this venue's calendar — nothing found in 42 daily runs"
+        "we have never been able to read this venue's calendar — nothing found in 43 daily runs"
       ],
       "known_gaps": []
     },
@@ -300,10 +330,10 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 0,
-      "zero_streak": 112,
+      "zero_streak": 113,
       "uncovered": true,
       "reasons": [
-        "we have never been able to read this venue's calendar — nothing found in 112 daily runs"
+        "we have never been able to read this venue's calendar — nothing found in 113 daily runs"
       ],
       "known_gaps": []
     },
@@ -315,10 +345,10 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": null,
-      "zero_streak": 150,
+      "zero_streak": 151,
       "uncovered": false,
       "reasons": [
-        "no events for 150 runs, but the website could not be reached at all — this looks like their site or a block on our address, not our parser"
+        "no events for 151 runs, but the website could not be reached at all — this looks like their site or a block on our address, not our parser"
       ],
       "known_gaps": []
     },
@@ -330,10 +360,10 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 0,
-      "zero_streak": 42,
+      "zero_streak": 43,
       "uncovered": true,
       "reasons": [
-        "we have never been able to read this venue's calendar — nothing found in 42 daily runs"
+        "we have never been able to read this venue's calendar — nothing found in 43 daily runs"
       ],
       "known_gaps": []
     },
@@ -345,7 +375,7 @@
       "events": 0,
       "exhibitions": 3,
       "dates_on_page": 0,
-      "zero_streak": 1,
+      "zero_streak": 2,
       "uncovered": false,
       "reasons": [
         "found 0 listings, well below its recent average of 3",
@@ -377,12 +407,27 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 1,
-      "zero_streak": 9,
+      "zero_streak": 10,
       "uncovered": false,
       "reasons": [],
       "known_gaps": [
-        "no events for 9 runs, and the venue's page currently shows no upcoming dates either (nothing scheduled, or a bot wall)"
+        "no events for 10 runs, and the venue's page currently shows no upcoming dates either (nothing scheduled, or a bot wall)"
       ]
+    },
+    {
+      "venue_id": "highways",
+      "verdict": "yellow",
+      "unreachable": false,
+      "page_missing": false,
+      "events": 1,
+      "exhibitions": 0,
+      "dates_on_page": 1,
+      "zero_streak": 0,
+      "uncovered": false,
+      "reasons": [
+        "found 1 listings, well below its recent average of 4"
+      ],
+      "known_gaps": []
     },
     {
       "venue_id": "human_resources",
@@ -392,7 +437,7 @@
       "events": 2,
       "exhibitions": 0,
       "dates_on_page": null,
-      "zero_streak": 1,
+      "zero_streak": 2,
       "uncovered": false,
       "reasons": [
         "2 events, fewer than the expected 5"
@@ -407,10 +452,10 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 0,
-      "zero_streak": 42,
+      "zero_streak": 43,
       "uncovered": true,
       "reasons": [
-        "we have never been able to read this venue's calendar — nothing found in 42 daily runs"
+        "we have never been able to read this venue's calendar — nothing found in 43 daily runs"
       ],
       "known_gaps": []
     },
@@ -422,10 +467,10 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 0,
-      "zero_streak": 42,
+      "zero_streak": 43,
       "uncovered": true,
       "reasons": [
-        "we have never been able to read this venue's calendar — nothing found in 42 daily runs"
+        "we have never been able to read this venue's calendar — nothing found in 43 daily runs"
       ],
       "known_gaps": []
     },
@@ -437,10 +482,10 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 0,
-      "zero_streak": 42,
+      "zero_streak": 43,
       "uncovered": true,
       "reasons": [
-        "we have never been able to read this venue's calendar — nothing found in 42 daily runs"
+        "we have never been able to read this venue's calendar — nothing found in 43 daily runs"
       ],
       "known_gaps": []
     },
@@ -482,10 +527,10 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 0,
-      "zero_streak": 42,
+      "zero_streak": 43,
       "uncovered": true,
       "reasons": [
-        "we have never been able to read this venue's calendar — nothing found in 42 daily runs"
+        "we have never been able to read this venue's calendar — nothing found in 43 daily runs"
       ],
       "known_gaps": []
     },
@@ -505,6 +550,21 @@
       "known_gaps": []
     },
     {
+      "venue_id": "las_fotos_project",
+      "verdict": "yellow",
+      "unreachable": false,
+      "page_missing": false,
+      "events": 0,
+      "exhibitions": 0,
+      "dates_on_page": 5,
+      "zero_streak": 0,
+      "uncovered": false,
+      "reasons": [
+        "scraped 21 record(s) but published none — everything it found was filtered out, so the site shows nothing for this venue"
+      ],
+      "known_gaps": []
+    },
+    {
       "venue_id": "lucas_museum",
       "verdict": "yellow",
       "unreachable": false,
@@ -512,10 +572,10 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 0,
-      "zero_streak": 42,
+      "zero_streak": 43,
       "uncovered": true,
       "reasons": [
-        "we have never been able to read this venue's calendar — nothing found in 42 daily runs"
+        "we have never been able to read this venue's calendar — nothing found in 43 daily runs"
       ],
       "known_gaps": []
     },
@@ -527,10 +587,10 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 0,
-      "zero_streak": 0,
+      "zero_streak": 1,
       "uncovered": false,
       "reasons": [
-        "scraped 3 record(s) but published none — everything it found was filtered out, so the site shows nothing for this venue"
+        "nothing on the site for this venue — though its own page shows no upcoming dates either, so this may simply be a quiet period"
       ],
       "known_gaps": []
     },
@@ -542,10 +602,10 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 0,
-      "zero_streak": 42,
+      "zero_streak": 43,
       "uncovered": true,
       "reasons": [
-        "we have never been able to read this venue's calendar — nothing found in 42 daily runs"
+        "we have never been able to read this venue's calendar — nothing found in 43 daily runs"
       ],
       "known_gaps": []
     },
@@ -580,6 +640,24 @@
       "known_gaps": []
     },
     {
+      "venue_id": "molaa",
+      "verdict": "yellow",
+      "unreachable": false,
+      "page_missing": false,
+      "events": 2,
+      "exhibitions": 0,
+      "dates_on_page": 5,
+      "zero_streak": 0,
+      "uncovered": false,
+      "reasons": [
+        "found 3 listings, well below its recent average of 9",
+        "2 events, fewer than the expected 3"
+      ],
+      "known_gaps": [
+        "exhibitions"
+      ]
+    },
+    {
       "venue_id": "mona",
       "verdict": "yellow",
       "unreachable": false,
@@ -587,10 +665,10 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 0,
-      "zero_streak": 42,
+      "zero_streak": 43,
       "uncovered": true,
       "reasons": [
-        "we have never been able to read this venue's calendar — nothing found in 42 daily runs"
+        "we have never been able to read this venue's calendar — nothing found in 43 daily runs"
       ],
       "known_gaps": []
     },
@@ -602,11 +680,11 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 0,
-      "zero_streak": 18,
+      "zero_streak": 19,
       "uncovered": false,
       "reasons": [],
       "known_gaps": [
-        "no events for 18 runs, and the venue's page currently shows no upcoming dates either (nothing scheduled, or a bot wall)"
+        "no events for 19 runs, and the venue's page currently shows no upcoming dates either (nothing scheduled, or a bot wall)"
       ]
     },
     {
@@ -617,10 +695,10 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 0,
-      "zero_streak": 42,
+      "zero_streak": 43,
       "uncovered": true,
       "reasons": [
-        "we have never been able to read this venue's calendar — nothing found in 42 daily runs"
+        "we have never been able to read this venue's calendar — nothing found in 43 daily runs"
       ],
       "known_gaps": []
     },
@@ -632,7 +710,7 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 2,
-      "zero_streak": 1,
+      "zero_streak": 2,
       "uncovered": false,
       "reasons": [
         "nothing on the site for this venue, and no check could tell us why"
@@ -647,10 +725,10 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 1,
-      "zero_streak": 42,
+      "zero_streak": 43,
       "uncovered": true,
       "reasons": [
-        "we have never been able to read this venue's calendar — nothing found in 42 daily runs"
+        "we have never been able to read this venue's calendar — nothing found in 43 daily runs"
       ],
       "known_gaps": []
     },
@@ -659,13 +737,13 @@
       "verdict": "yellow",
       "unreachable": true,
       "page_missing": false,
-      "events": 8,
+      "events": 18,
       "exhibitions": 3,
       "dates_on_page": null,
       "zero_streak": 0,
       "uncovered": false,
       "reasons": [
-        "8 events, more than the expected 5"
+        "18 events, more than the expected 5"
       ],
       "known_gaps": []
     },
@@ -677,7 +755,7 @@
       "events": 0,
       "exhibitions": 4,
       "dates_on_page": 0,
-      "zero_streak": 1,
+      "zero_streak": 2,
       "uncovered": false,
       "reasons": [
         "found 0 listings, well below its recent average of 4"
@@ -692,10 +770,10 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 0,
-      "zero_streak": 42,
+      "zero_streak": 43,
       "uncovered": true,
       "reasons": [
-        "we have never been able to read this venue's calendar — nothing found in 42 daily runs"
+        "we have never been able to read this venue's calendar — nothing found in 43 daily runs"
       ],
       "known_gaps": []
     },
@@ -705,17 +783,19 @@
       "unreachable": false,
       "page_missing": false,
       "events": 0,
-      "exhibitions": 1,
-      "dates_on_page": 11,
+      "exhibitions": 0,
+      "dates_on_page": 14,
       "zero_streak": 0,
       "uncovered": false,
       "reasons": [
-        "0 events, fewer than the expected 3"
+        "0 events, fewer than the expected 3",
+        "0 exhibitions, fewer than the expected 1 — a venue can look healthy on events while its exhibitions are broken",
+        "scraped 13 record(s) but published none — everything it found was filtered out, so the site shows nothing for this venue"
       ],
       "known_gaps": []
     },
     {
-      "venue_id": "side_street",
+      "venue_id": "self_help_graphics",
       "verdict": "yellow",
       "unreachable": false,
       "page_missing": false,
@@ -730,6 +810,21 @@
       "known_gaps": []
     },
     {
+      "venue_id": "side_street",
+      "verdict": "yellow",
+      "unreachable": false,
+      "page_missing": false,
+      "events": 0,
+      "exhibitions": 0,
+      "dates_on_page": 0,
+      "zero_streak": 2,
+      "uncovered": false,
+      "reasons": [
+        "nothing on the site for this venue — though its own page shows no upcoming dates either, so this may simply be a quiet period"
+      ],
+      "known_gaps": []
+    },
+    {
       "venue_id": "the_mistake_room",
       "verdict": "yellow",
       "unreachable": false,
@@ -737,10 +832,25 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 0,
-      "zero_streak": 42,
+      "zero_streak": 43,
       "uncovered": true,
       "reasons": [
-        "we have never been able to read this venue's calendar — nothing found in 42 daily runs"
+        "we have never been able to read this venue's calendar — nothing found in 43 daily runs"
+      ],
+      "known_gaps": []
+    },
+    {
+      "venue_id": "the_wallis",
+      "verdict": "yellow",
+      "unreachable": false,
+      "page_missing": false,
+      "events": 29,
+      "exhibitions": 0,
+      "dates_on_page": 36,
+      "zero_streak": 0,
+      "uncovered": false,
+      "reasons": [
+        "found 29 listings, far above its recent average of 4 — possibly picking up navigation or a different page"
       ],
       "known_gaps": []
     },
@@ -752,10 +862,10 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": null,
-      "zero_streak": 40,
+      "zero_streak": 41,
       "uncovered": false,
       "reasons": [
-        "no events for 40 runs, but the website could not be reached at all — this looks like their site or a block on our address, not our parser"
+        "no events for 41 runs, but the website could not be reached at all — this looks like their site or a block on our address, not our parser"
       ],
       "known_gaps": []
     },
@@ -767,7 +877,7 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": null,
-      "zero_streak": 42,
+      "zero_streak": 43,
       "uncovered": true,
       "reasons": [
         "we have never been able to read this venue's calendar (its website could not be reached)"
@@ -782,11 +892,11 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 0,
-      "zero_streak": 7,
+      "zero_streak": 8,
       "uncovered": false,
       "reasons": [],
       "known_gaps": [
-        "no events for 7 runs, and the venue's page currently shows no upcoming dates either (nothing scheduled, or a bot wall)"
+        "no events for 8 runs, and the venue's page currently shows no upcoming dates either (nothing scheduled, or a bot wall)"
       ]
     },
     {
@@ -796,12 +906,12 @@
       "page_missing": false,
       "events": 0,
       "exhibitions": 0,
-      "dates_on_page": 3,
-      "zero_streak": 18,
+      "dates_on_page": 2,
+      "zero_streak": 19,
       "uncovered": false,
       "reasons": [],
       "known_gaps": [
-        "no events for 18 runs, and the venue's page currently shows no upcoming dates either (nothing scheduled, or a bot wall)"
+        "no events for 19 runs, and the venue's page currently shows no upcoming dates either (nothing scheduled, or a bot wall)"
       ]
     },
     {
@@ -812,7 +922,7 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": null,
-      "zero_streak": 42,
+      "zero_streak": 43,
       "uncovered": true,
       "reasons": [
         "we have never been able to read this venue's calendar (its website could not be reached)"
@@ -827,7 +937,7 @@
       "events": 0,
       "exhibitions": 1,
       "dates_on_page": 0,
-      "zero_streak": 1,
+      "zero_streak": 2,
       "uncovered": false,
       "reasons": [
         "found 0 listings, well below its recent average of 13"
@@ -844,10 +954,10 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 0,
-      "zero_streak": 42,
+      "zero_streak": 43,
       "uncovered": true,
       "reasons": [
-        "we have never been able to read this venue's calendar — nothing found in 42 daily runs"
+        "we have never been able to read this venue's calendar — nothing found in 43 daily runs"
       ],
       "known_gaps": []
     },
@@ -856,13 +966,28 @@
       "verdict": "yellow",
       "unreachable": false,
       "page_missing": false,
-      "events": 16,
+      "events": 15,
       "exhibitions": 0,
       "dates_on_page": 0,
       "zero_streak": 0,
       "uncovered": false,
       "reasons": [
         "0 exhibitions, fewer than the expected 1 — a venue can look healthy on events while its exhibitions are broken"
+      ],
+      "known_gaps": []
+    },
+    {
+      "venue_id": "williamson_scripps",
+      "verdict": "yellow",
+      "unreachable": false,
+      "page_missing": false,
+      "events": 1,
+      "exhibitions": 0,
+      "dates_on_page": 0,
+      "zero_streak": 0,
+      "uncovered": false,
+      "reasons": [
+        "found 1 listings, well below its recent average of 6"
       ],
       "known_gaps": []
     },
@@ -897,7 +1022,7 @@
       "verdict": "green",
       "unreachable": false,
       "page_missing": false,
-      "events": 2,
+      "events": 1,
       "exhibitions": 0,
       "dates_on_page": 0,
       "zero_streak": 0,
@@ -964,7 +1089,7 @@
       "verdict": "green",
       "unreachable": true,
       "page_missing": false,
-      "events": 2,
+      "events": 1,
       "exhibitions": 1,
       "dates_on_page": null,
       "zero_streak": 0,
@@ -986,19 +1111,6 @@
       "known_gaps": []
     },
     {
-      "venue_id": "broad_stage",
-      "verdict": "green",
-      "unreachable": false,
-      "page_missing": false,
-      "events": 23,
-      "exhibitions": 0,
-      "dates_on_page": 20,
-      "zero_streak": 0,
-      "uncovered": false,
-      "reasons": [],
-      "known_gaps": []
-    },
-    {
       "venue_id": "caam",
       "verdict": "green",
       "unreachable": false,
@@ -1006,19 +1118,6 @@
       "events": 2,
       "exhibitions": 5,
       "dates_on_page": 0,
-      "zero_streak": 0,
-      "uncovered": false,
-      "reasons": [],
-      "known_gaps": []
-    },
-    {
-      "venue_id": "calarts",
-      "verdict": "green",
-      "unreachable": true,
-      "page_missing": false,
-      "events": 4,
-      "exhibitions": 1,
-      "dates_on_page": null,
       "zero_streak": 0,
       "uncovered": false,
       "reasons": [],
@@ -1055,9 +1154,9 @@
       "verdict": "green",
       "unreachable": false,
       "page_missing": false,
-      "events": 4,
+      "events": 3,
       "exhibitions": 0,
-      "dates_on_page": 5,
+      "dates_on_page": 4,
       "zero_streak": 0,
       "uncovered": false,
       "reasons": [],
@@ -1094,9 +1193,9 @@
       "verdict": "green",
       "unreachable": false,
       "page_missing": false,
-      "events": 3,
+      "events": 2,
       "exhibitions": 0,
-      "dates_on_page": 3,
+      "dates_on_page": 0,
       "zero_streak": 0,
       "uncovered": false,
       "reasons": [],
@@ -1107,9 +1206,9 @@
       "verdict": "green",
       "unreachable": false,
       "page_missing": false,
-      "events": 78,
+      "events": 77,
       "exhibitions": 0,
-      "dates_on_page": 29,
+      "dates_on_page": 34,
       "zero_streak": 0,
       "uncovered": false,
       "reasons": [],
@@ -1123,7 +1222,7 @@
       "events": 5,
       "exhibitions": 0,
       "dates_on_page": null,
-      "zero_streak": 1,
+      "zero_streak": 2,
       "uncovered": false,
       "reasons": [],
       "known_gaps": []
@@ -1188,7 +1287,7 @@
       "events": 2,
       "exhibitions": 1,
       "dates_on_page": null,
-      "zero_streak": 1,
+      "zero_streak": 2,
       "uncovered": false,
       "reasons": [],
       "known_gaps": []
@@ -1211,9 +1310,9 @@
       "verdict": "green",
       "unreachable": false,
       "page_missing": false,
-      "events": 10,
+      "events": 9,
       "exhibitions": 0,
-      "dates_on_page": 21,
+      "dates_on_page": 19,
       "zero_streak": 0,
       "uncovered": false,
       "reasons": [],
@@ -1224,9 +1323,9 @@
       "verdict": "green",
       "unreachable": false,
       "page_missing": false,
-      "events": 4,
+      "events": 3,
       "exhibitions": 0,
-      "dates_on_page": 3,
+      "dates_on_page": 2,
       "zero_streak": 0,
       "uncovered": false,
       "reasons": [],
@@ -1237,22 +1336,9 @@
       "verdict": "green",
       "unreachable": false,
       "page_missing": false,
-      "events": 5,
+      "events": 4,
       "exhibitions": 6,
       "dates_on_page": 9,
-      "zero_streak": 0,
-      "uncovered": false,
-      "reasons": [],
-      "known_gaps": []
-    },
-    {
-      "venue_id": "highways",
-      "verdict": "green",
-      "unreachable": false,
-      "page_missing": false,
-      "events": 2,
-      "exhibitions": 0,
-      "dates_on_page": 2,
       "zero_streak": 0,
       "uncovered": false,
       "reasons": [],
@@ -1322,7 +1408,7 @@
       "events": 0,
       "exhibitions": 1,
       "dates_on_page": 0,
-      "zero_streak": 1,
+      "zero_streak": 2,
       "uncovered": false,
       "reasons": [],
       "known_gaps": []
@@ -1334,7 +1420,7 @@
       "page_missing": false,
       "events": 0,
       "exhibitions": 1,
-      "dates_on_page": 3,
+      "dates_on_page": 2,
       "zero_streak": 0,
       "uncovered": false,
       "reasons": [],
@@ -1345,7 +1431,7 @@
       "verdict": "green",
       "unreachable": false,
       "page_missing": false,
-      "events": 9,
+      "events": 8,
       "exhibitions": 0,
       "dates_on_page": 0,
       "zero_streak": 0,
@@ -1358,7 +1444,7 @@
       "verdict": "green",
       "unreachable": false,
       "page_missing": false,
-      "events": 65,
+      "events": 64,
       "exhibitions": 0,
       "dates_on_page": 0,
       "zero_streak": 0,
@@ -1371,9 +1457,9 @@
       "verdict": "green",
       "unreachable": false,
       "page_missing": false,
-      "events": 13,
-      "exhibitions": 8,
-      "dates_on_page": 7,
+      "events": 12,
+      "exhibitions": 10,
+      "dates_on_page": 6,
       "zero_streak": 0,
       "uncovered": false,
       "reasons": [],
@@ -1400,20 +1486,7 @@
       "events": 0,
       "exhibitions": 2,
       "dates_on_page": null,
-      "zero_streak": 1,
-      "uncovered": false,
-      "reasons": [],
-      "known_gaps": []
-    },
-    {
-      "venue_id": "las_fotos_project",
-      "verdict": "green",
-      "unreachable": false,
-      "page_missing": false,
-      "events": 1,
-      "exhibitions": 0,
-      "dates_on_page": 7,
-      "zero_streak": 0,
+      "zero_streak": 2,
       "uncovered": false,
       "reasons": [],
       "known_gaps": []
@@ -1425,7 +1498,7 @@
       "page_missing": false,
       "events": 0,
       "exhibitions": 3,
-      "dates_on_page": 3,
+      "dates_on_page": 2,
       "zero_streak": 0,
       "uncovered": false,
       "reasons": [],
@@ -1453,7 +1526,7 @@
       "page_missing": false,
       "events": 0,
       "exhibitions": 5,
-      "dates_on_page": 7,
+      "dates_on_page": 11,
       "zero_streak": 0,
       "uncovered": false,
       "reasons": [],
@@ -1466,35 +1539,20 @@
       "page_missing": false,
       "events": 0,
       "exhibitions": 5,
-      "dates_on_page": 7,
+      "dates_on_page": 11,
       "zero_streak": 0,
       "uncovered": false,
       "reasons": [],
       "known_gaps": []
     },
     {
-      "venue_id": "molaa",
+      "venue_id": "museum_of_tolerance",
       "verdict": "green",
       "unreachable": false,
       "page_missing": false,
       "events": 3,
       "exhibitions": 0,
-      "dates_on_page": 6,
-      "zero_streak": 0,
-      "uncovered": false,
-      "reasons": [],
-      "known_gaps": [
-        "exhibitions"
-      ]
-    },
-    {
-      "venue_id": "museum_of_tolerance",
-      "verdict": "green",
-      "unreachable": false,
-      "page_missing": false,
-      "events": 4,
-      "exhibitions": 0,
-      "dates_on_page": 3,
+      "dates_on_page": 2,
       "zero_streak": 0,
       "uncovered": false,
       "reasons": [],
@@ -1520,7 +1578,7 @@
       "page_missing": false,
       "events": 2,
       "exhibitions": 0,
-      "dates_on_page": 4,
+      "dates_on_page": 6,
       "zero_streak": 0,
       "uncovered": false,
       "reasons": [],
@@ -1546,7 +1604,7 @@
       "page_missing": false,
       "events": 1,
       "exhibitions": 1,
-      "dates_on_page": 14,
+      "dates_on_page": 13,
       "zero_streak": 0,
       "uncovered": false,
       "reasons": [],
@@ -1571,21 +1629,8 @@
       "unreachable": true,
       "page_missing": false,
       "events": 0,
-      "exhibitions": 2,
+      "exhibitions": 1,
       "dates_on_page": null,
-      "zero_streak": 0,
-      "uncovered": false,
-      "reasons": [],
-      "known_gaps": []
-    },
-    {
-      "venue_id": "self_help_graphics",
-      "verdict": "green",
-      "unreachable": false,
-      "page_missing": false,
-      "events": 1,
-      "exhibitions": 0,
-      "dates_on_page": 1,
       "zero_streak": 0,
       "uncovered": false,
       "reasons": [],
@@ -1611,8 +1656,8 @@
       "verdict": "green",
       "unreachable": false,
       "page_missing": false,
-      "events": 1,
-      "exhibitions": 0,
+      "events": 0,
+      "exhibitions": 1,
       "dates_on_page": 1,
       "zero_streak": 0,
       "uncovered": false,
@@ -1640,19 +1685,6 @@
       "events": 9,
       "exhibitions": 0,
       "dates_on_page": 14,
-      "zero_streak": 0,
-      "uncovered": false,
-      "reasons": [],
-      "known_gaps": []
-    },
-    {
-      "venue_id": "the_wallis",
-      "verdict": "green",
-      "unreachable": false,
-      "page_missing": false,
-      "events": 29,
-      "exhibitions": 0,
-      "dates_on_page": 36,
       "zero_streak": 0,
       "uncovered": false,
       "reasons": [],
@@ -1696,24 +1728,13 @@
       "uncovered": false,
       "reasons": [],
       "known_gaps": []
-    },
-    {
-      "venue_id": "williamson_scripps",
-      "verdict": "green",
-      "unreachable": false,
-      "page_missing": false,
-      "events": 2,
-      "exhibitions": 0,
-      "dates_on_page": 0,
-      "zero_streak": 0,
-      "uncovered": false,
-      "reasons": [],
-      "known_gaps": []
     }
   ],
   "published": true,
   "fleet_checks": {
     "blocking": [],
-    "warnings": []
+    "warnings": [
+      "3 venue(s) went quiet: las_fotos_project, redcat, self_help_graphics"
+    ]
   }
 }

@@ -214,83 +214,6 @@
     "audience": []
   },
   {
-    "id": "colburn-2024-12-13-community-school-winter-school-recital-2629eabbcf",
-    "venue_id": "colburn",
-    "title": "Community School Winter School Recital",
-    "description": "This end-of-semester School Recital series showcases talented instrumentalists and vocalists from the Community School of Performing Arts.",
-    "event_type": "performance",
-    "start": "2024-12-13",
-    "end": "2024-12-14",
-    "all_day": true,
-    "url": "https://colburnschool.edu/calendar/events/community-school-winter-school-recital-20/",
-    "image": null,
-    "artists": [],
-    "location_override": "Thayer Hall, 200 S Grand Ave, Los Angeles, CA, 90012, United States",
-    "source": "colburnschool.edu",
-    "scraped_at": "2026-12-13T22:44:25+00:00",
-    "event_types": [
-      "performance"
-    ],
-    "is_free": null,
-    "price_text": null,
-    "audience": [],
-    "_default_type": "performance",
-    "_run": true,
-    "run_count": 2,
-    "run_dates": [
-      "2024-12-13",
-      "2024-12-14"
-    ],
-    "recurrence_note": "2 performances · Dec 13 – Dec 14"
-  },
-  {
-    "id": "colburn-2024-12-14-colburn-winter-dance-celebration-013684fae5",
-    "venue_id": "colburn",
-    "title": "Colburn Winter Dance Celebration",
-    "description": "Colburn's Tap, Modern Dance, Ballet, and Dance Academy students will dazzle in their December performance featuring new choreography and beloved masterworks. This year's program includes choreography by Balanchine, Benjamin Millepied, Bella Lewitzky, and Colburn faculty members, with compositions by Tchaikovsky, Brahms, Hampton Hawes, and more. The performance also includes live percussion played by Colburn accompanist and Grammy winner TJ Troy. This performance will be livestreamed.",
-    "event_type": "performance",
-    "start": "2024-12-14T14:00:00-08:00",
-    "end": "2024-12-14T15:30:00-08:00",
-    "all_day": false,
-    "url": "https://colburnschool.edu/calendar/events/colburn-winter-dance-celebration-4/",
-    "image": null,
-    "artists": [],
-    "location_override": "Zipper Hall, 200 S Grand Ave, Los Angeles, CA, 90012, United States",
-    "source": "colburnschool.edu",
-    "scraped_at": "2026-12-13T22:44:25+00:00",
-    "event_types": [
-      "performance",
-      "fair"
-    ],
-    "is_free": null,
-    "price_text": null,
-    "audience": [],
-    "_default_type": "performance"
-  },
-  {
-    "id": "colburn-2024-12-14-winter-popup-performance-by-the-colburn-2ebda3b67d",
-    "venue_id": "colburn",
-    "title": "Winter Pop-up Performance by the Colburn Concert Choir",
-    "description": "Join Adrian Dunn and the Colburn Concert Choir in the Colburn Café for a special pop-up performance. Grab a peppermint mocha, and get in the holiday spirit as you enjoy seasonal tunes and music from the ensemble's recent sold-out concert.",
-    "event_type": "performance",
-    "start": "2024-12-14T16:00:00-08:00",
-    "end": "2024-12-14T16:15:00-08:00",
-    "all_day": false,
-    "url": "https://colburnschool.edu/calendar/events/winter-pop-up-performance-by-the-colburn-concert-choir/",
-    "image": null,
-    "artists": [],
-    "location_override": "Colburn Café, 200 S Grand Ave, Los Angeles, CA, United States",
-    "source": "colburnschool.edu",
-    "scraped_at": "2026-12-13T22:44:25+00:00",
-    "event_types": [
-      "performance"
-    ],
-    "is_free": null,
-    "price_text": null,
-    "audience": [],
-    "_default_type": "performance"
-  },
-  {
     "id": "colburn-2024-12-15-community-school-winter-honors-recital-05ce99b2a7",
     "venue_id": "colburn",
     "title": "Community School Winter Honors Recital",
@@ -9626,6 +9549,37 @@
     "_default_type": "performance"
   },
   {
+    "id": "redcat-2026-03-19-hiroshi-yoshimura-flora-green-wild-up-5e85b74f1d",
+    "venue_id": "redcat",
+    "title": "Hiroshi Yoshimura: Flora / Green — Wild Up",
+    "description": "",
+    "event_type": "performance",
+    "start": "2026-03-19",
+    "end": "2026-03-20",
+    "all_day": true,
+    "url": "https://www.redcat.org/events/hiroshi-yoshimura-flora-green",
+    "image": "https://www.redcat.org/sites/default/files/styles/small_4x3/public/2026-12/Hiroshi%20Yoshimura%20-%20Arizona%201993%20%281%29.jpg?h=e3a7af96&itok=4XyDvDAu",
+    "artists": [],
+    "location_override": null,
+    "source": "redcat.org",
+    "scraped_at": "2026-12-15T03:19:57+00:00",
+    "event_types": [
+      "performance"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other",
+    "_asserted_type": "performance",
+    "_run": true,
+    "run_count": 2,
+    "run_dates": [
+      "2026-03-19",
+      "2026-03-20"
+    ],
+    "recurrence_note": "2 performances · Mar 19 – Mar 20"
+  },
+  {
     "id": "moah-2026-03-19-giras-en-espaol-ms-arte-ms-conexin-8640482226",
     "venue_id": "moah",
     "title": "Giras en Español: Más arte. Más conexión.",
@@ -10313,6 +10267,37 @@
     "price_text": null,
     "audience": [],
     "_default_type": "performance"
+  },
+  {
+    "id": "redcat-2026-04-09-pneuma-jobel-medina-bca71a0f38",
+    "venue_id": "redcat",
+    "title": "Pneuma — Jobel Medina",
+    "description": "",
+    "event_type": "performance",
+    "start": "2026-04-09",
+    "end": "2026-04-10",
+    "all_day": true,
+    "url": "https://www.redcat.org/events/pneuma",
+    "image": "https://www.redcat.org/sites/default/files/styles/small_4x3/public/2026-12/image08585.jpeg?h=61b16b5b&itok=Y5eFkDNw",
+    "artists": [],
+    "location_override": null,
+    "source": "redcat.org",
+    "scraped_at": "2026-12-15T03:19:57+00:00",
+    "event_types": [
+      "performance"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other",
+    "_asserted_type": "performance",
+    "_run": true,
+    "run_count": 2,
+    "run_dates": [
+      "2026-04-09",
+      "2026-04-10"
+    ],
+    "recurrence_note": "2 performances · Apr 9 – Apr 10"
   },
   {
     "id": "colburn-2026-04-09-laco-master-class-series-anne-akiko-meye-72430cffeb",
@@ -26145,6 +26130,30 @@
     "_default_type": "other"
   },
   {
+    "id": "redcat-2026-09-12-art-bernice-akamine-lani-asuncin-flesh-w-6db3cfebfa",
+    "venue_id": "redcat",
+    "title": "Art — Bernice Akamine, Lani Asunción,… — Flesh Witness",
+    "description": "",
+    "event_type": "exhibition",
+    "start": "2026-09-12",
+    "end": "2026-12-13",
+    "all_day": true,
+    "url": "https://www.redcat.org/events/flesh-witness",
+    "image": "https://www.redcat.org/sites/default/files/styles/small_4x3/public/2026-07/Jane%20Jin%20Kaisen%20Burial%20of%20this%20Order2.png?h=d1cb525d&itok=ogmV1Jog",
+    "artists": [],
+    "location_override": null,
+    "source": "redcat.org",
+    "scraped_at": "2026-12-12T22:58:11+00:00",
+    "event_types": [
+      "exhibition"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other",
+    "_asserted_type": "exhibition"
+  },
+  {
     "id": "self_help_graphics-2026-09-12-family-workshops-at-the-library-stencil-5c8f811112",
     "venue_id": "self_help_graphics",
     "title": "Family Workshops at the Library: Stencil Screen Printing with Oscar Rodriguez",
@@ -26428,6 +26437,30 @@
     "audience": [],
     "_default_type": "other",
     "_asserted_type": "performance"
+  },
+  {
+    "id": "calarts-2026-09-12-flesh-witness-e7bd021fd2",
+    "venue_id": "calarts",
+    "title": "Flesh Witness",
+    "description": "Flesh Witness brings together contemporary artists whose work examines global histories and ongoing conditions of militarism across Asia and the Pacific.",
+    "event_type": "exhibition",
+    "start": "2026-09-12T15:00:00-07:00",
+    "end": "2026-12-13",
+    "all_day": false,
+    "url": "https://www.redcat.org/events/flesh-witness",
+    "image": "https://calarts.edu/sites/default/files/styles/x600/public/2026-08/Jane%20Jin%20Kaisen%20Burial%20of%20this%20Order2.png.webp?itok=JKg6kkEQ",
+    "artists": [],
+    "location_override": null,
+    "source": "calarts.edu+llm",
+    "scraped_at": "2026-12-13T22:42:36+00:00",
+    "event_types": [
+      "exhibition"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other",
+    "_asserted_type": "exhibition"
   },
   {
     "id": "autry-2026-09-12-street-food-cinema-shrek2001-drone-show-5d6b773640",
@@ -28236,6 +28269,30 @@
     "price_text": null,
     "audience": [],
     "_default_type": "screening"
+  },
+  {
+    "id": "williamson_scripps-2026-09-19-an-artistic-legacy-scripps-at-100-exhibi-61f0ed4e70",
+    "venue_id": "williamson_scripps",
+    "title": "An Artistic Legacy: Scripps at 100 Exhibition",
+    "description": "An Artistic Legacy: Scripps at 100 Exhibition September 19, 2026- December 13, 2026 Ruth Chandler Williamson Gallery Scripps College 251 East Eleventh Street Claremont, CA 91711 Presented on the occasion of Scripps College’s centennial, An Artistic Legacy: Scripps at 100 celebrates a century of groundbreaking creative production by the College’s alums and faculty. Curated by alumna Jennie Waldow ’12, curatorial associate and collections specialist at the UCLA Grunwald Center for the Graphic Arts at the Hammer Museum, the exhibition brings together more than 70 paintings, sculptures, textiles, works on paper, artists’ books, and new media. Featuring both historically significant and emerging artists, An Artistic Legacy is the first comprehensive survey of Scripps’ development as a center fo",
+    "event_type": "opening",
+    "start": "2026-09-19T08:00:00-07:00",
+    "end": "2026-12-13T17:00:00-08:00",
+    "all_day": false,
+    "url": "https://www.scrippscollege.edu/events/calendar/an-artistic-legacy-scripps-at-100-exhibition",
+    "image": null,
+    "artists": [],
+    "location_override": "Ruth Chandler Williamson Gallery, 251 E. 11th St., Claremont, 91711",
+    "source": "scrippscollege.edu",
+    "scraped_at": "2026-12-13T22:41:45+00:00",
+    "event_types": [
+      "opening"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other",
+    "_asserted_type": "opening"
   },
   {
     "id": "lacma-2026-09-19-adult-art-class-unfolding-possibilities-71fe8b7b78",
@@ -45138,6 +45195,30 @@
     "_default_type": "screening"
   },
   {
+    "id": "sciarc-2026-11-13-dominique-jakob-brendan-macfarlane-livin-a457d30066",
+    "venue_id": "sciarc",
+    "title": "Dominique Jakob + Brendan MacFarlane: Living With… Comes to SCI-Arc",
+    "description": "",
+    "event_type": "exhibition",
+    "start": "2026-11-13",
+    "end": "2026-12-13",
+    "all_day": true,
+    "url": "https://www.sciarc.edu/events/exhibitions/living-with",
+    "image": null,
+    "artists": [],
+    "location_override": null,
+    "source": "sciarc.edu",
+    "scraped_at": "2026-12-12T22:58:38+00:00",
+    "event_types": [
+      "exhibition"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other",
+    "_asserted_type": "exhibition"
+  },
+  {
     "id": "beyond_baroque-2026-11-13-paul-cummins-at-beyond-baroque-bea57f414b",
     "venue_id": "beyond_baroque",
     "title": "Paul Cummins at Beyond Baroque",
@@ -46239,30 +46320,6 @@
     "price_text": null,
     "audience": [],
     "_default_type": "screening"
-  },
-  {
-    "id": "norton_simon-2026-11-14-second-saturday-sketching-e8991ec93c",
-    "venue_id": "norton_simon",
-    "title": "Second Saturday Sketching",
-    "description": "",
-    "event_type": "workshop",
-    "start": "2026-11-14T15:00:00-08:00",
-    "end": "2026-11-14T17:00:00-08:00",
-    "all_day": false,
-    "url": "https://www.nortonsimon.org/calendar/2026/fall-2026/second-saturday-sketching-11-14-26#2026-11-14",
-    "image": "https://www.nortonsimon.org/assets/events-images/sssketch_600x600-v2__ScaleWidthWzMwMF0.jpg",
-    "artists": [],
-    "location_override": null,
-    "source": "nortonsimon.org",
-    "scraped_at": "2026-11-14T14:00:16+00:00",
-    "event_types": [
-      "workshop"
-    ],
-    "is_free": null,
-    "price_text": null,
-    "audience": [],
-    "_default_type": "other",
-    "_asserted_type": "workshop"
   },
   {
     "id": "norton_simon-2026-11-14-manets-execution-of-maximilian-exhibitio-e6ada112bf",
@@ -48596,6 +48653,31 @@
     "price_text": null,
     "audience": [],
     "_default_type": "performance"
+  },
+  {
+    "id": "la_opera-2026-11-21-candide-81020612e4",
+    "venue_id": "la_opera",
+    "title": "Candide",
+    "description": "",
+    "event_type": "performance",
+    "start": "2026-11-21",
+    "end": "2026-12-13",
+    "all_day": true,
+    "url": "https://www.laopera.org/performances/2026-27/candide",
+    "image": "https://laopera.imgix.net//laopera/26-27_card-detail-thumbnails/candide-cast-carddetail.jpg?format=auto&fit=crop&w=372&h=380&auto=format",
+    "artists": [],
+    "location_override": null,
+    "source": "laopera.org",
+    "scraped_at": "2026-12-12T22:59:20+00:00",
+    "event_types": [
+      "performance"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "performance",
+    "_run": true,
+    "recurrence_note": "Runs Nov 21 – Dec 13"
   },
   {
     "id": "highways-2026-11-21-echo-lubimovka-c8aa25dd26",
@@ -54221,6 +54303,38 @@
     "_default_type": "other"
   },
   {
+    "id": "la_phil-2026-12-10-dudamel-conducts-the-fifth-symphony-and-a6af5445cf",
+    "venue_id": "la_phil",
+    "title": "Dudamel Conducts the Fifth Symphony and Piano Concerto No. 4",
+    "description": "",
+    "event_type": "performance",
+    "start": "2026-12-10",
+    "end": "2026-12-13",
+    "all_day": true,
+    "url": "https://www.laphil.com/events/instances/n471fgvz/2026-12-10/simply-beethoven-dudamel-conducts-the-fifth-symphony-and-piano-concerto-no-4",
+    "image": "https://images.baskercdn.com/laphil/media/v/1793906848156/GustavoDudamel_12102026-1-Hero-1200x1000.png?w=250&h=250&f=cover&fx=39.46747255105325&fy=46.4298359494866",
+    "artists": [],
+    "location_override": null,
+    "source": "laphil.com",
+    "scraped_at": "2026-12-10T23:50:59+00:00",
+    "event_types": [
+      "performance"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "performance",
+    "_run": true,
+    "run_count": 4,
+    "run_dates": [
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-12",
+      "2026-12-13"
+    ],
+    "recurrence_note": "4 performances · Dec 10 – Dec 13"
+  },
+  {
     "id": "calarts-2026-12-10-calarts-artisan-holiday-popup-market-357e2b3e81",
     "venue_id": "calarts",
     "title": "CalArts Artisan Holiday Pop-Up Market",
@@ -55297,6 +55411,29 @@
     "_default_type": "performance"
   },
   {
+    "id": "academy_museum-2026-12-12-pakeezah-the-pure-one-in-4k-49cac6142e",
+    "venue_id": "academy_museum",
+    "title": "Pakeezah (The Pure One) in 4K",
+    "description": "",
+    "event_type": "screening",
+    "start": "2026-12-12T14:30:00-08:00",
+    "end": "2026-12-13",
+    "all_day": false,
+    "url": "https://www.academymuseum.org/en/programs/detail/pakeezah-the-pure-one-01a19e32-637b-9d61-5b5a-e8a288f572af",
+    "image": "https://images.ctfassets.net/m3qyzuwrf176/2CLtKd4pJrrtOyYkBMOtAb/cbbf9da1dbbf7827667212de0bb2affb/Pakeezah_II.jpg",
+    "artists": [],
+    "location_override": null,
+    "source": "academymuseum.org",
+    "scraped_at": "2026-12-12T22:58:22+00:00",
+    "event_types": [
+      "screening"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "screening"
+  },
+  {
     "id": "getty_center-2026-12-12-artist-talk-with-gala-porraskim-nonconse-5509f253d7",
     "venue_id": "getty_center",
     "title": "Artist Talk with Gala Porras-Kim: *Non-Consenting Collaborators*",
@@ -55365,30 +55502,6 @@
     "price_text": null,
     "audience": [],
     "_default_type": "other"
-  },
-  {
-    "id": "norton_simon-2026-12-12-second-saturday-sketching-93e32c3345",
-    "venue_id": "norton_simon",
-    "title": "Second Saturday Sketching",
-    "description": "",
-    "event_type": "workshop",
-    "start": "2026-12-12T15:00:00-08:00",
-    "end": "2026-12-12T17:00:00-08:00",
-    "all_day": false,
-    "url": "https://www.nortonsimon.org/calendar/2026/fall-2026/second-saturday-sketching-12-12-26#2026-12-12",
-    "image": "https://www.nortonsimon.org/assets/events-images/sssketch_600x600-v2__ScaleWidthWzMwMF0.jpg",
-    "artists": [],
-    "location_override": null,
-    "source": "nortonsimon.org",
-    "scraped_at": "2026-12-12T22:58:40+00:00",
-    "event_types": [
-      "workshop"
-    ],
-    "is_free": null,
-    "price_text": null,
-    "audience": [],
-    "_default_type": "other",
-    "_asserted_type": "workshop"
   },
   {
     "id": "williamson_scripps-2026-12-12-claremont-concert-orchestra-fall-concert-f7fe4bf625",
@@ -55531,6 +55644,122 @@
     "_default_type": "performance"
   },
   {
+    "id": "beyond_baroque-2026-12-13-memorial-honoring-george-drury-smith-5c61fd46e1",
+    "venue_id": "beyond_baroque",
+    "title": "Memorial Honoring George Drury Smith",
+    "description": "",
+    "event_type": "other",
+    "start": "2026-12-13",
+    "end": null,
+    "all_day": true,
+    "url": "https://www.beyondbaroque.org/calendar/memorial-honoring-george-drury-smith",
+    "image": "https://images.squarespace-cdn.com/content/v1/6962a4f3a17cc84c40eccde8/1796257120645-DIHXQ67U3KK6EM78CNDI/%233+IG+Graphics+1080+x+1350+px+%282%29.png",
+    "artists": [],
+    "location_override": null,
+    "source": "beyondbaroque.org+llm",
+    "scraped_at": "2026-12-12T22:58:40+00:00",
+    "event_types": [
+      "other"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other"
+  },
+  {
+    "id": "highways-2026-12-13-nihilist-film-festival-2026-32f4a46bd9",
+    "venue_id": "highways",
+    "title": "Nihilist Film Festival 2026",
+    "description": "",
+    "event_type": "screening",
+    "start": "2026-12-13",
+    "end": null,
+    "all_day": true,
+    "url": "https://www.highwaysperformance.org/events/nihilist-film-festival-2026",
+    "image": null,
+    "artists": [],
+    "location_override": null,
+    "source": "highwaysperformance.org",
+    "scraped_at": "2026-12-12T22:59:51+00:00",
+    "event_types": [
+      "screening",
+      "fair"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "performance"
+  },
+  {
+    "id": "angels_gate--raku-ceramics-d774cdf4c7",
+    "venue_id": "angels_gate",
+    "title": "Raku Ceramics",
+    "description": "",
+    "event_type": "other",
+    "start": "2026-12-13",
+    "end": null,
+    "all_day": true,
+    "url": "https://angelsgateart.org/listing/raku-ceramics-20-2-2-2-2-2/",
+    "image": "https://angelsgatemedia01.s3.amazonaws.com/wp-content/uploads/2023/04/02164338/OPEN-STUDIOS-2022-60-400x284.jpg",
+    "artists": [],
+    "location_override": null,
+    "source": "angelsgateart.org+llm",
+    "scraped_at": "2026-12-12T22:58:29+00:00",
+    "event_types": [
+      "other"
+    ],
+    "is_free": null,
+    "price_text": "$60",
+    "audience": [],
+    "_default_type": "other"
+  },
+  {
+    "id": "self_help_graphics-2026-12-13-self-help-graphic-arts-holiday-mercadito-e78a9d5870",
+    "venue_id": "self_help_graphics",
+    "title": "Self Help Graphic & Art’s Holiday Mercadito",
+    "description": "",
+    "event_type": "other",
+    "start": "2026-12-13",
+    "end": null,
+    "all_day": true,
+    "url": "https://www.selfhelpgraphics.com/upcoming-events/121326-holidaymercadito",
+    "image": null,
+    "artists": [],
+    "location_override": null,
+    "source": "https://www.selfhelpgraphics.com/events-calendar",
+    "scraped_at": "2026-12-12T22:58:09+00:00",
+    "event_types": [
+      "other"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other"
+  },
+  {
+    "id": "museum_of_tolerance-2026-12-13-witness-to-truth-eva-nathanson-f1d25458e9",
+    "venue_id": "museum_of_tolerance",
+    "title": "Witness to Truth: Eva Nathanson",
+    "description": "",
+    "event_type": "other",
+    "start": "2026-12-13",
+    "end": "2026-12-13",
+    "all_day": true,
+    "url": "https://museumoftolerance.com/event/witness-to-truth-eva-nathanson-12.6",
+    "image": null,
+    "artists": [],
+    "location_override": null,
+    "source": "museumoftolerance.com",
+    "scraped_at": "2026-12-12T22:58:35+00:00",
+    "event_types": [
+      "other"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other"
+  },
+  {
     "id": "molaa-2026-12-13-corner-garden-plein-air-workshop-oil-pas-2c6e0a451c",
     "venue_id": "molaa",
     "title": "Corner Garden Plein Air Workshop: Oil pastels on heavyweigth drawing paper",
@@ -55650,6 +55879,54 @@
     "_default_type": "performance"
   },
   {
+    "id": "sparc-2026-12-13-workshop-celebrating-the-season-of-light-8c1560b1b4",
+    "venue_id": "sparc",
+    "title": "[Workshop] Celebrating the Season of Light Monoprinting Workshop",
+    "description": "Sunday, Dec 13 Join Us for a Free Community Art Workshop with Elsie Sims, artist-in-residence Two Options: Workshop for all ages: 12:30pm – 2:30pm Workshop for all ages: 3:30pm – 5:30pm **SPACE IS LIMITED Use this form to register for one of these two FREE workshops below. You may register multiple people for a workshop. No experience needed, all supplies provided! All workshops take place at SPARC at 685 Venice Blvd, Venice, CA 90291 Email us for more information at info@sparcinla.org or call (310) 822-9560 ext 113 Elsie Sim: Instagram https://www.instagram.com/elsiedyesimsart/ Website elsiedyesims.com",
+    "event_type": "workshop",
+    "start": "2026-12-13T12:30:00-08:00",
+    "end": "2026-12-13T17:30:00-08:00",
+    "all_day": false,
+    "url": "https://sparcinla.org/event/workshop-celebrating-the-season-of-light-monoprinting-workshop/",
+    "image": "https://sparcinla.org/wp-content/uploads/2026/11/SPARC_LIGHT_2026.jpg",
+    "artists": [],
+    "location_override": null,
+    "source": "sparcinla.org",
+    "scraped_at": "2026-12-13T22:42:13+00:00",
+    "event_types": [
+      "workshop"
+    ],
+    "is_free": true,
+    "price_text": "Free",
+    "audience": [
+      "family"
+    ],
+    "_default_type": "other"
+  },
+  {
+    "id": "colburn-2026-12-13-community-school-winter-honors-recital-c9d1b6cd5d",
+    "venue_id": "colburn",
+    "title": "Community School Winter Honors Recital",
+    "description": "Selected through a rigorous and competitive audition process, top students from the Community School take the stage in a recital showcasing solo and chamber music. This performance will be livestreamed.",
+    "event_type": "performance",
+    "start": "2026-12-13T13:00:00-08:00",
+    "end": "2026-12-13T15:00:00-08:00",
+    "all_day": false,
+    "url": "https://colburnschool.edu/calendar/events/community-school-winter-honors-recital-5/",
+    "image": null,
+    "artists": [],
+    "location_override": "Zipper Hall, 200 S Grand Ave, Los Angeles, CA, 90012, United States",
+    "source": "colburnschool.edu",
+    "scraped_at": "2026-12-13T22:44:25+00:00",
+    "event_types": [
+      "performance"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "performance"
+  },
+  {
     "id": "norton_simon-2026-12-13-french-edition-thomasgermainjoseph-duviv-cdd739be27",
     "venue_id": "norton_simon",
     "title": "French Edition: Thomas-Germain-Joseph Duvivier’s An Architect’s Table (1772)",
@@ -55672,5 +55949,264 @@
     "audience": [],
     "_default_type": "other",
     "_asserted_type": "tour"
+  },
+  {
+    "id": "molaa-2026-12-13-our-lady-of-the-angels-book-signing-with-3627cd1a9c",
+    "venue_id": "molaa",
+    "title": "Our Lady of the Angels: Book Signing with Sam Quiñones",
+    "description": "Celebrate the holiday shopping season with MOLAA Store on November 28 and 29! Enjoy 10% off purchases in person and online. MOLAA members receive an additional 10% discount. Discover art-inspired gifts and shop while supporting the museum.",
+    "event_type": "lecture",
+    "start": "2026-12-13T13:00:00-08:00",
+    "end": "2026-12-13T15:00:00-08:00",
+    "all_day": false,
+    "url": "https://molaa.org/events/2026/12/13/museumstoresunday",
+    "image": "https://images.squarespace-cdn.com/content/v1/59b9c2b7d2b8570174037c16/1619545731521-U5KDIFZEXLM8XYWU44TX/Tienda-Thumbnail-Website.png",
+    "artists": [],
+    "location_override": "Museum of Latin American Art, 628 Alamitos Avenue",
+    "source": "molaa.org",
+    "scraped_at": "2026-12-13T22:41:42+00:00",
+    "event_types": [
+      "lecture"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other"
+  },
+  {
+    "id": "williamson_scripps-2026-12-13-claremont-concert-orchestra-fall-concert-ce14295f25",
+    "venue_id": "williamson_scripps",
+    "title": "Claremont Concert Orchestra Fall Concerts",
+    "description": "The Joint Music Program of Claremont McKenna, Harvey Mudd, Pitzer, and Scripps Colleges presents The Claremont Concert Orchestra. A program featuring the music of Tchaikovsky! Nutcracker Suite No. 1 and Tchaikovsky’s Second Symphony There will be two performances. An evening concert at 7:30 p.m. on Saturday, December 12 and a Sunday matinee at 2:00 p.m. on December 13 Concerts will be held in Garrison Theater at the Scripps College Performing Arts Center. Admission is FREE and open to the public. Contact the Joint Music Office for more information. 909-607-3267 jointmusicprogram.org",
+    "event_type": "screening",
+    "start": "2026-12-13T14:00:00-08:00",
+    "end": "2026-12-13T15:30:00-08:00",
+    "all_day": false,
+    "url": "https://www.scrippscollege.edu/events/calendar/cco-261213",
+    "image": null,
+    "artists": [],
+    "location_override": "Garrison Theater, Scripps College Performing Arts Center, 241 East 10th Street, Claremont, CA, 91711, United States",
+    "source": "scrippscollege.edu",
+    "scraped_at": "2026-12-13T22:41:45+00:00",
+    "event_types": [
+      "screening",
+      "performance"
+    ],
+    "is_free": true,
+    "price_text": "Free",
+    "audience": [],
+    "_default_type": "other"
+  },
+  {
+    "id": "wende-2026-12-13-picture-book-workshops-with-stephanie-lu-70b926ccad",
+    "venue_id": "wende",
+    "title": "Picture Book Workshops with Stephanie Lunkewitz",
+    "description": "Join author and illustrator Stephanie Lunkewitz for three stand-alone picture book workshops. Each class takes up one step in making a picture book: pacing text and images, choosing a palette, and refining a spread. You can choose to attend any or all of the sessions. The classes follow her six-session series Illustrating Picture Books, and you do not need to have taken it to join. They are open to families, adults, and anyone age 15 and up. Minors must be accompanied by adults. All required materials will be provided. Sun, Nov 1 | Dummy to Draft: Text-Image Pacing Sun, Nov 8 | Color as Emotion: Palette Workshop Sun, Dec 13 | From Sketch to Final: Refining a Spread About Stephanie Lunkewitz Stephanie Lunkewitz, a German-American illustrator and author, was born into an intellectual family",
+    "event_type": "workshop",
+    "start": "2026-12-13T14:00:00-08:00",
+    "end": "2026-12-13T16:00:00-08:00",
+    "all_day": false,
+    "url": "https://wendemuseum.org/event/picture-book-workshops-with-stephanie-lunkewitz/2026-12-13/",
+    "image": "https://wendemuseum.org/wp-content/uploads/2026/10/https___cdn.evbuc_.com_images_1189353912_248059746793_1_original.jpeg",
+    "artists": [],
+    "location_override": null,
+    "source": "wendemuseum.org",
+    "scraped_at": "2026-12-13T22:41:41+00:00",
+    "event_types": [
+      "workshop"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [
+      "family"
+    ],
+    "_default_type": "other"
+  },
+  {
+    "id": "wende-2026-12-13-otis-college-true-stories-4d16d17b8a",
+    "venue_id": "wende",
+    "title": "Otis College True Stories",
+    "description": "The best way to learn history is to listen to the stories of the people who have lived it. Otis College of Art and Design students interviewed six elders who have stories to tell. Through these interviews, students created original books that share some of these life stories and the students’ artwork in response. Join us for a program in the A-Frame Theater as the Otis students present their works and share highlights from the project. This program is presented in collaboration with the Culver City Parks, Recreation & Community Services Department and the Culver City Senior Citizens Association. RSVPs for this free program do not guarantee admission. Limited seating is available on a first come, first served basis. An ADA-accessible entrance to the Wende Museum’s Community Center is availa",
+    "event_type": "performance",
+    "start": "2026-12-13T14:30:00-08:00",
+    "end": "2026-12-13T16:00:00-08:00",
+    "all_day": false,
+    "url": "https://wendemuseum.org/event/otis-college-true-stories/",
+    "image": "https://wendemuseum.org/wp-content/uploads/2026/11/FLYER-TRUE-STOREIS-fall-26_16x9-scaled.jpg",
+    "artists": [],
+    "location_override": null,
+    "source": "wendemuseum.org",
+    "scraped_at": "2026-12-13T22:41:41+00:00",
+    "event_types": [
+      "performance"
+    ],
+    "is_free": true,
+    "price_text": "Free",
+    "audience": [],
+    "_default_type": "other"
+  },
+  {
+    "id": "las_fotos_project-2026-12-13-community-wellness-day-dia-de-comunidad-3105778c57",
+    "venue_id": "las_fotos_project",
+    "title": "Community Wellness Day/ Dia de Comunidad y Salud",
+    "description": "Join us for an afternoon of festive fun at our bi-monthly Community Wellness Day.",
+    "event_type": "other",
+    "start": "2026-12-13T15:00:00-08:00",
+    "end": "2026-12-13T18:00:00-08:00",
+    "all_day": false,
+    "url": "https://www.lasfotosproject.org/events/cwd-121326",
+    "image": "https://images.squarespace-cdn.com/content/v1/68194120b9fd46197daadae6/1794962740283-CMQKPFKWWYEDACAWEN23/120526_CE_CWD_English.png",
+    "artists": [],
+    "location_override": "Las Fotos Project , 2210 East Cesar E Chavez Avenue",
+    "source": "lasfotosproject.org",
+    "scraped_at": "2026-12-13T22:42:01+00:00",
+    "event_types": [
+      "other"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other"
+  },
+  {
+    "id": "academy_museum-2026-12-14-academy-museum-x-cinephile-movie-trivia-10b36a54d9",
+    "venue_id": "academy_museum",
+    "title": "Academy Museum x Cinephile: Movie Trivia Night",
+    "description": "",
+    "event_type": "screening",
+    "start": "2026-12-13T16:30:00-08:00",
+    "end": "2026-12-13T19:00:00-08:00",
+    "all_day": false,
+    "url": "https://www.academymuseum.org/en/programs/detail/academy-museum-x-cinephile-movie-trivia-night-1bfbbe8c-fa58-0303-838b-6d8824be6eb3",
+    "image": "https://images.ctfassets.net/m3qyzuwrf176/62beC3hMLSGji2sNfSjydC/aa254910247fc5d4d2fe77f97b89617c/AMMP_x_Cinephile_Program_Banner.jpg",
+    "artists": [],
+    "location_override": null,
+    "source": "academymuseum.org",
+    "scraped_at": "2026-12-13T22:41:52+00:00",
+    "event_types": [
+      "screening"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "screening"
+  },
+  {
+    "id": "cerritos_center-2026-12-13-a-nostalgic-night-with-macaulay-culkin-f-85e4617bea",
+    "venue_id": "cerritos_center",
+    "title": "A Nostalgic Night With Macaulay Culkin Following a Screening of Home Alone",
+    "description": "",
+    "event_type": "performance",
+    "start": "2026-12-13T18:00:00-08:00",
+    "end": null,
+    "all_day": false,
+    "url": "https://www.ticketmaster.com/event/0B006536B5814B29",
+    "image": "https://www.cerritoscenter.com/media/5njj3gcv/homealone1080.png?width=400&height=400&v=1dd778ee04e4470&format=webp",
+    "artists": [],
+    "location_override": null,
+    "source": "cerritoscenter.com",
+    "scraped_at": "2026-12-13T22:42:59+00:00",
+    "event_types": [
+      "performance",
+      "screening"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "performance",
+    "_asserted_type": "performance"
+  },
+  {
+    "id": "academy_museum-2026-12-14-an-evening-with-colman-domingo-featuring-042b9c6287",
+    "venue_id": "academy_museum",
+    "title": "An Evening with Colman Domingo featuring Sing Sing",
+    "description": "",
+    "event_type": "screening",
+    "start": "2026-12-13T18:30:00-08:00",
+    "end": "2026-12-13T22:30:00-08:00",
+    "all_day": false,
+    "url": "https://www.academymuseum.org/en/programs/detail/an-evening-with-colman-domingo-01a1ae41-34fb-1a9f-3e6c-545d77888ea6",
+    "image": "https://images.ctfassets.net/m3qyzuwrf176/6toTu7I03DHy354pKiCDYJ/273db885657c824e944ee85fd4a815a1/SING_SING.jpg",
+    "artists": [],
+    "location_override": null,
+    "source": "academymuseum.org",
+    "scraped_at": "2026-12-13T22:41:52+00:00",
+    "event_types": [
+      "screening"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "screening"
+  },
+  {
+    "id": "academy_museum-2026-12-14-here-and-now-short-films-by-the-promise-683decf805",
+    "venue_id": "academy_museum",
+    "title": "Here and Now: Short Films by the Promise Workshops Class of 2026",
+    "description": "",
+    "event_type": "screening",
+    "start": "2026-12-13T19:00:00-08:00",
+    "end": "2026-12-13T21:00:00-08:00",
+    "all_day": false,
+    "url": "https://www.academymuseum.org/en/programs/detail/short-films-by-the-2026-cohort-of-the-promise-workshops-01a1a930-be7d-dacf-7074-de1eef263c9a",
+    "image": "https://images.ctfassets.net/m3qyzuwrf176/1yM89YFmpjVCcW6azYRZYL/63381dfbb2647c98243ba7b1cd028da1/260909MA_268__1_.jpg",
+    "artists": [],
+    "location_override": null,
+    "source": "academymuseum.org",
+    "scraped_at": "2026-12-13T22:41:52+00:00",
+    "event_types": [
+      "screening",
+      "workshop"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "screening"
+  },
+  {
+    "id": "hammer-2026-12-13-malaga-the-decks-ran-red-4f12619c75",
+    "venue_id": "hammer",
+    "title": "Malaga / The Decks Ran Red",
+    "description": "Screening of two Dorothy Dandridge's films, including a feature from the U.K. and a low-budget MGM movie by idiosyncratic director Andrew L. Stone.",
+    "event_type": "screening",
+    "start": "2026-12-13T19:00:35-08:00",
+    "end": null,
+    "all_day": false,
+    "url": "https://hammer.ucla.edu/programs-events/2026/malaga-decks-ran-red",
+    "image": "https://hammer.ucla.edu/sites/default/files/styles/program_series_teaser/public/2026-10/Malaga.jpg?h=42bc8d03&itok=Et9bTy4a",
+    "artists": [],
+    "location_override": null,
+    "source": "hammer.ucla.edu",
+    "scraped_at": "2026-12-13T22:41:35+00:00",
+    "event_types": [
+      "screening"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other"
+  },
+  {
+    "id": "grammy_museum-2026-12-14-spotlight-alex-isley-6fd9235721",
+    "venue_id": "grammy_museum",
+    "title": "Spotlight: Alex Isley",
+    "description": "",
+    "event_type": "performance",
+    "start": "2026-12-14T19:30:00-08:00",
+    "end": null,
+    "all_day": false,
+    "url": "https://grammymuseum.org/event/spotlight-alex-isley",
+    "image": null,
+    "artists": [],
+    "location_override": null,
+    "source": "grammymuseum.org",
+    "scraped_at": "2026-12-13T22:44:22+00:00",
+    "event_types": [
+      "performance"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "performance"
   }
 ]
