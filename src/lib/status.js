@@ -25,6 +25,13 @@ export const GROUPS = [
     test: (v) => v.unreachable && !v.events && !v.exhibitions,
   },
   {
+    key: "nodates",
+    title: "Open, but no dates to read",
+    blurb: "These venues are open, but their websites list no dated events or exhibitions. We still check them every night, so new dates show up as soon as they post them.",
+    tone: "border-black/10 bg-white",
+    test: (v) => v.no_dated_listings,
+  },
+  {
     key: "warn",
     title: "Working, with a warning",
     blurb: "Listings are showing, but something looks lower or different than usual.",

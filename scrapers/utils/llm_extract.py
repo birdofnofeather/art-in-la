@@ -372,7 +372,10 @@ def _time_on_page(hhmm: str, window: str) -> bool:
 # opinion — if the model read the page and found nothing upcoming, a raw date
 # count on that page is past/undated listings, not a broken parser.
 READS: dict[str, tuple[int, int]] = {}
-MAX_RENDERS_PER_RUN = 25
+# Raised from 25 in Dec 2026: venues are read in parallel, and once the cap
+# was spent the rest were skipped without a word. Catalina Museum's calendar
+# (a JavaScript page) went unread for 43 days that way.
+MAX_RENDERS_PER_RUN = 50
 _renders = 0
 
 
@@ -381,6 +384,7 @@ def _render(url: str) -> str | None:
     global _renders
     with _LOCK:
         if _renders >= MAX_RENDERS_PER_RUN:
+            print(f"  [llm] render skipped (cap of {MAX_RENDERS_PER_RUN} per run reached): {url}")
             return None
         _renders += 1
     try:

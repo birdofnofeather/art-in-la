@@ -270,6 +270,8 @@ def main(argv=None) -> int:
         probe=not args.no_probe,
         scraped_ids=scraped_venue_ids or None,
         harvested={vid: evs for vid, evs in results} if results else None,
+        probe_urls={c.venue_id: getattr(c, "events_url", None) for c in SCRAPERS
+                    if getattr(c, "events_url", None)},
     )
     status["published"] = gate.ok
     status["fleet_checks"] = {"blocking": gate.blocking, "warnings": gate.warnings}

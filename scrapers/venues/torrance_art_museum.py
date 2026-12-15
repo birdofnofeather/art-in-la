@@ -17,6 +17,10 @@ _DATE_RE = re.compile(
     re.IGNORECASE,
 )
 _GALLERY_PREFIX = re.compile(r"^(?:MAIN\s+GALLERY|GALLERY\s+(?:TWO|THREE|ONE|\w+)|DARK\s+ROOM|HALLWAY|TAM\s+HALLWAY)\s*:\s*", re.I)
+_UPCOMING_RANGE = re.compile(
+    r"^(?P<m1>" + MON + r")\s+(?P<d1>\d{1,2})\s*[-–—]\s*(?:(?P<m2>" + MON + r")\s+)?(?P<d2>\d{1,2}),?\s*(?P<y>\d{4})?$",
+    re.IGNORECASE,
+)
 _SKIP = re.compile(r"^(currently on view|upcoming|semi permanent|public art|permanent|location|mission|hours)$", re.I)
 
 
@@ -46,11 +50,76 @@ class Scraper(BaseScraper):
     def _strategy_jsonld(self): return iter([])
     def _strategy_feed(self): return iter([])
 
+    upcoming_url = f"{BASE}/upcoming-exhibitions"
+
     def _strategy_custom(self) -> Iterable[Event]:
+        seen: set[str] = set()
         resp = get(self.events_url)
-        if not resp or not resp.ok:
-            return
-        yield from self.custom_parse(resp.text, resp.url)
+        if resp and resp.ok:
+            for ev in self.custom_parse(resp.text, resp.url):
+                seen.add(ev.id)
+                yield ev
+        # The year ahead lives on its own page, in a different layout
+        # (added Dec 2026: the /exhibitions page alone showed nothing new).
+        resp = get(self.upcoming_url)
+        if resp and resp.ok:
+            for ev in self.parse_upcoming(resp.text):
+                if ev.id not in seen:
+                    seen.add(ev.id)
+                    yield ev
+
+    def parse_upcoming(self, html: str) -> Iterable[Event]:
+        """/upcoming-exhibitions: a "COMING IN 2027" heading, then for each
+        show slot a date heading ("March 27 - May 08", year often left off)
+        followed by one heading per gallery ("MAIN GALLERY: Title").
+        Only headings with a gallery prefix are taken as titles, so the
+        opening-reception lines and page furniture are never read as shows."""
+        soup = BeautifulSoup(html, "lxml")
+        year = None
+        start = end = None
+        for el in soup.find_all(["h1", "h2", "h3", "h4"]):
+            text = re.sub(r"\s+", " ", el.get_text(" ", strip=True).replace("\xa0", " ")).strip()
+            if not text:
+                continue
+            if _SKIP.match(text):
+                break  # footer: LOCATION / Mission / HOURS
+            m = re.match(r"coming in (\d{4})", text, re.I)
+            if m:
+                year = int(m.group(1))
+                continue
+            if text.lower().startswith("opening reception"):
+                continue
+            m = _UPCOMING_RANGE.match(text)
+            if m and year:
+                y = int(m.group("y")) if m.group("y") else year
+                try:
+                    s_dt = du_parser.parse(f"{m.group('m1')} {m.group('d1')} {y}")
+                    e_dt = du_parser.parse(f"{m.group('m2') or m.group('m1')} {m.group('d2')} {y}")
+                except (ValueError, OverflowError):
+                    start = end = None
+                    continue
+                if e_dt < s_dt:  # runs over New Year
+                    e_dt = e_dt.replace(year=y + 1)
+                start, end = to_la_iso(s_dt), to_la_iso(e_dt)
+                continue
+            if start and _GALLERY_PREFIX.match(text):
+                title = _GALLERY_PREFIX.sub("", text).strip().strip(",:.").strip()
+                if len(title) < 3:
+                    continue
+                yield Event(
+                    id=event_id(self.venue_id, start, title),
+                    venue_id=self.venue_id,
+                    title=title,
+                    description="",
+                    event_type="exhibition",
+                    start=start,
+                    end=end,
+                    all_day=True,
+                    url=self.upcoming_url,
+                    image=None,
+                    source=self.source_label,
+                    scraped_at=now_utc_iso(),
+                )
 
     def custom_parse(self, html: str, base_url: str) -> Iterable[Event]:
         soup = BeautifulSoup(html, "lxml")

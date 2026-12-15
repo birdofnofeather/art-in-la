@@ -23,8 +23,6 @@ venues:
   lacp: {heuristic: true}
   side_street: {heuristic: true, default_event_type: workshop}
   fulcrum: {heuristic: true}
-  monte_vista: {heuristic: true, default_event_type: exhibition}
-  tsa_la: {heuristic: true, url_must_contain: "tigerstrikesasteroid.com/la/", default_event_type: exhibition}
 
   # ── Art venues: no reliable pattern — LLM reader only ──────────────────
   amoca:   # public Google Calendar embedded on /calendar/ (verified feed)
@@ -43,22 +41,16 @@ venues:
   csulb_kleefeld: {}
   mona: {}
   ucla_broad: {}
-  murmurs: {}
   coaxial: {}
-  navel: {}
   the_mistake_room: {}
-  tin_flats: {}
   plaza_de_la_raza: {}
   watts_towers: {}
   la_artcore: {}
   arroyo_arts: {}
-  actual_size: {}
   crenshaw_dairy_mart: {}
   laca: {}
   craft_in_america: {}
   tierra_del_sol: {}
-  bridge_projects: {}
-  in_situ: {}
 
   # ── Performing arts venues ─────────────────────────────────────────────
   east_west_players: {heuristic: true, default_event_type: performance}

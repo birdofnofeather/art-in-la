@@ -68,7 +68,8 @@ test("venue health groups put each venue in exactly one place", () => {
     { venue_id: "d", verdict: "yellow" },
     { venue_id: "e", verdict: "green" },
     { venue_id: "f", verdict: "green", unreachable: true, events: 5 },
+    { venue_id: "g", verdict: "yellow", no_dated_listings: "Open by appointment only." },
   ]);
   assert.deepEqual(Object.fromEntries(Object.entries(g).map(([k, v]) => [k, v.map((x) => x.venue_id)])),
-    { broken: ["a"], uncovered: ["b"], unreachable: ["c"], warn: ["d"], ok: ["e", "f"] });
+    { broken: ["a"], uncovered: ["b"], unreachable: ["c"], nodates: ["g"], warn: ["d"], ok: ["e", "f"] });
 });

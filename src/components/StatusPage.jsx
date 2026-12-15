@@ -80,6 +80,9 @@ export default function StatusPage({ venuesById, onShowDetail }) {
                 {g.key !== "ok" && v.reasons?.length > 0 && (
                   <span className="w-full text-xs text-ink/65">{v.reasons.join("; ")}</span>
                 )}
+                {g.key === "nodates" && typeof v.no_dated_listings === "string" && (
+                  <span className="w-full text-xs text-ink/65">{v.no_dated_listings}</span>
+                )}
               </li>
             ))}
           </ul>

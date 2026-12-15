@@ -104,11 +104,6 @@
    }
   ]
  },
- "v2|actual_size|events|https://www.actualsizela.com/": {
-  "at": "2026-11-26T17:38:13+00:00",
-  "hash": "5b4c424ba59f560b1f85",
-  "items": []
- },
  "v2|amoca|events|https://www.amoca.org/calendar/|rendered": {
   "at": "2026-11-05T03:44:41+00:00",
   "hash": "dd93c56223f71334ac24",
@@ -1304,11 +1299,6 @@
   "hash": "4cf83e4c98f49285f363",
   "items": []
  },
- "v2|in_situ|events|https://insituproject.org/": {
-  "at": "2026-11-26T17:38:15+00:00",
-  "hash": "8eae8a596a553e7c432a",
-  "items": []
- },
  "v2|jaccc|events|https://jaccc.org/events/|rendered": {
   "at": "2026-12-12T22:59:05+00:00",
   "hash": "d64847bc76462a211239",
@@ -1996,28 +1986,6 @@
   "hash": "d51ffc17c64a86714d66",
   "items": []
  },
- "v2|monte_vista|exhibitions|https://www.montevistaprojects.com/": {
-  "at": "2026-11-25T17:53:41+00:00",
-  "hash": "7f78921ed392e26fe166",
-  "items": [
-   {
-    "description": "The ten artists consider the ocean as a space that resists the fixity of borders and systems, presented as part of B-LA-M.",
-    "end_date": "2026-11-22",
-    "image": "https://images.squarespace-cdn.com/content/v1/551878bbe4b0ac69ef6cc78c/10ce744d-266f-4f08-9407-33b39e20c7e6/Screenshot+2026-10-29+at+2.04.19+PM.png",
-    "kind": "exhibition",
-    "price_text": null,
-    "start_date": "2026-10-31",
-    "start_time": null,
-    "title": "The Water That Connects Us",
-    "url": null
-   }
-  ]
- },
- "v2|murmurs|events|https://www.murmurs.la/programs": {
-  "at": "2026-11-26T17:38:09+00:00",
-  "hash": "ee2830897896c5bc0736",
-  "items": []
- },
  "v2|natural_history_museum|events|https://nhm.org/calendar": {
   "at": "2026-12-13T22:43:15+00:00",
   "hash": "804615d3af0a36952e57",
@@ -2061,40 +2029,6 @@
   "at": "2026-12-10T23:51:36+00:00",
   "hash": "ea1d026cc2ef482560ca",
   "items": []
- },
- "v2|navel|events|https://www.navel.la/programs": {
-  "at": "2026-11-26T17:38:09+00:00",
-  "hash": "84edc99bebdf9a4b8d7d",
-  "items": [
-   {
-    "description": "ASSEMBLIES: Art into Action runs from April 12th - mid-July, 2022, featuring a Public Programming series and 5 pods.",
-    "end_date": "2022-07-15",
-    "image": "https://images.squarespace-cdn.com/content/v1/618af4a06b9011102c939a14/1646349724217-SIZXVNOSI42U0Y1JQQKT/ASSEMBLIES_03_02_22_WEB_A_A_rev_2.png",
-    "kind": "event",
-    "price_text": null,
-    "start_date": "2022-04-12",
-    "start_time": null,
-    "title": "ASSEMBLIES 2022",
-    "url": "https://www.navel.la/assemblies22"
-   }
-  ]
- },
- "v2|navel|events|https://www.navel.la/programs|rendered": {
-  "at": "2026-11-05T15:16:26+00:00",
-  "hash": "84edc99bebdf9a4b8d7d",
-  "items": [
-   {
-    "description": "ASSEMBLIES: Art into Action runs from April 12th - mid-July, 2022, with a Public Programming series and 5 pods.",
-    "end_date": "2022-07-15",
-    "image": "https://images.squarespace-cdn.com/content/v1/618af4a06b9011102c939a14/1646349724217-SIZXVNOSI42U0Y1JQQKT/ASSEMBLIES_03_02_22_WEB_A_A_rev_2.png",
-    "kind": "event",
-    "price_text": null,
-    "start_date": "2022-04-12",
-    "start_time": null,
-    "title": "ASSEMBLIES 2022",
-    "url": "https://www.navel.la/assemblies22"
-   }
-  ]
  },
  "v2|norton_simon|exhibitions|https://www.nortonsimon.org/exhibitions/current|rendered": {
   "at": "2026-12-04T15:45:42+00:00",
@@ -2331,11 +2265,6 @@
   "hash": "83d11f1b54439674fd6d",
   "items": []
  },
- "v2|tin_flats|events|https://tinflats.com/": {
-  "at": "2026-11-26T17:38:10+00:00",
-  "hash": "a9ec042c98d7d7bb0a72",
-  "items": []
- },
  "v2|torrance_art_museum|events|https://www.torranceartmuseum.com/onview": {
   "at": "2026-12-03T08:48:23+00:00",
   "hash": "8b31056271fe161e573f",
@@ -2361,28 +2290,6 @@
     "start_time": null,
     "title": "MAIN HALLWAY: liminal level",
     "url": "http://www.torranceartmuseum.com/darelcarey"
-   }
-  ]
- },
- "v2|tsa_la|exhibitions|https://www.tigerstrikesasteroid.com/exhibitions": {
-  "at": "2026-12-15T03:21:21+00:00",
-  "hash": "b5ffd58097511763ed8f",
-  "items": []
- },
- "v2|tsa_la|exhibitions|https://www.tigerstrikesasteroid.com/exhibitions|rendered": {
-  "at": "2026-12-15T03:21:28+00:00",
-  "hash": "f4bb2b0f874eb24bd260",
-  "items": [
-   {
-    "description": "Online benefit running through the end of the year.",
-    "end_date": "2026-12-31",
-    "image": "https://images.squarespace-cdn.com/content/v1/6553bae47295c65eba193e64/8fdae123-e0e6-4ab2-a8db-f7cb41a1329b/LA+Benefit+Collage.jpg?format=750w",
-    "kind": "event",
-    "price_text": null,
-    "start_date": "2026-12-15",
-    "start_time": null,
-    "title": "LA Online Benefit",
-    "url": "https://www.tigerstrikesasteroid.com/los-angeles-benefit"
    }
   ]
  },

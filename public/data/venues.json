@@ -573,8 +573,8 @@
     "short_name": "UCLA Broad",
     "type": "academic",
     "description": "Exhibition spaces within UCLA's School of the Arts and Architecture showing student, faculty, and visiting artist work.",
-    "website": "https://www.arts.ucla.edu",
-    "events_url": "https://www.arts.ucla.edu/events/",
+    "website": "https://www.art.ucla.edu",
+    "events_url": "https://www.art.ucla.edu/events/",
     "address": "240 Charles E Young Dr, Los Angeles, CA 90095",
     "lat": 34.0744,
     "lng": -118.4394,
@@ -651,8 +651,8 @@
     "short_name": "Kleefeld CSULB",
     "type": "academic",
     "description": "CSU Long Beach's contemporary art museum with a collection strong in California modernism and contemporary practice.",
-    "website": "https://www.csulb.edu/kleefeld-contemporary-art-museum",
-    "events_url": "https://www.csulb.edu/kleefeld-contemporary-art-museum",
+    "website": "https://www.csulb.edu/carolyn-campagna-kleefeld-contemporary-art-museum",
+    "events_url": "https://www.csulb.edu/carolyn-campagna-kleefeld-contemporary-art-museum/events-programs-schedule",
     "address": "1250 Bellflower Blvd, Long Beach, CA 90840",
     "lat": 33.7838,
     "lng": -118.1156,
@@ -665,7 +665,8 @@
       "Kleefeld",
       "CSULB"
     ],
-    "discipline": "visual"
+    "discipline": "visual",
+    "exhibitions_url": "https://www.csulb.edu/carolyn-campagna-kleefeld-contemporary-art-museum/exhibitions"
   },
   {
     "id": "moah",
@@ -697,7 +698,7 @@
     "type": "museum",
     "description": "Glendale museum devoted to the preservation, exhibition, and celebration of neon, electric, and kinetic art.",
     "website": "https://www.neonmona.org",
-    "events_url": "https://www.neonmona.org/events",
+    "events_url": "https://www.neonmona.org/exhibits/",
     "address": "216 S Brand Blvd, Glendale, CA 91204",
     "lat": 34.1446,
     "lng": -118.2553,
@@ -777,9 +778,9 @@
     "name": "Lucas Museum of Narrative Art",
     "short_name": "Lucas Museum",
     "type": "museum",
-    "description": "Museum dedicated to narrative art across cultures, scheduled to open in Exposition Park.",
+    "description": "Museum of narrative art across cultures in Exposition Park, opened in September 2026.",
     "website": "https://lucasmuseum.org",
-    "events_url": "https://lucasmuseum.org",
+    "events_url": "https://lucasmuseum.org/events",
     "address": "700 Exposition Park Dr, Los Angeles, CA 90037",
     "lat": 34.016,
     "lng": -118.2881,
@@ -875,49 +876,13 @@
     "discipline": "visual"
   },
   {
-    "id": "murmurs",
-    "name": "Murmurs",
-    "short_name": "Murmurs",
-    "type": "alternative",
-    "description": "Hybrid gallery, performance space, and creative hub in the Arts District with an interdisciplinary program.",
-    "website": "https://www.murmurs.la",
-    "events_url": "https://www.murmurs.la/programs",
-    "address": "1411 Newton St, Los Angeles, CA 90021",
-    "lat": 34.0322,
-    "lng": -118.2411,
-    "region": "downtown",
-    "neighborhood": "Arts District",
-    "socials": {
-      "instagram": "https://instagram.com/murmursla"
-    },
-    "discipline": "visual"
-  },
-  {
-    "id": "monte_vista",
-    "name": "Monte Vista Projects",
-    "short_name": "Monte Vista",
-    "type": "alternative",
-    "description": "Highland Park artist-run gallery with a collective, experimental approach to contemporary exhibitions.",
-    "website": "https://www.montevistaprojects.com",
-    "events_url": "https://www.montevistaprojects.com",
-    "address": "5442 Monte Vista St, Los Angeles, CA 90042",
-    "lat": 34.1199,
-    "lng": -118.1953,
-    "region": "eastside",
-    "neighborhood": "Highland Park",
-    "socials": {
-      "instagram": "https://instagram.com/montevistaprojects"
-    },
-    "discipline": "visual"
-  },
-  {
     "id": "coaxial",
     "name": "Coaxial Arts Foundation",
     "short_name": "Coaxial",
     "type": "alternative",
     "description": "Experimental arts nonprofit in Downtown LA presenting film, performance, and media art by emerging artists.",
     "website": "https://coaxialarts.org",
-    "events_url": "https://coaxialarts.org/events/",
+    "events_url": "https://pools.events/o/coaxial_arts/",
     "address": "1815 S Main St, Los Angeles, CA 90015",
     "lat": 34.0296,
     "lng": -118.2589,
@@ -925,24 +890,6 @@
     "neighborhood": "Downtown",
     "socials": {
       "instagram": "https://instagram.com/coaxialarts"
-    },
-    "discipline": "visual"
-  },
-  {
-    "id": "navel",
-    "name": "Navel Los Angeles",
-    "short_name": "Navel",
-    "type": "alternative",
-    "description": "Member-supported cultural space hosting exhibitions, performances, talks, and residencies in Downtown LA.",
-    "website": "https://www.navel.la",
-    "events_url": "https://www.navel.la/programs",
-    "address": "1611 S Hope St, Los Angeles, CA 90015",
-    "lat": 34.0354,
-    "lng": -118.2683,
-    "region": "downtown",
-    "neighborhood": "Downtown",
-    "socials": {
-      "instagram": "https://instagram.com/navel_la"
     },
     "discipline": "visual"
   },
@@ -1047,25 +994,8 @@
     "socials": {
       "instagram": "https://instagram.com/themistakeroom"
     },
-    "discipline": "visual"
-  },
-  {
-    "id": "tin_flats",
-    "name": "Tin Flats",
-    "short_name": "Tin Flats",
-    "type": "alternative",
-    "description": "Artist-led complex of galleries, studios, and event spaces in Frogtown.",
-    "website": "https://tinflats.com",
-    "events_url": "https://tinflats.com",
-    "address": "1989 Blake Ave, Los Angeles, CA 90039",
-    "lat": 34.1038,
-    "lng": -118.2581,
-    "region": "eastside",
-    "neighborhood": "Frogtown",
-    "socials": {
-      "instagram": "https://instagram.com/tinflats"
-    },
-    "discipline": "visual"
+    "discipline": "visual",
+    "no_dated_listings": "It is open by appointment, and its website announces a winter 2026 program with no dates."
   },
   {
     "id": "self_help_graphics",
@@ -1135,7 +1065,7 @@
     "type": "community",
     "description": "Lincoln Park cultural center offering arts education, galleries, and performances focused on Latino arts and culture.",
     "website": "https://www.plazadelaraza.org",
-    "events_url": "https://www.plazadelaraza.org",
+    "events_url": "https://www.plazadelaraza.org/news",
     "address": "3540 N Mission Rd, Los Angeles, CA 90031",
     "lat": 34.0807,
     "lng": -118.2089,
@@ -1145,7 +1075,8 @@
       "instagram": "https://instagram.com/plazadelaraza",
       "facebook": "https://facebook.com/PlazaDeLaRaza"
     },
-    "discipline": "visual"
+    "discipline": "visual",
+    "no_dated_listings": "Its News & Events page lists posts by publish date, not by event date."
   },
   {
     "id": "watts_towers",
@@ -1154,7 +1085,7 @@
     "type": "community",
     "description": "Historic Watts cultural center adjacent to Simon Rodia's Watts Towers, with exhibitions and community programs.",
     "website": "https://www.wattstowers.org",
-    "events_url": "https://www.wattstowers.org/events",
+    "events_url": "https://culture.lacity.gov/cultural-centers/watts-towers-campus",
     "address": "1727 E 107th St, Los Angeles, CA 90002",
     "lat": 33.9389,
     "lng": -118.2416,
@@ -1164,7 +1095,9 @@
       "instagram": "https://instagram.com/wattstowersartscenter",
       "facebook": "https://facebook.com/wattstowers"
     },
-    "discipline": "visual"
+    "discipline": "visual",
+    "exhibitions_url": "https://www.wattstowers.org/copy-of-exhibitions-2",
+    "no_dated_listings": "Its exhibitions page gives no dates, and the city lists only its yearly festivals."
   },
   {
     "id": "la_artcore",
@@ -1210,7 +1143,7 @@
     "type": "community",
     "description": "Northeast LA artist-run collective organizing an annual tour, exhibitions, and community events.",
     "website": "https://arroyoartscollective.org",
-    "events_url": "https://arroyoartscollective.org",
+    "events_url": "https://arroyoartscollective.org/whats-new/",
     "address": "Highland Park, Los Angeles, CA 90042",
     "lat": 34.1139,
     "lng": -118.1926,
@@ -1219,46 +1152,6 @@
     "socials": {
       "instagram": "https://instagram.com/arroyoartscollective",
       "facebook": "https://facebook.com/ArroyoArtsCollective"
-    },
-    "discipline": "visual"
-  },
-  {
-    "id": "tsa_la",
-    "name": "Tiger Strikes Asteroid Los Angeles",
-    "short_name": "TSA LA",
-    "type": "alternative",
-    "description": "Downtown branch of the Tiger Strikes Asteroid artist-run network, presenting rigorous contemporary exhibitions.",
-    "website": "https://www.tigerstrikesasteroid.com",
-    "events_url": "https://www.tigerstrikesasteroid.com/exhibitions",
-    "address": "1206 Maple Ave #523, Los Angeles, CA 90015",
-    "lat": 34.0311,
-    "lng": -118.2564,
-    "region": "downtown",
-    "neighborhood": "Downtown",
-    "socials": {
-      "instagram": "https://instagram.com/tigerstrikesasteroidla"
-    },
-    "aliases": [
-      "TSA LA",
-      "Tiger Strikes Asteroid"
-    ],
-    "discipline": "visual"
-  },
-  {
-    "id": "actual_size",
-    "name": "Actual Size Los Angeles",
-    "short_name": "Actual Size",
-    "type": "alternative",
-    "description": "Artist-run Chinatown project space with a long history of experimental group and solo exhibitions.",
-    "website": "https://www.actualsizela.com",
-    "events_url": "https://www.actualsizela.com",
-    "address": "741 New High St, Los Angeles, CA 90012",
-    "lat": 34.0604,
-    "lng": -118.241,
-    "region": "downtown",
-    "neighborhood": "Chinatown",
-    "socials": {
-      "instagram": "https://instagram.com/actualsizela"
     },
     "discipline": "visual"
   },
@@ -1287,7 +1180,7 @@
     "type": "community",
     "description": "Open-air, 1.3-mile public art and community project along Crenshaw Blvd celebrating Black Los Angeles.",
     "website": "https://destinationcrenshaw.la",
-    "events_url": "https://destinationcrenshaw.la/news",
+    "events_url": "https://destinationcrenshaw.la/events/",
     "address": "Crenshaw Blvd & Vernon Ave, Los Angeles, CA 90008",
     "lat": 34.0011,
     "lng": -118.3364,
@@ -1296,7 +1189,8 @@
     "socials": {
       "instagram": "https://instagram.com/destinationcrenshaw"
     },
-    "discipline": "visual"
+    "discipline": "visual",
+    "no_dated_listings": "Its events calendar has listed nothing since August 2024."
   },
   {
     "id": "las_fotos_project",
@@ -1336,7 +1230,8 @@
     "aliases": [
       "LACA"
     ],
-    "discipline": "visual"
+    "discipline": "visual",
+    "no_dated_listings": "Its website has no events or exhibitions calendar."
   },
   {
     "id": "craft_in_america",
@@ -1344,8 +1239,8 @@
     "short_name": "Craft in America",
     "type": "community",
     "description": "West LA center presenting exhibitions and programs exploring contemporary and historical American craft.",
-    "website": "https://www.craftinamerica.org",
-    "events_url": "https://www.craftinamerica.org",
+    "website": "https://www.craftinamerica.org/center",
+    "events_url": "https://www.craftinamerica.org/event/sorted/by-current-and-upcoming",
     "address": "8415 W 3rd St, Los Angeles, CA 90048",
     "lat": 34.073,
     "lng": -118.374,
@@ -1355,7 +1250,8 @@
       "instagram": "https://instagram.com/craftinamerica",
       "facebook": "https://facebook.com/craftinamerica"
     },
-    "discipline": "visual"
+    "discipline": "visual",
+    "exhibitions_url": "https://www.craftinamerica.org/exhibition/sorted/by-current-and-upcoming"
   },
   {
     "id": "tierra_del_sol",
@@ -1410,42 +1306,6 @@
       "instagram": "https://instagram.com/pieter.pasd"
     },
     "discipline": "performing"
-  },
-  {
-    "id": "bridge_projects",
-    "name": "Bridge Projects",
-    "short_name": "Bridge Projects",
-    "type": "alternative",
-    "description": "Hollywood exhibition space with a focus on the intersection of contemporary art, religion, and philosophy.",
-    "website": "https://www.bridgeprojects.com",
-    "events_url": "https://www.bridgeprojects.com/exhibitions",
-    "address": "1525 N Highland Ave, Los Angeles, CA 90028",
-    "lat": 34.0982,
-    "lng": -118.3389,
-    "region": "central",
-    "neighborhood": "Hollywood",
-    "socials": {
-      "instagram": "https://instagram.com/bridge_projects"
-    },
-    "discipline": "visual"
-  },
-  {
-    "id": "in_situ",
-    "name": "In Situ",
-    "short_name": "In Situ",
-    "type": "alternative",
-    "description": "Off-site and roving exhibition platform presenting contemporary installations in non-traditional spaces.",
-    "website": "https://insituproject.org",
-    "events_url": "https://insituproject.org",
-    "address": "Los Angeles, CA",
-    "lat": 34.05,
-    "lng": -118.25,
-    "region": "central",
-    "neighborhood": "Varies",
-    "socials": {
-      "instagram": "https://instagram.com/insitu_la"
-    },
-    "discipline": "visual"
   },
   {
     "id": "museum_of_tolerance",
@@ -1793,7 +1653,7 @@
     "discipline": "visual",
     "description": "Cal State Northridge's art galleries, presenting student, faculty, and touring exhibitions.",
     "website": "https://www.csun.edu/mike-curb-arts-media-communication/art-galleries",
-    "events_url": "https://www.csun.edu/mike-curb-arts-media-communication/art-galleries/current-art-events",
+    "events_url": "https://www.csun.edu/mike-curb-arts-media-communication/art-galleries/main-gallery",
     "address": "18111 Nordhoff St, Northridge, CA 91330",
     "lat": 34.24553,
     "lng": -118.52632,
@@ -1822,7 +1682,8 @@
     "socials": {},
     "aliases": [
       "IAMLA"
-    ]
+    ],
+    "no_dated_listings": "Its program and exhibition pages list no dates; it announces programs by newsletter."
   },
   {
     "id": "art_share_la",
@@ -1922,7 +1783,7 @@
     "description": "Founded in 1976, a museum of art by artists of the African diaspora, at Baldwin Hills Crenshaw Plaza.",
     "website": "https://maaala.org",
     "events_url": "https://maaala.org/museum-2/exhibitions/",
-    "address": "4005 Crenshaw Blvd, 3rd Floor, Los Angeles, CA 90008",
+    "address": "3650 W Martin Luther King Jr Blvd, Suite 283, Los Angeles, CA 90008",
     "lat": 34.01129,
     "lng": -118.33519,
     "region": "south",
@@ -1930,7 +1791,8 @@
     "socials": {},
     "aliases": [
       "MAAA"
-    ]
+    ],
+    "no_dated_listings": "Its website lists no current dated exhibitions or events."
   },
   {
     "id": "side_street",
@@ -2162,7 +2024,7 @@
     "discipline": "performing",
     "description": "Award-winning nonprofit theater in East Hollywood known for new plays and flamenco.",
     "website": "https://www.fountaintheatre.com",
-    "events_url": "https://www.fountaintheatre.com/",
+    "events_url": "https://www.fountaintheatre.com/now-upcoming",
     "address": "5060 Fountain Ave, Los Angeles, CA 90029",
     "lat": 34.09516,
     "lng": -118.29993,

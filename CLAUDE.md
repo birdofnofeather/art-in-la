@@ -13,7 +13,7 @@ Actions cron and commit fresh JSON data.
 - Repo: `github.com/birdofnofeather/art-in-la`, default branch `main`.
 - Live site: `https://birdofnofeather.github.io/art-in-la/`
 - Scope: **nonprofit art AND performing-arts institutions** (Round 11). Commercial
-  galleries and for-profit promoters are excluded. **119 venues** (94 art /
+  galleries and for-profit promoters are excluded. **111 venues** (86 art /
   25 performing; Getty Villa and MJT are listed but read through other
   venues' scrapers), each with at most one scraper: 64 bespoke modules in
   `scrapers/venues/` + config-driven ones from `scrapers/generic_venues.yaml`.
@@ -255,6 +255,26 @@ to code that was never broken.
 has never had a successful run is flagged `uncovered` (YELLOW, its own bucket in
 status.json and on the Venue health page) — before 2026-12-13 ~40 such venues
 sat silently in yellow for weeks.
+
+**Open, but no dates to read.** A venue that is open but whose website lists
+no dated events or exhibitions at all (checked by hand) carries a
+`no_dated_listings` note in venues.json, in plain English. While it produces
+nothing it is YELLOW in its own "nodates" group on the Venue health page, with
+the note shown, and is left out of the alert. It is still scraped every night;
+the day it posts dates, the note stops counting. Review the notes from time to
+time: a venue that never posts again may have closed.
+
+**Probing a venue's page** uses venues.json `events_url`, else the address the
+venue's own scraper reads (`probe_urls`, passed by run_all). Before 2026-12-15
+venues with no events_url were probed with None and shown as "website down".
+
+**Removing a venue** (closed, or a gallery): take it out of venues.json,
+generic_venues.yaml (or archive its bespoke module and registry line), and
+purge its records from events.json, archive.json, raw_events.json,
+scraped_venues.json, health.json, status.json and llm_cache.json. Done
+2026-12-15 for Actual Size, Bridge Projects, Murmurs, Navel, Tin Flats and
+"In Situ" (closed or never an LA nonprofit) and for Tiger Strikes Asteroid LA
+and Monte Vista Projects (artist-run galleries).
 
 **Dates on the venue's page** (witness 1) are counted with their year. Before
 2026-12-13 the year was dropped, so "February 9, 2023" counted as an upcoming

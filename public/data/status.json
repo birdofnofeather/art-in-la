@@ -15,14 +15,12 @@
   },
   "unreachable": [
     "art_practice",
-    "bridge_projects",
     "calarts",
     "esmoa",
     "human_resources",
     "la_plaza",
     "norton_simon",
     "tierra_del_sol",
-    "tin_flats",
     "ucla_broad",
     "amoca",
     "beyond_baroque",
@@ -42,8 +40,6 @@
     "skirball"
   ],
   "uncovered": [
-    "actual_size",
-    "bridge_projects",
     "catalina_museum",
     "coaxial",
     "craft_in_america",
@@ -52,17 +48,13 @@
     "destination_crenshaw",
     "fountain_theatre",
     "iamla",
-    "in_situ",
     "la_artcore",
     "laca",
     "lucas_museum",
     "maaa",
     "mona",
-    "murmurs",
-    "navel",
     "plaza_de_la_raza",
     "the_mistake_room",
-    "tin_flats",
     "ucla_broad",
     "watts_towers"
   ],
@@ -94,21 +86,6 @@
       "uncovered": false,
       "reasons": [
         "0 exhibitions, fewer than the expected 2 — a venue can look healthy on events while its exhibitions are broken"
-      ],
-      "known_gaps": []
-    },
-    {
-      "venue_id": "actual_size",
-      "verdict": "yellow",
-      "unreachable": false,
-      "page_missing": false,
-      "events": 0,
-      "exhibitions": 0,
-      "dates_on_page": 0,
-      "zero_streak": 43,
-      "uncovered": true,
-      "reasons": [
-        "we have never been able to read this venue's calendar — nothing found in 43 daily runs"
       ],
       "known_gaps": []
     },
@@ -169,21 +146,6 @@
       "uncovered": false,
       "reasons": [
         "1 events, fewer than the expected 2"
-      ],
-      "known_gaps": []
-    },
-    {
-      "venue_id": "bridge_projects",
-      "verdict": "yellow",
-      "unreachable": true,
-      "page_missing": false,
-      "events": 0,
-      "exhibitions": 0,
-      "dates_on_page": null,
-      "zero_streak": 43,
-      "uncovered": true,
-      "reasons": [
-        "we have never been able to read this venue's calendar (its website could not be reached)"
       ],
       "known_gaps": []
     },
@@ -460,21 +422,6 @@
       "known_gaps": []
     },
     {
-      "venue_id": "in_situ",
-      "verdict": "yellow",
-      "unreachable": false,
-      "page_missing": false,
-      "events": 0,
-      "exhibitions": 0,
-      "dates_on_page": 0,
-      "zero_streak": 43,
-      "uncovered": true,
-      "reasons": [
-        "we have never been able to read this venue's calendar — nothing found in 43 daily runs"
-      ],
-      "known_gaps": []
-    },
-    {
       "venue_id": "la_artcore",
       "verdict": "yellow",
       "unreachable": false,
@@ -673,36 +620,6 @@
       "known_gaps": []
     },
     {
-      "venue_id": "monte_vista",
-      "verdict": "yellow",
-      "unreachable": false,
-      "page_missing": false,
-      "events": 0,
-      "exhibitions": 0,
-      "dates_on_page": 0,
-      "zero_streak": 19,
-      "uncovered": false,
-      "reasons": [],
-      "known_gaps": [
-        "no events for 19 runs, and the venue's page currently shows no upcoming dates either (nothing scheduled, or a bot wall)"
-      ]
-    },
-    {
-      "venue_id": "murmurs",
-      "verdict": "yellow",
-      "unreachable": false,
-      "page_missing": false,
-      "events": 0,
-      "exhibitions": 0,
-      "dates_on_page": 0,
-      "zero_streak": 43,
-      "uncovered": true,
-      "reasons": [
-        "we have never been able to read this venue's calendar — nothing found in 43 daily runs"
-      ],
-      "known_gaps": []
-    },
-    {
       "venue_id": "natural_history_museum",
       "verdict": "yellow",
       "unreachable": false,
@@ -714,21 +631,6 @@
       "uncovered": false,
       "reasons": [
         "nothing on the site for this venue, and no check could tell us why"
-      ],
-      "known_gaps": []
-    },
-    {
-      "venue_id": "navel",
-      "verdict": "yellow",
-      "unreachable": false,
-      "page_missing": false,
-      "events": 0,
-      "exhibitions": 0,
-      "dates_on_page": 1,
-      "zero_streak": 43,
-      "uncovered": true,
-      "reasons": [
-        "we have never been able to read this venue's calendar — nothing found in 43 daily runs"
       ],
       "known_gaps": []
     },
@@ -870,21 +772,6 @@
       "known_gaps": []
     },
     {
-      "venue_id": "tin_flats",
-      "verdict": "yellow",
-      "unreachable": true,
-      "page_missing": false,
-      "events": 0,
-      "exhibitions": 0,
-      "dates_on_page": null,
-      "zero_streak": 43,
-      "uncovered": true,
-      "reasons": [
-        "we have never been able to read this venue's calendar (its website could not be reached)"
-      ],
-      "known_gaps": []
-    },
-    {
       "venue_id": "torrance_art_museum",
       "verdict": "yellow",
       "unreachable": false,
@@ -897,21 +784,6 @@
       "reasons": [],
       "known_gaps": [
         "no events for 8 runs, and the venue's page currently shows no upcoming dates either (nothing scheduled, or a bot wall)"
-      ]
-    },
-    {
-      "venue_id": "tsa_la",
-      "verdict": "yellow",
-      "unreachable": false,
-      "page_missing": false,
-      "events": 0,
-      "exhibitions": 0,
-      "dates_on_page": 2,
-      "zero_streak": 19,
-      "uncovered": false,
-      "reasons": [],
-      "known_gaps": [
-        "no events for 19 runs, and the venue's page currently shows no upcoming dates either (nothing scheduled, or a bot wall)"
       ]
     },
     {

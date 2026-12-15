@@ -8,6 +8,6 @@ from ..base import BaseScraper
 
 class Scraper(BaseScraper):
     venue_id = "destination_crenshaw"
-    events_url = "https://destinationcrenshaw.la/news"
+    events_url = "https://destinationcrenshaw.la/events/"
     wp_root = "https://destinationcrenshaw.la"
     source_label = "destinationcrenshaw.la"

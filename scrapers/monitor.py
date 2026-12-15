@@ -199,7 +199,7 @@ def _llm_found_nothing_upcoming(venue_id: str) -> bool:
 def assess_venue(venue_id: str, produced: list[dict], published: list[dict],
                  health: dict, expectation: dict, dates_on_page: int | None,
                  unreachable: bool = False, harvest_known: bool = True,
-                 page_missing: bool = False) -> dict:
+                 page_missing: bool = False, no_dated_listings: str | None = None) -> dict:
     """Three witnesses, one verdict, and the reasons in plain English.
 
     `unreachable` means the page probe could not fetch the venue's site at all.
@@ -286,6 +286,14 @@ def assess_venue(venue_id: str, produced: list[dict], published: list[dict],
     # `uncovered`, listed on the status page and in the alert.
     uncovered = (streak >= 3 and not health.get("last_success")
                  and n_harvested == 0 and n_total == 0)
+    # A venue that is open but whose website publishes no dated events or
+    # exhibitions at all (venues.json `no_dated_listings`, checked by hand —
+    # e.g. an archive open by appointment) is not "never read": there is
+    # nothing to read. It is still scraped every night, so the day it posts
+    # dates they appear. Its own group on the status page; not in the alert.
+    quiet_by_design = bool(no_dated_listings) and n_total == 0 and n_harvested == 0
+    if quiet_by_design:
+        uncovered = False
     if page_missing and n_total == 0:
         # The calendar address itself is gone: always fixable on our side.
         verdict = RED
@@ -298,7 +306,7 @@ def assess_venue(venue_id: str, produced: list[dict], published: list[dict],
             + ("(its website could not be reached)" if unreachable
                else f"— nothing found in {streak} daily runs")
         )
-    if streak >= 3 and health.get("last_success"):
+    if streak >= 3 and health.get("last_success") and not quiet_by_design:
         if dates_on_page is not None and dates_on_page < MIN_DATES_TO_JUDGE and not unreachable:
             # Gone quiet, but the venue's own page shows no upcoming dates
             # either: nothing scheduled (LACP between seasons), or a bot wall
@@ -378,7 +386,11 @@ def assess_venue(venue_id: str, produced: list[dict], published: list[dict],
     # yellow rather than red, and the reason says which. But "green" has to
     # mean "we checked and it is working", not "we found no evidence either
     # way". That distinction is the whole point of the report.
-    if n_total == 0 and verdict == GREEN:
+    if quiet_by_design:
+        # Yellow, not green: nothing is showing. The reason is the hand-checked
+        # note in venues.json, shown under the venue in its own group.
+        verdict = _worst(verdict, YELLOW)
+    elif n_total == 0 and verdict == GREEN:
         verdict = YELLOW
         if dates_on_page == 0:
             reasons.append(
@@ -408,6 +420,7 @@ def assess_venue(venue_id: str, produced: list[dict], published: list[dict],
         "dates_on_page": dates_on_page,
         "zero_streak": streak,
         "uncovered": uncovered,
+        "no_dated_listings": no_dated_listings if quiet_by_design else None,
         "reasons": reasons,
         "known_gaps": known_gaps,
     }
@@ -418,7 +431,8 @@ def assess_venue(venue_id: str, produced: list[dict], published: list[dict],
 def assess(published: list[dict], health: dict, venues: list[dict],
            expectations: dict, probe: bool = True,
            scraped_ids: list[str] | None = None,
-           harvested: dict[str, list] | None = None) -> dict:
+           harvested: dict[str, list] | None = None,
+           probe_urls: dict[str, str] | None = None) -> dict:
     """Build the whole status report.
 
     `harvested` maps venue_id -> the records the scrapers returned this run,
@@ -434,14 +448,23 @@ def assess(published: list[dict], health: dict, venues: list[dict],
     targets = sorted(set(scraped_ids or by_venue.keys()) & set(venue_meta))
 
     # Witness 1 needs the harvest to compare against; without it, skip it.
+    # The page to probe: venues.json's events_url, else the address the
+    # venue's own scraper reads (`probe_urls`, from run_all). Until Dec 2026 a
+    # venue with no events_url in venues.json was probed with None, which
+    # counts as "unreachable" — so ten working venues (CalArts, LA Plaza,
+    # Art + Practice, SCI-Arc…) were reported daily as "website down".
+    # A venue with no page to probe at all is simply not probed.
+    def _page(vid):
+        return venue_meta[vid].get("events_url") or (probe_urls or {}).get(vid)
+
     page_dates: dict[str, int | None] = {}
     probed: set[str] = set()
     if probe and harvested is not None:
-        probed = set(targets)
+        probed = {vid for vid in targets if _page(vid)}
         def _probe(vid):
-            return vid, count_future_dates_on_page(venue_meta[vid].get("events_url"))
+            return vid, count_future_dates_on_page(_page(vid))
         with ThreadPoolExecutor(max_workers=8) as pool:
-            page_dates = dict(pool.map(_probe, targets))
+            page_dates = dict(pool.map(_probe, sorted(probed)))
 
     venues_report = [
         assess_venue(
@@ -452,9 +475,10 @@ def assess(published: list[dict], health: dict, venues: list[dict],
             expectation=expectations.get(vid) or {},
             dates_on_page=page_dates.get(vid),
             unreachable=(vid in probed and page_dates.get(vid) is None
-                         and venue_meta[vid].get("events_url") not in MISSING_PAGES),
+                         and _page(vid) not in MISSING_PAGES),
             harvest_known=harvested is not None,
-            page_missing=venue_meta[vid].get("events_url") in MISSING_PAGES,
+            page_missing=vid in probed and _page(vid) in MISSING_PAGES,
+            no_dated_listings=venue_meta[vid].get("no_dated_listings"),
         )
         for vid in targets
     ]
