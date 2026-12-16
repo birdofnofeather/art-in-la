@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-16T02:54:18.652197+00:00",
+  "generated_at": "2026-12-16T17:54:12.971217+00:00",
   "verdict": "yellow",
   "totals": {
-    "events": 580,
+    "events": 592,
     "exhibitions": 149,
-    "venues_producing": 86,
+    "venues_producing": 85,
     "venues_checked": 109,
     "unpublishable_records": 0
   },
   "counts": {
-    "red": 1,
-    "yellow": 39,
+    "red": 0,
+    "yellow": 40,
     "green": 69
   },
   "unreachable": [
@@ -34,24 +34,6 @@
     "mona"
   ],
   "venues": [
-    {
-      "venue_id": "corita_art_center",
-      "verdict": "red",
-      "unreachable": false,
-      "page_missing": false,
-      "events": 5,
-      "exhibitions": 0,
-      "dates_on_page": 12,
-      "zero_streak": 3,
-      "uncovered": false,
-      "no_dated_listings": null,
-      "reasons": [
-        "no events for 3 consecutive runs (last produced 2026-12-12)"
-      ],
-      "known_gaps": [
-        "the page shows 12 dates, but the LLM reader examined it and found nothing upcoming — past or undated listings, not a broken parser"
-      ]
-    },
     {
       "venue_id": "academy_museum",
       "verdict": "yellow",
@@ -160,7 +142,7 @@
       "uncovered": false,
       "no_dated_listings": null,
       "reasons": [
-        "found 23 listings, far above its recent average of 5 — possibly picking up navigation or a different page"
+        "found 23 listings, far above its recent average of 7 — possibly picking up navigation or a different page"
       ],
       "known_gaps": []
     },
@@ -188,13 +170,29 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 0,
-      "zero_streak": 44,
+      "zero_streak": 45,
       "uncovered": true,
       "no_dated_listings": null,
       "reasons": [
-        "we have never been able to read this venue's calendar — nothing found in 44 daily runs"
+        "we have never been able to read this venue's calendar — nothing found in 45 daily runs"
       ],
       "known_gaps": []
+    },
+    {
+      "venue_id": "corita_art_center",
+      "verdict": "yellow",
+      "unreachable": false,
+      "page_missing": false,
+      "events": 0,
+      "exhibitions": 0,
+      "dates_on_page": 12,
+      "zero_streak": 4,
+      "uncovered": false,
+      "no_dated_listings": "Its events page lists only its weekly Saturday tour and workshop, which the site hides as standing programs. It has no one-off events until it posts new ones.",
+      "reasons": [],
+      "known_gaps": [
+        "the page shows 12 dates, but the LLM reader examined it and found nothing upcoming — past or undated listings, not a broken parser"
+      ]
     },
     {
       "venue_id": "crenshaw_dairy_mart",
@@ -204,12 +202,12 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 1,
-      "zero_streak": 28,
+      "zero_streak": 29,
       "uncovered": false,
       "no_dated_listings": null,
       "reasons": [],
       "known_gaps": [
-        "no events for 28 runs, and the venue's page currently shows no upcoming dates either (nothing scheduled, or a bot wall)"
+        "no events for 29 runs, and the venue's page currently shows no upcoming dates either (nothing scheduled, or a bot wall)"
       ]
     },
     {
@@ -220,7 +218,7 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 0,
-      "zero_streak": 114,
+      "zero_streak": 115,
       "uncovered": false,
       "no_dated_listings": "Its events calendar has listed nothing since August 2024.",
       "reasons": [],
@@ -234,11 +232,11 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": null,
-      "zero_streak": 152,
+      "zero_streak": 153,
       "uncovered": false,
       "no_dated_listings": null,
       "reasons": [
-        "no events for 152 runs, but the website could not be reached at all — this looks like their site or a block on our address, not our parser"
+        "no events for 153 runs, but the website could not be reached at all — this looks like their site or a block on our address, not our parser"
       ],
       "known_gaps": []
     },
@@ -267,12 +265,12 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 1,
-      "zero_streak": 11,
+      "zero_streak": 12,
       "uncovered": false,
       "no_dated_listings": null,
       "reasons": [],
       "known_gaps": [
-        "no events for 11 runs, and the venue's page currently shows no upcoming dates either (nothing scheduled, or a bot wall)"
+        "no events for 12 runs, and the venue's page currently shows no upcoming dates either (nothing scheduled, or a bot wall)"
       ]
     },
     {
@@ -315,7 +313,7 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 0,
-      "zero_streak": 44,
+      "zero_streak": 45,
       "uncovered": false,
       "no_dated_listings": "Its program and exhibition pages list no dates; it announces programs by newsletter.",
       "reasons": [],
@@ -329,11 +327,11 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 0,
-      "zero_streak": 44,
+      "zero_streak": 45,
       "uncovered": true,
       "no_dated_listings": null,
       "reasons": [
-        "we have never been able to read this venue's calendar — nothing found in 44 daily runs"
+        "we have never been able to read this venue's calendar — nothing found in 45 daily runs"
       ],
       "known_gaps": []
     },
@@ -377,7 +375,7 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 0,
-      "zero_streak": 44,
+      "zero_streak": 45,
       "uncovered": false,
       "no_dated_listings": "Its website has no events or exhibitions calendar.",
       "reasons": [],
@@ -411,7 +409,7 @@
       "uncovered": false,
       "no_dated_listings": null,
       "reasons": [
-        "found 21 listings, far above its recent average of 4 — possibly picking up navigation or a different page",
+        "found 21 listings, far above its recent average of 6 — possibly picking up navigation or a different page",
         "scraped 21 record(s) but published none — everything it found was filtered out, so the site shows nothing for this venue"
       ],
       "known_gaps": []
@@ -440,7 +438,7 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 0,
-      "zero_streak": 44,
+      "zero_streak": 45,
       "uncovered": false,
       "no_dated_listings": "Its website lists no current dated exhibitions or events.",
       "reasons": [],
@@ -505,11 +503,11 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 1,
-      "zero_streak": 44,
+      "zero_streak": 45,
       "uncovered": true,
       "no_dated_listings": null,
       "reasons": [
-        "we have never been able to read this venue's calendar — nothing found in 44 daily runs"
+        "we have never been able to read this venue's calendar — nothing found in 45 daily runs"
       ],
       "known_gaps": []
     },
@@ -520,7 +518,7 @@
       "page_missing": false,
       "events": 0,
       "exhibitions": 0,
-      "dates_on_page": 2,
+      "dates_on_page": 6,
       "zero_streak": 0,
       "uncovered": false,
       "no_dated_listings": null,
@@ -553,7 +551,7 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 0,
-      "zero_streak": 44,
+      "zero_streak": 45,
       "uncovered": false,
       "no_dated_listings": "Its News & Events page lists posts by publish date, not by event date.",
       "reasons": [],
@@ -585,13 +583,13 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 0,
-      "zero_streak": 2,
+      "zero_streak": 3,
       "uncovered": false,
       "no_dated_listings": null,
-      "reasons": [
-        "nothing on the site for this venue — though its own page shows no upcoming dates either, so this may simply be a quiet period"
-      ],
-      "known_gaps": []
+      "reasons": [],
+      "known_gaps": [
+        "no events for 3 runs, and the venue's page currently shows no upcoming dates either (nothing scheduled, or a bot wall)"
+      ]
     },
     {
       "venue_id": "side_street",
@@ -601,12 +599,12 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 0,
-      "zero_streak": 3,
+      "zero_streak": 4,
       "uncovered": false,
       "no_dated_listings": null,
       "reasons": [],
       "known_gaps": [
-        "no events for 3 runs, and the venue's page currently shows no upcoming dates either (nothing scheduled, or a bot wall)"
+        "no events for 4 runs, and the venue's page currently shows no upcoming dates either (nothing scheduled, or a bot wall)"
       ]
     },
     {
@@ -617,7 +615,7 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 0,
-      "zero_streak": 44,
+      "zero_streak": 45,
       "uncovered": false,
       "no_dated_listings": "It is open by appointment, and its website announces a winter 2026 program with no dates.",
       "reasons": [],
@@ -635,7 +633,7 @@
       "uncovered": false,
       "no_dated_listings": null,
       "reasons": [
-        "found 30 listings, far above its recent average of 6 — possibly picking up navigation or a different page"
+        "found 30 listings, far above its recent average of 8 — possibly picking up navigation or a different page"
       ],
       "known_gaps": []
     },
@@ -647,7 +645,7 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 0,
-      "zero_streak": 44,
+      "zero_streak": 45,
       "uncovered": false,
       "no_dated_listings": "Its exhibitions page gives no dates, and the city lists only its yearly festivals.",
       "reasons": [],
@@ -665,7 +663,7 @@
       "uncovered": false,
       "no_dated_listings": null,
       "reasons": [
-        "found 2 listings, well below its recent average of 6"
+        "found 2 listings, well below its recent average of 5"
       ],
       "known_gaps": []
     },
@@ -858,9 +856,9 @@
       "verdict": "green",
       "unreachable": false,
       "page_missing": false,
-      "events": 3,
+      "events": 12,
       "exhibitions": 0,
-      "dates_on_page": 4,
+      "dates_on_page": 13,
       "zero_streak": 0,
       "uncovered": false,
       "no_dated_listings": null,
@@ -914,7 +912,7 @@
       "verdict": "green",
       "unreachable": false,
       "page_missing": false,
-      "events": 3,
+      "events": 2,
       "exhibitions": 0,
       "dates_on_page": 2,
       "zero_streak": 0,
@@ -928,7 +926,7 @@
       "verdict": "green",
       "unreachable": false,
       "page_missing": false,
-      "events": 77,
+      "events": 78,
       "exhibitions": 0,
       "dates_on_page": 34,
       "zero_streak": 0,
@@ -1098,7 +1096,7 @@
       "page_missing": false,
       "events": 8,
       "exhibitions": 0,
-      "dates_on_page": 18,
+      "dates_on_page": 19,
       "zero_streak": 0,
       "uncovered": false,
       "no_dated_listings": null,
@@ -1124,7 +1122,7 @@
       "verdict": "green",
       "unreachable": false,
       "page_missing": false,
-      "events": 4,
+      "events": 14,
       "exhibitions": 6,
       "dates_on_page": 9,
       "zero_streak": 0,
@@ -1238,7 +1236,7 @@
       "verdict": "green",
       "unreachable": false,
       "page_missing": false,
-      "events": 64,
+      "events": 63,
       "exhibitions": 0,
       "dates_on_page": 0,
       "zero_streak": 0,
@@ -1252,9 +1250,9 @@
       "verdict": "green",
       "unreachable": false,
       "page_missing": false,
-      "events": 14,
+      "events": 13,
       "exhibitions": 10,
-      "dates_on_page": 6,
+      "dates_on_page": 7,
       "zero_streak": 0,
       "uncovered": false,
       "no_dated_listings": null,
@@ -1310,7 +1308,7 @@
       "page_missing": false,
       "events": 1,
       "exhibitions": 0,
-      "dates_on_page": 5,
+      "dates_on_page": 4,
       "zero_streak": 0,
       "uncovered": false,
       "no_dated_listings": null,
@@ -1480,7 +1478,7 @@
       "page_missing": false,
       "events": 5,
       "exhibitions": 0,
-      "dates_on_page": 6,
+      "dates_on_page": 3,
       "zero_streak": 0,
       "uncovered": false,
       "no_dated_listings": null,
@@ -1649,6 +1647,8 @@
   "published": true,
   "fleet_checks": {
     "blocking": [],
-    "warnings": []
+    "warnings": [
+      "1 venue(s) went quiet: corita_art_center"
+    ]
   }
 }
