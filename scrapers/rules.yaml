@@ -245,6 +245,11 @@ recurring:
     # Standing weekday screening slots (Lucas Museum's "Friday Film Program")
     - '\b(?:mon|tues|wednes|thurs|fri|satur|sun)day\s+film\s+program\b'
 
+    # Corita Art Center's standing Saturday programmes (its scraper already
+    # skips them; this also stops a fallback reader from publishing them)
+    - '\bclose\s+looking\b'
+    - '\bconnect\s+and\s+create\b'
+
   # Examples for the drop_patterns above. `match` must be hidden; `reject` must
   # stay visible. These are what stop a deliberate exclusion being quietly
   # weakened to make a venue's event count look healthier.
@@ -266,6 +271,8 @@ recurring:
       - "MOLAA Food Pantry"
       - "Member Preview, Re-Opening"                    # AMOCA (members only)
       - "Member Tour: Making in Between/Mata Ortiz"
+      - "Tour: Close Looking"                          # Corita (every Saturday)
+      - "Workshop: Connect and Create"                 # Corita (every Saturday)
     reject:
       # These must SURVIVE — they are real, one-off, worth listing.
       - "Curator's Tour: Instante/revelación"
