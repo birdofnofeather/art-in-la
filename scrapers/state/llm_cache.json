@@ -115,12 +115,12 @@
   "items": []
  },
  "v2|amoca|exhibitions|https://www.amoca.org/exhibitions/|rendered": {
-  "at": "2026-11-26T17:37:40+00:00",
+  "at": "2026-12-18T13:43:18+00:00",
   "hash": "439618c303c9c5415292",
   "items": []
  },
  "v2|armory_pasadena|exhibitions|https://armoryarts.org/exhibitions/current|rendered": {
-  "at": "2026-11-26T17:36:33+00:00",
+  "at": "2026-12-18T13:42:27+00:00",
   "hash": "625ae6d0085887662ea0",
   "items": [
    {
@@ -129,7 +129,7 @@
     "image": "https://armoryarts.org/assets/Exhibition/Images/fire-thumb-1__ScaleMaxWidthWzM0Nl0_ScaleMaxHeightWzEzOV0.png",
     "kind": "exhibition",
     "price_text": null,
-    "start_date": "2026-11-26",
+    "start_date": "2026-12-18",
     "start_time": null,
     "title": "Nurtured Flames: The Medicine of Fire",
     "url": "https://armoryarts.org/exhibitions/2026/nurtured-flames"
@@ -140,7 +140,7 @@
     "image": "https://armoryarts.org/assets/Exhibition/Images/moody-web-thumb-1__ScaleMaxWidthWzM0Nl0_ScaleMaxHeightWzEzOV0.png",
     "kind": "exhibition",
     "price_text": null,
-    "start_date": "2026-11-26",
+    "start_date": "2026-12-18",
     "start_time": null,
     "title": "NOMAD: Dominique Moody and the Assemblage of Home",
     "url": "https://armoryarts.org/exhibitions/2026/nomad"
@@ -259,33 +259,11 @@
   ]
  },
  "v2|beyond_baroque|events|https://www.beyondbaroque.org/": {
-  "at": "2026-12-15T03:20:41+00:00",
-  "hash": "e8abc4d4f9a1ff754b5c",
+  "at": "2026-12-18T13:42:38+00:00",
+  "hash": "d2a2d4adc5dca84b7554",
   "items": [
    {
-    "description": "A community writing workshop in which participants are asked to bring 2-3 pages of fiction to read and receive feedback.",
-    "end_date": null,
-    "image": "https://images.squarespace-cdn.com/content/v1/6962a4f3a17cc84c40eccde8/1768084968743-SSGDEN17AUDESV6L70C8/1.png",
-    "kind": "event",
-    "price_text": null,
-    "start_date": "2026-12-14",
-    "start_time": null,
-    "title": "Monday Night Fiction Workshop with Raquel Baker",
-    "url": "https://www.beyondbaroque.org/calendar/monday-night-workshop8-17-tk445-6d8ng-ent4e-66gd3-fxsal-kgry5-5ngr3-zj4bm-nyrac-pdxhb-hbp2n-9n336-98ehr-3kr7k-88a5d-x83kc"
-   },
-   {
-    "description": "The West Coast's longest-running free poetry workshop welcomes new and seasoned poets to share new work and provide feedback.",
-    "end_date": null,
-    "image": "https://images.squarespace-cdn.com/content/v1/6962a4f3a17cc84c40eccde8/1785369848490-QVZMWQH30W2370CU9IJ0/IG_rooja.jpg",
-    "kind": "event",
-    "price_text": "Free",
-    "start_date": "2026-12-16",
-    "start_time": null,
-    "title": "Wednesday Night Poetry Workshop with Rooja Mohassessy",
-    "url": "https://www.beyondbaroque.org/calendar/wednesday-night-poetry-workshop8-17-dd9xz-mztaz-ybd4y-gpmej-55jw5-6t324-4tafx-xkzd6-4jwfx-a3t9b-ag9hr-4pb2k-kmrpg-23mre-7z7hk-brnkf-6kblf"
-   },
-   {
-    "description": "Join us for a session of careful, attentive live reading and interpretation of \"What is Authority\" by Hannah Arendt and The School of Public Life by the late Fred Dewey.",
+    "description": "Join us for a session of careful, attentive live reading and interpretation of “What is Authority” by Hannah Arendt and The School of Public Life by the late Fred Dewey.",
     "end_date": null,
     "image": "https://images.squarespace-cdn.com/content/v1/6962a4f3a17cc84c40eccde8/1796515406505-RPYW0GI1TC7BZ9Y6CL4W/TableReaddec19+%281%29.jpg",
     "kind": "event",
@@ -296,7 +274,7 @@
     "url": "https://www.beyondbaroque.org/calendar/tablereadingwhatisautority"
    },
    {
-    "description": "A community writing workshop in which participants are asked to bring 2-3 pages of fiction to read and receive feedback.",
+    "description": "A community writing workshop in which participants are asked to bring 2-3 pages of fiction to read and receive feedback. Facilitated by Raquel Baker via Zoom. Registration required.",
     "end_date": null,
     "image": "https://images.squarespace-cdn.com/content/v1/6962a4f3a17cc84c40eccde8/1768084968743-SSGDEN17AUDESV6L70C8/1.png",
     "kind": "event",
@@ -307,12 +285,45 @@
     "url": "https://www.beyondbaroque.org/calendar/monday-night-workshop8-17-tk445-6d8ng-ent4e-66gd3-fxsal-kgry5-5ngr3-zj4bm-nyrac-pdxhb-hbp2n-9n336-98ehr-3kr7k-88a5d-x83kc-dcnw9"
    },
    {
-    "description": "The West Coast's longest-running free poetry workshop welcomes new and seasoned poets to share new work and provide feedback.",
+    "description": "The West Coast’s longest-running free poetry workshop welcomes new and seasoned poets to share new work and provide feedback.",
     "end_date": null,
     "image": "https://images.squarespace-cdn.com/content/v1/6962a4f3a17cc84c40eccde8/1785369848490-QVZMWQH30W2370CU9IJ0/IG_rooja.jpg",
     "kind": "event",
-    "price_text": "Free",
+    "price_text": null,
     "start_date": "2027-01-06",
+    "start_time": null,
+    "title": "Wednesday Night Poetry Workshop with Rooja Mohassessy",
+    "url": "https://www.beyondbaroque.org/calendar/wednesday-night-poetry-workshop8-17-dd9xz-mztaz-ybd4y-gpmej-55jw5-6t324-4tafx-xkzd6-4jwfx-a3t9b-ag9hr-4pb2k-kmrpg-23mre-7z7hk-brnkf-6kblf-374ff-pnbkp"
+   },
+   {
+    "description": null,
+    "end_date": null,
+    "image": "https://images.squarespace-cdn.com/content/v1/6962a4f3a17cc84c40eccde8/1797551046803-CCEAT5BISWT9NHM9DSL9/gerryfialkajan2026.png",
+    "kind": "event",
+    "price_text": null,
+    "start_date": "2027-01-10",
+    "start_time": null,
+    "title": "Music Films with Mark Cantor",
+    "url": "https://www.beyondbaroque.org/calendar/music-films-with-mark-cantor2"
+   },
+   {
+    "description": "A community writing workshop in which participants are asked to bring 2-3 pages of fiction to read and receive feedback. Facilitated by Raquel Baker via Zoom. Registration required.",
+    "end_date": null,
+    "image": "https://images.squarespace-cdn.com/content/v1/6962a4f3a17cc84c40eccde8/1768084968743-SSGDEN17AUDESV6L70C8/1.png",
+    "kind": "event",
+    "price_text": null,
+    "start_date": "2027-01-11",
+    "start_time": null,
+    "title": "Monday Night Fiction Workshop with Raquel Baker (Copy)",
+    "url": "https://www.beyondbaroque.org/calendar/monday-night-workshop8-17-tk445-6d8ng-ent4e-66gd3-fxsal-kgry5-5ngr3-zj4bm-nyrac-pdxhb-hbp2n-9n336-98ehr-3kr7k-88a5d-x83kc-dcnw9-r7sjw"
+   },
+   {
+    "description": "The West Coast’s longest-running free poetry workshop welcomes new and seasoned poets to share new work and provide feedback.",
+    "end_date": null,
+    "image": "https://images.squarespace-cdn.com/content/v1/6962a4f3a17cc84c40eccde8/1785369848490-QVZMWQH30W2370CU9IJ0/IG_rooja.jpg",
+    "kind": "event",
+    "price_text": null,
+    "start_date": "2027-01-13",
     "start_time": null,
     "title": "Wednesday Night Poetry Workshop with Rooja Mohassessy",
     "url": "https://www.beyondbaroque.org/calendar/wednesday-night-poetry-workshop8-17-dd9xz-mztaz-ybd4y-gpmej-55jw5-6t324-4tafx-xkzd6-4jwfx-a3t9b-ag9hr-4pb2k-kmrpg-23mre-7z7hk-brnkf-6kblf-374ff"
@@ -1025,6 +1036,122 @@
    }
   ]
  },
+ "v2|center_theatre_group|events|https://ctgla.queue-it.net/?c=ctgla&e=247protect&ver=javascript-4.4.3&cver=57&man=247%20Site%20Protection&enqueuetoken=eyJ0eXAiOiJRVDEiLCJlbmMiOiJBRVMyNTYiLCJpc3MiOjE3OTc2MDE0MjU3OTEsImV4cCI6MTc5NzYwMTY2NTc5MSwidGkiOiJjNzEwMGZiMC0zMDU0LTQxMDAtYTNmZi05NWE0NDUzMDNhMGQiLCJjIjoiY3RnbGEiLCJlIjoiMjQ3cHJvdGVjdCIsImlwIjoiNC4yNDIuMTkzLjIyOSJ9.i0UmoRSieiqPh7VcBc6BaQ.WairV5hnV6slg8dfc-I_rf3XQWUSBgFefoeFZcufT1g&t=https%3A%2F%2Fwww.centertheatregroup.org%2Ftickets%2F&kupver=cloudflare-4.4.2|rendered": {
+  "at": "2026-12-18T13:43:53+00:00",
+  "hash": "e78f2afdb955ed85d753",
+  "items": [
+   {
+    "description": "The Cornley Amateur Drama Society are back with tidings of chaos and joy, ready to tackle the Charles Dickens' classic, A Christmas Carol.",
+    "end_date": "2027-01-10",
+    "image": "https://ctgla.queue-it.net/media/epjfucmc/f2-ccgw-thumbnail-1920x1080.jpg?v=1dd30c9ef684250",
+    "kind": "event",
+    "price_text": null,
+    "start_date": "2026-12-12",
+    "start_time": null,
+    "title": "Christmas Carol Goes Wrong",
+    "url": "https://ctgla.queue-it.net/shows-tickets/ahmanson/2026-27/christmas-carol-goes-wrong/"
+   },
+   {
+    "description": "Drama Desk Award-winning production of one of the greatest musicals ever written, presented in Yiddish with English and Russian supertitles.",
+    "end_date": "2027-03-14",
+    "image": "https://ctgla.queue-it.net/media/543cl5wi/fidd-thumbnail-1920x1080.jpg?v=1dd2402bd944bd0",
+    "kind": "event",
+    "price_text": null,
+    "start_date": "2027-02-13",
+    "start_time": null,
+    "title": "Fiddler on the Roof",
+    "url": "https://ctgla.queue-it.net/shows-tickets/ahmanson/2026-27/fiddler-on-the-roof/"
+   },
+   {
+    "description": "A thrilling celebration of music and dance, Riverdance returns in a spectacular new production with Grammy Award-winning music, breathtaking choreography, and explosive energy.",
+    "end_date": "2027-04-18",
+    "image": "https://ctgla.queue-it.net/media/d0lmindy/river-thumbnail-1920x1080.jpg?v=1dd23ff1ab4c4b0",
+    "kind": "event",
+    "price_text": null,
+    "start_date": "2027-04-13",
+    "start_time": null,
+    "title": "Riverdance 30: The New Generation",
+    "url": "https://ctgla.queue-it.net/shows-tickets/ahmanson/2026-27/riverdance/"
+   },
+   {
+    "description": "The new Broadway musical-comedy extravaganza that brings the iconic Betty Boop character to life.",
+    "end_date": "2027-08-01",
+    "image": "https://ctgla.queue-it.net/media/lhglonh2/f-spirit-thumbnail-1920x1080.jpg?v=1dcf35a97ca5c60",
+    "kind": "event",
+    "price_text": null,
+    "start_date": "2027-07-06",
+    "start_time": null,
+    "title": "BOOP!® The Musical",
+    "url": "https://ctgla.queue-it.net/shows-tickets/ahmanson/2026-27/boop-the-musical/"
+   },
+   {
+    "description": "Studio Ghibli's Oscar-winning Spirited Away, re-imagined for the stage with puppets and a live orchestra.",
+    "end_date": "2027-10-24",
+    "image": "https://ctgla.queue-it.net/media/lhglonh2/f-spirit-thumbnail-1920x1080.jpg?v=1dcf35a97ca5c60",
+    "kind": "event",
+    "price_text": null,
+    "start_date": "2027-09-02",
+    "start_time": null,
+    "title": "Spirited Away",
+    "url": "https://ctgla.queue-it.net/shows-tickets/ahmanson/202728/spirited-away/"
+   },
+   {
+    "description": "Karen Zacarías' hilarious hit takes you on an emotional rollercoaster sprinkled with melodrama and wild antics.",
+    "end_date": "2026-12-20",
+    "image": "https://ctgla.queue-it.net/media/ph0nopdf/c3-dest-thumbnail-1920x1080.jpg?v=1dd30c9acb53760",
+    "kind": "event",
+    "price_text": null,
+    "start_date": "2026-11-11",
+    "start_time": null,
+    "title": "Destiny of Desire",
+    "url": "https://ctgla.queue-it.net/shows-tickets/taper/202627/destiny-of-desire/"
+   },
+   {
+    "description": "In a one-stoplight town in Georgia, five young women begin questioning the stories and heroes they've been taught to believe in.",
+    "end_date": "2027-04-25",
+    "image": "https://ctgla.queue-it.net/media/kntjoj2q/john-thumbnail-1920x1080.jpg?v=1dd503d1dbff750",
+    "kind": "event",
+    "price_text": null,
+    "start_date": "2027-03-17",
+    "start_time": null,
+    "title": "John Proctor is the Villain",
+    "url": "https://ctgla.queue-it.net/shows-tickets/taper/202627/john-proctor-is-the-villain/"
+   },
+   {
+    "description": "August Wilson's Fences explores the walls we build around ourselves and our loved ones.",
+    "end_date": "2027-07-03",
+    "image": "https://ctgla.queue-it.net/media/wgal2kvc/fenctemp2-thumbnail-1920x1080.jpg?v=1dd2404d1f24e90",
+    "kind": "event",
+    "price_text": null,
+    "start_date": "2027-05-26",
+    "start_time": null,
+    "title": "Fences",
+    "url": "https://ctgla.queue-it.net/shows-tickets/taper/202627/fences/"
+   },
+   {
+    "description": "A world premiere folk-infused mystery-box musical about two friends on a secluded wellness retreat in the California wilderness.",
+    "end_date": "2027-10-17",
+    "image": "https://ctgla.queue-it.net/media/qgbpk1sl/c5-turn-thumbnail-1920x1080.jpg?v=1dd240462d75050",
+    "kind": "event",
+    "price_text": null,
+    "start_date": "2027-09-08",
+    "start_time": null,
+    "title": "The Turning",
+    "url": "https://ctgla.queue-it.net/shows-tickets/taper/202627/the-turning/"
+   },
+   {
+    "description": "A joyous new musical bringing Kristy, Mary Anne, Claudia, and Stacey's world to life onstage.",
+    "end_date": "2027-06-13",
+    "image": "https://ctgla.queue-it.net/media/xdwnmeva/baby-thumbnail-1920x1080.jpg?v=1dd5b3863b73470",
+    "kind": "event",
+    "price_text": null,
+    "start_date": "2027-05-06",
+    "start_time": null,
+    "title": "The Baby-sitters Club: A New Musical",
+    "url": "https://ctgla.queue-it.net/shows-tickets/douglas/2026-27/baby-sitters-club/"
+   }
+  ]
+ },
  "v2|center_theatre_group|events|https://ctgla.queue-it.net/?c=ctgla&e=247protect&ver=javascript-4.4.3&cver=57&man=247%20Site%20Protection&enqueuetoken=eyJ0eXAiOiJRVDEiLCJlbmMiOiJBRVMyNTYiLCJpc3MiOjE3OTczODk1Njk5NjAsImV4cCI6MTc5NzM4OTgwOTk2MCwidGkiOiJmZmZlMzMwNi1kNzI5LTRlZjgtODBlMC04NmQ4OTJlMTE0ZjgiLCJjIjoiY3RnbGEiLCJlIjoiMjQ3cHJvdGVjdCIsImlwIjoiMjAuMjIxLjYxLjI0MyJ9.DC0DMDovOrvvGD_eoy7row.kXlIp-AoNqrmquzP9jqCriEEqWlYIhNs8MukQLrQv10&t=https%3A%2F%2Fwww.centertheatregroup.org%2Ftickets%2F&kupver=cloudflare-4.4.2|rendered": {
   "at": "2026-12-16T02:52:57+00:00",
   "hash": "e78f2afdb955ed85d753",
@@ -1612,33 +1739,22 @@
   "items": []
  },
  "v2|csun_galleries|events|https://www.csun.edu/mike-curb-arts-media-communication/art-galleries/main-gallery": {
-  "at": "2026-12-16T02:52:23+00:00",
-  "hash": "90b370ab55291c0b0b25",
+  "at": "2026-12-18T13:43:16+00:00",
+  "hash": "1b47cdaa56a094a8edee",
   "items": [
    {
-    "description": "The Annual Juried Student Art Exhibition showcases the depth and diversity of current CSUN students' artistic talent and ingenuity.",
-    "end_date": "2026-12-10",
-    "image": "https://live-csu-northridge.pantheonsite.io/sites/default/files/2026-11/2026-27%20Student%20Juried%20Exhibition%20Poster.jpg",
-    "kind": "exhibition",
-    "price_text": null,
-    "start_date": "2026-11-19",
-    "start_time": null,
-    "title": "Annual Juried Student Art Exhibition",
-    "url": null
-   },
-   {
-    "description": null,
+    "description": "BETTY defies pop culture stereotypes of women, gender, and the San Fernando Valley by celebrating the local creatives who have forged the diverse, multigenerational, and multicultural communities that define the Valley today.",
     "end_date": "2027-03-11",
-    "image": null,
+    "image": "https://live-csu-northridge.pantheonsite.io/sites/default/files/2026-12/Spitboy%20at%20Cell%2063%20%281992%29%20-%20by%20David%20Sine.jpg",
     "kind": "exhibition",
     "price_text": null,
     "start_date": "2027-01-25",
     "start_time": null,
-    "title": "Betty: A Sequel to Valley Girl Redefined",
+    "title": "BETTY",
     "url": null
    },
    {
-    "description": null,
+    "description": "Reception: Saturday, May 1 from 3:00-6:00pm; Special Reception: Saturday, April 10 from 12:00-3:00pm.",
     "end_date": "2027-05-06",
     "image": null,
     "kind": "exhibition",
@@ -1717,11 +1833,11 @@
   ]
  },
  "v2|fountain_theatre|events|https://www.fountaintheatre.com/now-upcoming": {
-  "at": "2026-12-17T14:04:01+00:00",
-  "hash": "9e6e39667bc3075fc58c",
+  "at": "2026-12-18T13:43:49+00:00",
+  "hash": "3c5876d7b7ef529e4f66",
   "items": [
    {
-    "description": "A special performance honoring Simon Levy's artistic legacy, directed by Simon Levy and featuring Chris Butler and Chuma Hunter-Gault.",
+    "description": "Join us for an unforgettable celebration honoring Simon Levy's extraordinary artistic legacy with a special performance of Athol Fugard's Sizwe Bansi Is Dead, directed by Simon Levy and featuring Chris Butler and Chuma Hunter-Gault.",
     "end_date": "2026-12-20",
     "image": "https://images.squarespace-cdn.com/content/v1/5e55afd0ec2b93239559c906/1796253419382-X57USXEN57UGBZU61FDZ/Benefit+Key+Art+%2B+Graphics+%286%29.png",
     "kind": "event",
@@ -1732,7 +1848,29 @@
     "url": "https://www.fountaintheatre.com/events/sizwe-bansi-is-dead"
    },
    {
-    "description": "Conor Ryan returns to the Fountain Kabarett Series with a full band and special guests for a night of stories and songs.",
+    "description": "More than just a show, Abriendo Puertas is a space where new talent is encouraged, artistic connections are created, and emerging dancers are given the opportunity to shine- because every artist deserves a chance to be seen, heard, and celebrated!",
+    "end_date": null,
+    "image": "https://images.squarespace-cdn.com/content/v1/5e55afd0ec2b93239559c906/1797549400659-QUHRYJ15YJUI894JMYE7/FF+2027.png",
+    "kind": "event",
+    "price_text": null,
+    "start_date": "2027-01-09",
+    "start_time": null,
+    "title": "ABRIENDO PUERTAS",
+    "url": "https://www.fountaintheatre.com/events/abriendo-puertas"
+   },
+   {
+    "description": "Kick off 2027 with Fuerza y Alegría! - An exhilarating celebration of flamenco and the perfect way to start the new year with strength, joy, passion, and positive energy.",
+    "end_date": null,
+    "image": "https://images.squarespace-cdn.com/content/v1/5e55afd0ec2b93239559c906/1797549400659-QUHRYJ15YJUI894JMYE7/FF+2027+%281%29.png",
+    "kind": "event",
+    "price_text": null,
+    "start_date": "2027-01-10",
+    "start_time": null,
+    "title": "FUERZA Y ALEGRÍA",
+    "url": "https://www.fountaintheatre.com/events/fuerza-y-alegra"
+   },
+   {
+    "description": "The Fountain Kabarett Series is thrilled to welcome back Conor Ryan! For his third night at the Fountain, joined by a full band and special guests, Conor Ryan continues to develop a uniquely personal solo performance of stories and songs that explore his identity as an artist and a person in this mad world.",
     "end_date": null,
     "image": "https://images.squarespace-cdn.com/content/v1/5e55afd0ec2b93239559c906/1797048426658-I1A4ZAR5AZXNPILHTYV2/Conor+Ryan+%281%29.png",
     "kind": "event",
@@ -1955,6 +2093,11 @@
    }
   ]
  },
+ "v2|highways|events|https://www.highwaysperformance.org/shows|rendered": {
+  "at": "2026-12-18T13:43:52+00:00",
+  "hash": "c5bd128251ad7674319d",
+  "items": []
+ },
  "v2|human_resources|events|https://www.h-r.la/events/": {
   "at": "2026-11-12T02:57:20+00:00",
   "hash": "57c810c38f34872fe137",
@@ -2138,7 +2281,7 @@
   "items": []
  },
  "v2|iamla|exhibitions|https://www.iamla.org/temporary-exhibitions/": {
-  "at": "2026-11-26T17:38:04+00:00",
+  "at": "2026-12-18T13:43:20+00:00",
   "hash": "4cf83e4c98f49285f363",
   "items": []
  },
@@ -2382,9 +2525,21 @@
   ]
  },
  "v2|la_artcore|events|https://laartcore.org/|rendered": {
-  "at": "2026-12-17T14:03:56+00:00",
-  "hash": "4b01a21e30b95c4ff568",
-  "items": []
+  "at": "2026-12-18T13:43:41+00:00",
+  "hash": "9f8678a281d01bd3f1e4",
+  "items": [
+   {
+    "description": null,
+    "end_date": null,
+    "image": "https://images.squarespace-cdn.com/content/v1/58d195bf197aea92138ec1b1/1794270633976-RK3NXGURQO79YXL39PHB/becoming+a+wave.png?format=1000w",
+    "kind": "exhibition",
+    "price_text": null,
+    "start_date": "2026-12-18",
+    "start_time": null,
+    "title": "Becoming the Wave",
+    "url": "https://laartcore.org/becoming-the-wave"
+   }
+  ]
  },
  "v2|la_opera|events|https://www.laopera.org/whats-on": {
   "at": "2026-11-23T19:06:40+00:00",
@@ -2392,13 +2547,13 @@
   "items": []
  },
  "v2|lacma|exhibitions|https://www.lacma.org/art/exhibitions/current": {
-  "at": "2026-12-17T14:02:29+00:00",
-  "hash": "2d18ab2586a0aa5ccf9d",
+  "at": "2026-12-18T13:42:04+00:00",
+  "hash": "b643ef1767f44a51c83c",
   "items": [
    {
     "description": "The most prominent Black American architect of his generation, Paul R. Williams helped shape his native Los Angeles during its rapid growth from the 1920s through the early 1970s.",
     "end_date": "2027-05-31",
-    "image": "https://www-images.lacma.org/s3fs-public/contextual/styles/front_page_grid_4_3_aspect_ratio/public/2026-09/EX9518_268_LEXC__jpg/4514.webp?VersionId=MJI0tez.5EmPx_ig2b3oySBZht9qGP4u&itok=_-_FrHxi&h=c24829c9",
+    "image": "https://www-images.lacma.org/s3fs-public/styles/front_page_grid_4_3_aspect_ratio/public/2026-09/EX9518_268_LEXC.jpg.webp?VersionId=yuHVQuv8K2LMX36kgW7zSvPaNI.oI81P&h=c24829c9&itok=_-_FrHxi",
     "kind": "exhibition",
     "price_text": null,
     "start_date": "2026-11-15",
@@ -2418,7 +2573,7 @@
     "url": null
    },
    {
-    "description": "Through architectural models, drawings, photographs, films, and objects, traces how the American home of tomorrow was imagined, packaged, and sold.",
+    "description": "Through architectural models, drawings, photographs, films, and objects, traces how the American home of tomorrow was imagined, packaged, and sold between 1925 and 1985.",
     "end_date": "2027-03-14",
     "image": "https://www-images.lacma.org/s3fs-public/contextual/styles/front_page_grid_4_3_aspect_ratio/public/2026-09/EX8979_121_RGB_0__jpg/4008.webp?VersionId=.B2PxFK4EEDT7KIwGDs1ZJo.4.odvO6Z&itok=Ta87arku&h=5cf02f56",
     "kind": "exhibition",
@@ -2429,7 +2584,7 @@
     "url": null
    },
    {
-    "description": "Brings two influential kitchens from LACMA's collection into conversation, by Margarete Schütte-Lihotzky and by Charlotte Perriand and Le Corbusier.",
+    "description": "Brings two influential kitchens from LACMA's collection into conversation, by Margarete Schütte-Lihotzky and Charlotte Perriand with Le Corbusier.",
     "end_date": "2027-03-14",
     "image": "https://www-images.lacma.org/s3fs-public/styles/front_page_grid_4_3_aspect_ratio/public/2026-06/AC1992_197_113-HWphoto.jpg.webp?VersionId=ipmB3QPzEMcqt2myL56msEmwB82hH1L_&h=674ba8ef&itok=dU-jbC6v",
     "kind": "exhibition",
@@ -2440,7 +2595,7 @@
     "url": null
    },
    {
-    "description": "The largest retrospective of Sudō's textiles, surveying more than 40 years of work created with her textile collective NUNO.",
+    "description": "Provides an in-depth survey of Japanese designer Reiko Sudō's textiles created with her collective NUNO, often in collaboration with artisans across Japan.",
     "end_date": "2027-03-07",
     "image": "https://www-images.lacma.org/s3fs-public/styles/front_page_grid_4_3_aspect_ratio/public/2026-02/M2020_288_8-DL001_3_2.jpg.webp?VersionId=HMxgtZ0StFa0XdXWRMinqqV5SenWYGpL&h=71543d35&itok=HobzgkJN",
     "kind": "exhibition",
@@ -2451,7 +2606,7 @@
     "url": null
    },
    {
-    "description": "Presents the provocative photography and video of the Los Angeles–based artist Eileen Cowin, surveying her work over more than 50 years.",
+    "description": "Presents the provocative photography and video of Los Angeles–based artist Eileen Cowin, surveying more than 50 years of her work.",
     "end_date": "2027-01-03",
     "image": "https://www-images.lacma.org/s3fs-public/styles/front_page_grid_4_3_aspect_ratio/public/2026-02/EX9537_17.jpg.webp?VersionId=VIaRZEQ8FP8IX4Bpt_xeZ.L7dTf.0_1u&h=9d85ff6b&itok=Tv8xivBF",
     "kind": "exhibition",
@@ -2462,7 +2617,7 @@
     "url": null
    },
    {
-    "description": "Offers a narrative about the people and institutions that shaped the collecting of Impressionism and the wider visual culture of late 19th-century France.",
+    "description": "Offers a narrative about the people and institutions that collected Impressionism and the wider visual culture of late 19th-century France.",
     "end_date": "2027-01-03",
     "image": "https://www-images.lacma.org/s3fs-public/styles/front_page_grid_4_3_aspect_ratio/public/primary_image/2025-05/M2024_83-AV001-20240314-Access_CROP.png.webp?h=ae810a96&itok=bljOo6cQ",
     "kind": "exhibition",
@@ -2473,7 +2628,7 @@
     "url": null
    },
    {
-    "description": "A year-long artwork experienced on a mobile browser, in which Irish artist john gerrard transforms 96 discarded plastic sandals and shoes into sculptural forms.",
+    "description": "A year-long artwork designed to be experienced on your mobile browser, transforming 96 plastic sandals and shoes collected from beaches worldwide.",
     "end_date": "2026-12-20",
     "image": "https://www-images.lacma.org/s3fs-public/styles/front_page_grid_4_3_aspect_ratio/public/2026-09/john_gerrard_spirit_75.jpg.webp?VersionId=PdUE9hci_v9NuhN3V9whq.MO_Uzb5RS8&h=15271fe1&itok=wGpYElcO",
     "kind": "exhibition",
@@ -2562,42 +2717,9 @@
   "items": []
  },
  "v2|lucas_museum|events|https://lucasmuseum.org/events": {
-  "at": "2026-12-17T14:03:41+00:00",
-  "hash": "968f8e3b02fc1127603e",
+  "at": "2026-12-18T13:43:24+00:00",
+  "hash": "689d1827e22af6e631af",
   "items": [
-   {
-    "description": null,
-    "end_date": null,
-    "image": "https://lucasmuseum.org/media/a628da81-edb5-4bb9-aaf9-c9b3e7d397e3/comic-book-confidential.png?crop=821,513,x44,y808,safe&format=jpg&quality=80&width=821",
-    "kind": "event",
-    "price_text": null,
-    "start_date": "2026-12-17",
-    "start_time": "10:15",
-    "title": "Robert Flaherty Theater: Thursday Film Program",
-    "url": "https://lucasmuseum.org/events/robert-flaherty-theater-thursday-film-program"
-   },
-   {
-    "description": null,
-    "end_date": null,
-    "image": "https://lucasmuseum.org/media/a628da81-edb5-4bb9-aaf9-c9b3e7d397e3/colourbox2.jpg?crop=1433,896,x0,y134,safe&format=jpg&quality=80&width=1000",
-    "kind": "event",
-    "price_text": null,
-    "start_date": "2026-12-17",
-    "start_time": "10:15",
-    "title": "Slavko Vorkapich Theater: Thursday Film Program",
-    "url": "https://lucasmuseum.org/events/slavko-vorkapich-theater-thursday-film-program"
-   },
-   {
-    "description": null,
-    "end_date": null,
-    "image": "https://lucasmuseum.org/media/a86badc2-9422-4c32-9a57-80487bb6066d/112326-sipshop-web.jpg?crop=6960,4350,x0,y145,safe&format=jpg&quality=80&width=1000",
-    "kind": "event",
-    "price_text": null,
-    "start_date": "2026-12-17",
-    "start_time": "18:30",
-    "title": "Sip & Shop Social",
-    "url": "https://lucasmuseum.org/events/sipandshop-dec-17"
-   },
    {
     "description": null,
     "end_date": null,
@@ -2674,6 +2796,39 @@
     "start_time": "10:15",
     "title": "Robert Flaherty Theater: Monday Film Program",
     "url": "https://lucasmuseum.org/events/robert-flaherty-theater-monday-film-program"
+   },
+   {
+    "description": null,
+    "end_date": null,
+    "image": "https://lucasmuseum.org/media/a628da81-edb5-4bb9-aaf9-c9b3e7d397e3/colourbox2.jpg?crop=1433,896,x0,y134,safe&format=jpg&quality=80&width=1000",
+    "kind": "event",
+    "price_text": null,
+    "start_date": "2026-12-21",
+    "start_time": "10:15",
+    "title": "Slavko Vorkapich Theater: Monday Film Program",
+    "url": "https://lucasmuseum.org/events/slavko-vorkapich-theater-monday-film-program"
+   },
+   {
+    "description": null,
+    "end_date": null,
+    "image": "https://lucasmuseum.org/media/a628da81-edb5-4bb9-aaf9-c9b3e7d397e3/comic-book-confidential.png?crop=821,513,x38,y808,safe&format=jpg&quality=80&width=821",
+    "kind": "event",
+    "price_text": null,
+    "start_date": "2026-12-23",
+    "start_time": "10:15",
+    "title": "Robert Flaherty Theater: Wednesday Film Program",
+    "url": "https://lucasmuseum.org/events/robert-flaherty-theater-wednesday-film-program"
+   },
+   {
+    "description": null,
+    "end_date": null,
+    "image": "https://lucasmuseum.org/media/a628da81-edb5-4bb9-aaf9-c9b3e7d397e3/colourbox2.jpg?crop=1433,896,x0,y134,safe&format=jpg&quality=80&width=1000",
+    "kind": "event",
+    "price_text": null,
+    "start_date": "2026-12-23",
+    "start_time": "10:15",
+    "title": "Slavko Vorkapich Theater: Wednesday Film Program",
+    "url": "https://lucasmuseum.org/events/slavko-vorkapich-theater-wednesday-film-program"
    }
   ]
  },
@@ -2733,7 +2888,7 @@
   ]
  },
  "v2|maaa|exhibitions|https://maaala.org/museum-2/exhibitions/": {
-  "at": "2026-11-26T17:37:45+00:00",
+  "at": "2026-12-18T13:43:22+00:00",
   "hash": "6f261b84e3b3f993fa04",
   "items": []
  },
@@ -2743,7 +2898,7 @@
   "items": []
  },
  "v2|moah|exhibitions|https://www.lancastermoah.org/exhibitions": {
-  "at": "2026-11-26T17:37:09+00:00",
+  "at": "2026-12-18T13:42:51+00:00",
   "hash": "77ce70cf276f8c7a0f17",
   "items": []
  },
@@ -2970,12 +3125,12 @@
   ]
  },
  "v2|molaa|exhibitions|https://molaa.org/exhibitions": {
-  "at": "2026-11-26T17:36:16+00:00",
+  "at": "2026-12-18T13:42:11+00:00",
   "hash": "2ade8584031fa36ecbcb",
   "items": []
  },
  "v2|molaa|exhibitions|https://molaa.org/exhibitions|rendered": {
-  "at": "2026-11-26T17:36:25+00:00",
+  "at": "2026-12-18T13:42:34+00:00",
   "hash": "4fd58cf071563d695455",
   "items": []
  },
@@ -2990,8 +3145,8 @@
   "items": []
  },
  "v2|mona|events|https://www.neonmona.org/exhibits/": {
-  "at": "2026-12-17T14:03:44+00:00",
-  "hash": "013cc1d83aafe33d006b",
+  "at": "2026-12-18T13:43:36+00:00",
+  "hash": "ca4100ece3ec5a3298ac",
   "items": [
    {
     "description": "Wonderlanes: The Signs and Style of Midcentury Bowling presented by Lucky Strike Entertainment, celebrates the rise of the family-friendly, architecturally […]",
@@ -3134,7 +3289,7 @@
   ]
  },
  "v2|pacific_asia_museum|exhibitions|https://pacificasiamuseum.usc.edu/exhibitions/": {
-  "at": "2026-11-26T17:36:41+00:00",
+  "at": "2026-12-18T13:42:36+00:00",
   "hash": "4919bb9eda6202f7304a",
   "items": [
    {
@@ -3143,32 +3298,10 @@
     "image": "https://pacificasiamuseum.usc.edu/wp-content/uploads/2026/09/Lauren-YS-Expelled-scaled.jpg",
     "kind": "exhibition",
     "price_text": null,
-    "start_date": "2026-11-26",
+    "start_date": "2026-12-18",
     "start_time": null,
     "title": "Ten Years to Sharpen a Sword: Lauren YS Featuring Makoto",
     "url": "https://pacificasiamuseum.usc.edu/exhibitions/ten-years-to-sharpen-a-sword-lauren-ys-featuring-makoto/"
-   },
-   {
-    "description": "Support for Hung Liu: Secret Freedom is provided by the Dr. William W.M. Lo Chinese Art Gallery Endowment, the Rhoda M. Lo Memorial Fund, and an anonymous donor.",
-    "end_date": null,
-    "image": "https://pacificasiamuseum.usc.edu/wp-content/uploads/2026/09/5-Hung-Liu-Portrait-of-a-Chinese-Self-2-scaled.jpeg",
-    "kind": "exhibition",
-    "price_text": null,
-    "start_date": "2026-11-26",
-    "start_time": null,
-    "title": "Hung Liu: Secret Freedom",
-    "url": "https://pacificasiamuseum.usc.edu/exhibitions/hung-liu-secret-freedom/"
-   },
-   {
-    "description": "We live in a world teeming with beings, things, and forces of all sorts.",
-    "end_date": null,
-    "image": "https://pacificasiamuseum.usc.edu/wp-content/uploads/2026/09/05008001.jpg",
-    "kind": "exhibition",
-    "price_text": null,
-    "start_date": "2026-11-26",
-    "start_time": null,
-    "title": "We Are Connected: Highlights from the USC Pacific Asia Museum Himalayan Collection",
-    "url": "https://pacificasiamuseum.usc.edu/exhibitions/we-are-connected-highlights-from-the-usc-pacific-asia-museum-himalayan-collection/"
    },
    {
     "description": "Gateway to Himalayan Art introduces the main forms, concepts, meanings, and religious traditions of Himalayan art with objects from the collection of the Rubin Museum of Himalayan Art, New York.",
@@ -3359,8 +3492,8 @@
   "items": []
  },
  "v2|the_mistake_room|events|https://www.tmr.la/|rendered": {
-  "at": "2026-12-17T14:03:52+00:00",
-  "hash": "a4e1e786dc1c29793e3f",
+  "at": "2026-12-18T13:43:39+00:00",
+  "hash": "a429fb160587c36b4f6d",
   "items": []
  },
  "v2|the_wallis|events|https://thewallis.org/whats-on": {
@@ -3497,7 +3630,7 @@
   ]
  },
  "v2|usc_fisher|exhibitions|https://fisher.usc.edu/exhibitions/": {
-  "at": "2026-11-26T17:36:31+00:00",
+  "at": "2026-12-18T13:42:24+00:00",
   "hash": "4661e0d4246cd85af2a7",
   "items": [
    {
@@ -3506,7 +3639,7 @@
     "image": "https://fisher.usc.edu/wp-content/uploads/sites/2/2026/07/prw-banner.jpg",
     "kind": "exhibition",
     "price_text": null,
-    "start_date": "2026-11-26",
+    "start_date": "2026-12-18",
     "start_time": null,
     "title": "Paul R. Williams: An Architect Considered",
     "url": "https://fisher.usc.edu/exhibitions/paul-r-williams-an-architect-considered-2/"
@@ -3517,7 +3650,7 @@
     "image": "https://fisher.usc.edu/wp-content/uploads/sites/2/2026/04/FPLN_DOC_DOI_512.webp",
     "kind": "exhibition",
     "price_text": null,
-    "start_date": "2026-11-26",
+    "start_date": "2026-12-18",
     "start_time": null,
     "title": "Freedom Plane: Documents that Forged a Nation",
     "url": "https://fisher.usc.edu/exhibitions/freedom-plane-documents-that-forged-a-nation/"

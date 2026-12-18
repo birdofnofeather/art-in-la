@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-17T14:05:39.392535+00:00",
+  "generated_at": "2026-12-18T13:45:21.793428+00:00",
   "verdict": "yellow",
   "totals": {
-    "events": 590,
-    "exhibitions": 149,
+    "events": 602,
+    "exhibitions": 147,
     "venues_producing": 85,
     "venues_checked": 109,
     "unpublishable_records": 0
   },
   "counts": {
     "red": 0,
-    "yellow": 38,
-    "green": 71
+    "yellow": 36,
+    "green": 73
   },
   "unreachable": [
     "esmoa",
@@ -39,7 +39,7 @@
       "verdict": "yellow",
       "unreachable": false,
       "page_missing": false,
-      "events": 101,
+      "events": 102,
       "exhibitions": 0,
       "dates_on_page": 0,
       "zero_streak": 0,
@@ -58,7 +58,7 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 0,
-      "zero_streak": 1,
+      "zero_streak": 2,
       "uncovered": false,
       "no_dated_listings": null,
       "reasons": [
@@ -138,11 +138,11 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 0,
-      "zero_streak": 46,
+      "zero_streak": 47,
       "uncovered": true,
       "no_dated_listings": null,
       "reasons": [
-        "we have never been able to read this venue's calendar — nothing found in 46 daily runs"
+        "we have never been able to read this venue's calendar — nothing found in 47 daily runs"
       ],
       "known_gaps": []
     },
@@ -154,7 +154,7 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 12,
-      "zero_streak": 5,
+      "zero_streak": 6,
       "uncovered": false,
       "no_dated_listings": "Its events page lists only its weekly Saturday tour and workshop, which the site hides as standing programs. It has no one-off events until it posts new ones.",
       "reasons": [],
@@ -170,12 +170,12 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 1,
-      "zero_streak": 30,
+      "zero_streak": 31,
       "uncovered": false,
       "no_dated_listings": null,
       "reasons": [],
       "known_gaps": [
-        "no events for 30 runs, and the venue's page currently shows no upcoming dates either (nothing scheduled, or a bot wall)"
+        "no events for 31 runs, and the venue's page currently shows no upcoming dates either (nothing scheduled, or a bot wall)"
       ]
     },
     {
@@ -186,7 +186,7 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 0,
-      "zero_streak": 116,
+      "zero_streak": 117,
       "uncovered": false,
       "no_dated_listings": "Its events calendar has listed nothing since August 2024.",
       "reasons": [],
@@ -200,11 +200,11 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": null,
-      "zero_streak": 154,
+      "zero_streak": 155,
       "uncovered": false,
       "no_dated_listings": null,
       "reasons": [
-        "no events for 154 runs, but the website could not be reached at all — this looks like their site or a block on our address, not our parser"
+        "no events for 155 runs, but the website could not be reached at all — this looks like their site or a block on our address, not our parser"
       ],
       "known_gaps": []
     },
@@ -233,29 +233,13 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 1,
-      "zero_streak": 13,
+      "zero_streak": 14,
       "uncovered": false,
       "no_dated_listings": null,
       "reasons": [],
       "known_gaps": [
-        "no events for 13 runs, and the venue's page currently shows no upcoming dates either (nothing scheduled, or a bot wall)"
+        "no events for 14 runs, and the venue's page currently shows no upcoming dates either (nothing scheduled, or a bot wall)"
       ]
-    },
-    {
-      "venue_id": "highways",
-      "verdict": "yellow",
-      "unreachable": false,
-      "page_missing": false,
-      "events": 1,
-      "exhibitions": 0,
-      "dates_on_page": 1,
-      "zero_streak": 0,
-      "uncovered": false,
-      "no_dated_listings": null,
-      "reasons": [
-        "found 1 listings, well below its recent average of 3"
-      ],
-      "known_gaps": []
     },
     {
       "venue_id": "human_resources",
@@ -281,7 +265,7 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 0,
-      "zero_streak": 46,
+      "zero_streak": 47,
       "uncovered": false,
       "no_dated_listings": "Its program and exhibition pages list no dates; it announces programs by newsletter.",
       "reasons": [],
@@ -295,11 +279,11 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 0,
-      "zero_streak": 46,
+      "zero_streak": 47,
       "uncovered": true,
       "no_dated_listings": null,
       "reasons": [
-        "we have never been able to read this venue's calendar — nothing found in 46 daily runs"
+        "we have never been able to read this venue's calendar — nothing found in 47 daily runs"
       ],
       "known_gaps": []
     },
@@ -308,7 +292,7 @@
       "verdict": "yellow",
       "unreachable": false,
       "page_missing": false,
-      "events": 18,
+      "events": 20,
       "exhibitions": 2,
       "dates_on_page": null,
       "zero_streak": 0,
@@ -343,7 +327,7 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 0,
-      "zero_streak": 46,
+      "zero_streak": 47,
       "uncovered": false,
       "no_dated_listings": "Its website has no events or exhibitions calendar.",
       "reasons": [],
@@ -372,13 +356,28 @@
       "page_missing": false,
       "events": 0,
       "exhibitions": 0,
-      "dates_on_page": 5,
+      "dates_on_page": 6,
       "zero_streak": 0,
       "uncovered": false,
       "no_dated_listings": null,
       "reasons": [
-        "found 21 listings, far above its recent average of 7 — possibly picking up navigation or a different page",
         "scraped 21 record(s) but published none — everything it found was filtered out, so the site shows nothing for this venue"
+      ],
+      "known_gaps": []
+    },
+    {
+      "venue_id": "lucas_museum",
+      "verdict": "yellow",
+      "unreachable": false,
+      "page_missing": false,
+      "events": 0,
+      "exhibitions": 0,
+      "dates_on_page": 4,
+      "zero_streak": 0,
+      "uncovered": false,
+      "no_dated_listings": null,
+      "reasons": [
+        "scraped 8 record(s) but published none — everything it found was filtered out, so the site shows nothing for this venue"
       ],
       "known_gaps": []
     },
@@ -390,11 +389,11 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 0,
-      "zero_streak": 1,
+      "zero_streak": 0,
       "uncovered": false,
       "no_dated_listings": null,
       "reasons": [
-        "nothing on the site for this venue — though its own page shows no upcoming dates either, so this may simply be a quiet period"
+        "scraped 3 record(s) but published none — everything it found was filtered out, so the site shows nothing for this venue"
       ],
       "known_gaps": []
     },
@@ -406,7 +405,7 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 0,
-      "zero_streak": 46,
+      "zero_streak": 47,
       "uncovered": false,
       "no_dated_listings": "Its website lists no current dated exhibitions or events.",
       "reasons": [],
@@ -456,6 +455,7 @@
       "uncovered": false,
       "no_dated_listings": null,
       "reasons": [
+        "found 2 listings, well below its recent average of 6",
         "2 events, fewer than the expected 3"
       ],
       "known_gaps": [
@@ -470,11 +470,11 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 1,
-      "zero_streak": 46,
+      "zero_streak": 47,
       "uncovered": true,
       "no_dated_listings": null,
       "reasons": [
-        "we have never been able to read this venue's calendar — nothing found in 46 daily runs"
+        "we have never been able to read this venue's calendar — nothing found in 47 daily runs"
       ],
       "known_gaps": []
     },
@@ -485,8 +485,8 @@
       "page_missing": false,
       "events": 0,
       "exhibitions": 0,
-      "dates_on_page": 1,
-      "zero_streak": 1,
+      "dates_on_page": 4,
+      "zero_streak": 2,
       "uncovered": false,
       "no_dated_listings": null,
       "reasons": [
@@ -518,7 +518,7 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 0,
-      "zero_streak": 46,
+      "zero_streak": 47,
       "uncovered": false,
       "no_dated_listings": "Its News & Events page lists posts by publish date, not by event date.",
       "reasons": [],
@@ -550,22 +550,6 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 0,
-      "zero_streak": 4,
-      "uncovered": false,
-      "no_dated_listings": null,
-      "reasons": [],
-      "known_gaps": [
-        "no events for 4 runs, and the venue's page currently shows no upcoming dates either (nothing scheduled, or a bot wall)"
-      ]
-    },
-    {
-      "venue_id": "side_street",
-      "verdict": "yellow",
-      "unreachable": false,
-      "page_missing": false,
-      "events": 0,
-      "exhibitions": 0,
-      "dates_on_page": 0,
       "zero_streak": 5,
       "uncovered": false,
       "no_dated_listings": null,
@@ -582,41 +566,25 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 0,
-      "zero_streak": 46,
+      "zero_streak": 47,
       "uncovered": false,
       "no_dated_listings": "It is open by appointment, and its website announces a winter 2026 program with no dates.",
       "reasons": [],
       "known_gaps": []
     },
     {
-      "venue_id": "the_soraya",
+      "venue_id": "torrance_art_museum",
       "verdict": "yellow",
       "unreachable": false,
       "page_missing": false,
-      "events": 9,
-      "exhibitions": 0,
-      "dates_on_page": 14,
+      "events": 0,
+      "exhibitions": 10,
+      "dates_on_page": 3,
       "zero_streak": 0,
       "uncovered": false,
       "no_dated_listings": null,
       "reasons": [
-        "found 9 listings, far above its recent average of 3 — possibly picking up navigation or a different page"
-      ],
-      "known_gaps": []
-    },
-    {
-      "venue_id": "the_wallis",
-      "verdict": "yellow",
-      "unreachable": false,
-      "page_missing": false,
-      "events": 30,
-      "exhibitions": 0,
-      "dates_on_page": 36,
-      "zero_streak": 0,
-      "uncovered": false,
-      "no_dated_listings": null,
-      "reasons": [
-        "found 30 listings, far above its recent average of 11 — possibly picking up navigation or a different page"
+        "found 11 listings, far above its recent average of 3 — possibly picking up navigation or a different page"
       ],
       "known_gaps": []
     },
@@ -628,7 +596,7 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 0,
-      "zero_streak": 46,
+      "zero_streak": 47,
       "uncovered": false,
       "no_dated_listings": "Its exhibitions page gives no dates, and the city lists only its yearly festivals.",
       "reasons": [],
@@ -639,9 +607,9 @@
       "verdict": "green",
       "unreachable": false,
       "page_missing": false,
-      "events": 5,
+      "events": 6,
       "exhibitions": 4,
-      "dates_on_page": 9,
+      "dates_on_page": 8,
       "zero_streak": 0,
       "uncovered": false,
       "no_dated_listings": null,
@@ -713,7 +681,7 @@
       "page_missing": false,
       "events": 0,
       "exhibitions": 2,
-      "dates_on_page": 11,
+      "dates_on_page": 12,
       "zero_streak": 0,
       "uncovered": false,
       "no_dated_listings": null,
@@ -753,9 +721,9 @@
       "verdict": "green",
       "unreachable": false,
       "page_missing": false,
-      "events": 1,
+      "events": 3,
       "exhibitions": 1,
-      "dates_on_page": 4,
+      "dates_on_page": 7,
       "zero_streak": 0,
       "uncovered": false,
       "no_dated_listings": null,
@@ -825,7 +793,7 @@
       "page_missing": false,
       "events": 14,
       "exhibitions": 0,
-      "dates_on_page": 16,
+      "dates_on_page": 17,
       "zero_streak": 0,
       "uncovered": false,
       "no_dated_listings": null,
@@ -923,7 +891,7 @@
       "page_missing": false,
       "events": 79,
       "exhibitions": 0,
-      "dates_on_page": 33,
+      "dates_on_page": 34,
       "zero_streak": 0,
       "uncovered": false,
       "no_dated_listings": null,
@@ -937,7 +905,7 @@
       "page_missing": false,
       "events": 0,
       "exhibitions": 4,
-      "dates_on_page": 11,
+      "dates_on_page": 12,
       "zero_streak": 0,
       "uncovered": false,
       "no_dated_listings": null,
@@ -1033,9 +1001,9 @@
       "verdict": "green",
       "unreachable": false,
       "page_missing": false,
-      "events": 2,
+      "events": 4,
       "exhibitions": 0,
-      "dates_on_page": 3,
+      "dates_on_page": 5,
       "zero_streak": 0,
       "uncovered": false,
       "no_dated_listings": null,
@@ -1127,6 +1095,20 @@
       "known_gaps": []
     },
     {
+      "venue_id": "highways",
+      "verdict": "green",
+      "unreachable": false,
+      "page_missing": false,
+      "events": 1,
+      "exhibitions": 0,
+      "dates_on_page": 0,
+      "zero_streak": 1,
+      "uncovered": false,
+      "no_dated_listings": null,
+      "reasons": [],
+      "known_gaps": []
+    },
+    {
       "venue_id": "huntington",
       "verdict": "green",
       "unreachable": true,
@@ -1161,7 +1143,7 @@
       "page_missing": false,
       "events": 3,
       "exhibitions": 1,
-      "dates_on_page": 11,
+      "dates_on_page": 10,
       "zero_streak": 0,
       "uncovered": false,
       "no_dated_listings": null,
@@ -1245,9 +1227,9 @@
       "verdict": "green",
       "unreachable": false,
       "page_missing": false,
-      "events": 12,
-      "exhibitions": 10,
-      "dates_on_page": 7,
+      "events": 11,
+      "exhibitions": 8,
+      "dates_on_page": 6,
       "zero_streak": 0,
       "uncovered": false,
       "no_dated_listings": null,
@@ -1297,27 +1279,13 @@
       "known_gaps": []
     },
     {
-      "venue_id": "lucas_museum",
-      "verdict": "green",
-      "unreachable": false,
-      "page_missing": false,
-      "events": 1,
-      "exhibitions": 0,
-      "dates_on_page": 5,
-      "zero_streak": 0,
-      "uncovered": false,
-      "no_dated_listings": null,
-      "reasons": [],
-      "known_gaps": []
-    },
-    {
       "venue_id": "moah",
       "verdict": "green",
       "unreachable": false,
       "page_missing": false,
       "events": 2,
       "exhibitions": 0,
-      "dates_on_page": 2,
+      "dates_on_page": 3,
       "zero_streak": 0,
       "uncovered": false,
       "no_dated_listings": null,
@@ -1333,7 +1301,7 @@
       "page_missing": false,
       "events": 0,
       "exhibitions": 5,
-      "dates_on_page": 11,
+      "dates_on_page": 10,
       "zero_streak": 0,
       "uncovered": false,
       "no_dated_listings": null,
@@ -1347,7 +1315,7 @@
       "page_missing": false,
       "events": 0,
       "exhibitions": 5,
-      "dates_on_page": 11,
+      "dates_on_page": 10,
       "zero_streak": 0,
       "uncovered": false,
       "no_dated_listings": null,
@@ -1431,7 +1399,7 @@
       "page_missing": false,
       "events": 1,
       "exhibitions": 1,
-      "dates_on_page": 13,
+      "dates_on_page": 12,
       "zero_streak": 0,
       "uncovered": false,
       "no_dated_listings": null,
@@ -1460,6 +1428,20 @@
       "events": 0,
       "exhibitions": 1,
       "dates_on_page": 1,
+      "zero_streak": 0,
+      "uncovered": false,
+      "no_dated_listings": null,
+      "reasons": [],
+      "known_gaps": []
+    },
+    {
+      "venue_id": "side_street",
+      "verdict": "green",
+      "unreachable": false,
+      "page_missing": false,
+      "events": 4,
+      "exhibitions": 0,
+      "dates_on_page": 4,
       "zero_streak": 0,
       "uncovered": false,
       "no_dated_listings": null,
@@ -1511,13 +1493,13 @@
       "known_gaps": []
     },
     {
-      "venue_id": "tierra_del_sol",
+      "venue_id": "the_soraya",
       "verdict": "green",
-      "unreachable": true,
+      "unreachable": false,
       "page_missing": false,
-      "events": 0,
-      "exhibitions": 1,
-      "dates_on_page": null,
+      "events": 9,
+      "exhibitions": 0,
+      "dates_on_page": 14,
       "zero_streak": 0,
       "uncovered": false,
       "no_dated_listings": null,
@@ -1525,13 +1507,27 @@
       "known_gaps": []
     },
     {
-      "venue_id": "torrance_art_museum",
+      "venue_id": "the_wallis",
       "verdict": "green",
       "unreachable": false,
       "page_missing": false,
+      "events": 30,
+      "exhibitions": 0,
+      "dates_on_page": 35,
+      "zero_streak": 0,
+      "uncovered": false,
+      "no_dated_listings": null,
+      "reasons": [],
+      "known_gaps": []
+    },
+    {
+      "venue_id": "tierra_del_sol",
+      "verdict": "green",
+      "unreachable": true,
+      "page_missing": false,
       "events": 0,
-      "exhibitions": 10,
-      "dates_on_page": 3,
+      "exhibitions": 1,
+      "dates_on_page": null,
       "zero_streak": 0,
       "uncovered": false,
       "no_dated_listings": null,
@@ -1642,6 +1638,8 @@
   "published": true,
   "fleet_checks": {
     "blocking": [],
-    "warnings": []
+    "warnings": [
+      "1 venue(s) went quiet: lucas_museum"
+    ]
   }
 }
