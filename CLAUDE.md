@@ -338,6 +338,17 @@ step failed silently every day until 2026-12-13 ("Resource not accessible by
 integration"), so the owner never heard about anything. The send step is NOT
 continue-on-error, so a failure to alert now fails the run visibly.
 
+### Claude's automatic fixer starts with every alert
+The scheduled task "Art in LA: auto-fix GitHub errors" (claude.ai/code/routines)
+runs daily at 9:13 PM Pacific AND through its API trigger the moment something
+emails the owner: a new "Scraper health alert" (daily-scrape.yml), a "Data has
+gone stale" alert (freshness.yml), or a failed run on main
+(`fixer-on-failure.yml`). All three call `.github/scripts/start-claude-fixer.sh`,
+which needs the repository secret `CLAUDE_FIXER_TOKEN` (the task's API token).
+The alert itself ends with one line saying whether the fixer started, with the
+link to its run, or why not. Never make this call silent again: before
+2026-12-19 alerts started no fixer at all, and nothing said so.
+
 ## Reading tiers and self-healing (Round 11 — do not regress)
 Strategy chain per URL: wp_tribe → squarespace → ical → jsonld → eventbrite →
 feed → custom → **generic** → **llm**. Exhibitions pass (`exhibitions_url`,

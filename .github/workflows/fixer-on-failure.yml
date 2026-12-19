@@ -1,0 +1,59 @@
+name: Start Claude's fixer when a run fails
+
+# GitHub emails the owner when one of these workflows fails on main. This
+# starts Claude's automatic fixer (the scheduled task "Art in LA: auto-fix
+# GitHub errors" at claude.ai/code/routines) at the same time, with the link
+# to the failed run. New alerts from runs that worked ("Scraper health alert",
+# "Data has gone stale") start the fixer from daily-scrape.yml and
+# freshness.yml.
+#
+# Needs the repository secret CLAUDE_FIXER_TOKEN (the task's API token). A
+# missing or rejected token fails this job with a plain message.
+# Run this workflow by hand to test the connection: it starts one full fixer
+# check.
+
+on:
+  workflow_run:
+    workflows:
+      - "Daily scrape"
+      - "Freshness heartbeat"
+      - "Tests"
+      - "Build and deploy to GitHub Pages"
+      - "Health checks"
+      - "Repair a broken scraper (tier 2 self-healing)"
+    types: [completed]
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+jobs:
+  start-fixer:
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      (github.event.workflow_run.conclusion == 'failure' &&
+       github.event.workflow_run.head_branch == 'main')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: .github/scripts
+
+      - name: Start the Claude fixer
+        env:
+          FIXER_TOKEN: ${{ secrets.CLAUDE_FIXER_TOKEN }}
+          EVENT: ${{ github.event_name }}
+          FAILED_NAME: ${{ github.event.workflow_run.name }}
+          FAILED_URL: ${{ github.event.workflow_run.html_url }}
+          THIS_RUN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          if [ "$EVENT" = "workflow_dispatch" ]; then
+            echo "Test call, started by hand from $THIS_RUN. It is not an error report: do the usual check." > /tmp/report.md
+          else
+            echo "The \"$FAILED_NAME\" run failed on main: $FAILED_URL" > /tmp/report.md
+          fi
+          if status=$(.github/scripts/start-claude-fixer.sh /tmp/report.md); then ok=1; else ok=0; fi
+          echo "$status"
+          echo "### $status" >> "$GITHUB_STEP_SUMMARY"
+          [ "$ok" = 1 ]

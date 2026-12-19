@@ -198,8 +198,19 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           ACTION: ${{ steps.decide.outputs.action }}
+          # Claude's automatic fixer starts with every new alert, and the alert
+          # says whether it started. If this job failed, fixer-on-failure.yml
+          # starts the fixer instead, so it does not start twice.
+          FIXER_TOKEN: ${{ secrets.CLAUDE_FIXER_TOKEN }}
+          JOB_OK: ${{ job.status == 'success' }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
           existing=$(gh issue list --state open --search "Scraper health alert in:title" --json number --jq '.[0].number')
+          if [ "$ACTION" = "notify" ] && [ "$JOB_OK" = "true" ]; then
+            { echo "Scraper health alert from the Daily scrape run $RUN_URL :"; echo; cat /tmp/alert_body.md; } > /tmp/fixer_report.md
+            fixer_status=$(.github/scripts/start-claude-fixer.sh /tmp/fixer_report.md) || true
+            printf '\n%s\n' "$fixer_status" >> /tmp/alert_body.md
+          fi
           if [ "$ACTION" = "notify" ]; then
             if [ -n "$existing" ]; then
               gh issue comment "$existing" --body-file /tmp/alert_body.md

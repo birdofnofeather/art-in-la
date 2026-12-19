@@ -109,7 +109,13 @@ jobs:
         if: steps.check.outputs.stale == 'true'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # Claude's automatic fixer starts with the alert, and the alert says
+          # whether it started.
+          FIXER_TOKEN: ${{ secrets.CLAUDE_FIXER_TOKEN }}
         run: |
+          { echo "Data has gone stale (Freshness heartbeat):"; echo; cat /tmp/freshness.md; } > /tmp/fixer_report.md
+          fixer_status=$(.github/scripts/start-claude-fixer.sh /tmp/fixer_report.md) || true
+          printf '\n%s\n' "$fixer_status" >> /tmp/freshness.md
           existing=$(gh issue list --state open --search "Data has gone stale in:title" \
             --json number --jq '.[0].number' 2>/dev/null || echo "")
           if [ -n "$existing" ]; then
