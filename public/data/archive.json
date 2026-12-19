@@ -214,30 +214,6 @@
     "audience": []
   },
   {
-    "id": "colburn-2024-12-18-suzuki-holiday-celebration-72c87404fe",
-    "venue_id": "colburn",
-    "title": "Suzuki Holiday Celebration",
-    "description": "Join the Community School’s Suzuki violin and cello students, who will perform a festive program of holiday favorites and other selections. This performance will be livestreamed.",
-    "event_type": "performance",
-    "start": "2024-12-18T18:00:00-08:00",
-    "end": "2024-12-18T19:00:00-08:00",
-    "all_day": false,
-    "url": "https://colburnschool.edu/calendar/events/suzuki-holiday-celebration-4/",
-    "image": null,
-    "artists": [],
-    "location_override": "Zipper Hall, 200 S Grand Ave, Los Angeles, CA, 90012, United States",
-    "source": "colburnschool.edu",
-    "scraped_at": "2026-12-13T22:44:25+00:00",
-    "event_types": [
-      "performance",
-      "fair"
-    ],
-    "is_free": null,
-    "price_text": null,
-    "audience": [],
-    "_default_type": "performance"
-  },
-  {
     "id": "colburn-2025-01-09-candlelight-events-presents-rings-and-dr-aa0b30403f",
     "venue_id": "colburn",
     "title": "Candlelight Events Presents: Rings and Dragons - CANCELED",
@@ -57075,5 +57051,193 @@
     "price_text": null,
     "audience": [],
     "_default_type": "performance"
+  },
+  {
+    "id": "academy_museum-2026-12-18-in-focus-choreographing-marilyn-monroe-ff7847ea0a",
+    "venue_id": "academy_museum",
+    "title": "In Focus: Choreographing Marilyn Monroe",
+    "description": "",
+    "event_type": "screening",
+    "start": "2026-12-18T12:00:00-08:00",
+    "end": "2026-12-18T15:15:00-08:00",
+    "all_day": false,
+    "url": "https://www.academymuseum.org/en/programs/detail/in-focus-choreographing-marilyn-monroe-01a1a3a4-1a8c-2267-f9c8-182a60dd5f3a",
+    "image": "https://images.ctfassets.net/m3qyzuwrf176/6XbqJaUmqIdQfLAjz2Bhe3/17c739f46b5d75e466ba091f06a6b1c3/Choreographing_book_signing.jpg",
+    "artists": [],
+    "location_override": null,
+    "source": "academymuseum.org",
+    "scraped_at": "2026-12-18T13:42:22+00:00",
+    "event_types": [
+      "screening"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "screening"
+  },
+  {
+    "id": "lacma-2026-12-18-sketch-the-view-in-the-david-geffen-gall-7c05d061fb",
+    "venue_id": "lacma",
+    "title": "Sketch the View in the David Geffen Galleries",
+    "description": "Drop in for a relaxed drawing session exploring the architecture and landscapes of LACMA’s new David Geffen Galleries, where you’ll capture the building, light, and...",
+    "event_type": "workshop",
+    "start": "2026-12-18T15:00:00-08:00",
+    "end": null,
+    "all_day": false,
+    "url": "https://www.lacma.org/event/sketch-view-david-geffen-galleries/2026-12-18",
+    "image": "https://www-images.lacma.org/s3fs-public/styles/card_16_9/public/2026-09/SF3832_29%20%281%29.jpg.webp?VersionId=7FIl9nd_xsJH3L0fIJ4Cr58k3sMqwtLl&itok=yI5J0awq",
+    "artists": [],
+    "location_override": "David Geffen Galleries",
+    "source": "lacma.org",
+    "scraped_at": "2026-12-18T13:42:03+00:00",
+    "event_types": [
+      "workshop"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other"
+  },
+  {
+    "id": "academy_museum-2026-12-19-dropin-workshop-for-teens-acting-e20e31ebdb",
+    "venue_id": "academy_museum",
+    "title": "Drop-in Workshop for Teens: Acting",
+    "description": "",
+    "event_type": "workshop",
+    "start": "2026-12-18T16:30:00-08:00",
+    "end": "2026-12-18T18:30:00-08:00",
+    "all_day": false,
+    "url": "https://www.academymuseum.org/en/programs/detail/drop-in-workshop-for-teens-acting-01a1c2c9-94ff-691a-9714-e091824bc445",
+    "image": "https://images.ctfassets.net/m3qyzuwrf176/2U2fKgYyG0v9VgHJwKJbkA/a490ad1ca414ede41ebbe9df87aa3b08/260418MB_074_crop_.jpg",
+    "artists": [],
+    "location_override": null,
+    "source": "academymuseum.org",
+    "scraped_at": "2026-12-18T13:42:22+00:00",
+    "event_types": [
+      "workshop"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [
+      "teen"
+    ],
+    "_default_type": "screening"
+  },
+  {
+    "id": "grand_annex-2026-12-18-saigon-oi-cafe-038-grand-vision-present-82e44bc721",
+    "venue_id": "grand_annex",
+    "title": "Saigon Oi Cafe & Grand Vision present Mahjong Night",
+    "description": "Grand Vision is proud to announce a special collaboration with our neighbor Saigon Oi Cafe: Mahjong Night at the Grand Annex! Learn, play and eat! 6 PM Mahjong Lesson Taught by Janet Li 7 PM Open Play (Mahjong sets provided) Your Ticket Includes: Dinner from Saigon Oi Cafe (appetizer, entree and drink) Mahjong lesson from Janet Li Open play with provided Mahjong tiles The evening also includes music and a no-host bar. Mahjong Style: Hong Kong. No points, no wagering or betting or gambling at our event.",
+    "event_type": "performance",
+    "start": "2026-12-18T17:00:00-08:00",
+    "end": "2026-12-18T21:00:00-08:00",
+    "all_day": false,
+    "url": "https://grandvision.org/event/saigon-oi-cafe-grand-vision-present-mahjong-night-2/",
+    "image": "https://grandvision.org/wp-content/uploads/2026/09/26-Fall-Website-Images-13.png",
+    "artists": [],
+    "location_override": null,
+    "source": "grandvision.org",
+    "scraped_at": "2026-12-18T13:43:57+00:00",
+    "event_types": [
+      "performance"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "performance"
+  },
+  {
+    "id": "lacma-2026-12-18-how-paul-r-williams-made-los-angeles-191c54e4a0",
+    "venue_id": "lacma",
+    "title": "How Paul R. Williams Made Los Angeles",
+    "description": "Hear from artist Janna Ireland and LACMA curator Staci Steinberger, who will explore Paul R. Williams’s profound impact on Los Angeles at a talk presented...",
+    "event_type": "lecture",
+    "start": "2026-12-18T19:00:00-08:00",
+    "end": null,
+    "all_day": false,
+    "url": "https://www.lacma.org/event/how-paul-r-williams-made-los-angeles/2026-12-18",
+    "image": "https://www-images.lacma.org/s3fs-public/styles/card_16_9/public/2026-12/Ireland-SeaView%2C%20Rancho%20Palos%20Verdes%2C%20Number%2001.jpg.webp?VersionId=0NZFPiYS5iJpIKnvC_Vs5BfpWCHrPV3N&itok=eoob2yD3",
+    "artists": [],
+    "location_override": "East West Bank Commons (Outdoors)",
+    "source": "lacma.org",
+    "scraped_at": "2026-12-18T13:42:03+00:00",
+    "event_types": [
+      "lecture"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other"
+  },
+  {
+    "id": "the_soraya-2026-12-18-nochebuena-a-christmas-spectacular-with-b8a6295c37",
+    "venue_id": "the_soraya",
+    "title": "Nochebuena: A Christmas Spectacular with Special Guest Aida Cuevas Featuring Ballet Folklórico de Los Ángeles and Mariachi Pueblo Viejo",
+    "description": "",
+    "event_type": "performance",
+    "start": "2026-12-18T19:00:00-08:00",
+    "end": null,
+    "all_day": false,
+    "url": "https://thesoraya.org/en/whats-on-search/",
+    "image": null,
+    "artists": [],
+    "location_override": null,
+    "source": "thesoraya.org",
+    "scraped_at": "2026-12-18T13:43:47+00:00",
+    "event_types": [
+      "performance"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "performance"
+  },
+  {
+    "id": "academy_museum-2026-12-19-the-devils-in-4k-fc3b80e887",
+    "venue_id": "academy_museum",
+    "title": "The Devils in 4K",
+    "description": "",
+    "event_type": "screening",
+    "start": "2026-12-18T19:30:00-08:00",
+    "end": "2026-12-18T22:30:00-08:00",
+    "all_day": false,
+    "url": "https://www.academymuseum.org/en/programs/detail/the-devils-01a19e3b-33ff-e726-7ce6-394e7c146b51",
+    "image": "https://images.ctfassets.net/m3qyzuwrf176/aaPVJ63hMcDJmPD7Jm5NQ/e9c0fd11944b6fd3a8b85577f457d58c/SELECT_Dec18_DEVILS_PresentPast2.jpg",
+    "artists": [],
+    "location_override": null,
+    "source": "academymuseum.org",
+    "scraped_at": "2026-12-18T13:42:22+00:00",
+    "event_types": [
+      "screening"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "screening"
+  },
+  {
+    "id": "cerritos_center-2026-12-18-dave-koz-christmas-tour-2026-eb6b08c72d",
+    "venue_id": "cerritos_center",
+    "title": "Dave Koz Christmas Tour 2026",
+    "description": "",
+    "event_type": "performance",
+    "start": "2026-12-18T20:00:00-08:00",
+    "end": null,
+    "all_day": false,
+    "url": "https://www.ticketmaster.com/explore/dave-koz-christmas-tour-2026",
+    "image": "https://www.cerritoscenter.com/media/i2ofo1al/davekoz1080.png?width=400&height=400&v=1dd7791c1a82b50&format=webp",
+    "artists": [],
+    "location_override": null,
+    "source": "cerritoscenter.com",
+    "scraped_at": "2026-12-18T13:43:17+00:00",
+    "event_types": [
+      "performance",
+      "tour"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "performance",
+    "_asserted_type": "performance"
   }
 ]
