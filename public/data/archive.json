@@ -10621,6 +10621,31 @@
     "_default_type": "performance"
   },
   {
+    "id": "amoca-2026-04-18-clay-play-d5fe588ea6",
+    "venue_id": "amoca",
+    "title": "Clay Play",
+    "description": "check-in (paid event) on Humanitix ( procedure is here ) https://www.amoca.org/events/clay_play/ Third Saturdays, 2026 • times vary • In Person • $5 Looking to fill your Saturday with fun, exciting activities that are all about clay? Come to AMOCA the third Saturday of every month for Clay Play, where we will offer educational clay activities, admission to our current exhibitions, and undeniable fun for families and caregivers. AMOCA’s family activities are for all ages and everyone is welcome! Both adults and children who register for Clay Play will be given supplies to participate in the art project. Registration includes admission to the museum the day of the event. AMOCA is open from 11 AM -4 PM on Saturdays Both adults and children registered for the Art Activity will be given supplie",
+    "event_type": "exhibition",
+    "start": "2026-04-18T14:30:00-07:00",
+    "end": "2026-12-19T14:00:00-08:00",
+    "all_day": false,
+    "url": "https://www.amoca.org/calendar/",
+    "image": null,
+    "artists": [],
+    "location_override": null,
+    "source": "amoca.org",
+    "scraped_at": "2026-11-12T15:52:00+00:00",
+    "event_types": [
+      "exhibition"
+    ],
+    "is_free": null,
+    "price_text": "$5",
+    "audience": [
+      "family"
+    ],
+    "_default_type": "other"
+  },
+  {
     "id": "colburn-2026-04-19-lyrical-legends-beethoven-and-rachmanino-d5b2599861",
     "venue_id": "colburn",
     "title": "Lyrical Legends: Beethoven and Rachmaninoff",
@@ -45375,6 +45400,29 @@
     "_asserted_type": "fair"
   },
   {
+    "id": "velaslavasay-2026-11-13-florence-in-ruin-an-excavation-c42ecee481",
+    "venue_id": "velaslavasay",
+    "title": "Florence In Ruin: An Excavation",
+    "description": "An installation that organizes and displays a psychic fixation on the Alameda Corridor and the Port of Long Beach as a terminal for corruption, paranoia, petroleum industries, and the transmission of art history.",
+    "event_type": "exhibition",
+    "start": "2026-11-13T11:00:00-08:00",
+    "end": "2026-12-19",
+    "all_day": false,
+    "url": "https://www.panoramaonview.org/events/florence-ruin-excavation",
+    "image": "https://panoramaonview.org/sites/default/files/FIR-ExcavationTitle-HyperSoCal-500.jpg",
+    "artists": [],
+    "location_override": null,
+    "source": "panoramaonview.org+llm",
+    "scraped_at": "2026-12-18T13:43:14+00:00",
+    "event_types": [
+      "exhibition"
+    ],
+    "is_free": null,
+    "price_text": "$7 suggested donation",
+    "audience": [],
+    "_default_type": "other"
+  },
+  {
     "id": "lacma-2026-11-13-member-previewspaul-r-williams-architect-158e6901ec",
     "venue_id": "lacma",
     "title": "Member Previews—Paul R. Williams: Architect for Living",
@@ -56889,6 +56937,31 @@
     "_default_type": "performance"
   },
   {
+    "id": "the_wallis-2026-12-17-contratiempo-azcar-6f26d3a0a6",
+    "venue_id": "the_wallis",
+    "title": "CONTRA-TIEMPO: ¡azúcar!",
+    "description": "",
+    "event_type": "performance",
+    "start": "2026-12-17",
+    "end": "2026-12-19",
+    "all_day": true,
+    "url": "https://thewallis.org/show-details/contra-tiempo-azucar",
+    "image": "https://thewallis.org/storage/listing_image/thewallis/2098a673bfd7287a1fe035865fa08e31e343d13b.webp",
+    "artists": [],
+    "location_override": null,
+    "source": "thewallis.org",
+    "scraped_at": "2026-12-18T13:43:07+00:00",
+    "event_types": [
+      "performance"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "performance",
+    "_run": true,
+    "recurrence_note": "Runs Dec 17 – Dec 19"
+  },
+  {
     "id": "carpenter_center-2026-12-17-no-fees-for-the-holidays-on-all-remainin-063be69198",
     "venue_id": "carpenter_center",
     "title": "No Fees for the Holidays on All Remaining 2027 Season Shows!",
@@ -57076,6 +57149,29 @@
     "_default_type": "screening"
   },
   {
+    "id": "academy_museum-2026-12-18-the-mummy-90d34309dd",
+    "venue_id": "academy_museum",
+    "title": "The Mummy",
+    "description": "",
+    "event_type": "screening",
+    "start": "2026-12-18T14:30:00-08:00",
+    "end": "2026-12-19",
+    "all_day": false,
+    "url": "https://www.academymuseum.org/en/programs/detail/the-mummy-01a19dc5-ea34-df10-4176-d8cf40b623a0",
+    "image": "https://images.ctfassets.net/m3qyzuwrf176/4KZSV1dGoeIm2QE3UfntcO/3f21c440a13324f72ef3bea702a5edd4/SELECT_3_Dec18_MUMMY_EarlyHorror6.jpg",
+    "artists": [],
+    "location_override": null,
+    "source": "academymuseum.org",
+    "scraped_at": "2026-12-18T13:42:22+00:00",
+    "event_types": [
+      "screening"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "screening"
+  },
+  {
     "id": "lacma-2026-12-18-sketch-the-view-in-the-david-geffen-gall-7c05d061fb",
     "venue_id": "lacma",
     "title": "Sketch the View in the David Geffen Galleries",
@@ -57239,5 +57335,617 @@
     "audience": [],
     "_default_type": "performance",
     "_asserted_type": "performance"
+  },
+  {
+    "id": "huntington-2026-12-19-flower-arranging-holiday-centerpieces-d455110310",
+    "venue_id": "huntington",
+    "title": "Flower Arranging: Holiday Centerpieces",
+    "description": "",
+    "event_type": "other",
+    "start": "2026-12-19",
+    "end": null,
+    "all_day": true,
+    "url": "https://www.huntington.org/event/flower-arranging-holiday-centerpieces",
+    "image": "https://www.huntington.org/_next/image?url=https%3A%2F%2Fcms.huntington.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fevent_tombstone%2Fpublic%2Frail%2FHU13ZXRZ.jpg%3Fh%3D854a7be2%26itok%3DsXVQWfQ3&w=3840&q=75",
+    "artists": [],
+    "location_override": null,
+    "source": "huntington.org",
+    "scraped_at": "2026-12-18T13:42:11+00:00",
+    "event_types": [
+      "other"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other"
+  },
+  {
+    "id": "lacp-2026-12-19-member-mimosa-hour-f922472f83",
+    "venue_id": "lacp",
+    "title": "Member Mimosa Hour",
+    "description": "",
+    "event_type": "other",
+    "start": "2026-12-19",
+    "end": null,
+    "all_day": true,
+    "url": "https://lacphoto.org/events/member-mimosa-hour-dec-19-2026/",
+    "image": null,
+    "artists": [],
+    "location_override": null,
+    "source": "lacphoto.org",
+    "scraped_at": "2026-12-18T13:43:10+00:00",
+    "event_types": [
+      "other"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other"
+  },
+  {
+    "id": "beyond_baroque-2026-12-19-table-reading-9cf5d063a1",
+    "venue_id": "beyond_baroque",
+    "title": "Table Reading",
+    "description": "Join us for a session of careful, attentive live reading and interpretation of “What is Authority” by Hannah Arendt and The School of Public Life by the late Fred Dewey.",
+    "event_type": "lecture",
+    "start": "2026-12-19",
+    "end": null,
+    "all_day": true,
+    "url": "https://www.beyondbaroque.org/calendar/tablereadingwhatisautority",
+    "image": "https://images.squarespace-cdn.com/content/v1/6962a4f3a17cc84c40eccde8/1796515406505-RPYW0GI1TC7BZ9Y6CL4W/TableReaddec19+%281%29.jpg",
+    "artists": [],
+    "location_override": null,
+    "source": "beyondbaroque.org+llm",
+    "scraped_at": "2026-12-18T13:42:45+00:00",
+    "event_types": [
+      "lecture"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other"
+  },
+  {
+    "id": "broad_stage-2026-12-19-the-hot-sardines-holiday-stomp-78f36b3494",
+    "venue_id": "broad_stage",
+    "title": "The Hot Sardines: Holiday Stomp",
+    "description": "",
+    "event_type": "performance",
+    "start": "2026-12-19",
+    "end": null,
+    "all_day": true,
+    "url": "https://broadstage.org/tickets-shows",
+    "image": null,
+    "artists": [],
+    "location_override": null,
+    "source": "broadstage.org",
+    "scraped_at": "2026-12-18T13:43:48+00:00",
+    "event_types": [
+      "performance"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "performance"
+  },
+  {
+    "id": "highways-2026-12-19-vow-the-la-sisters-of-perpetual-indulgen-71e4d637fc",
+    "venue_id": "highways",
+    "title": "VOW: The L.A. Sisters of Perpetual Indulgence’s Profession Ritual & Holy Fundraiser for Highways",
+    "description": "",
+    "event_type": "performance",
+    "start": "2026-12-19",
+    "end": null,
+    "all_day": true,
+    "url": "https://www.highwaysperformance.org/events/vow-the-l-a-sisters-of-perpetual-indulgences-profession-ritual-holy-fundraiser-for-highways",
+    "image": null,
+    "artists": [],
+    "location_override": null,
+    "source": "highwaysperformance.org",
+    "scraped_at": "2026-12-17T14:03:56+00:00",
+    "event_types": [
+      "performance"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "performance"
+  },
+  {
+    "id": "east_west_players-2026-12-19-win-frontrow-tickets-during-happys-holid-1230ed305f",
+    "venue_id": "east_west_players",
+    "title": "Win Front-Row Tickets During Happy’s Holidays!",
+    "description": "",
+    "event_type": "performance",
+    "start": "2026-12-19",
+    "end": null,
+    "all_day": true,
+    "url": "https://www.eastwestplayers.org/blog/win-front-row-tickets-during-happys-holidays",
+    "image": null,
+    "artists": [],
+    "location_override": null,
+    "source": "eastwestplayers.org",
+    "scraped_at": "2026-12-20T13:08:18+00:00",
+    "event_types": [
+      "performance"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "performance"
+  },
+  {
+    "id": "autry-2026-12-19-family-fun-day-frosty-the-snowman-0fb1238bc7",
+    "venue_id": "autry",
+    "title": "Family Fun Day: \"Frosty the Snowman\"",
+    "description": "Member Events, Holidays, Family Activities",
+    "event_type": "other",
+    "start": "2026-12-19T10:00:00-08:00",
+    "end": "2026-12-19T14:00:00-08:00",
+    "all_day": false,
+    "url": "https://theautry.org/events/member-events/family-fun-day-frosty-snowman",
+    "image": "https://theautry.org/sites/default/files/styles/golden_tiny/public/2026-12/Frosty%20the%20Snowman%20V1_0.png?h=7e41c63a&itok=CszqSauQ",
+    "artists": [],
+    "location_override": null,
+    "source": "theautry.org",
+    "scraped_at": "2026-12-19T13:00:32+00:00",
+    "event_types": [
+      "other"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [
+      "family"
+    ],
+    "_default_type": "other"
+  },
+  {
+    "id": "lacma-2026-12-19-saturday-morning-cartoons-the-jetsons-8a356cd579",
+    "venue_id": "lacma",
+    "title": "Saturday Morning Cartoons: The Jetsons",
+    "description": "Your favorite Saturday morning pastime is now for both kids and adults! Take a ride withThe Jetsons(1962–63) at a screening of this animated...",
+    "event_type": "screening",
+    "start": "2026-12-19T10:00:00-08:00",
+    "end": null,
+    "all_day": false,
+    "url": "https://www.lacma.org/event/saturday-morning-cartoons-jetsons/2026-12-19",
+    "image": "https://www-images.lacma.org/s3fs-public/styles/card_16_9/public/2026-09/image.png.webp?VersionId=ykpZw8XgtwRNBK_9jDLMCfs3tPeRo3kG&itok=CshK1WWR",
+    "artists": [],
+    "location_override": "LACMA",
+    "source": "lacma.org",
+    "scraped_at": "2026-12-19T13:00:04+00:00",
+    "event_types": [
+      "screening"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [
+      "family"
+    ],
+    "_default_type": "other"
+  },
+  {
+    "id": "wende-2026-12-19-canceled-tales-in-two-tongues-bilingual-84dd380a60",
+    "venue_id": "wende",
+    "title": "CANCELED: Tales in Two Tongues: Bilingual Russian-English Storytime",
+    "description": "Join us at the Wende Museum for a special bilingual children’s storytime, featuring captivating Russian tales from the Wende’s collection of Soviet Books. Hosted by Archives & Digitization Associate Anya, stories will be presented in both English and Russian, offering a fun and engaging experience for young listeners of all backgrounds. Perfect for children aged 4-8 and their families, this event celebrates culture and language through the joy of storytelling!",
+    "event_type": "other",
+    "start": "2026-12-19T10:30:00-08:00",
+    "end": "2026-12-19T11:00:00-08:00",
+    "all_day": false,
+    "url": "https://wendemuseum.org/event/storytime-3-2/",
+    "image": "https://wendemuseum.org/wp-content/uploads/2025/12/krylov-covers_16x9.jpg",
+    "artists": [],
+    "location_override": null,
+    "source": "wendemuseum.org",
+    "scraped_at": "2026-12-19T13:00:15+00:00",
+    "event_types": [
+      "other"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [
+      "family"
+    ],
+    "_default_type": "other"
+  },
+  {
+    "id": "side_street-2026-12-19-christmas-in-dena-280cb661ad",
+    "venue_id": "side_street",
+    "title": "Christmas in DENA",
+    "description": "",
+    "event_type": "workshop",
+    "start": "2026-12-19T10:30:00-08:00",
+    "end": null,
+    "all_day": false,
+    "url": "https://www.sidestreet.org/event-calendar/2026/12/19/w46lgmsvb5fmwroijod7q3wwi4isf1",
+    "image": null,
+    "artists": [],
+    "location_override": null,
+    "source": "sidestreet.org",
+    "scraped_at": "2026-12-19T13:02:07+00:00",
+    "event_types": [
+      "workshop"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "workshop"
+  },
+  {
+    "id": "ica_la-2026-12-19-community-care-lab-winter-solstice-5a0bc5c166",
+    "venue_id": "ica_la",
+    "title": "Community Care Lab: Winter Solstice",
+    "description": "",
+    "event_type": "other",
+    "start": "2026-12-19T11:00:00-08:00",
+    "end": null,
+    "all_day": false,
+    "url": "https://www.theicala.org/en/events/4234-community-care-lab-winter-solstice",
+    "image": null,
+    "artists": [],
+    "location_override": null,
+    "source": "theicala.org",
+    "scraped_at": "2026-12-19T13:00:12+00:00",
+    "event_types": [
+      "other"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other"
+  },
+  {
+    "id": "academy_museum-2026-12-19-the-boxtrolls-7f50599ade",
+    "venue_id": "academy_museum",
+    "title": "The Boxtrolls",
+    "description": "",
+    "event_type": "screening",
+    "start": "2026-12-19T11:00:00-08:00",
+    "end": "2026-12-19T12:15:00-08:00",
+    "all_day": false,
+    "url": "https://www.academymuseum.org/en/programs/detail/the-boxtrolls-01a19d8e-05ab-23b8-e876-62382621a861",
+    "image": "https://images.ctfassets.net/m3qyzuwrf176/5MmwBVck7Rtf7VLdg5FiAf/09ea9a76b40f827cee600142bcf2c224/Dec19_BOXTROLLS_FamilyMatinees3MHL.jpg",
+    "artists": [],
+    "location_override": null,
+    "source": "academymuseum.org",
+    "scraped_at": "2026-12-19T13:00:30+00:00",
+    "event_types": [
+      "screening"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "screening"
+  },
+  {
+    "id": "la_phil-2026-12-19-holiday-singalong-1cf07f4b5d",
+    "venue_id": "la_phil",
+    "title": "Holiday Sing-Along",
+    "description": "",
+    "event_type": "performance",
+    "start": "2026-12-19T11:30:00-08:00",
+    "end": null,
+    "all_day": false,
+    "url": "https://www.laphil.com/events/instances/eyd6hv8a/2026-12-19/holiday-sing-along-2026",
+    "image": "https://images.baskercdn.com/laphil/media/v/1773748765913/2025_12_13_WDCH2526_HolidaySing-Along_Audience-78.jpg?w=250&h=250&f=cover&fx=50&fy=50",
+    "artists": [],
+    "location_override": null,
+    "source": "laphil.com",
+    "scraped_at": "2026-12-19T13:01:58+00:00",
+    "event_types": [
+      "performance"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "performance"
+  },
+  {
+    "id": "lacma-2026-12-19-chess-at-lacma-35403fc998",
+    "venue_id": "lacma",
+    "title": "Chess at LACMA",
+    "description": "Take inspiration from Max Ernst’schess setcurrently on view in the David Geffen Galleries at our monthly open-play chess sessions where you can play...",
+    "event_type": "workshop",
+    "start": "2026-12-19T12:00:00-08:00",
+    "end": null,
+    "all_day": false,
+    "url": "https://www.lacma.org/event/chess-lacma/2026-12-19",
+    "image": "https://www-images.lacma.org/s3fs-public/styles/card_16_9/public/2026-09/051726_letsplaychess_055WEB%20%281%29.jpg.webp?VersionId=x6u8ec2757dogWPGdF7VzdmyKbs2p26d&itok=t5hOk0ua",
+    "artists": [],
+    "location_override": "W.M. Keck Plaza |Outdoors",
+    "source": "lacma.org",
+    "scraped_at": "2026-12-19T13:00:04+00:00",
+    "event_types": [
+      "workshop"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other",
+    "_asserted_type": "workshop"
+  },
+  {
+    "id": "amoca-2026-12-19-cyano-print-ceramic-ornaments-406453ea19",
+    "venue_id": "amoca",
+    "title": "Cyano Print Ceramic Ornaments",
+    "description": "Cyano Print Holiday Ornaments Saturday, December 19, 2026 • 12:00–1:00 PM • In Person • $20 / $15 Join us in the holiday festivities as we teach you how to cyano print onto bisqued porcelain ceramics. Together, we’ll make personalized ceramic ornaments and experiment in exposing cyanotype in real time. You will be able to take your ornaments home that day. All materials and tools are provided. We recommend wearing clothes that can get a bit messy or bringing your own apron. This workshop is suitable for all ages and everyone is welcome! Children and youth under 16 must be accompanied by a paying adult Registration includes admission to the museum Saturday, December 19, so you might want to plan to arrive early or stay late to explore the museum galleries. AMOCA is open from 11 AM -4 PM on",
+    "event_type": "workshop",
+    "start": "2026-12-19T12:00:00-08:00",
+    "end": "2026-12-19T13:00:00-08:00",
+    "all_day": false,
+    "url": "https://www.amoca.org/calendar/",
+    "image": null,
+    "artists": [],
+    "location_override": null,
+    "source": "amoca.org",
+    "scraped_at": "2026-12-19T13:02:10+00:00",
+    "event_types": [
+      "workshop"
+    ],
+    "is_free": null,
+    "price_text": "$15–$20",
+    "audience": [
+      "family",
+      "teen"
+    ],
+    "_default_type": "other"
+  },
+  {
+    "id": "craft_in_america-2026-12-19-free-friends-family-dropin-day-december-4f0209d3b1",
+    "venue_id": "craft_in_america",
+    "title": "Free Friends & Family Drop-In Day! December 19",
+    "description": "Join us for an afternoon of hands-on clay creativity!",
+    "event_type": "workshop",
+    "start": "2026-12-19T13:00:00-08:00",
+    "end": null,
+    "all_day": false,
+    "url": "https://www.craftinamerica.org/event/free-friends-family-drop-in-day-12-19-26",
+    "image": "https://www.craftinamerica.org/wp-content/uploads/2026/08/2026-July4-640x360.jpg",
+    "artists": [],
+    "location_override": null,
+    "source": "craftinamerica.org+llm",
+    "scraped_at": "2026-12-19T13:03:05+00:00",
+    "event_types": [
+      "workshop"
+    ],
+    "is_free": true,
+    "price_text": "Free",
+    "audience": [
+      "family"
+    ],
+    "_default_type": "other"
+  },
+  {
+    "id": "norton_simon-2026-12-19-making-history-manets-execution-of-maxim-97092fcd37",
+    "venue_id": "norton_simon",
+    "title": "Making History: Manet’s Execution of Maximilian from the National Gallery, London",
+    "description": "",
+    "event_type": "tour",
+    "start": "2026-12-19T13:00:00-08:00",
+    "end": "2026-12-19T14:00:00-08:00",
+    "all_day": false,
+    "url": "https://www.nortonsimon.org/calendar/2026/fall-2026/Making-History-Manets-Execution-of-Maximilian-from-the-National-Gallery-London-12-19-2026-100PM#2026-12-19",
+    "image": "https://www.nortonsimon.org/assets/events-images/manet_ngl_600x600__ScaleWidthWzMwMF0.jpg",
+    "artists": [],
+    "location_override": null,
+    "source": "nortonsimon.org",
+    "scraped_at": "2026-12-18T13:42:34+00:00",
+    "event_types": [
+      "tour"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other",
+    "_asserted_type": "tour"
+  },
+  {
+    "id": "caam-2026-12-19-zine-workshop-sinners-sounds-that-summon-67253e24a3",
+    "venue_id": "caam",
+    "title": "Zine Workshop: Sinners: Sounds That Summon",
+    "description": "Create a zine with educators from Able ARTS Work.",
+    "event_type": "workshop",
+    "start": "2026-12-19T14:00:00-08:00",
+    "end": "2026-12-19T15:30:00-08:00",
+    "all_day": false,
+    "url": "https://www.eventbrite.com/e/zine-workshop-sinners-sounds-that-summon-tickets-2005296611145",
+    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198545428%2F214015320389%2F1%2Foriginal.20261123-171401?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=a9c0e5a40ba6fc5d8ce4aba691961911",
+    "artists": [],
+    "location_override": "California African American Museum",
+    "source": "eventbrite.com (CAAM)",
+    "scraped_at": "2026-12-19T13:01:23+00:00",
+    "event_types": [
+      "workshop"
+    ],
+    "is_free": true,
+    "price_text": "Free",
+    "audience": [],
+    "_default_type": "other"
+  },
+  {
+    "id": "avenue_50-2026-12-19-opening-reception-88-square-and-three-we-175c022d2a",
+    "venue_id": "avenue_50",
+    "title": "OPENING RECEPTION: “8×8 Square” and “Three Weeks in LA”",
+    "description": "",
+    "event_type": "opening",
+    "start": "2026-12-19T15:00:00-08:00",
+    "end": "2026-12-19T18:00:00-08:00",
+    "all_day": false,
+    "url": "https://avenue50studio.org/event/opening-reception-8x8-square-and-three-weeks-in-la/",
+    "image": null,
+    "artists": [],
+    "location_override": null,
+    "source": "avenue50studio.org",
+    "scraped_at": "2026-12-19T13:00:53+00:00",
+    "event_types": [
+      "opening"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other"
+  },
+  {
+    "id": "wende-2026-12-19-dogstar-codex-return-of-the-flower-knigh-3a808f4226",
+    "venue_id": "wende",
+    "title": "DogStar Codex: Return of the Flower Knight",
+    "description": "Korean-American artist Yozmit the DogStar premieres DogStar Codex: Return of the Flower Knight — an immersive, participatory performance-theater installation that moves audiences through the Wende Museum’s galleries, garden, and theater as one continuous ceremonial journey. Presented alongside Competing Cosmologies: Interpreting the Sky , the performance brings together corporeal mime, Korean traditional music, hip-hop, house, and wearable sculptures drawn from three decades of the artist’s work. Free & open to the public. Supported in part by the City of Culver City Performing Arts Grant Program. Fiscally sponsored by Angels Gate Cultural Center, a 501(c)(3) nonprofit organization.",
+    "event_type": "performance",
+    "start": "2026-12-19T16:00:00-08:00",
+    "end": "2026-12-19T19:00:00-08:00",
+    "all_day": false,
+    "url": "https://wendemuseum.org/event/dogstar-codex-return-of-the-flower-knight/",
+    "image": "https://wendemuseum.org/wp-content/uploads/2026/11/Dogstar-Codex-16x9-no-text.jpeg",
+    "artists": [],
+    "location_override": null,
+    "source": "wendemuseum.org",
+    "scraped_at": "2026-12-19T13:00:15+00:00",
+    "event_types": [
+      "performance"
+    ],
+    "is_free": true,
+    "price_text": "Free",
+    "audience": [],
+    "_default_type": "other"
+  },
+  {
+    "id": "lacma-2026-12-19-artist-walkthrough-with-roberto-gil-de-m-3122f9a575",
+    "venue_id": "lacma",
+    "title": "Artist Walkthrough with Roberto Gil de Montes",
+    "description": "To celebrate the opening ofRoberto Gil de Montes: Water Drops on Burning Rocks, the artist’s first major exhibition surveying five decades of production...",
+    "event_type": "opening",
+    "start": "2026-12-19T18:00:00-08:00",
+    "end": null,
+    "all_day": false,
+    "url": "https://www.lacma.org/event/artist-walkthrough-roberto-gil-de-montes/2026-12-19",
+    "image": "https://www-images.lacma.org/s3fs-public/styles/card_16_9/public/2026-12/EX9549_75.jpg.webp?VersionId=kf.7o780CVqye39G2eLrIKhDjzLTSjgI&itok=_euHAxUM",
+    "artists": [],
+    "location_override": "BCAM, Level 2",
+    "source": "lacma.org",
+    "scraped_at": "2026-12-19T13:00:04+00:00",
+    "event_types": [
+      "opening",
+      "tour"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other"
+  },
+  {
+    "id": "lacma-2026-12-19-film-screening-2001-a-space-odyssey-0acd3dd424",
+    "venue_id": "lacma",
+    "title": "Film Screening: 2001: A Space Odyssey",
+    "description": "Stanley Kubrick's science fiction masterpiece2001: A Space Odyssey(1968) not only redefined the genre, but also features some of the era’s most iconic set...",
+    "event_type": "screening",
+    "start": "2026-12-19T18:00:00-08:00",
+    "end": null,
+    "all_day": false,
+    "url": "https://www.lacma.org/event/film-screening-2001-space-odyssey/2026-12-19",
+    "image": "https://www-images.lacma.org/s3fs-public/styles/card_16_9/public/2026-09/2001%20A%20Space%20Odyssey.jpg.webp?VersionId=tYNyg9.K7rMSD1Twp_3TnKzu7vEFnzeG&itok=jxdR9WiP",
+    "artists": [],
+    "location_override": "LACMA",
+    "source": "lacma.org",
+    "scraped_at": "2026-12-19T13:00:04+00:00",
+    "event_types": [
+      "screening"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other"
+  },
+  {
+    "id": "craft_in_america-2026-12-19-concert-modular-sound-bath-dec-2026-fc20c9e097",
+    "venue_id": "craft_in_america",
+    "title": "CONCERT: Modular Sound Bath - Dec 2026",
+    "description": "Brandee and Christian of Modular Sound Bath are an established duo that performs regularly, including a recurring event at the Autry Museum of the American West.",
+    "event_type": "performance",
+    "start": "2026-12-19T19:00:00-08:00",
+    "end": null,
+    "all_day": false,
+    "url": "https://www.craftinamerica.org/event/concert-modular-sound-bath-12-2026",
+    "image": "https://www.craftinamerica.org/wp-content/uploads/2026/11/Modular-Holiday-compressed-640x359.jpg",
+    "artists": [],
+    "location_override": null,
+    "source": "craftinamerica.org+llm",
+    "scraped_at": "2026-12-19T13:03:05+00:00",
+    "event_types": [
+      "performance"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other"
+  },
+  {
+    "id": "academy_museum-2026-12-20-in-which-annie-gives-it-those-ones-in-4k-95c55369e7",
+    "venue_id": "academy_museum",
+    "title": "In Which Annie Gives It Those Ones in 4K",
+    "description": "",
+    "event_type": "screening",
+    "start": "2026-12-19T19:30:00-08:00",
+    "end": "2026-12-19T21:15:00-08:00",
+    "all_day": false,
+    "url": "https://www.academymuseum.org/en/programs/detail/in-which-annie-gives-it-those-ones-01a19e37-2a33-c044-8ecd-248373249c32",
+    "image": "https://images.ctfassets.net/m3qyzuwrf176/2S8SzvmBXpT7X4asoZ75RD/93270d9e782d14c793161ea470cc6ab7/SELECT_Dec19_IN_WHICH_ANNIE_PresentPast1.jpg",
+    "artists": [],
+    "location_override": null,
+    "source": "academymuseum.org",
+    "scraped_at": "2026-12-19T13:00:30+00:00",
+    "event_types": [
+      "screening"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "screening"
+  },
+  {
+    "id": "hammer-2026-12-19-tamango-tarzans-peril-858f1b422b",
+    "venue_id": "hammer",
+    "title": "Tamango / Tarzan's Peril",
+    "description": "Screening of two Dorothy Dandridge's films from the 1950s, including a French/Italian production set on a Dutch slave ship, and a classic Tarzan film.",
+    "event_type": "screening",
+    "start": "2026-12-19T19:30:04-08:00",
+    "end": null,
+    "all_day": false,
+    "url": "https://hammer.ucla.edu/programs-events/2026/tamango-tarzans-peril",
+    "image": "https://hammer.ucla.edu/sites/default/files/styles/program_series_teaser/public/2026-10/Tamango.jpg?h=96088222&itok=IglDxnH4",
+    "artists": [],
+    "location_override": null,
+    "source": "hammer.ucla.edu",
+    "scraped_at": "2026-12-19T13:00:04+00:00",
+    "event_types": [
+      "screening"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other"
+  },
+  {
+    "id": "coaxial-2026-12-19-crank-sturgeon-misery-ritual-ritual-chai-de6206dbd0",
+    "venue_id": "coaxial",
+    "title": "Crank Sturgeon, Misery Ritual, Ritual Chair Christian Lovers, Hexpressionist, Hate Eradicator",
+    "description": "",
+    "event_type": "other",
+    "start": "2026-12-19T20:00:00-08:00",
+    "end": null,
+    "all_day": false,
+    "url": "https://pools.events/event/AHBbCni4/crank-sturgeon-misery-ritual-ritual-chair-christian-lovers-hexpressionist-hate-eradicator/",
+    "image": "https://d1y725bggpogzt.cloudfront.net/eyJidWNrZXQiOiAid2l0aGZyaWVuZCIsICJrZXkiOiAib3JnYW5pemF0aW9ucy90bG5hanNubGJxaWNyeTJmL3VuY2xhaW1lZC9sdXNscWkud2VicCIsICJlZGl0cyI6IHsicmVzaXplIjogeyJ3aWR0aCI6IDkwMCwgIndpdGhvdXRFbmxhcmdlbWVudCI6IHRydWV9fX0=",
+    "artists": [],
+    "location_override": null,
+    "source": "pools.events+llm",
+    "scraped_at": "2026-12-19T13:02:45+00:00",
+    "event_types": [
+      "other"
+    ],
+    "is_free": null,
+    "price_text": "$17.18",
+    "audience": [],
+    "_default_type": "other"
   }
 ]
