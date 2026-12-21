@@ -150,28 +150,6 @@
     "audience": []
   },
   {
-    "id": "joan-2024-10-23-geo-wyex-nobody-wade-never-too-much-3acba956aa",
-    "venue_id": "joan",
-    "title": "Geo Wyex, Nobody Wade Never Too Much",
-    "description": "",
-    "event_type": "exhibition",
-    "start": "2024-10-23",
-    "end": "2024-12-21",
-    "all_day": true,
-    "url": "https://joanlosangeles.org/",
-    "image": null,
-    "artists": [],
-    "location_override": null,
-    "source": "joanlosangeles.org",
-    "scraped_at": "2026-06-11T04:54:47+00:00",
-    "_default_type": "other",
-    "_asserted_type": "exhibition",
-    "event_types": [
-      "exhibition"
-    ],
-    "audience": []
-  },
-  {
     "id": "getty_villa-2024-11-04-ancient-thrace-and-the-classical-world-t-e9ec103532",
     "venue_id": "getty_villa",
     "title": "Ancient Thrace and the Classical World: Treasures from Bulgaria, Romania, and Greece",
@@ -7276,6 +7254,30 @@
     "_default_type": "performance"
   },
   {
+    "id": "lacma-2025-12-21-john-gerrard-spirits-a65775df20",
+    "venue_id": "lacma",
+    "title": "john gerrard: SPIRITS",
+    "description": "A year-long artwork experienced on a mobile browser, built from scanned plastic sandals and shoes collected from beaches.",
+    "event_type": "exhibition",
+    "start": "2025-12-21",
+    "end": "2026-12-20",
+    "all_day": true,
+    "url": "https://www.lacma.org/art/exhibitions/current",
+    "image": "https://www-images.lacma.org/s3fs-public/styles/front_page_grid_4_3_aspect_ratio/public/2026-09/john_gerrard_spirit_75.jpg.webp?VersionId=PdUE9hci_v9NuhN3V9whq.MO_Uzb5RS8&h=15271fe1&itok=wGpYElcO",
+    "artists": [],
+    "location_override": null,
+    "source": "lacma.org+llm",
+    "scraped_at": "2026-12-19T13:00:20+00:00",
+    "event_types": [
+      "exhibition"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other",
+    "_asserted_type": "exhibition"
+  },
+  {
     "id": "colburn-2025-12-21-musical-theatre-winter-performance-cad60947c2",
     "venue_id": "colburn",
     "title": "Musical Theatre Winter Performance",
@@ -9453,6 +9455,27 @@
     "price_text": null,
     "audience": [],
     "_default_type": "performance"
+  },
+  {
+    "id": "the_broad-2026-03-15-sensory-morning-at-the-broad-da8854bbe7",
+    "venue_id": "the_broad",
+    "title": "Sensory Morning at The Broad",
+    "description": "Sensory Morning at The Broad is a free ticketed event that provides early access to the third-floor collections galleries, Robert Therrien: This is a Story , and Yayoi Kusama's immersive installation Infinity Mirrored Room—The Souls of Millions of Light Years Away (2013) to visitors who would benefit from a sensory-friendly experience. Reservations are required as space is limited.",
+    "event_type": "exhibition",
+    "start": "2026-03-15T09:00:00-07:00",
+    "end": "2026-12-20T10:00:00-08:00",
+    "all_day": false,
+    "url": "https://www.thebroad.org/events/sensory-morning-broad-14",
+    "image": null,
+    "artists": [],
+    "location_override": null,
+    "source": "thebroad.org",
+    "scraped_at": "2026-05-31T00:04:58+00:00",
+    "_default_type": "other",
+    "event_types": [
+      "exhibition"
+    ],
+    "audience": []
   },
   {
     "id": "colburn-2026-03-15-counterpointe-8793c7a1b0",
@@ -44637,6 +44660,31 @@
     "_default_type": "other"
   },
   {
+    "id": "center_theatre_group-2026-11-11-destiny-of-desire-5fb1d38194",
+    "venue_id": "center_theatre_group",
+    "title": "Destiny of Desire",
+    "description": "Karen Zacarías' hilarious hit takes you on an emotional rollercoaster with telenovela melodrama.",
+    "event_type": "performance",
+    "start": "2026-11-11",
+    "end": "2026-12-20",
+    "all_day": true,
+    "url": "https://ctgla.queue-it.net/shows-tickets/taper/202627/destiny-of-desire/",
+    "image": "https://ctgla.queue-it.net/media/ph0nopdf/c3-dest-thumbnail-1920x1080.jpg?v=1dd30c9acb53760",
+    "artists": [],
+    "location_override": null,
+    "source": "centertheatregroup.org+llm",
+    "scraped_at": "2026-12-19T13:03:19+00:00",
+    "event_types": [
+      "performance"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "performance",
+    "_run": true,
+    "recurrence_note": "Runs Nov 11 – Dec 20"
+  },
+  {
     "id": "huntington-2026-11-11-experience-the-art-of-q-gng-with-kathy-y-1e92ab9740",
     "venue_id": "huntington",
     "title": "Experience the Art of Qì Gōng with Kathy Yep",
@@ -44658,6 +44706,64 @@
     "price_text": null,
     "audience": [],
     "_default_type": "other"
+  },
+  {
+    "id": "geffen_playhouse-2026-11-11-purpose-7644e2a1cf",
+    "venue_id": "geffen_playhouse",
+    "title": "Purpose",
+    "description": "",
+    "event_type": "performance",
+    "start": "2026-11-11",
+    "end": "2026-12-20",
+    "all_day": true,
+    "url": "https://www.geffenplayhouse.org/tickets/",
+    "image": null,
+    "artists": [],
+    "location_override": null,
+    "source": "geffenplayhouse.org",
+    "scraped_at": "2026-11-12T02:58:14+00:00",
+    "event_types": [
+      "performance"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "performance",
+    "_run": true,
+    "run_count": 30,
+    "run_dates": [
+      "2026-11-11",
+      "2026-11-12",
+      "2026-11-13",
+      "2026-11-14",
+      "2026-11-15",
+      "2026-11-18",
+      "2026-11-19",
+      "2026-11-20",
+      "2026-11-21",
+      "2026-11-22",
+      "2026-11-27",
+      "2026-11-28",
+      "2026-11-29",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-05",
+      "2026-12-06",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-12",
+      "2026-12-13",
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-19",
+      "2026-12-20"
+    ],
+    "recurrence_note": "30 performances · Nov 11 – Dec 20"
   },
   {
     "id": "wende-2026-11-11-wellness-wednesday-returns-november-18-700da9935f",
@@ -57126,6 +57232,37 @@
     "_default_type": "performance"
   },
   {
+    "id": "la_phil-2026-12-18-celebrating-christmas-with-handel-vivald-b4c148ff18",
+    "venue_id": "la_phil",
+    "title": "Celebrating Christmas with Handel & Vivaldi",
+    "description": "",
+    "event_type": "performance",
+    "start": "2026-12-18",
+    "end": "2026-12-20",
+    "all_day": true,
+    "url": "https://www.laphil.com/events/instances/3mrm7yp9/2026-12-18/celebrating-christmas-with-handel-and-vivaldi",
+    "image": "https://images.baskercdn.com/laphil/media/v/1784000168802/EmmanuelleHaim-1-Hero-1200x1000.png?w=250&h=250&f=cover&fx=61.387693326396445&fy=50.574947499858105",
+    "artists": [],
+    "location_override": null,
+    "source": "laphil.com",
+    "scraped_at": "2026-12-18T13:43:06+00:00",
+    "event_types": [
+      "performance"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "performance",
+    "_run": true,
+    "run_count": 3,
+    "run_dates": [
+      "2026-12-18",
+      "2026-12-19",
+      "2026-12-20"
+    ],
+    "recurrence_note": "3 performances · Dec 18 – Dec 20"
+  },
+  {
     "id": "academy_museum-2026-12-18-in-focus-choreographing-marilyn-monroe-ff7847ea0a",
     "venue_id": "academy_museum",
     "title": "In Focus: Choreographing Marilyn Monroe",
@@ -57619,6 +57756,29 @@
     "_default_type": "screening"
   },
   {
+    "id": "moah-2026-12-19-free-community-photoshoot-02d9f02498",
+    "venue_id": "moah",
+    "title": "Free Community Photoshoot!",
+    "description": "Two days. Free portraits. One community! Celebrate the holidays with a free studio portrait by artist and photographer Johnny Pérez at MOAH",
+    "event_type": "other",
+    "start": "2026-12-19T11:10:00-08:00",
+    "end": "2026-12-20T16:00:00-08:00",
+    "all_day": false,
+    "url": "https://www.eventbrite.com/e/free-community-photoshoot-tickets-2004462006821",
+    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199517746%2F2821599864741%2F1%2Foriginal.20261209-233445?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.104&fp-y=0.524&s=9d581efd2f20718468f2eaeb9ff19dbb",
+    "artists": [],
+    "location_override": "Lancaster Museum of Art and History",
+    "source": "eventbrite.com/cc/moah",
+    "scraped_at": "2026-12-20T13:07:18+00:00",
+    "event_types": [
+      "other"
+    ],
+    "is_free": true,
+    "price_text": "Free",
+    "audience": [],
+    "_default_type": "other"
+  },
+  {
     "id": "la_phil-2026-12-19-holiday-singalong-1cf07f4b5d",
     "venue_id": "la_phil",
     "title": "Holiday Sing-Along",
@@ -57764,6 +57924,29 @@
     "_default_type": "other"
   },
   {
+    "id": "academy_museum-2026-12-19-la-drive-the-drift-in-4k-e2f00643ba",
+    "venue_id": "academy_museum",
+    "title": "La Dérive (The Drift) in 4K",
+    "description": "",
+    "event_type": "screening",
+    "start": "2026-12-19T14:30:00-08:00",
+    "end": "2026-12-20",
+    "all_day": false,
+    "url": "https://www.academymuseum.org/en/programs/detail/la-derive-the-drift-01a19e31-c2e6-e0bb-6c57-14284f3ee348",
+    "image": "https://images.ctfassets.net/m3qyzuwrf176/2TYVKL4w2vrle1WcIqsB64/ae437322db1ec32b42c82efb189fe291/SELECT_Dec19_LA_DERIVE_PresentPast3.jpg",
+    "artists": [],
+    "location_override": null,
+    "source": "academymuseum.org",
+    "scraped_at": "2026-12-19T13:00:30+00:00",
+    "event_types": [
+      "screening"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "screening"
+  },
+  {
     "id": "avenue_50-2026-12-19-opening-reception-88-square-and-three-we-175c022d2a",
     "venue_id": "avenue_50",
     "title": "OPENING RECEPTION: “8×8 Square” and “Three Weeks in LA”",
@@ -57880,6 +58063,30 @@
     "_default_type": "other"
   },
   {
+    "id": "fountain_theatre-2026-12-19-sizwe-bansi-is-dead-72306da162",
+    "venue_id": "fountain_theatre",
+    "title": "Sizwe Bansi is Dead",
+    "description": "Join us for an unforgettable celebration honoring Simon Levy's extraordinary artistic legacy with a special performance of Athol Fugard's Sizwe Bansi Is Dead, directed by Simon Levy and featuring Chris Butler and Chuma Hunter-Gault.",
+    "event_type": "performance",
+    "start": "2026-12-19T19:00:00-08:00",
+    "end": "2026-12-20",
+    "all_day": false,
+    "url": "https://www.fountaintheatre.com/events/sizwe-bansi-is-dead",
+    "image": "https://images.squarespace-cdn.com/content/v1/5e55afd0ec2b93239559c906/1796253419382-X57USXEN57UGBZU61FDZ/Benefit+Key+Art+%2B+Graphics+%286%29.png",
+    "artists": [],
+    "location_override": null,
+    "source": "fountaintheatre.com+llm",
+    "scraped_at": "2026-12-19T13:03:03+00:00",
+    "event_types": [
+      "performance",
+      "fair"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "performance"
+  },
+  {
     "id": "academy_museum-2026-12-20-in-which-annie-gives-it-those-ones-in-4k-95c55369e7",
     "venue_id": "academy_museum",
     "title": "In Which Annie Gives It Those Ones in 4K",
@@ -57945,6 +58152,267 @@
     ],
     "is_free": null,
     "price_text": "$17.18",
+    "audience": [],
+    "_default_type": "other"
+  },
+  {
+    "id": "lacma-2026-12-20-ej-hill-a-subsequent-offering-9b0462bef3",
+    "venue_id": "lacma",
+    "title": "EJ Hill: A Subsequent Offering",
+    "description": "Continuing a series devoted to working with contemporary Los Angeles artists in the Keck Gallery, LACMA presents EJ Hill's A Subsequent Offering.",
+    "event_type": "exhibition",
+    "start": "2026-12-20",
+    "end": null,
+    "all_day": true,
+    "url": "https://www.lacma.org/art/exhibitions/current",
+    "image": "https://www-images.lacma.org/s3fs-public/styles/front_page_grid_4_3_aspect_ratio/public/2026-12/20221030174137_EJ-Hill_Brake-Run-Helix-2.png.webp?VersionId=eoH7qh_WiQLJXFm32cf1_bujPMkSBYlP&h=3b0a0533&itok=vl300i11",
+    "artists": [],
+    "location_override": null,
+    "source": "lacma.org+llm",
+    "scraped_at": "2026-12-21T16:43:45+00:00",
+    "event_types": [
+      "exhibition"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other",
+    "_asserted_type": "exhibition"
+  },
+  {
+    "id": "the_wallis-2026-12-20-los-angeles-chamber-orchestra-bach-the-c-70498a3bf6",
+    "venue_id": "the_wallis",
+    "title": "Los Angeles Chamber Orchestra: Bach: The Christmas Oratorio",
+    "description": "",
+    "event_type": "performance",
+    "start": "2026-12-20",
+    "end": null,
+    "all_day": true,
+    "url": "https://thewallis.org/show-details/los-angeles-chamber-orchestra-bach-the-christmas-oratorio",
+    "image": "https://thewallis.org/storage/listing_image/thewallis/7172387f79f0038fd5e4a8914ffe51527599e058.webp",
+    "artists": [],
+    "location_override": null,
+    "source": "thewallis.org",
+    "scraped_at": "2026-12-19T13:02:04+00:00",
+    "event_types": [
+      "performance"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "performance"
+  },
+  {
+    "id": "museum_of_tolerance-2026-12-20-reva-stark-25da47304f",
+    "venue_id": "museum_of_tolerance",
+    "title": "Reva Stark",
+    "description": "",
+    "event_type": "other",
+    "start": "2026-12-20",
+    "end": "2026-12-20",
+    "all_day": true,
+    "url": "https://museumoftolerance.com/event/wtt-speaker-reva-stark-12.20.26",
+    "image": null,
+    "artists": [],
+    "location_override": null,
+    "source": "museumoftolerance.com",
+    "scraped_at": "2026-12-19T13:01:00+00:00",
+    "event_types": [
+      "other"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other"
+  },
+  {
+    "id": "lacma-2026-12-20-introduction-to-tsutsumi-the-art-of-wrap-502dc5fbe3",
+    "venue_id": "lacma",
+    "title": "Introduction to Tsutsumi: The Art of Wrapping",
+    "description": "Inspired by the exhibitionTextile Alchemy: The Art of Reiko Sudō & NUNO, discover the history and motifs of Japanese gift wrapping—from the structured...",
+    "event_type": "other",
+    "start": "2026-12-20T11:00:00-08:00",
+    "end": null,
+    "all_day": false,
+    "url": "https://www.lacma.org/event/introduction-tsutsumi-art-wrapping/2026-12-20",
+    "image": "https://www-images.lacma.org/s3fs-public/styles/card_16_9/public/2026-09/TR20255_12_NUNO_RGB.jpg.webp?VersionId=R3pw94d3GWpdIvTjtraHWfU1hd1Euur4&itok=k34TWEl8",
+    "artists": [],
+    "location_override": "BCAM, Level 1",
+    "source": "lacma.org",
+    "scraped_at": "2026-12-20T13:06:24+00:00",
+    "event_types": [
+      "other"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other"
+  },
+  {
+    "id": "norton_simon-2026-12-20-manet-tradition-influence-innovation-3c62395b15",
+    "venue_id": "norton_simon",
+    "title": "Manet: Tradition, Influence, Innovation",
+    "description": "",
+    "event_type": "tour",
+    "start": "2026-12-20T13:00:00-08:00",
+    "end": "2026-12-20T14:00:00-08:00",
+    "all_day": false,
+    "url": "https://www.nortonsimon.org/calendar/2026/fall-2026/Manet-Tradition-Influence-Innovation-12-20-2026-100PM#2026-12-20",
+    "image": "https://www.nortonsimon.org/assets/events-images/1296725948/Manet-Ragpicker-600x600__ScaleWidthWzMwMF0.jpg",
+    "artists": [],
+    "location_override": null,
+    "source": "nortonsimon.org",
+    "scraped_at": "2026-12-20T13:06:57+00:00",
+    "event_types": [
+      "tour"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other",
+    "_asserted_type": "tour"
+  },
+  {
+    "id": "lacma-2026-12-20-the-legacy-of-the-brockman-gallery-bb7b52f28d",
+    "venue_id": "lacma",
+    "title": "The Legacy of the Brockman Gallery",
+    "description": "Hear from artists Dale Davis, Ian White, and Tami Outterbridge, legacy steward and daughter of artist John Outterbridge, and independent curator jill moniz, moderated by...",
+    "event_type": "lecture",
+    "start": "2026-12-20T13:00:00-08:00",
+    "end": null,
+    "all_day": false,
+    "url": "https://www.lacma.org/event/legacy-brockman-gallery/2026-12-20",
+    "image": "https://www-images.lacma.org/s3fs-public/styles/card_16_9/public/2026-09/EX9509_Brockman_Driskell.jpg.webp?VersionId=_5UxzzZitCYjD5_qrrLLUwEspn_5.gDD&itok=bj8oFFLG",
+    "artists": [],
+    "location_override": "East West Bank Commons (Outdoors)",
+    "source": "lacma.org",
+    "scraped_at": "2026-12-20T13:06:24+00:00",
+    "event_types": [
+      "lecture"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other",
+    "_asserted_type": "lecture"
+  },
+  {
+    "id": "wende-2026-12-20-family-day-gifts-of-the-dark-weaving-the-42f9f642fc",
+    "venue_id": "wende",
+    "title": "Family Day: Gifts of the Dark: Weaving the Cosmos",
+    "description": "Bring the whole family to stitch a small piece of the night sky together with Folk Lounge. Inspired by Slavic traditions of a world woven into being, families draw a modern textile chart in a traditional Slavic palette, then stitch it with weaving-inspired embroidery. Young children and first-time stitchers get simple ways to start, and experienced hands can go further. Hedgehog in the Fog , Yuri Norstein’s animated short, plays on a loop in the room while you work. Visit Competing Cosmologies: Interpreting the Sky in the gallery before or after you stitch. As the holidays pull everyone outward, take an afternoon to turn inward and rest in winter’s dark before the light returns. The workshop takes place in the Tobey Cotsen Learning Space on the second floor of the Wende Museum’s Community",
+    "event_type": "workshop",
+    "start": "2026-12-20T13:30:00-08:00",
+    "end": "2026-12-20T16:00:00-08:00",
+    "all_day": false,
+    "url": "https://wendemuseum.org/event/family-day-gifts-of-the-dark-weaving-the-cosmos/",
+    "image": "https://wendemuseum.org/wp-content/uploads/2026/12/Family_Day_Weaving_the_Cosmos_16x9.jpg",
+    "artists": [],
+    "location_override": null,
+    "source": "wendemuseum.org",
+    "scraped_at": "2026-12-20T13:06:31+00:00",
+    "event_types": [
+      "workshop",
+      "fair"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [
+      "family"
+    ],
+    "_default_type": "other"
+  },
+  {
+    "id": "caam-2026-12-20-caam-creates-jamea-richmondedwards-anoth-95e3645ae3",
+    "venue_id": "caam",
+    "title": "CAAM Creates: Jamea Richmond-Edwards: Another World and Yet the Same",
+    "description": "Like the artist, participants will create portals into other worlds through mixed media assemblage.",
+    "event_type": "workshop",
+    "start": "2026-12-20T14:00:00-08:00",
+    "end": "2026-12-20T15:30:00-08:00",
+    "all_day": false,
+    "url": "https://www.eventbrite.com/e/caam-creates-jamea-richmond-edwards-another-world-and-yet-the-same-tickets-2005296828796",
+    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198545900%2F214015320389%2F1%2Foriginal.20261123-172022?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=0254e8743f54eb1a327ecfd73434a26d",
+    "artists": [],
+    "location_override": "California African American Museum",
+    "source": "eventbrite.com (CAAM)",
+    "scraped_at": "2026-12-20T13:07:17+00:00",
+    "event_types": [
+      "workshop"
+    ],
+    "is_free": true,
+    "price_text": "Free",
+    "audience": [],
+    "_default_type": "other",
+    "_asserted_type": "workshop"
+  },
+  {
+    "id": "lacma-2026-12-20-film-screening-for-whose-entertainment-b55d1f8e5c",
+    "venue_id": "lacma",
+    "title": "Film Screening: For Whose Entertainment",
+    "description": "Hear from KAOS Network founder and artist Ben Caldwell and REDCAT curator Jheanelle Brown at this screening of Caldwell’s documentaryFor Whose Entertainment(1979), which...",
+    "event_type": "screening",
+    "start": "2026-12-20T16:00:00-08:00",
+    "end": null,
+    "all_day": false,
+    "url": "https://www.lacma.org/event/film-screening-whose-entertainment/2026-12-20",
+    "image": "https://www-images.lacma.org/s3fs-public/styles/card_16_9/public/2026-09/ben%20caldwell%20for%20whose%20entertainment.png.webp?VersionId=zWt6jX4aCOmrsU7Cm1Oa6gavKZz.2lQD&itok=SX_mViuG",
+    "artists": [],
+    "location_override": "LACMA",
+    "source": "lacma.org",
+    "scraped_at": "2026-12-20T13:06:24+00:00",
+    "event_types": [
+      "screening"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other"
+  },
+  {
+    "id": "academy_museum-2026-12-21-roadshow-version-of-the-sign-of-the-cros-6081629ba4",
+    "venue_id": "academy_museum",
+    "title": "Roadshow Version of The Sign of the Cross in 4K",
+    "description": "",
+    "event_type": "screening",
+    "start": "2026-12-20T19:00:00-08:00",
+    "end": "2026-12-20T21:15:00-08:00",
+    "all_day": false,
+    "url": "https://www.academymuseum.org/en/programs/detail/roadshow-version-of-the-sign-of-the-cross-01a19e37-d85f-477a-5eef-d8d92d860f85",
+    "image": "https://images.ctfassets.net/m3qyzuwrf176/7auFRGrfFN3AJeNary2Yeq/babfc4257319d39d6dff0440ad090cf5/SELECT_Dec20_SIGN_OF_THE_CROSS_PresentPast1MHL.jpg",
+    "artists": [],
+    "location_override": null,
+    "source": "academymuseum.org",
+    "scraped_at": "2026-12-20T13:06:42+00:00",
+    "event_types": [
+      "screening"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "screening"
+  },
+  {
+    "id": "hammer-2026-12-20-carmen-jones-1a0fca1f9c",
+    "venue_id": "hammer",
+    "title": "Carmen Jones",
+    "description": "Screening of director Otto Preminger's \"all Black\" version of Georges Bizet's opera and Oscar Hammerstein’s musical, starring Dorothy Dandridge and Harry Belafonte.",
+    "event_type": "screening",
+    "start": "2026-12-20T19:00:23-08:00",
+    "end": null,
+    "all_day": false,
+    "url": "https://hammer.ucla.edu/programs-events/2026/carmen-jones",
+    "image": "https://hammer.ucla.edu/sites/default/files/styles/program_series_teaser/public/2026-10/Carmen-Jones.jpg?h=37a8e0ce&itok=GuG6jVnM",
+    "artists": [],
+    "location_override": null,
+    "source": "hammer.ucla.edu",
+    "scraped_at": "2026-12-20T13:06:23+00:00",
+    "event_types": [
+      "screening",
+      "performance"
+    ],
+    "is_free": null,
+    "price_text": null,
     "audience": [],
     "_default_type": "other"
   }
