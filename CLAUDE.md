@@ -61,6 +61,17 @@ times the venue's own site shows — do not replace it with bare `new Date(s)`:
   a bare `YYYY-MM-DD` (all-day). **Never fabricate a `00:00` / "12:00 AM" time.**
 - There is no other timezone conversion anywhere.
 
+### Pages that print no year
+Never assume the current year: in December that turns "Jan 22" into an event
+eleven months ago, which is then archived. REDCAT showed nothing in Dec 2026
+while its site listed 18 shows for spring 2027. For UPCOMING calendars use
+`dateparse.infer_years` (REDCAT, CalArts). `run_all.drop_misdated` removes the
+stored wrong-year copies once the corrected record arrives. REDCAT's calendar
+is paged; its scraper follows the "next" link. CalArts' page also lists
+REDCAT's shows: they belong to REDCAT only, on the LLM path too.
+Geffen Playhouse's calendar grid shows one month; later productions come from
+the season list above it, as dated runs.
+
 ### Recurring tours filtered
 `scrapers/utils/recurring.py` drops standing recurring programmes, including
 architecture / garden / gallery tours (e.g. Getty "Art, Architecture, and Garden

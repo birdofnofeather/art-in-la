@@ -70,6 +70,35 @@ def prune_raw(records: list[dict], now=None) -> list[dict]:
     return out
 
 
+def drop_misdated(old: list[dict], fresh: list[dict]) -> list[dict]:
+    """Remove stored records that a corrected scrape shows had the wrong year.
+
+    Past records are normally kept forever. But when a page prints no year and a
+    reader guessed the wrong one, an upcoming event is stored as something that
+    happened a year ago (REDCAT and CalArts, Dec 2026: "Jan 22" read as January
+    2026). Such a record is recognisable: it was harvested long after its own
+    date, and the venue now lists the same page on the same day a year later.
+    A genuine annual event is safe — it was harvested before it took place.
+    """
+    def key(ev, years=0):
+        day = str(ev.get("start") or "")[:10]
+        if len(day) < 10 or not ev.get("url"):
+            return None
+        return ev.get("venue_id"), ev["url"], f"{int(day[:4]) + years}{day[4:]}"
+
+    current = {key(ev) for ev in fresh} - {None}
+    out = []
+    for ev in old:
+        k = key(ev, years=1)
+        if k and k in current:
+            start = datetime.fromisoformat(str(ev["start"])[:10])
+            seen = str(ev.get("scraped_at") or "")[:10]
+            if seen and (datetime.fromisoformat(seen) - start).days > 45:
+                continue
+        out.append(ev)
+    return out
+
+
 def scrape(only: set[str] | None) -> tuple[list[dict], list[tuple[str, list]], list[str]]:
     """Run the scrapers. Returns (all_events, per_venue_results, venue_ids_run)."""
     venue_rows = {v["id"]: v for v in storage.load_venues()}
@@ -197,6 +226,7 @@ def main(argv=None) -> int:
             end = _end_of(ev)
             if end is not None and end < now:
                 carryover.append(ev)          # already happened: this is history
+        carryover = drop_misdated(carryover, all_new)
         raw = prune_raw(dedupe(carryover + all_new))
         print(f"\nRaw harvest: {len(raw)} records "
               f"({len(all_new)} fresh, {len(carryover)} carried over).")

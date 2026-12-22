@@ -7,7 +7,7 @@ from ..base import BaseScraper, Event
 from ..utils.http import get
 from ..utils.event_id import event_id
 from ..utils.event_type import infer as infer_type
-from ..utils.dateparse import to_la_iso, now_utc_iso
+from ..utils.dateparse import infer_years, to_la_iso, now_utc_iso
 
 BASE = "https://calarts.edu"
 
@@ -32,27 +32,32 @@ def _parse_calarts_date(txt: str):
     m = _DATE_RE.search(txt)
     if not m:
         return None, None
-    # Infer year = current year (events are upcoming)
     from datetime import datetime
-    year = datetime.now().year
     start_dow_mon = m.group(1)  # e.g. "Sat, Apr 4"
     start_time = m.group(2)     # e.g. "12:00 PM"
     end_dow_mon = m.group(3)    # e.g. "Sun, Jul 5" or None
     end_time = m.group(4)       # e.g. "6:00 PM" or None
 
-    def parse(dow_mon, time_str):
-        # "Sat, Apr 4" -> "Apr 4"
+    def month_day(dow_mon):
+        # "Sat, Apr 4" -> (4, 4); 2000 is a leap year, so Feb 29 parses
         mon_day = re.sub(r"^\w+,\s*", "", dow_mon).strip()
-        full = f"{mon_day}, {year} {time_str}"
-        try:
-            dt = datetime.strptime(full, "%b %d, %Y %I:%M %p")
-            return dt.strftime("%B %d, %Y %I:%M %p")
-        except ValueError:
-            return None
+        dt = datetime.strptime(f"{mon_day} 2000", "%b %d %Y")
+        return dt.month, dt.day
 
-    s = parse(start_dow_mon, start_time) if start_dow_mon else None
-    e = parse(end_dow_mon, end_time) if end_dow_mon and end_time else None
-    return s, e
+    def stamp(day, time_str):
+        t = datetime.strptime(time_str, "%I:%M %p").time()
+        return datetime.combine(day, t).strftime("%B %d, %Y %I:%M %p")
+
+    # The page prints no year; its events are upcoming.
+    try:
+        first, last = infer_years(
+            month_day(start_dow_mon), month_day(end_dow_mon) if end_dow_mon else None)
+        if not first:
+            return None, None
+        return (stamp(first, start_time),
+                stamp(last, end_time) if last and end_time else None)
+    except ValueError:
+        return None, None
 
 
 class Scraper(BaseScraper):
@@ -70,6 +75,13 @@ class Scraper(BaseScraper):
         if not resp or not resp.ok:
             return
         yield from self.custom_parse(resp.text, resp.url)
+
+    def _strategy_llm(self) -> Iterable[Event]:
+        # The same exclusions apply when the LLM reads the page: REDCAT's shows
+        # belong to REDCAT, not to both venues.
+        for ev in super()._strategy_llm():
+            if not any(d in (ev.url or "") for d in _SKIP_DOMAINS):
+                yield ev
 
     def custom_parse(self, html: str, base_url: str) -> Iterable[Event]:
         soup = BeautifulSoup(html, "lxml")

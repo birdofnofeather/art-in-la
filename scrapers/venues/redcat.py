@@ -17,6 +17,7 @@ from __future__ import annotations
 import re
 from typing import Iterable
 from datetime import date, datetime, timedelta
+from urllib.parse import urljoin
 
 from bs4 import BeautifulSoup
 from dateutil import parser as dparser
@@ -25,11 +26,12 @@ from ..base import BaseScraper, Event
 from ..utils.http import get
 from ..utils.event_id import event_id
 from ..utils.event_type import infer as infer_type
-from ..utils.dateparse import to_la_iso, now_utc_iso
+from ..utils.dateparse import infer_years, to_la_iso, now_utc_iso
 
 BASE = "https://www.redcat.org"
 _YEAR_RE = re.compile(r"\b(20\d\d)\b")
-_CUR_YEAR = datetime.now().year
+# The calendar is paged, about nine cards a page.
+_MAX_PAGES = 6
 
 # Event types that have a clock time worth fetching from the detail page.
 _TIMED_TYPES = {"performance", "screening", "talk", "workshop"}
@@ -40,6 +42,7 @@ _MAX_EXPAND_DAYS = 8
 # Maps REDCAT event type labels → our internal types
 _TYPE_MAP = {
     "exhibition": "exhibition",
+    "art": "exhibition",
     "screening": "screening",
     "film": "screening",
     "theater": "performance",
@@ -131,13 +134,22 @@ def _multidate_days(m: re.Match) -> tuple[list[date], int]:
     """From a _MULTI_DATE_RE match, return (list of dates, year)."""
     month = m.group(1)
     days = [int(m.group(2))] + [int(d) for d in re.findall(r"\d+", m.group(3))]
-    year = int(m.group(4)) if m.group(4) else _CUR_YEAR
+    try:
+        month_num = dparser.parse(f"{month} 1 2000").month
+    except Exception:
+        return [], 0
+    if m.group(4):
+        year = int(m.group(4))
+    else:
+        first, _ = infer_years((month_num, days[0]))
+        if not first:
+            return [], 0
+        year = first.year
     out = []
     for day in days:
         try:
-            out.append(dparser.parse(f"{month} {day} {year}",
-                                     default=datetime(year, 1, 1)).date())
-        except Exception:
+            out.append(date(year, month_num, day))
+        except ValueError:
             continue
     return out, year
 
@@ -147,9 +159,16 @@ def _parse_range(s: str):
     s = s.strip().replace("–", "-").replace("—", "-")
     parts = re.split(r"\s+-\s+", s, maxsplit=1)
     year_m = _YEAR_RE.search(s)
-    year = int(year_m.group(1)) if year_m else _CUR_YEAR
-    default = datetime(year, 1, 1)
     try:
+        if not year_m:
+            # No year printed: this is an upcoming calendar, so work it out.
+            # (2000 is only a leap-year stand-in to read month and day.)
+            md = [(d.month, d.day) for d in
+                  (dparser.parse(p, default=datetime(2000, 1, 1)) for p in parts)]
+            start_d, end_d = infer_years(md[0], md[1] if len(md) > 1 else None)
+            return start_d, end_d, start_d.year if start_d else 0
+        year = int(year_m.group(1))
+        default = datetime(year, 1, 1)
         if len(parts) == 1:
             return dparser.parse(parts[0], default=default).date(), None, year
         start_s, end_s = parts[0].strip(), parts[1].strip()
@@ -159,7 +178,7 @@ def _parse_range(s: str):
         end_dt = dparser.parse(end_s, default=default).date()
         return start_dt, end_dt, year
     except Exception:
-        return None, None, year
+        return None, None, 0
 
 
 def _iso_timed(d: date, hm: tuple[int, int]) -> str:
@@ -170,6 +189,18 @@ class Scraper(BaseScraper):
     venue_id = "redcat"
     events_url = f"{BASE}/events"
     source_label = "redcat.org"
+
+    def _strategy_custom(self) -> Iterable[Event]:
+        """Read every page of the calendar, following its "next" link."""
+        url, visited = self.events_url, set()
+        while url and url not in visited and len(visited) < _MAX_PAGES:
+            visited.add(url)
+            resp = get(url)
+            if not resp or not resp.ok:
+                return
+            yield from self.custom_parse(resp.text, resp.url)
+            nxt = BeautifulSoup(resp.text, "lxml").select_one('a.pager__link[rel~="next"]')
+            url = urljoin(resp.url, nxt["href"]) if nxt and nxt.get("href") else None
 
     def _detail_times(self, url: str) -> tuple[dict[int, tuple[int, int]], tuple[int, int] | None]:
         """Fetch a detail page; return (weekday→time map, single fallback time)."""
@@ -202,6 +233,12 @@ class Scraper(BaseScraper):
             date_str = parts[0]
             raw_type = parts[1].lower() if len(parts) > 1 else ""
             event_type = _TYPE_MAP.get(raw_type, infer_type(raw_type, ""))
+            if raw_type == "multiple":
+                # Mixed programmes: an installation runs for weeks ("Water and
+                # Stone", Apr 24 - Jun 27); a festival or show for days.
+                first, last, _ = _parse_range(date_str)
+                weeks = bool(first and last and (last - first).days > 30)
+                event_type = "exhibition" if weeks else "performance"
 
             # Title is the last substantive part (after deduplicated type labels)
             text_parts, seen = [], set()
@@ -209,7 +246,7 @@ class Scraper(BaseScraper):
                 if p.lower() not in seen:
                     seen.add(p.lower())
                     text_parts.append(p)
-            if text_parts and text_parts[0].lower() in _TYPE_MAP:
+            if len(text_parts) > 1 and text_parts[0].lower() in (*_TYPE_MAP, "multiple"):
                 text_parts = text_parts[1:]
             title = " — ".join(text_parts) if text_parts else ""
             if not title:

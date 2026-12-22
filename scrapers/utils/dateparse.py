@@ -58,5 +58,34 @@ def to_la_iso(value, all_day: bool = False) -> Optional[str]:
     return dt.replace(microsecond=0).isoformat()
 
 
+def la_today() -> date:
+    return datetime.now(LA).date()
+
+
+def infer_years(start_md: tuple[int, int], end_md: Optional[tuple[int, int]] = None,
+                today: Optional[date] = None, grace_days: int = 60,
+                ) -> tuple[Optional[date], Optional[date]]:
+    """Give a year to a listing that prints none ("Jan 22", "Sep 19 - Jan 10").
+
+    For UPCOMING calendars only. Takes the earliest year in which the listing
+    has not been over for more than `grace_days`: in December, "Jan 22" is next
+    month, not eleven months ago; in January, "Dec 12" is last month. Assuming
+    the current year hid REDCAT's whole spring 2027 season in Dec 2026.
+    Returns (start, end); end is None when no end was given.
+    """
+    today = today or la_today()
+    for y in (today.year - 1, today.year, today.year + 1):
+        try:
+            start = date(y, *start_md)
+            end = None
+            if end_md:
+                end = date(y + (end_md < start_md), *end_md)
+        except ValueError:          # Feb 29 outside a leap year
+            continue
+        if ((end or start) - today).days >= -grace_days:
+            return start, end
+    return None, None
+
+
 def now_utc_iso() -> str:
     return datetime.now(tz=timezone.utc).isoformat(timespec="seconds")
