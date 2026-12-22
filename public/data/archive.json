@@ -3120,7 +3120,7 @@
     "artists": [],
     "location_override": null,
     "source": "amoca.org",
-    "scraped_at": "2026-12-22T05:44:45+00:00",
+    "scraped_at": "2026-12-22T14:58:41+00:00",
     "event_types": [
       "workshop"
     ],
@@ -3526,7 +3526,7 @@
     "artists": [],
     "location_override": null,
     "source": "amoca.org",
-    "scraped_at": "2026-12-22T05:44:45+00:00",
+    "scraped_at": "2026-12-22T14:58:41+00:00",
     "event_types": [
       "workshop"
     ],
@@ -3927,7 +3927,7 @@
     "artists": [],
     "location_override": null,
     "source": "amoca.org",
-    "scraped_at": "2026-12-22T05:44:45+00:00",
+    "scraped_at": "2026-12-22T14:58:41+00:00",
     "event_types": [
       "other"
     ],
@@ -4453,7 +4453,7 @@
     "artists": [],
     "location_override": null,
     "source": "amoca.org",
-    "scraped_at": "2026-12-22T05:44:45+00:00",
+    "scraped_at": "2026-12-22T14:58:41+00:00",
     "event_types": [
       "lecture"
     ],
@@ -4936,7 +4936,7 @@
     "artists": [],
     "location_override": null,
     "source": "amoca.org",
-    "scraped_at": "2026-12-22T05:44:45+00:00",
+    "scraped_at": "2026-12-22T14:58:41+00:00",
     "event_types": [
       "workshop"
     ],
@@ -6403,7 +6403,7 @@
     "artists": [],
     "location_override": null,
     "source": "amoca.org",
-    "scraped_at": "2026-12-22T05:44:45+00:00",
+    "scraped_at": "2026-12-22T14:58:41+00:00",
     "event_types": [
       "other"
     ],
@@ -13518,6 +13518,29 @@
     "audience": [
       "family"
     ],
+    "_default_type": "other"
+  },
+  {
+    "id": "amoca-2026-06-13-stop-drop-pose-clay-in-motion-1d217d8a59",
+    "venue_id": "amoca",
+    "title": "Stop, Drop, + Pose: Clay in Motion",
+    "description": "Stop, Drop, + Pose: Clay in Motion traces the evolution of clay as a time-based medium. Clay in Motion will be on view in the Igal & Diane Silber Vault Gallery at AMOCA from June 13–December 20, 2026. Learn more about the exhibition: https://www.amoca.org/in-the-vault/clay-in-motion/ AMOCA is open for visitors Fridays, Saturdays, and Sundays from 11am-4pm. Plan your visit.",
+    "event_type": "exhibition",
+    "start": "2026-06-13",
+    "end": "2026-12-21",
+    "all_day": true,
+    "url": "https://www.amoca.org/calendar/",
+    "image": null,
+    "artists": [],
+    "location_override": null,
+    "source": "amoca.org",
+    "scraped_at": "2026-12-20T13:07:44+00:00",
+    "event_types": [
+      "exhibition"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
     "_default_type": "other"
   },
   {
@@ -57928,6 +57951,29 @@
     "_asserted_type": "workshop"
   },
   {
+    "id": "academy_museum-2026-12-20-the-exorcist-in-35mm-ca59eca449",
+    "venue_id": "academy_museum",
+    "title": "The Exorcist in 35mm",
+    "description": "",
+    "event_type": "screening",
+    "start": "2026-12-20T14:00:00-08:00",
+    "end": "2026-12-21",
+    "all_day": false,
+    "url": "https://www.academymuseum.org/en/programs/detail/the-exorcist-01a19e01-90a6-4562-fb34-b79f8dbda80b",
+    "image": "https://images.ctfassets.net/m3qyzuwrf176/bRGMHFJ623KZLKK82DtvP/8a66508eaa4da118de910cbed5e5e7ae/SELECT_Dec20_EXORCIST_OscarSundays1MHL.jpg",
+    "artists": [],
+    "location_override": null,
+    "source": "academymuseum.org",
+    "scraped_at": "2026-12-20T13:06:42+00:00",
+    "event_types": [
+      "screening"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "screening"
+  },
+  {
     "id": "lacma-2026-12-20-film-screening-for-whose-entertainment-b55d1f8e5c",
     "venue_id": "lacma",
     "title": "Film Screening: For Whose Entertainment",
@@ -57996,6 +58042,29 @@
     "price_text": null,
     "audience": [],
     "_default_type": "other"
+  },
+  {
+    "id": "academy_museum-2026-12-21-pelechian-project-44a8504a52",
+    "venue_id": "academy_museum",
+    "title": "Pelechian Project",
+    "description": "",
+    "event_type": "screening",
+    "start": "2026-12-21",
+    "end": null,
+    "all_day": true,
+    "url": "https://www.academymuseum.org/en/programs/detail/pelechian-project-01a19e38-77ab-5fc2-ce4f-6bc28b32b666",
+    "image": "https://images.ctfassets.net/m3qyzuwrf176/1zcgPulrgWP0pn2YaO5wnd/ba39fdf34ddabeee06425fee70cee859/SELECT_Dec21_Pelechian_Project_Present_Past.jpg",
+    "artists": [],
+    "location_override": null,
+    "source": "academymuseum.org",
+    "scraped_at": "2026-12-22T05:23:06+00:00",
+    "event_types": [
+      "screening"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "screening"
   },
   {
     "id": "molaa-2026-12-21-red-cross-blood-drive-3792a2b3ff",
