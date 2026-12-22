@@ -139,6 +139,12 @@ def test_llm_render_fallback_and_reads(monkeypatch):
     monkeypatch.delenv("ART_IN_LA_DRY_RUN", raising=False)
     monkeypatch.setattr(llm, "_save", lambda *a, **k: None)
     monkeypatch.setattr(llm, "_load", lambda *a, **k: {})
+
+    class FixedDate(date):          # the show below ends Dec 20, 2026
+        @classmethod
+        def today(cls):
+            return TODAY
+    monkeypatch.setattr(llm, "date", FixedDate)
     rendered = "<main>" + "<p>Season programs and tickets. " * 60 + \
                "</p><h3>Fiddler on the Roof</h3><p>November 12 – December 20</p></main>"
     monkeypatch.setattr(llm, "_render", lambda url: rendered)
