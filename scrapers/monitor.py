@@ -116,7 +116,12 @@ def count_future_dates_on_page(url: str) -> int | None:
     if resp is not None and getattr(resp, "status_code", None) in (404, 410):
         MISSING_PAGES.add(url)
         return None
-    if resp is None or not resp.ok:
+    # 202 is a firewall's "prove you are a browser" page, not the calendar.
+    # Fowler, USC Fisher, Pacific Asia and 18th Street send it to some GitHub
+    # machine locations and not others (Dec 2026). requests calls 202 "ok", so
+    # it was read as an empty calendar and could send the repair agent after a
+    # healthy scraper.
+    if resp is None or not resp.ok or getattr(resp, "status_code", None) == 202:
         return None
     try:
         soup = BeautifulSoup(resp.text, "lxml")

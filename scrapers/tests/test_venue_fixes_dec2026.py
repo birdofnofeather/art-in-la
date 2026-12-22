@@ -98,3 +98,24 @@ def test_wende_reads_exact_exhibition_dates_only():
     from scrapers.venues.wende import parse_exact_range
     assert parse_exact_range("On view September 5, 2026 to January 31, 2027") == ("2026-09-05", "2027-01-31")
     assert parse_exact_range("Opening this spring") == (None, None)
+
+
+# ── Firewall challenge pages and publish-date feeds ───────────────────────
+
+def test_a_202_challenge_page_is_blocked_not_an_empty_calendar(monkeypatch):
+    class Resp:
+        ok = True
+        text = "<html><body>checking</body></html>"
+
+        def __init__(self, code):
+            self.status_code = code
+
+    monkeypatch.setattr(monitor, "get", lambda url: Resp(202))
+    assert monitor.count_future_dates_on_page("https://v.org/events") is None
+    monkeypatch.setattr(monitor, "get", lambda url: Resp(200))
+    assert monitor.count_future_dates_on_page("https://v.org/events") == 0
+
+
+def test_luckman_does_not_read_publish_dates_from_its_feed():
+    from scrapers.venues.luckman import Scraper
+    assert list(Scraper()._strategy_feed()) == []

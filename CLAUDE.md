@@ -262,6 +262,11 @@ problem"), not RED. Several venues block datacenter IPs and work from GitHub
 runners; pointing an automated repair at those produces confident wrong changes
 to code that was never broken.
 
+**HTTP 202 = blocked.** Fowler, USC Fisher, Pacific Asia Museum and 18th Street
+answer some GitHub machine locations with a 202 challenge page and others with
+the real page. The probe counts 202 as unreachable, so the repair agent leaves
+these scrapers alone. Their saved events stay on the site meanwhile.
+
 **Never read = uncovered.** A venue that has produced nothing in ≥3 runs and
 has never had a successful run is flagged `uncovered` (YELLOW, its own bucket in
 status.json and on the Venue health page) — before 2026-12-13 ~40 such venues
