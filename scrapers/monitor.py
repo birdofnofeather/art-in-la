@@ -34,7 +34,8 @@ from __future__ import annotations
 
 import re
 from concurrent.futures import ThreadPoolExecutor
-from datetime import datetime, timezone
+from datetime import date, datetime, timezone
+from zoneinfo import ZoneInfo
 
 from bs4 import BeautifulSoup
 
@@ -197,6 +198,22 @@ def _llm_found_nothing_upcoming(venue_id: str) -> bool:
     from .utils import llm_extract
     seen = llm_extract.READS.get(venue_id)
     return seen is not None and seen[1] == 0
+
+
+def _all_in_past(records: list[dict], today: date | None = None) -> bool:
+    """True when every record ended (or, undated-end, started) before today."""
+    today = today or datetime.now(ZoneInfo("America/Los_Angeles")).date()
+    seen = False
+    for r in records or []:
+        last = (r.get("end") or r.get("start") or "")[:10]
+        try:
+            d = date.fromisoformat(last)
+        except ValueError:
+            return False
+        seen = True
+        if d >= today:
+            return False
+    return seen
 
 
 # ── The per-venue assessment ──────────────────────────────────────────────
@@ -374,10 +391,20 @@ def assess_venue(venue_id: str, produced: list[dict], published: list[dict],
     # programme) or a bug, and "green" is the wrong answer to both.
     if n_harvested > 0 and n_total == 0:
         verdict = _worst(verdict, YELLOW)
-        reasons.append(
-            f"scraped {n_harvested} record(s) but published none — everything it "
-            f"found was filtered out, so the site shows nothing for this venue"
-        )
+        if _all_in_past(produced):
+            # LACE, Las Fotos, Laband and Art Share (Dec 2026): the reader
+            # worked, but the venue's page lists only events that have already
+            # happened. Nothing is broken; saying "filtered out" sent people
+            # looking for a curation bug that was not there.
+            reasons.append(
+                f"read {n_harvested} listing(s), but all of them have already "
+                f"happened — the venue's page shows no upcoming dates right now"
+            )
+        else:
+            reasons.append(
+                f"scraped {n_harvested} record(s) but published none — everything it "
+                f"found was filtered out, so the site shows nothing for this venue"
+            )
 
     # ── Nothing on the site for this venue ───────────────────────────────
     # A venue showing visitors nothing is never "green". Museum of Tolerance

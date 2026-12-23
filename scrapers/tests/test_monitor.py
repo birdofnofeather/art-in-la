@@ -196,11 +196,22 @@ def test_a_venue_that_publishes_nothing_is_never_green():
     filtered out before publication. Whether that is correct or a bug, 'green'
     is the wrong answer to both.
     """
-    harvested = [_ev("laband") for _ in range(6)]
+    harvested = [_ev("laband", start="2099-01-10") for _ in range(6)]
     r = assess_venue("laband", produced=harvested, published=[], health={},
                      expectation={}, dates_on_page=None)
     assert r["verdict"] != GREEN
     assert "published none" in " ".join(r["reasons"])
+
+
+def test_a_venue_whose_listings_have_all_happened_says_so():
+    """LACE, Las Fotos, Laband (Dec 2026): the reader worked, but every
+    listing was already in the past. That is not a curation bug."""
+    harvested = [_ev("lace", start="2020-11-07") for _ in range(3)]
+    r = assess_venue("lace", produced=harvested, published=[], health={},
+                     expectation={}, dates_on_page=None)
+    assert r["verdict"] != GREEN
+    text = " ".join(r["reasons"])
+    assert "already happened" in text and "filtered out" not in text
 
 
 def test_a_known_gap_is_counted_but_does_not_shout_every_day():

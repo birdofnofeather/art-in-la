@@ -77,8 +77,24 @@ def decide(status: dict, state: dict, today) -> tuple[str, str, dict]:
     digest_due = (today.weekday() == DIGEST_WEEKDAY and last_digest != today.isoformat()
                   and (red or uncovered or refused))
 
+    # A site counts as down only when it failed on two runs in a row AND we
+    # have nothing from it. On Dec 21 2026 a ten-minute network outage on
+    # GitHub's machine made 14 sites look down in the one run the weekly
+    # summary read; the next run reached all but five. Norton Simon, the
+    # Huntington, the Armory and Tierra del Sol block the plain page check
+    # but are read through the headless browser, so they are not "down".
+    prev_streak = state.get("unreachable_streak") or {}
+    streak = {v: int(prev_streak.get(v, 0)) + 1 for v in unreachable}
+    by_id_all = {v["venue_id"]: v for v in venues}
+
+    def _shows_nothing(vid):
+        row = by_id_all.get(vid) or {}
+        return not (row.get("events") or row.get("exhibitions"))
+
+    down = [v for v in unreachable if streak[v] >= 2 and _shows_nothing(v)]
+
     new_state = {"red": red, "last_digest": last_digest,
-                 "updated": today.isoformat()}
+                 "updated": today.isoformat(), "unreachable_streak": streak}
 
     if not red and not refused:
         if previously_red or state.get("refused"):
@@ -118,9 +134,10 @@ def decide(status: dict, state: dict, today) -> tuple[str, str, dict]:
             lines.append(f"**Listed but never read ({len(uncovered)}):** the site shows "
                          "nothing for these venues because no reader works for their "
                          "website yet: " + ", ".join(nm(v) for v in uncovered) + "\n")
-        if unreachable:
-            lines.append(f"**Their website was down or blocked us ({len(unreachable)}):** "
-                         + ", ".join(nm(v) for v in unreachable) + "\n")
+        if down:
+            lines.append(f"**Their website was down or blocked us ({len(down)}):** "
+                         "these failed on two runs in a row and the site has nothing "
+                         "from them: " + ", ".join(nm(v) for v in down) + "\n")
         if low:
             lines.append(f"**Working, but with a warning ({len(low)}):** "
                          + ", ".join(nm(v) for v in low) + "\n")

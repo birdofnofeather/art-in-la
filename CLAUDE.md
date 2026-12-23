@@ -90,6 +90,13 @@ USC Fisher, USC Pacific Asia Museum and Fowler produced nothing from Sept 1,
 browser install is continue-on-error, so rendering silently stopped. A failed
 browser install now opens a "Headless browser missing" issue.
 
+### Whole-page <form> (ASP.NET)
+`llm_extract.page_text` drops only SMALL forms (search, newsletter). ASP.NET
+sites wrap the whole page in `<form id="aspnetForm">`; dropping it left
+Catalina Museum's calendar with no text, so it went unread for 53 runs.
+Catalina now has a bespoke rendered reader of its List View (date range in the
+address, today + 120 days).
+
 ### Rendered venues + snapshots
 JavaScript-built calendars have bespoke parsers on `venues/_rendered.py`
 (`render_page` → `custom_parse`): la_phil + ford_theatres (shared platform),
@@ -349,7 +356,12 @@ local run), these two scrapers no-op and the rest of the pipeline is unaffected.
 when a venue NEWLY turns red or a run refuses to publish — not every day for the
 same breakage (state in `scrapers/state/alert_state.json`). Every Monday it
 posts a digest (still broken, never read, sites down). When everything is fixed
-it says so and closes the issue. The job needs `issues: write`: without it the
+it says so and closes the issue. The Monday summary lists a site as "down or
+blocked" only when it failed on two runs in a row AND we have nothing from it
+(`unreachable_streak` in the state file): on 2026-12-21 a ten-minute network
+outage on GitHub's machine made 14 sites look down in the one run it read, and
+Norton Simon / Huntington / Armory / Tierra del Sol, read through the headless
+browser, were listed as down although they work. The job needs `issues: write`: without it the
 step failed silently every day until 2026-12-13 ("Resource not accessible by
 integration"), so the owner never heard about anything. The send step is NOT
 continue-on-error, so a failure to alert now fails the run visibly.

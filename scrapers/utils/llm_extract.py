@@ -141,9 +141,18 @@ def _may_call() -> bool:
 def page_text(html: str, base_url: str = "") -> str:
     """Visible text with link targets kept inline as <url>, nav/footer removed."""
     soup = BeautifulSoup(html, "lxml")
-    for t in soup.find_all(["script", "style", "noscript", "svg", "iframe", "form",
+    for t in soup.find_all(["script", "style", "noscript", "svg", "iframe",
                             "nav", "footer", "header"]):
         t.decompose()
+    # A <form> is usually a search box or newsletter sign-up, but ASP.NET
+    # sites wrap the WHOLE page in one (<form id="aspnetForm">): removing it
+    # left Catalina Museum's calendar with no text at all, so the reader never
+    # even asked about it (Dec 2026). Drop only small forms.
+    for f in soup.find_all("form"):
+        if f.decomposed:
+            continue
+        if len(f.get_text(" ", strip=True)) < 400:
+            f.decompose()
     root = soup.find("main") or soup.body or soup
     # Event images stay visible to the model as [image: URL] so a listing can
     # keep the picture the venue itself shows next to it (validated below:

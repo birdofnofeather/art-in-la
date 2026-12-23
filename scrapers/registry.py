@@ -170,8 +170,9 @@ SCRAPERS += [LAPhil, FordTheatres, LAOpera, GeffenPlayhouse, CerritosCenter]
 
 # --- Dec 2026: venues whose generic reader found nothing ---
 from .venues.the_wallis import Scraper as TheWallis
+from .venues.catalina_museum import Scraper as CatalinaMuseum
 
-SCRAPERS += [TheWallis]
+SCRAPERS += [TheWallis, CatalinaMuseum]
 
 # --- Round 11: config-driven venues (scrapers/generic_venues.yaml) ---
 # Venues without a bespoke module. A venue id must appear only once overall;

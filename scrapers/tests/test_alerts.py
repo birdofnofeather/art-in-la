@@ -63,3 +63,31 @@ def test_recovery_closes_the_alert():
 
 def test_a_quiet_healthy_day_sends_nothing():
     assert decide(_status(), {}, TUESDAY)[0] == "none"
+
+
+def _status_unreachable(unreachable, producing=()):
+    st = _status(red=["lacma"])
+    st["unreachable"] = list(unreachable)
+    st["venues"] += [{"venue_id": v, "verdict": "yellow", "unreachable": True,
+                      "events": 3 if v in producing else 0, "exhibitions": 0,
+                      "reasons": []} for v in unreachable]
+    return st
+
+
+def test_a_one_run_outage_is_not_reported_as_sites_down():
+    # Dec 21 2026: a short network outage made 14 sites look down in the one
+    # run the Monday summary read.
+    st = _status_unreachable(["amoca", "jaccc"])
+    _, body, state = decide(st, {"red": ["lacma"]}, MONDAY)
+    assert "down or blocked" not in body
+    assert state["unreachable_streak"] == {"amoca": 1, "jaccc": 1}
+
+
+def test_a_site_down_two_runs_running_is_reported():
+    st = _status_unreachable(["esmoa", "norton_simon"], producing=["norton_simon"])
+    _, body, _ = decide(st, {"red": ["lacma"],
+                             "unreachable_streak": {"esmoa": 4, "norton_simon": 4}}, MONDAY)
+    down = body.split("down or blocked us (1)")[1].split("\n")[0].lower()
+    assert "esmoa" in down
+    # Norton Simon is read through the headless browser: not "down".
+    assert "norton" not in down
