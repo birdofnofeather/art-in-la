@@ -212,3 +212,12 @@ def test_llm_validation_accepts_numeric_dates():
     # The right day in a month the page does not print is still refused.
     wrong = [dict(items[1], start_date="2027-03-13")]
     assert llm.validate_items(wrong, page, today=TODAY) == []
+
+
+def test_generic_listing_strips_learn_more_for():
+    # LACP's exhibition links read "Learn More for <title>".
+    from scrapers.utils import generic_listing
+    assert generic_listing._clean("Learn More for Lenscratch: The First Twenty Years") == \
+        "Lenscratch: The First Twenty Years"
+    assert generic_listing._clean("Learn more about Reservoir") == "Reservoir"
+    assert generic_listing._clean("Forest Songs") == "Forest Songs"

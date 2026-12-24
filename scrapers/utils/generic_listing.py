@@ -178,7 +178,7 @@ def _has_date(text: str) -> bool:
     return bool(_ONE.search(text) or _ONE_DM.search(text) or _ONE_NUM.search(text))
 
 
-_PREFIX = re.compile(r"^(?:read|learn|find out|see) more(?: about)?\s*[:\-–]?\s*", re.I)
+_PREFIX = re.compile(r"^(?:read|learn|find out|see) more(?: (?:about|for)\b)?\s*[:\-–]?\s*", re.I)
 
 
 def _clean(s: str) -> str:
