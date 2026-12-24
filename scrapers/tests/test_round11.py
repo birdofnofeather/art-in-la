@@ -191,3 +191,24 @@ def test_free_needs_price_wording_not_the_bare_word():
     assert f("In Conversation", "in conjunction with Free & Queer: Black Californian roots")[0] is None
     assert f("Groove Sessions", "reconnect with your body, free from judgment")[0] is None
     assert f("World AIDS Day", "to champion free speech")[0] is None
+
+
+def test_llm_validation_accepts_numeric_dates():
+    # Craft in America prints "2/13/27" and "10/10/2026 – 1/9/2027". The month
+    # check looked for a slash in text whose punctuation was already removed,
+    # so both of its exhibitions and most of its events were refused.
+    page = ("exhibition Laura Andreson and Her Legacy 10/10/2026 – 1/9/2027 "
+            "event Sacred Hearts Workshop 2/13/27, 11:00 AM – 2:00 PM")
+    base = {"url": None, "price_text": None, "image": None, "description": None}
+    items = [
+        dict(base, title="Laura Andreson and Her Legacy", kind="exhibition",
+             start_date="2026-10-10", end_date="2027-01-09", start_time=None),
+        dict(base, title="Sacred Hearts Workshop", kind="event",
+             start_date="2027-02-13", end_date=None, start_time="11:00"),
+    ]
+    out = llm.validate_items(items, page, today=TODAY)
+    assert [i["title"] for i in out] == [i["title"] for i in items]
+    assert out[1]["time"] == "11:00"
+    # The right day in a month the page does not print is still refused.
+    wrong = [dict(items[1], start_date="2027-03-13")]
+    assert llm.validate_items(wrong, page, today=TODAY) == []

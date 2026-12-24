@@ -330,9 +330,11 @@ def validate_items(items: list, text: str, today: date | None = None) -> list[di
         if not any(re.search(rf"(?<!\d){d}(?!\d)", window) for d in days):
             continue
         # …and so must its month (by name, or numerically as in 11/12).
+        # `window` is normalised, so a printed "2/13/27" reads "2 13 27" here:
+        # the separator to look for is a space, or every numeric date is refused.
         mon = start.strftime("%b").lower()
         if not re.search(rf"\b{mon}", window) and not re.search(
-                rf"(?<!\d)0?{start.month}[/.\-]0?{start.day}(?!\d)", window):
+                rf"(?<!\d)0?{start.month} 0?{start.day}(?!\d)", window):
             continue
         key = (nt, start)
         if key in seen:
