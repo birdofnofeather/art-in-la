@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-24T14:45:42.206870+00:00",
+  "generated_at": "2026-12-25T05:26:33.900995+00:00",
   "verdict": "yellow",
   "totals": {
     "events": 649,
-    "exhibitions": 155,
+    "exhibitions": 165,
     "venues_producing": 85,
     "venues_checked": 109,
     "unpublishable_records": 0
   },
   "counts": {
     "red": 0,
-    "yellow": 36,
-    "green": 73
+    "yellow": 35,
+    "green": 74
   },
   "unreachable": [
     "esmoa",
@@ -31,22 +31,6 @@
   "uncovered": [],
   "venues": [
     {
-      "venue_id": "academy_museum",
-      "verdict": "yellow",
-      "unreachable": false,
-      "page_missing": false,
-      "events": 93,
-      "exhibitions": 0,
-      "dates_on_page": 0,
-      "zero_streak": 0,
-      "uncovered": false,
-      "no_dated_listings": null,
-      "reasons": [
-        "0 exhibitions, fewer than the expected 2 — a venue can look healthy on events while its exhibitions are broken"
-      ],
-      "known_gaps": []
-    },
-    {
       "venue_id": "arroyo_arts",
       "verdict": "yellow",
       "unreachable": false,
@@ -54,12 +38,12 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 0,
-      "zero_streak": 12,
+      "zero_streak": 13,
       "uncovered": false,
       "no_dated_listings": null,
       "reasons": [],
       "known_gaps": [
-        "no events for 12 runs, and the venue's page currently shows no upcoming dates either (nothing scheduled, or a bot wall)"
+        "no events for 13 runs, and the venue's page currently shows no upcoming dates either (nothing scheduled, or a bot wall)"
       ]
     },
     {
@@ -134,7 +118,7 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 12,
-      "zero_streak": 16,
+      "zero_streak": 17,
       "uncovered": false,
       "no_dated_listings": "Its events page lists only its weekly Saturday tour and workshop, which the site hides as standing programs. It has no one-off events until it posts new ones.",
       "reasons": [],
@@ -150,12 +134,12 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 1,
-      "zero_streak": 41,
+      "zero_streak": 42,
       "uncovered": false,
       "no_dated_listings": null,
       "reasons": [],
       "known_gaps": [
-        "no events for 41 runs, and the venue's page currently shows no upcoming dates either (nothing scheduled, or a bot wall)"
+        "no events for 42 runs, and the venue's page currently shows no upcoming dates either (nothing scheduled, or a bot wall)"
       ]
     },
     {
@@ -166,7 +150,7 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 0,
-      "zero_streak": 127,
+      "zero_streak": 128,
       "uncovered": false,
       "no_dated_listings": "Its events calendar has listed nothing since August 2024.",
       "reasons": [],
@@ -180,11 +164,11 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": null,
-      "zero_streak": 165,
+      "zero_streak": 166,
       "uncovered": false,
       "no_dated_listings": null,
       "reasons": [
-        "no events for 165 runs, but the website could not be reached at all — this looks like their site or a block on our address, not our parser"
+        "no events for 166 runs, but the website could not be reached at all — this looks like their site or a block on our address, not our parser"
       ],
       "known_gaps": []
     },
@@ -213,12 +197,12 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 1,
-      "zero_streak": 24,
+      "zero_streak": 25,
       "uncovered": false,
       "no_dated_listings": null,
       "reasons": [],
       "known_gaps": [
-        "no events for 24 runs, and the venue's page currently shows no upcoming dates either (nothing scheduled, or a bot wall)"
+        "no events for 25 runs, and the venue's page currently shows no upcoming dates either (nothing scheduled, or a bot wall)"
       ]
     },
     {
@@ -229,12 +213,12 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 0,
-      "zero_streak": 11,
+      "zero_streak": 12,
       "uncovered": false,
       "no_dated_listings": null,
       "reasons": [],
       "known_gaps": [
-        "no events for 11 runs, and the venue's page currently shows no upcoming dates either (nothing scheduled, or a bot wall)"
+        "no events for 12 runs, and the venue's page currently shows no upcoming dates either (nothing scheduled, or a bot wall)"
       ]
     },
     {
@@ -261,7 +245,7 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 0,
-      "zero_streak": 57,
+      "zero_streak": 58,
       "uncovered": false,
       "no_dated_listings": "Its program and exhibition pages list no dates; it announces programs by newsletter.",
       "reasons": [],
@@ -275,7 +259,7 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 0,
-      "zero_streak": 57,
+      "zero_streak": 58,
       "uncovered": false,
       "no_dated_listings": "Its exhibits page shows one exhibition at a time. The last one ended on December 13, 2026, and the next one is not posted.",
       "reasons": [],
@@ -321,7 +305,7 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 0,
-      "zero_streak": 57,
+      "zero_streak": 58,
       "uncovered": false,
       "no_dated_listings": "Its website has no events or exhibitions calendar.",
       "reasons": [],
@@ -350,7 +334,7 @@
       "page_missing": false,
       "events": 1,
       "exhibitions": 12,
-      "dates_on_page": 7,
+      "dates_on_page": 6,
       "zero_streak": 0,
       "uncovered": false,
       "no_dated_listings": null,
@@ -399,7 +383,7 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 0,
-      "zero_streak": 57,
+      "zero_streak": 58,
       "uncovered": false,
       "no_dated_listings": "Its website lists no current dated exhibitions or events.",
       "reasons": [],
@@ -463,7 +447,7 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 1,
-      "zero_streak": 57,
+      "zero_streak": 58,
       "uncovered": false,
       "no_dated_listings": "Its exhibits page gives each show an opening date but no closing date, so a show cannot be listed once it has opened. A new show is listed until its opening day.",
       "reasons": [],
@@ -477,13 +461,13 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 8,
-      "zero_streak": 2,
+      "zero_streak": 0,
       "uncovered": false,
-      "no_dated_listings": "Its calendar lists only standing daily and weekly programs (tours, films, short shows) and long-running exhibitions. Its exhibitions page gives no dates.",
-      "reasons": [],
-      "known_gaps": [
-        "the page shows 8 dates, but the LLM reader examined it and found nothing upcoming — past or undated listings, not a broken parser"
-      ]
+      "no_dated_listings": null,
+      "reasons": [
+        "scraped 1 record(s) but published none — everything it found was filtered out, so the site shows nothing for this venue"
+      ],
+      "known_gaps": []
     },
     {
       "venue_id": "norton_simon",
@@ -509,7 +493,7 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 0,
-      "zero_streak": 57,
+      "zero_streak": 58,
       "uncovered": false,
       "no_dated_listings": "Its News & Events page lists posts by publish date, not by event date.",
       "reasons": [],
@@ -523,12 +507,12 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 0,
-      "zero_streak": 15,
+      "zero_streak": 16,
       "uncovered": false,
       "no_dated_listings": null,
       "reasons": [],
       "known_gaps": [
-        "no events for 15 runs, and the venue's page currently shows no upcoming dates either (nothing scheduled, or a bot wall)"
+        "no events for 16 runs, and the venue's page currently shows no upcoming dates either (nothing scheduled, or a bot wall)"
       ]
     },
     {
@@ -539,7 +523,7 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 0,
-      "zero_streak": 57,
+      "zero_streak": 58,
       "uncovered": false,
       "no_dated_listings": "It is open by appointment, and its website announces a winter 2026 program with no dates.",
       "reasons": [],
@@ -553,11 +537,11 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": null,
-      "zero_streak": 0,
+      "zero_streak": 1,
       "uncovered": false,
       "no_dated_listings": null,
       "reasons": [
-        "read 1 listing(s), but all of them have already happened — the venue's page shows no upcoming dates right now"
+        "nothing on the site for this venue, and no check could tell us why"
       ],
       "known_gaps": []
     },
@@ -569,12 +553,12 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 1,
-      "zero_streak": 8,
+      "zero_streak": 9,
       "uncovered": false,
       "no_dated_listings": null,
       "reasons": [],
       "known_gaps": [
-        "no events for 8 runs, and the venue's page currently shows no upcoming dates either (nothing scheduled, or a bot wall)"
+        "no events for 9 runs, and the venue's page currently shows no upcoming dates either (nothing scheduled, or a bot wall)"
       ]
     },
     {
@@ -585,7 +569,7 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 0,
-      "zero_streak": 57,
+      "zero_streak": 58,
       "uncovered": false,
       "no_dated_listings": "Its exhibitions page gives no dates, and the city lists only its yearly festivals.",
       "reasons": [],
@@ -612,7 +596,21 @@
       "page_missing": false,
       "events": 3,
       "exhibitions": 0,
-      "dates_on_page": 6,
+      "dates_on_page": 5,
+      "zero_streak": 0,
+      "uncovered": false,
+      "no_dated_listings": null,
+      "reasons": [],
+      "known_gaps": []
+    },
+    {
+      "venue_id": "academy_museum",
+      "verdict": "green",
+      "unreachable": false,
+      "page_missing": false,
+      "events": 92,
+      "exhibitions": 10,
+      "dates_on_page": 0,
       "zero_streak": 0,
       "uncovered": false,
       "no_dated_listings": null,
@@ -740,7 +738,7 @@
       "page_missing": false,
       "events": 21,
       "exhibitions": 0,
-      "dates_on_page": 19,
+      "dates_on_page": 20,
       "zero_streak": 0,
       "uncovered": false,
       "no_dated_listings": null,
@@ -768,7 +766,7 @@
       "page_missing": false,
       "events": 19,
       "exhibitions": 0,
-      "dates_on_page": 20,
+      "dates_on_page": 21,
       "zero_streak": 0,
       "uncovered": false,
       "no_dated_listings": null,
@@ -850,9 +848,9 @@
       "verdict": "green",
       "unreachable": false,
       "page_missing": false,
-      "events": 0,
+      "events": 1,
       "exhibitions": 1,
-      "dates_on_page": 1,
+      "dates_on_page": 2,
       "zero_streak": 0,
       "uncovered": false,
       "no_dated_listings": null,
@@ -1090,7 +1088,7 @@
       "page_missing": false,
       "events": 29,
       "exhibitions": 6,
-      "dates_on_page": 10,
+      "dates_on_page": 9,
       "zero_streak": 0,
       "uncovered": false,
       "no_dated_listings": null,
