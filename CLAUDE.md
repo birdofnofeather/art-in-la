@@ -430,6 +430,9 @@ API (`tickets.academymuseum.org/api/events/{ticketureIdProduction}/sessions`,
 UTC) — the listing-page dict is keyed by that same id. Contentful `audienceType`
 maps to audience tags; `nonTicketedProgram` → price_text "Free". The old
 detail-page HTML time-parse remains as fallback only.
+Exhibitions are NOT in the programs feed: they come from `/exhibitions/current`
+and `/exhibitions/upcoming` (`exhibition_cards`). Displays that run longer than
+550 days are dropped as permanent, and "Ongoing" ones have no dates to list.
 
 ## Running it
 

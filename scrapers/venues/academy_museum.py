@@ -7,6 +7,10 @@ those for event-like programs (span ≤ 90 days) and parse time/date info
 from the rendered HTML and the full Contentful program object.
 
 For exhibitions (span > 90 days) we keep the all-day date-range approach.
+
+The programs feed no longer carries the exhibitions. They come from the
+museum's own exhibitions pages (current + upcoming), whose cards print a full
+run such as "September 26, 2026–July 25, 2027".
 """
 from __future__ import annotations
 
@@ -14,6 +18,7 @@ import json
 import re
 from datetime import date
 from typing import Iterable
+from urllib.parse import parse_qs, urljoin, urlparse
 
 from bs4 import BeautifulSoup
 from dateutil import parser as dparser
@@ -296,9 +301,79 @@ def _make_event(venue_id, title, url, image, start_date: str,
     )
 
 
+# ── exhibitions pages ─────────────────────────────────────────────────────────
+
+_RUN_RE = re.compile(
+    r"([A-Z][a-z]{2,8})\.?\s+(\d{1,2})(?:,?\s+(\d{4}))?\s*[–—-]\s*"
+    r"([A-Z][a-z]{2,8})\.?\s+(\d{1,2}),?\s+(\d{4})"
+)
+
+
+def _parse_run(text: str) -> tuple[str, str] | None:
+    """'September 26, 2026–July 25, 2027' → ISO start and end, else None.
+
+    "Ongoing" and anything without a printed closing year give None: a date
+    is never guessed.
+    """
+    m = _RUN_RE.search(text or "")
+    if not m:
+        return None
+    mon1, d1, y1, mon2, d2, y2 = m.groups()
+    try:
+        end = dparser.parse(f"{mon2} {d2} {y2}").date()
+        start = dparser.parse(f"{mon1} {d1} {y1 or y2}").date()
+        if not y1 and start > end:
+            start = start.replace(year=end.year - 1)
+    except ValueError:
+        return None
+    return (start.isoformat(), end.isoformat()) if start <= end else None
+
+
+def _card_image(card, base_url: str) -> str | None:
+    img = card.select_one("img[src]")
+    if not img:
+        return None
+    # Next.js wraps the real address: /_next/image?url=<encoded>&w=…
+    wrapped = parse_qs(urlparse(img["src"]).query).get("url")
+    src = wrapped[0] if wrapped else img["src"]
+    return None if src.startswith("data:") else urljoin(base_url, src)
+
+
+def exhibition_cards(html: str, base_url: str) -> list[dict]:
+    """Dated exhibitions on a current/upcoming page, each listed once."""
+    soup = BeautifulSoup(html, "lxml")
+    out: dict[str, dict] = {}
+    for run_el in soup.select('[class*="RunTime"]'):
+        run = _parse_run(run_el.get_text(" ", strip=True))
+        if not run:
+            continue
+        card = link = None
+        for parent in run_el.parents:
+            titles = parent.select('a[href*="/exhibitions/"] h5')
+            if titles:
+                # More than one title means we climbed out of this card.
+                if len(titles) == 1:
+                    card, link = parent, titles[0].find_parent("a")
+                break
+        if card is None:
+            continue
+        # The page shows every show twice (a list and a grid).
+        url = urljoin(base_url, link["href"])
+        # Read the link, not the <h5>: the title is a <p> inside the heading,
+        # and the HTML parser moves it out, which leaves the heading empty.
+        title = " ".join(link.get_text().split())
+        if not title or url in out:
+            continue
+        out[url] = {"title": title, "url": url, "start": run[0], "end": run[1],
+                    "image": _card_image(card, base_url)}
+    return list(out.values())
+
+
 class Scraper(BaseScraper):
     venue_id = "academy_museum"
     events_url = f"{BASE}/en/programs"
+    exhibitions_url = f"{BASE}/exhibitions/current"
+    upcoming_exhibitions_url = f"{BASE}/exhibitions/upcoming"
     source_label = "academymuseum.org"
     # A film museum: bare programme titles (movie names) are screenings.
     default_event_type = "screening"
@@ -313,6 +388,29 @@ class Scraper(BaseScraper):
         if not resp or not resp.ok:
             return
         yield from self.custom_parse(resp.text, resp.url)
+
+    def custom_parse_exhibitions(self, html: str, base_url: str) -> Iterable[Event]:
+        cards = exhibition_cards(html, base_url)
+        upcoming = get(self.upcoming_exhibitions_url)
+        if upcoming is not None and upcoming.ok:
+            have = {c["url"] for c in cards}
+            cards += [c for c in exhibition_cards(upcoming.text, upcoming.url)
+                      if c["url"] not in have]
+        for c in cards:
+            yield Event(
+                id=event_id(self.venue_id, c["start"], c["title"]),
+                venue_id=self.venue_id,
+                title=c["title"],
+                description="",
+                event_type="exhibition",
+                start=c["start"],
+                end=c["end"],
+                all_day=True,
+                url=c["url"],
+                image=c["image"],
+                source=self.source_label,
+                scraped_at=now_utc_iso(),
+            )
 
     def custom_parse(self, html: str, base_url: str) -> Iterable[Event]:
         programs = _extract_programs(html)
