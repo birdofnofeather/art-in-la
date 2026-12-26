@@ -321,21 +321,25 @@ def validate_items(items: list, text: str, today: date | None = None) -> list[di
             end = None
         if (end or start) < today - timedelta(days=1) or start > today + timedelta(days=550):
             continue
-        # The day-of-month must be printed near the title (within the item's
+        # The date must be printed near the title (within the item's
         # neighbourhood of text) — catches dates the model made up.
         window = page[max(0, pos - 600): pos + len(nt) + 600]
         days = {str(start.day)}
         if end:
             days.add(str(end.day))
-        if not any(re.search(rf"(?<!\d){d}(?!\d)", window) for d in days):
-            continue
-        # …and so must its month (by name, or numerically as in 11/12).
-        # `window` is normalised, so a printed "2/13/27" reads "2 13 27" here:
-        # the separator to look for is a space, or every numeric date is refused.
-        mon = start.strftime("%b").lower()
-        if not re.search(rf"\b{mon}", window) and not re.search(
-                rf"(?<!\d)0?{start.month} 0?{start.day}(?!\d)", window):
-            continue
+        start_ok = (any(re.search(rf"(?<!\d){d}(?!\d)", window) for d in days)
+                    and _month_on_page(start, window))
+        if not start_ok:
+            # A show that is already open often prints only its closing date
+            # ("daily through 04/25/27"). That is enough for an exhibition the
+            # model places at about today; it is on view, so it starts today.
+            after = page[pos + len(nt): pos + len(nt) + 600]
+            if not (it.get("kind") == "exhibition" and end and end >= today
+                    and start <= today + timedelta(days=7)
+                    and _through_on_page(end, after)):
+                continue
+            start = min(start, today)
+            it = {**it, "start_time": None}         # opening hours, not a start time
         key = (nt, start)
         if key in seen:
             continue
@@ -354,6 +358,26 @@ def validate_items(items: list, text: str, today: date | None = None) -> list[di
             "description": (it.get("description") or "")[:400],
         })
     return out
+
+
+def _month_on_page(d: date, window: str) -> bool:
+    """Is this date's month printed, by name or numerically (as in 11/12)?
+    `window` is normalised, so a printed "2/13/27" reads "2 13 27" here: the
+    separator to look for is a space, or every numeric date is refused."""
+    return bool(re.search(rf"\b{d.strftime('%b').lower()}", window)
+                or re.search(rf"(?<!\d)0?{d.month} 0?{d.day}(?!\d)", window))
+
+
+def _through_on_page(end: date, after: str) -> bool:
+    """Is "through <end date>" the FIRST closing date after the title?
+    Only the first counts: a later one belongs to the next item in the list."""
+    m = re.search(r"\b(?:through|thru|until)\b(?= (?:[a-z]+ ){0,2}\d)", after)
+    if not m:
+        return False
+    mon = end.strftime("%b").lower()
+    return bool(re.match(
+        rf" (?:(?:mon|tues?|wed(?:nes)?|thu(?:rs)?|fri|sat(?:ur)?|sun)(?:day)? )?"
+        rf"(?:{mon}[a-z]* 0?{end.day}|0?{end.month} 0?{end.day})(?!\d)", after[m.end():]))
 
 
 def _time_on_page(hhmm: str, window: str) -> bool:

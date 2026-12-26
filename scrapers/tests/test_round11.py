@@ -214,6 +214,34 @@ def test_llm_validation_accepts_numeric_dates():
     assert llm.validate_items(wrong, page, today=TODAY) == []
 
 
+def test_llm_validation_accepts_an_open_show_that_prints_only_its_closing_date():
+    # The Natural History Museum prints "daily through 04/25/27" and no opening
+    # date near the title, so its exhibitions were refused (Dec 2026).
+    today = date(2026, 12, 25)
+    page = ("Orcas: Our Shared Future Through life-size replicas, explore. "
+            "Learn More daily through 04/25/27 9:30 am "
+            "L.A. Underwater Dive into the past. Learn More daily 9:30 am "
+            "Raw Beauty Minerals. Learn More daily through April 18, 2027 9:30 am "
+            "Insider Tour Behind the scenes. weekly through 01/09/27 11:00 am")
+    base = {"url": None, "price_text": None, "image": None, "description": None,
+            "start_date": "2026-12-29", "start_time": "09:30", "kind": "exhibition"}
+    orcas = dict(base, title="Orcas: Our Shared Future", end_date="2027-04-25")
+    beauty = dict(base, title="Raw Beauty", end_date="2027-04-18")
+    out = llm.validate_items([orcas, beauty], page, today=today)
+    assert [(i["title"], i["start"], i["end"], i["time"]) for i in out] == [
+        ("Orcas: Our Shared Future", today, date(2027, 4, 25), None),
+        ("Raw Beauty", today, date(2027, 4, 18), None)]
+    refused = [
+        dict(orcas, end_date="2027-05-25"),                    # not the printed date
+        dict(orcas, start_date="2027-02-01"),                  # not open yet: opening unproven
+        dict(base, title="L.A. Underwater", end_date=None),    # no dates at all
+        dict(base, title="L.A. Underwater", end_date="2027-01-09"),  # a later item's date
+        dict(base, title="Insider Tour", end_date="2027-01-09", kind="event"),
+    ]
+    for item in refused:
+        assert llm.validate_items([item], page, today=today) == [], item
+
+
 def test_generic_listing_strips_learn_more_for():
     # LACP's exhibition links read "Learn More for <title>".
     from scrapers.utils import generic_listing
