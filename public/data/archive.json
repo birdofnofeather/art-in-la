@@ -3143,7 +3143,7 @@
     "artists": [],
     "location_override": null,
     "source": "amoca.org",
-    "scraped_at": "2026-12-27T14:18:56+00:00",
+    "scraped_at": "2026-12-28T17:35:58+00:00",
     "event_types": [
       "workshop"
     ],
@@ -3526,7 +3526,7 @@
     "artists": [],
     "location_override": null,
     "source": "amoca.org",
-    "scraped_at": "2026-12-27T14:18:56+00:00",
+    "scraped_at": "2026-12-28T17:35:58+00:00",
     "event_types": [
       "workshop"
     ],
@@ -3927,7 +3927,7 @@
     "artists": [],
     "location_override": null,
     "source": "amoca.org",
-    "scraped_at": "2026-12-27T14:18:57+00:00",
+    "scraped_at": "2026-12-28T17:35:58+00:00",
     "event_types": [
       "other"
     ],
@@ -4453,7 +4453,7 @@
     "artists": [],
     "location_override": null,
     "source": "amoca.org",
-    "scraped_at": "2026-12-27T14:18:57+00:00",
+    "scraped_at": "2026-12-28T17:35:58+00:00",
     "event_types": [
       "lecture"
     ],
@@ -4936,7 +4936,7 @@
     "artists": [],
     "location_override": null,
     "source": "amoca.org",
-    "scraped_at": "2026-12-27T14:18:56+00:00",
+    "scraped_at": "2026-12-28T17:35:58+00:00",
     "event_types": [
       "workshop"
     ],
@@ -6403,7 +6403,7 @@
     "artists": [],
     "location_override": null,
     "source": "amoca.org",
-    "scraped_at": "2026-12-27T14:18:56+00:00",
+    "scraped_at": "2026-12-28T17:35:58+00:00",
     "event_types": [
       "other"
     ],
@@ -58324,6 +58324,29 @@
     "_default_type": "other"
   },
   {
+    "id": "academy_museum-2026-12-26-luca-in-3d-36798b6838",
+    "venue_id": "academy_museum",
+    "title": "Luca in 3D",
+    "description": "",
+    "event_type": "screening",
+    "start": "2026-12-26T14:00:00-08:00",
+    "end": "2026-12-27",
+    "all_day": false,
+    "url": "https://www.academymuseum.org/en/programs/detail/luca-in-3-d-01a19d98-6b68-53a1-93da-163e3c25e572",
+    "image": "https://images.ctfassets.net/m3qyzuwrf176/12hVE6JtrgFKJSZfLyOd84/6774ba468feff00bcfb5c766a0274117/SELECT_Dec26_LUCA_3December1.jpg",
+    "artists": [],
+    "location_override": null,
+    "source": "academymuseum.org",
+    "scraped_at": "2026-12-26T14:00:19+00:00",
+    "event_types": [
+      "screening"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "screening"
+  },
+  {
     "id": "academy_museum-2026-12-27-prometheus-in-3d-d611224d33",
     "venue_id": "academy_museum",
     "title": "Prometheus in 3D",
@@ -58338,6 +58361,121 @@
     "location_override": null,
     "source": "academymuseum.org",
     "scraped_at": "2026-12-26T14:00:19+00:00",
+    "event_types": [
+      "screening"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "screening"
+  },
+  {
+    "id": "museum_of_tolerance-2026-12-27-dr-henry-slucki-f3de84c6b6",
+    "venue_id": "museum_of_tolerance",
+    "title": "Dr. Henry Slucki",
+    "description": "",
+    "event_type": "other",
+    "start": "2026-12-27",
+    "end": "2026-12-27",
+    "all_day": true,
+    "url": "https://museumoftolerance.com/event/wtt-speaker-henry-slucki-12.27.26",
+    "image": null,
+    "artists": [],
+    "location_override": null,
+    "source": "museumoftolerance.com",
+    "scraped_at": "2026-12-26T14:00:29+00:00",
+    "event_types": [
+      "other"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other"
+  },
+  {
+    "id": "museum_of_tolerance-2026-12-27-eva-perlman-652bbd74be",
+    "venue_id": "museum_of_tolerance",
+    "title": "Eva Perlman",
+    "description": "",
+    "event_type": "other",
+    "start": "2026-12-27",
+    "end": "2026-12-27",
+    "all_day": true,
+    "url": "https://museumoftolerance.com/event/wtt-speaker-eva-perlman-12.27.26",
+    "image": null,
+    "artists": [],
+    "location_override": null,
+    "source": "museumoftolerance.com",
+    "scraped_at": "2026-12-26T14:00:29+00:00",
+    "event_types": [
+      "other"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other"
+  },
+  {
+    "id": "huntington-2026-12-27-mandarin-tour-this-land-is-368de01e48",
+    "venue_id": "huntington",
+    "title": "Mandarin Tour: THIS LAND IS ...",
+    "description": "",
+    "event_type": "tour",
+    "start": "2026-12-27",
+    "end": null,
+    "all_day": true,
+    "url": "https://www.huntington.org/event/chinese-tour-this-land-is",
+    "image": "https://www.huntington.org/_next/image?url=https%3A%2F%2Fcms.huntington.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fevent_tombstone%2Fpublic%2Frail%2FHU13U3SF.jpg%3Fh%3Dd73728dc%26itok%3DU6zK7HZv&w=3840&q=75",
+    "artists": [],
+    "location_override": null,
+    "source": "huntington.org",
+    "scraped_at": "2026-12-26T14:00:15+00:00",
+    "event_types": [
+      "tour"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other"
+  },
+  {
+    "id": "huntington-2026-12-27-viewing-stones-show-04f0d7633d",
+    "venue_id": "huntington",
+    "title": "Viewing Stones Show",
+    "description": "",
+    "event_type": "other",
+    "start": "2026-12-27",
+    "end": null,
+    "all_day": true,
+    "url": "https://www.huntington.org/event/viewing-stones-show",
+    "image": "https://www.huntington.org/_next/image?url=https%3A%2F%2Fcms.huntington.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fevent_tombstone%2Fpublic%2Frail%2FHU140B7D.jpg%3Fh%3D693f1800%26itok%3D2erjgJ_O&w=3840&q=75",
+    "artists": [],
+    "location_override": null,
+    "source": "huntington.org",
+    "scraped_at": "2026-12-27T14:17:58+00:00",
+    "event_types": [
+      "other"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other"
+  },
+  {
+    "id": "academy_museum-2026-12-28-dawn-of-the-planet-of-the-apes-in-3d-eab3660f60",
+    "venue_id": "academy_museum",
+    "title": "Dawn of the Planet of the Apes in 3D",
+    "description": "",
+    "event_type": "screening",
+    "start": "2026-12-27T19:30:00-08:00",
+    "end": "2026-12-27T19:45:00-08:00",
+    "all_day": false,
+    "url": "https://www.academymuseum.org/en/programs/detail/dawn-of-the-planet-of-the-apes-in-3-d-01a19d9e-96b1-4b6e-e590-f2aea05c0339",
+    "image": "https://images.ctfassets.net/m3qyzuwrf176/3Rw4cEkZRbV5NSTmcPH0bF/31bf6b70b12729146c3f15e2ecece3f4/SELECT_Dec27_DAWN_OF_THE_PLANET_OF_THE_APES_3December1MHL.jpg",
+    "artists": [],
+    "location_override": null,
+    "source": "academymuseum.org",
+    "scraped_at": "2026-12-27T14:18:06+00:00",
     "event_types": [
       "screening"
     ],
