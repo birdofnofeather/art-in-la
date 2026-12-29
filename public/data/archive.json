@@ -3143,7 +3143,7 @@
     "artists": [],
     "location_override": null,
     "source": "amoca.org",
-    "scraped_at": "2026-12-28T17:35:58+00:00",
+    "scraped_at": "2026-12-29T05:21:59+00:00",
     "event_types": [
       "workshop"
     ],
@@ -3526,7 +3526,7 @@
     "artists": [],
     "location_override": null,
     "source": "amoca.org",
-    "scraped_at": "2026-12-28T17:35:58+00:00",
+    "scraped_at": "2026-12-29T05:21:59+00:00",
     "event_types": [
       "workshop"
     ],
@@ -3927,7 +3927,7 @@
     "artists": [],
     "location_override": null,
     "source": "amoca.org",
-    "scraped_at": "2026-12-28T17:35:58+00:00",
+    "scraped_at": "2026-12-29T05:21:59+00:00",
     "event_types": [
       "other"
     ],
@@ -4453,7 +4453,7 @@
     "artists": [],
     "location_override": null,
     "source": "amoca.org",
-    "scraped_at": "2026-12-28T17:35:58+00:00",
+    "scraped_at": "2026-12-29T05:21:59+00:00",
     "event_types": [
       "lecture"
     ],
@@ -4936,7 +4936,7 @@
     "artists": [],
     "location_override": null,
     "source": "amoca.org",
-    "scraped_at": "2026-12-28T17:35:58+00:00",
+    "scraped_at": "2026-12-29T05:21:59+00:00",
     "event_types": [
       "workshop"
     ],
@@ -6403,7 +6403,7 @@
     "artists": [],
     "location_override": null,
     "source": "amoca.org",
-    "scraped_at": "2026-12-28T17:35:58+00:00",
+    "scraped_at": "2026-12-29T05:21:59+00:00",
     "event_types": [
       "other"
     ],
@@ -58476,6 +58476,98 @@
     "location_override": null,
     "source": "academymuseum.org",
     "scraped_at": "2026-12-27T14:18:06+00:00",
+    "event_types": [
+      "screening"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "screening"
+  },
+  {
+    "id": "lacma-2026-12-28-winter-art-camp-journeys-around-the-worl-0a984741f2",
+    "venue_id": "lacma",
+    "title": "Winter Art Camp: Journeys Around the World (Ages 6–8)",
+    "description": "Embark on a creative journey and explore traditional art, vibrant patterns, and unique crafts from different cultures. Students will experiment with diverse mediums and techniques—from...",
+    "event_type": "workshop",
+    "start": "2026-12-28T10:00:00-08:00",
+    "end": null,
+    "all_day": false,
+    "url": "https://www.lacma.org/event/winter-art-camp-journeys-around-world-ages-6-8/2026-12-28",
+    "image": "https://www-images.lacma.org/s3fs-public/styles/card_16_9/public/2025-09/07062025NEXGENLA_MonicaOrozco_164.jpg.webp?VersionId=36_88NNejzeoaLJkA8g4jf3T8NYV_lP5&itok=9bUZYH19",
+    "artists": [],
+    "location_override": "W.M. Keck Education Center",
+    "source": "lacma.org",
+    "scraped_at": "2026-12-28T17:34:44+00:00",
+    "event_types": [
+      "workshop"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other"
+  },
+  {
+    "id": "academy_museum-2026-12-28-dropin-workshop-laika-stopmotion-animati-f1aac019a3",
+    "venue_id": "academy_museum",
+    "title": "Drop-in Workshop: LAIKA Stop-Motion Animation",
+    "description": "",
+    "event_type": "workshop",
+    "start": "2026-12-28T12:30:00-08:00",
+    "end": "2026-12-28T14:30:00-08:00",
+    "all_day": false,
+    "url": "https://www.academymuseum.org/en/programs/detail/drop-in-workshop-laika-stop-motion-animation-01a20afa-4e4f-1e7b-7fed-fdf9c4398ef8",
+    "image": "https://images.ctfassets.net/m3qyzuwrf176/122T5D6UJpXnotD6tKzkyz/428a97d138c5b436b13239484641f1fe/laika_workshop.jpg",
+    "artists": [],
+    "location_override": null,
+    "source": "academymuseum.org",
+    "scraped_at": "2026-12-28T17:35:05+00:00",
+    "event_types": [
+      "workshop"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "screening"
+  },
+  {
+    "id": "lacma-2026-12-28-holiday-member-monday-bring-your-guests-899ecc7489",
+    "venue_id": "lacma",
+    "title": "Holiday Member Monday | Bring Your Guests, Wander the David ...",
+    "description": "Member Mondays are extended evening hours for select exhibitions, for LACMA members only. This December, bring two friends for free and enjoy after-hours access to...",
+    "event_type": "exhibition",
+    "start": "2026-12-28T18:30:00-08:00",
+    "end": null,
+    "all_day": false,
+    "url": "https://www.lacma.org/event/holiday-member-monday-2026/2026-12-28",
+    "image": "https://www-images.lacma.org/s3fs-public/styles/card_16_9/public/2026-12/SF3758_07.jpg.webp?VersionId=n_eJzSe0Mp9b7kji45nPHvSjPo3s7yM7&itok=f2tW9vz3",
+    "artists": [],
+    "location_override": "David Geffen Galleries",
+    "source": "lacma.org",
+    "scraped_at": "2026-12-28T17:34:44+00:00",
+    "event_types": [
+      "exhibition"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other"
+  },
+  {
+    "id": "academy_museum-2026-12-29-phantom-of-the-rue-morgue-in-3d-947bcf60d2",
+    "venue_id": "academy_museum",
+    "title": "Phantom of the Rue Morgue in 3D",
+    "description": "",
+    "event_type": "screening",
+    "start": "2026-12-28T19:30:00-08:00",
+    "end": "2026-12-28T19:45:00-08:00",
+    "all_day": false,
+    "url": "https://www.academymuseum.org/en/programs/detail/phantom-of-the-rue-morgue-in-3-d-01a19da1-3c91-0c9e-2eb1-75368a2d0a58",
+    "image": "https://images.ctfassets.net/m3qyzuwrf176/5Efqol1U2TVIgFO0diAGxJ/b926657708c010b74c22a72893897d6f/SELECT_Dec28_PHANTOM_OF_THE_RUE_MORGUE_3December1.jpg",
+    "artists": [],
+    "location_override": null,
+    "source": "academymuseum.org",
+    "scraped_at": "2026-12-28T17:35:05+00:00",
     "event_types": [
       "screening"
     ],
