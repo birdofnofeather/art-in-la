@@ -48,6 +48,33 @@ _STEALTH = (
 CHALLENGE_WAIT_MS = 30000   # max time to let an anti-bot interstitial self-clear
 SETTLE_MS = 2500            # extra time for client-side rendering after clearance
 
+NAVIGATION_RETRIES = 3      # re-reads allowed while the page is replacing itself
+
+# Playwright's wording when a page is read while it moves to its next address.
+_NAVIGATING_RE = re.compile(
+    r"page is navigating|execution context was destroyed", re.IGNORECASE)
+
+
+def _read(page, what: str) -> str:
+    """page.title() / page.content(), waiting out a page that is reloading.
+
+    Some sites (Fowler, USC Pacific Asia Museum, IAMLA) first serve a short
+    page that then loads the real one. Reading at that moment raises an error,
+    which used to discard the whole page.
+    """
+    for attempt in range(NAVIGATION_RETRIES + 1):
+        try:
+            return getattr(page, what)() or ""
+        except Exception as e:
+            if attempt == NAVIGATION_RETRIES or not _NAVIGATING_RE.search(str(e)):
+                raise
+            try:
+                page.wait_for_load_state("networkidle", timeout=10000)
+            except Exception:
+                pass
+            page.wait_for_timeout(SETTLE_MS)
+    raise AssertionError("unreachable")
+
 
 def _render(context, url: str) -> str | None:
     page = context.new_page()
@@ -62,9 +89,9 @@ def _render(context, url: str) -> str | None:
         while waited < CHALLENGE_WAIT_MS:
             page.wait_for_timeout(2000)
             waited += 2000
-            if not _CHALLENGE_RE.search(page.title() or ""):
+            if not _CHALLENGE_RE.search(_read(page, "title")):
                 break
-        if _CHALLENGE_RE.search(page.title() or ""):
+        if _CHALLENGE_RE.search(_read(page, "title")):
             sys.stderr.write(
                 f"[render] {url}: still challenged after {waited}ms "
                 f"(last title: {page.title()!r})\n"
@@ -76,7 +103,7 @@ def _render(context, url: str) -> str | None:
         except Exception:
             pass
         page.wait_for_timeout(SETTLE_MS)
-        return page.content()
+        return _read(page, "content")
     except Exception as e:
         sys.stderr.write(f"[render] {url}: {type(e).__name__}: {e}\n")
         return None

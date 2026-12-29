@@ -348,6 +348,8 @@ overrides made Vercel's checkpoint stick), wait the interstitial out in-page,
 then return the populated HTML. CI installs it via `requirements-render.txt`
 + `playwright install --with-deps chromium`. If Playwright is absent (a plain
 local run), these two scrapers no-op and the rest of the pipeline is unaffected.
+A page read while it is still loading its next page ("page is navigating") is
+waited for and read again (`render_cli._read`), not discarded.
 
 
 ### Alerts
@@ -356,7 +358,9 @@ local run), these two scrapers no-op and the rest of the pipeline is unaffected.
 when a venue NEWLY turns red or a run refuses to publish — not every day for the
 same breakage (state in `scrapers/state/alert_state.json`). Every Monday it
 posts a digest (still broken, never read, sites down). When everything is fixed
-it says so and closes the issue. The Monday summary lists a site as "down or
+it says so and closes the issue; `alert_open` in the state file also closes an
+issue that only a weekly summary opened, once no venue is red or never read
+(issue #4 stayed open for a week without it). The Monday summary lists a site as "down or
 blocked" only when it failed on two runs in a row AND we have nothing from it
 (`unreachable_streak` in the state file): on 2026-12-21 a ten-minute network
 outage on GitHub's machine made 14 sites look down in the one run it read, and
