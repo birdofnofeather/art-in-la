@@ -16,7 +16,8 @@ So the rules are:
   * Once a week (Monday), send a DIGEST of everything that is not working,
     including venues we list but have never been able to read, so a slow
     backlog cannot hide behind "nothing new broke today".
-  * CLOSE the alert issue when nothing is red and the run published.
+  * CLOSE the alert issue when nothing is red and the run published
+    (after a weekly summary: also when no venue is left unread).
   * Otherwise stay quiet.
 
 The last alerted state is kept in scrapers/state/alert_state.json (committed
@@ -95,12 +96,25 @@ def decide(status: dict, state: dict, today) -> tuple[str, str, dict]:
 
     new_state = {"red": red, "last_digest": last_digest,
                  "updated": today.isoformat(), "unreachable_streak": streak}
+    # Is an alert issue still open? A weekly summary opens one even when no
+    # venue is red, so "was something red?" alone left it open forever
+    # (issue #4, Dec 21 2026). State files without the key: assume open if a
+    # summary was ever sent; closing when no issue exists does nothing.
+    alert_open = bool(state.get("alert_open", bool(last_digest)))
+    new_state["alert_open"] = alert_open
 
     if not red and not refused:
         if previously_red or state.get("refused"):
             body = ("Everything that was broken is working again, and today's run "
                     "published normally. Closing this alert.")
             new_state["refused"] = False
+            new_state["alert_open"] = False
+            return "close", body, new_state
+        if alert_open and not uncovered:
+            body = ("No venue is broken, every listed venue has been read, and "
+                    "today's run published normally. Closing this alert.")
+            new_state["refused"] = False
+            new_state["alert_open"] = False
             return "close", body, new_state
         if not digest_due:
             new_state["refused"] = False
@@ -148,6 +162,7 @@ def decide(status: dict, state: dict, today) -> tuple[str, str, dict]:
     lines.append("\nThe full list is on the site's status page: "
                  "https://birdofnofeather.github.io/art-in-la/#tab=status")
     new_state["refused"] = refused
+    new_state["alert_open"] = True
     return "notify", "\n".join(lines) + "\n", new_state
 
 

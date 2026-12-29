@@ -91,3 +91,22 @@ def test_a_site_down_two_runs_running_is_reported():
     assert "esmoa" in down
     # Norton Simon is read through the headless browser: not "down".
     assert "norton" not in down
+
+
+def test_an_alert_opened_by_the_weekly_summary_closes_when_all_is_well():
+    # Issue #4 (Dec 21 2026) listed venues never read; no venue was red. It
+    # stayed open after those venues were fixed.
+    unread = _status(yellow=["mona"], uncovered=["mona"])
+    action, _, state = decide(unread, {}, MONDAY)
+    assert action == "notify" and state["alert_open"] is True
+    action, _, state = decide(unread, state, TUESDAY)
+    assert action == "none" and state["alert_open"] is True
+    action, _, state = decide(_status(), state, TUESDAY)
+    assert action == "close" and state["alert_open"] is False
+    assert decide(_status(), state, TUESDAY)[0] == "none"
+
+
+def test_a_state_file_from_before_alert_open_closes_once():
+    action, _, state = decide(_status(), {"red": [], "last_digest": "2026-12-21"}, TUESDAY)
+    assert action == "close"
+    assert decide(_status(), state, TUESDAY)[0] == "none"
