@@ -170,25 +170,25 @@
   ]
  },
  "v2|arroyo_arts|events|https://arroyoartscollective.org/whats-new/|rendered": {
-  "at": "2026-12-22T05:24:35+00:00",
-  "hash": "82111d8e399c9c13f8c1",
+  "at": "2026-12-30T14:57:19+00:00",
+  "hash": "57a8b0b12fa462e7580b",
   "items": [
    {
-    "description": "Deadline December 15th to submit a design proposal for an upcoming exhibition opening in May 2027 at Descanso Gardens.",
+    "description": "Curator A. Laura Brody presents another collaboration in her series Diverse/City, featuring artists C. Michael Frey and Carrie Gordon, with a free landscape painting workshop at the Underdog Bookstore, 312 S. Myrtle St, Monrovia.",
     "end_date": null,
     "image": null,
-    "kind": "event",
-    "price_text": null,
-    "start_date": "2026-12-15",
-    "start_time": null,
-    "title": "Call For Art: A Journey Back to Local Water",
-    "url": "https://arroyoartscollective.org/call-for-art-a-journey-back-to-local-water/"
+    "kind": "exhibition",
+    "price_text": "Free",
+    "start_date": "2027-01-16",
+    "start_time": "11:00",
+    "title": "AAC at Underdog Books",
+    "url": "https://arroyoartscollective.org/diverse-city/"
    }
   ]
  },
  "v2|artcenter|events|https://www.artcenter.edu/about/exhibitions/overview.html": {
-  "at": "2026-12-29T15:46:50+00:00",
-  "hash": "1b4f7eb41ac2808153e9",
+  "at": "2026-12-30T14:56:42+00:00",
+  "hash": "9512d7628d567d5f6db1",
   "items": [
    {
     "description": "Created in collaboration with artist collective, Torolab. The unique exhibition examines the dynamics of life across the political and physical boundaries of the US/Mexico border.",
@@ -293,11 +293,11 @@
   ]
  },
  "v2|beyond_baroque|events|https://www.beyondbaroque.org/": {
-  "at": "2026-12-20T13:07:08+00:00",
-  "hash": "bf4c45f22862335f0c0e",
+  "at": "2026-12-30T14:56:19+00:00",
+  "hash": "b6beb933623263d8ed8f",
   "items": [
    {
-    "description": "A community writing workshop in which participants are asked to bring 2-3 pages of fiction to read and receive feedback.",
+    "description": "A community writing workshop in which participants are asked to bring 2-3 pages of fiction to read and receive feedback. Facilitated by Raquel Baker via Zoom. Registration required.",
     "end_date": null,
     "image": "https://images.squarespace-cdn.com/content/v1/6962a4f3a17cc84c40eccde8/1768084968743-SSGDEN17AUDESV6L70C8/1.png",
     "kind": "event",
@@ -330,7 +330,7 @@
     "url": "https://www.beyondbaroque.org/calendar/music-films-with-mark-cantor2"
    },
    {
-    "description": "A community writing workshop in which participants are asked to bring 2-3 pages of fiction to read and receive feedback.",
+    "description": "A community writing workshop in which participants are asked to bring 2-3 pages of fiction to read and receive feedback. Facilitated by Raquel Baker via Zoom. Registration required.",
     "end_date": null,
     "image": "https://images.squarespace-cdn.com/content/v1/6962a4f3a17cc84c40eccde8/1768084968743-SSGDEN17AUDESV6L70C8/1.png",
     "kind": "event",
@@ -350,6 +350,17 @@
     "start_time": null,
     "title": "Wednesday Night Poetry Workshop with Rooja Mohassessy",
     "url": "https://www.beyondbaroque.org/calendar/wednesday-night-poetry-workshop8-17-dd9xz-mztaz-ybd4y-gpmej-55jw5-6t324-4tafx-xkzd6-4jwfx-a3t9b-ag9hr-4pb2k-kmrpg-23mre-7z7hk-brnkf-6kblf-374ff"
+   },
+   {
+    "description": null,
+    "end_date": null,
+    "image": "https://images.squarespace-cdn.com/content/v1/6962a4f3a17cc84c40eccde8/1798592970147-0EH6QXYAFLQR37BLNQ0Z/jan15IG.jpg",
+    "kind": "event",
+    "price_text": null,
+    "start_date": "2027-01-15",
+    "start_time": null,
+    "title": "Mad Dog Black Lady: A Documentary Screening About Wanda Coleman",
+    "url": "https://www.beyondbaroque.org/calendar/mad-dog-black-lady-a-documentary-screening-about-wanda-coleman"
    },
    {
     "description": null,
@@ -385,18 +396,7 @@
     "url": "https://www.beyondbaroque.org/calendar/mahmoud-darwish-tribute-with-hannah-lilllith-assadi"
    },
    {
-    "description": null,
-    "end_date": null,
-    "image": "https://images.squarespace-cdn.com/content/v1/6962a4f3a17cc84c40eccde8/1797728047071-CAMR2NBY03PUJIN4L3I7/jan23IGn30+%281%29.png",
-    "kind": "event",
-    "price_text": null,
-    "start_date": "2027-01-30",
-    "start_time": null,
-    "title": "Philosophical Mysteries of Quantum Physics with Dr. Bradley Bobbs, Part II",
-    "url": "https://www.beyondbaroque.org/calendar/philosophical-mysteries-of-quantum-physics-part2"
-   },
-   {
-    "description": null,
+    "description": "Mike Kelley Gallery exhibition on view November 7, 2026 - January 16, 2027.",
     "end_date": "2027-01-16",
     "image": "https://images.squarespace-cdn.com/content/v1/6962a4f3a17cc84c40eccde8/43cde167-0180-414c-818a-c74302f0497f/EVgallery.jpg",
     "kind": "exhibition",
@@ -2368,6 +2368,122 @@
    }
   ]
  },
+ "v2|center_theatre_group|events|https://ctgla.queue-it.net/?c=ctgla&e=247protect&ver=javascript-4.4.3&cver=57&man=247%20Site%20Protection&enqueuetoken=eyJ0eXAiOiJRVDEiLCJlbmMiOiJBRVMyNTYiLCJpc3MiOjE3OTg2NDI2Mzk2NzAsImV4cCI6MTc5ODY0Mjg3OTY3MCwidGkiOiI1MGVhMjc3MC00NmNkLTRlODctODdiNi1kYTM2MzU2NjRkNDAiLCJjIjoiY3RnbGEiLCJlIjoiMjQ3cHJvdGVjdCIsImlwIjoiMjAuMTcxLjMuMjI1In0.YR5rbx7MCNh5LnDnkmqmuA.PXgUUUgu4NsPeMfeayTeMKtaY4kY8145PwtxthQsOGs&t=https%3A%2F%2Fwww.centertheatregroup.org%2Ftickets%2F&kupver=cloudflare-4.4.2|rendered": {
+  "at": "2026-12-30T14:57:26+00:00",
+  "hash": "20f58375614b9e688bbc",
+  "items": [
+   {
+    "description": "The Cornley Amateur Drama Society are back with tidings of chaos and joy, ready to tackle the Charles Dickens' classic, A Christmas Carol.",
+    "end_date": "2027-01-10",
+    "image": "https://ctgla.queue-it.net/media/epjfucmc/f2-ccgw-thumbnail-1920x1080.jpg?v=1dd30c9ef684250",
+    "kind": "event",
+    "price_text": null,
+    "start_date": "2026-12-12",
+    "start_time": null,
+    "title": "Christmas Carol Goes Wrong",
+    "url": "https://ctgla.queue-it.net/shows-tickets/ahmanson/2026-27/christmas-carol-goes-wrong/"
+   },
+   {
+    "description": "Drama Desk Award-winning production of one of the greatest musicals ever written, presented in Yiddish with English and Russian supertitles.",
+    "end_date": "2027-03-14",
+    "image": "https://ctgla.queue-it.net/media/543cl5wi/fidd-thumbnail-1920x1080.jpg?v=1dd2402bd944bd0",
+    "kind": "event",
+    "price_text": null,
+    "start_date": "2027-02-13",
+    "start_time": null,
+    "title": "Fiddler on the Roof",
+    "url": "https://ctgla.queue-it.net/shows-tickets/ahmanson/2026-27/fiddler-on-the-roof/"
+   },
+   {
+    "description": "Riverdance returns in a spectacular new production with Grammy Award-winning music, breathtaking choreography, and explosive energy.",
+    "end_date": "2027-04-18",
+    "image": "https://ctgla.queue-it.net/media/d0lmindy/river-thumbnail-1920x1080.jpg?v=1dd23ff1ab4c4b0",
+    "kind": "event",
+    "price_text": null,
+    "start_date": "2027-04-13",
+    "start_time": null,
+    "title": "Riverdance 30: The New Generation",
+    "url": "https://ctgla.queue-it.net/shows-tickets/ahmanson/2026-27/riverdance/"
+   },
+   {
+    "description": "A chic cocktail hour and dinner by celebrity chef Suzanne Goin, followed by a one-night only performance at the Ahmanson.",
+    "end_date": null,
+    "image": "https://ctgla.queue-it.net/media/te3pcfu2/c1_gala27_digital_1200x675.jpg?v=1dd7f1c9a6783f0",
+    "kind": "event",
+    "price_text": null,
+    "start_date": "2027-05-01",
+    "start_time": null,
+    "title": "CTG: The Gala",
+    "url": "https://ctgla.queue-it.net/shows-tickets/ahmanson/2026-27/ctg-the-gala/"
+   },
+   {
+    "description": "The new Broadway musical-comedy extravaganza that brings the iconic Betty Boop character to life.",
+    "end_date": "2027-08-01",
+    "image": "https://ctgla.queue-it.net/media/ms5lllfe/c3-boop-thumbnail-1920x1080.jpg?v=1dd0be0b7a997fb0",
+    "kind": "event",
+    "price_text": null,
+    "start_date": "2027-07-06",
+    "start_time": null,
+    "title": "BOOP!® The Musical",
+    "url": "https://ctgla.queue-it.net/shows-tickets/ahmanson/2026-27/boop-the-musical/"
+   },
+   {
+    "description": "Studio Ghibli's Oscar-winning Spirited Away, re-imagined for the stage with puppets, set and costume designs, and a live orchestra.",
+    "end_date": "2027-10-24",
+    "image": "https://ctgla.queue-it.net/media/lhglonh2/f-spirit-thumbnail-1920x1080.jpg?v=1dcf35a97ca5c60",
+    "kind": "event",
+    "price_text": null,
+    "start_date": "2027-09-02",
+    "start_time": null,
+    "title": "Spirited Away",
+    "url": "https://ctgla.queue-it.net/shows-tickets/ahmanson/202728/spirited-away/"
+   },
+   {
+    "description": "In a one-stoplight town in Georgia, five young women begin questioning the stories and heroes they've been taught to believe in.",
+    "end_date": "2027-04-25",
+    "image": "https://ctgla.queue-it.net/media/kntjoj2q/john-thumbnail-1920x1080.jpg?v=1dd503d1dbff750",
+    "kind": "event",
+    "price_text": null,
+    "start_date": "2027-03-17",
+    "start_time": null,
+    "title": "John Proctor is the Villain",
+    "url": "https://ctgla.queue-it.net/shows-tickets/taper/202627/john-proctor-is-the-villain/"
+   },
+   {
+    "description": "August Wilson's Fences explores the walls we build around ourselves and our loved ones, completing the Century Cycle at the Mark Taper Forum.",
+    "end_date": "2027-07-03",
+    "image": "https://ctgla.queue-it.net/media/wgal2kvc/fenctemp2-thumbnail-1920x1080.jpg?v=1dd2404d1f24e90",
+    "kind": "event",
+    "price_text": null,
+    "start_date": "2027-05-26",
+    "start_time": null,
+    "title": "Fences",
+    "url": "https://ctgla.queue-it.net/shows-tickets/taper/202627/fences/"
+   },
+   {
+    "description": "A world premiere folk-infused mystery-box musical about two friends at a secluded wellness retreat in the California wilderness.",
+    "end_date": "2027-10-17",
+    "image": "https://ctgla.queue-it.net/media/qgbpk1sl/c5-turn-thumbnail-1920x1080.jpg?v=1dd240462d75050",
+    "kind": "event",
+    "price_text": null,
+    "start_date": "2027-09-08",
+    "start_time": null,
+    "title": "The Turning",
+    "url": "https://ctgla.queue-it.net/shows-tickets/taper/202627/the-turning/"
+   },
+   {
+    "description": "A joyous new musical bringing Kristy, Mary Anne, Claudia, and Stacey's world to life onstage.",
+    "end_date": "2027-06-13",
+    "image": "https://ctgla.queue-it.net/media/xdwnmeva/baby-thumbnail-1920x1080.jpg?v=1dd5b3863b73470",
+    "kind": "event",
+    "price_text": null,
+    "start_date": "2027-05-06",
+    "start_time": null,
+    "title": "The Baby-sitters Club: A New Musical",
+    "url": "https://ctgla.queue-it.net/shows-tickets/douglas/2026-27/baby-sitters-club/"
+   }
+  ]
+ },
  "v2|center_theatre_group|events|https://ctgla.queue-it.net/?c=ctgla&e=247protect&ver=javascript-4.4.3&cver=57&man=247%20Site%20Protection&enqueuetoken=eyJ0eXAiOiJRVDEiLCJlbmMiOiJBRVMyNTYiLCJpc3MiOjE3OTgwMDI5OTgyODcsImV4cCI6MTc5ODAwMzIzODI4NywidGkiOiJjZDY5NjZiOC03Y2IxLTRiNTYtOGUzZi05MDI0NGUwMjA2NGUiLCJjIjoiY3RnbGEiLCJlIjoiMjQ3cHJvdGVjdCIsImlwIjoiMTM1LjIzMy4xMTguODgifQ.rG5zZykbm_0vtgbzVHqFgQ._Sj7_vNHT2RXAj4ls9J5ZuirPwNaoUFc2gxxqEArvaA&t=https%3A%2F%2Fwww.centertheatregroup.org%2Ftickets%2F&kupver=cloudflare-4.4.2|rendered": {
   "at": "2026-12-23T05:16:45+00:00",
   "hash": "20f58375614b9e688bbc",
@@ -3486,9 +3602,20 @@
   ]
  },
  "v2|claremont_lewis|events|https://clmoa.org/events/": {
-  "at": "2026-12-29T05:22:15+00:00",
-  "hash": "5247d4de6995d7e996ae",
+  "at": "2026-12-30T14:57:56+00:00",
+  "hash": "cf5a61c59b51e2ec98bc",
   "items": [
+   {
+    "description": "Current exhibition featuring Marsia Alexander-Clarke's videos that depict the real world but become abstract through fragmentation and repetition.",
+    "end_date": null,
+    "image": null,
+    "kind": "exhibition",
+    "price_text": null,
+    "start_date": "2026-12-30",
+    "start_time": null,
+    "title": "Into the Abyss",
+    "url": "https://clmoa.org/exhibit/into-the-abyss/"
+   },
    {
     "description": "A conversation between artist Marsia Alexander-Clarke and Director/Curator Seth Pringle in connection with the exhibition Into the Abyss.",
     "end_date": null,
@@ -3498,10 +3625,10 @@
     "start_date": "2027-01-09",
     "start_time": "17:00",
     "title": "Marsia Alexander-Clarke and Seth Pringle in Conversation",
-    "url": "https://clmoa.org/exhibit/into-the-abyss/"
+    "url": null
    },
    {
-    "description": "A creative wet-on-wet cookie decorating workshop led by artist Juliet Kane; 21+ event with all materials provided.",
+    "description": "Creative workshop led by artist Juliet Kane on wet-on-wet sugar cookie decorating; 21+ event with all materials provided.",
     "end_date": null,
     "image": "https://clmoa.org/wp-content/uploads/2025/01/2025-Art-Night-Out-4x5-f.jpg",
     "kind": "event",
@@ -3512,15 +3639,15 @@
     "url": "https://www.eventbrite.com/e/art-night-out-art-of-the-cookie-tickets-2005821334607?aff=erelpanelorg"
    },
    {
-    "description": "Members kick off the Museum's 20th Anniversary year at the home of Valerie Martinez-Bencomo and Robert Bencomo, with live music, beer, wine, and hors d'oeuvres.",
+    "description": "Members-only event kicking off the Museum's 20th Anniversary year at the Bencomo home in Claremont, with live music, beer, wine, and hors d'oeuvres.",
     "end_date": null,
-    "image": "https://clmoa.org/wp-content/uploads/2026/12/ValJpeg.jpg",
+    "image": "https://clmoa.org/wp-content/uploads/2026/12/IMG_0920-600x375.jpg",
     "kind": "event",
-    "price_text": "$60",
+    "price_text": null,
     "start_date": "2027-01-21",
     "start_time": "17:00",
-    "title": "Members Only Event",
-    "url": "https://clmoa.org/membership/"
+    "title": "Artful January 2027",
+    "url": "https://clmoa.org/events/artfuljanuary2027/"
    }
   ]
  },
@@ -3570,7 +3697,7 @@
   ]
  },
  "v2|claremont_lewis|exhibitions|https://clmoa.org/exhibitions/|rendered": {
-  "at": "2026-12-08T19:25:09+00:00",
+  "at": "2026-12-30T14:58:07+00:00",
   "hash": "bf6a584276f5c3b0cb47",
   "items": [
    {
@@ -4935,8 +5062,8 @@
   "items": []
  },
  "v2|lucas_museum|events|https://lucasmuseum.org/events": {
-  "at": "2026-12-29T15:47:13+00:00",
-  "hash": "6bac91f6eb3b3924911c",
+  "at": "2026-12-30T14:57:03+00:00",
+  "hash": "5dee3f22a9bb54d21439",
   "items": [
    {
     "description": null,
@@ -5352,8 +5479,8 @@
   "items": []
  },
  "v2|mona|events|https://www.neonmona.org/exhibits/": {
-  "at": "2026-12-29T15:47:16+00:00",
-  "hash": "8736f416562a730f4813",
+  "at": "2026-12-30T14:57:05+00:00",
+  "hash": "832cafac698ae427f14a",
   "items": [
    {
     "description": "Wonderlanes: The Signs and Style of Midcentury Bowling presented by Lucky Strike Entertainment, celebrates the rise of the family-friendly, architecturally designed bowling alley.",
@@ -5408,41 +5535,19 @@
   ]
  },
  "v2|natural_history_museum|events|https://nhm.org/calendar": {
-  "at": "2026-12-29T15:47:13+00:00",
-  "hash": "1ae092ff74c2697e58b3",
+  "at": "2026-12-30T14:57:01+00:00",
+  "hash": "ada0a683460b52b4861e",
   "items": [
    {
     "description": "Through life-size orca replicas and dynamic installations, explore the powerful connections between orcas, people, and the oceans we share.",
     "end_date": "2027-04-25",
-    "image": "https://nhm.org/sites/default/files/styles/link_tile_slider/public/2024-11/22-2260_CK_WebHeader.jpg?h=2e111cc1",
+    "image": "https://nhm.org/sites/default/files/styles/link_tile_slider/public/2026-03/Alternative_Orcas.jpg?h=d9e73d59",
     "kind": "exhibition",
     "price_text": null,
     "start_date": "2026-12-29",
     "start_time": "09:30",
     "title": "Orcas: Our Shared Future",
     "url": "https://nhm.org/calendar/orcas-our-shared-future"
-   },
-   {
-    "description": "Take a fresh look at NHM's collections through the lens of photographer Craig Cutler.",
-    "end_date": null,
-    "image": "https://nhm.org/sites/default/files/styles/link_tile_slider/public/2022-03/21-1649_lau_web_header_image_whale_220310.jpg?h=bc17d587",
-    "kind": "exhibition",
-    "price_text": null,
-    "start_date": "2026-12-29",
-    "start_time": "09:30",
-    "title": "Collective Knowledge from Our Changing World",
-    "url": "https://nhm.org/calendar/collective-knowledge-our-changing-world"
-   },
-   {
-    "description": "Dive into our multimedia-rich, immersive exhibition. Discover L.A.'s prehistoric past through the stories of nearly 40 fossils that are uncovering the secrets of our submerged prehistory.",
-    "end_date": null,
-    "image": "https://nhm.org/sites/default/files/styles/link_tile_slider/public/2022-03/21-1649_lau_web_header_image_whale_220310.jpg?h=bc17d587",
-    "kind": "exhibition",
-    "price_text": null,
-    "start_date": "2026-12-29",
-    "start_time": "09:30",
-    "title": "L.A. Underwater",
-    "url": "https://nhm.org/calendar/la-underwater"
    },
    {
     "description": "Experience our newest exhibition showcasing some of the rarest and most spectacular mineral specimens ever discovered.",
@@ -5454,50 +5559,6 @@
     "start_time": "09:30",
     "title": "Unearthed: Raw Beauty",
     "url": "https://nhm.org/calendar/unearthed-rare-mineral-exhibition"
-   },
-   {
-    "description": "Discover the largest and least explored habitat on earth.",
-    "end_date": null,
-    "image": "https://nhm.org/sites/default/files/styles/link_tile_slider/public/2025-12/251205_Oceans_Web-Image_Full-Width_2502x1462.jpg?h=d9e73d59",
-    "kind": "event",
-    "price_text": null,
-    "start_date": "2026-12-29",
-    "start_time": "10:30",
-    "title": "Oceans 3D: Our Blue Planet",
-    "url": "https://nhm.org/calendar/oceans-3d-our-blue-planet-film"
-   },
-   {
-    "description": "Step into a world millions of years in the making with an exclusive behind the scenes Insider Tour at the Natural History Museum of Los Angeles County.",
-    "end_date": "2027-01-09",
-    "image": "https://nhm.org/sites/default/files/styles/link_tile_slider/public/2026-06/22-4266_NHMT_Web_Header_FHH_260602.jpg?h=d9e73d59",
-    "kind": "event",
-    "price_text": null,
-    "start_date": "2026-12-29",
-    "start_time": "11:00",
-    "title": "NHM Insider Tour",
-    "url": "https://nhm.org/calendar/nhm-insider-museum-tour"
-   },
-   {
-    "description": "In the Commons Theater, see T. REX 3D which animates the life of T. Rex, including NHM's own Thomas the T. Rex, in this all-new, family-friendly film.",
-    "end_date": null,
-    "image": null,
-    "kind": "event",
-    "price_text": null,
-    "start_date": "2026-12-29",
-    "start_time": "11:15",
-    "title": "T. REX 3D Film",
-    "url": "https://nhm.org/calendar/t-rex-3d-film"
-   },
-   {
-    "description": "Join a Museum Educator for an engaging 20-minute presentation exploring a variety of exhibits, highlighting fascinating stories, specimens, and connections across the natural and cultural world.",
-    "end_date": null,
-    "image": "https://nhm.org/sites/default/files/styles/link_tile_slider/public/2026-07/180929_P4A1311_events_dinofest_cholick_2502x1462.jpg?h=c386f478",
-    "kind": "event",
-    "price_text": null,
-    "start_date": "2026-12-29",
-    "start_time": "13:00",
-    "title": "Discovery Talks",
-    "url": "https://nhm.org/calendar/discovery-talks"
    },
    {
     "description": "Get up close and personal with the Museum's resident animals!",
@@ -5520,6 +5581,72 @@
     "start_time": "18:00",
     "title": "NightTales",
     "url": "https://nhm.org/calendar/nighttales-museum-experience"
+   },
+   {
+    "description": "Dive into our multimedia-rich, immersive exhibition. Discover L.A.'s prehistoric past through the stories of nearly 40 fossils that are uncovering the secrets of our submerged prehistory.",
+    "end_date": null,
+    "image": "https://nhm.org/sites/default/files/styles/link_tile_slider/public/2022-03/21-1649_lau_web_header_image_whale_220310.jpg?h=bc17d587",
+    "kind": "exhibition",
+    "price_text": null,
+    "start_date": "2026-12-30",
+    "start_time": "09:30",
+    "title": "L.A. Underwater",
+    "url": "https://nhm.org/calendar/la-underwater"
+   },
+   {
+    "description": "Take a fresh look at NHM's collections through the lens of photographer Craig Cutler.",
+    "end_date": null,
+    "image": "https://nhm.org/sites/default/files/styles/link_tile_slider/public/2024-11/22-2260_CK_WebHeader.jpg?h=2e111cc1",
+    "kind": "exhibition",
+    "price_text": null,
+    "start_date": "2026-12-30",
+    "start_time": "09:30",
+    "title": "Collective Knowledge from Our Changing World",
+    "url": "https://nhm.org/calendar/collective-knowledge-our-changing-world"
+   },
+   {
+    "description": "Meet our Living Collections team and their furry, scaly, slimy, and leggy friends that help make L.A. a biodiversity hotspot—along with creatures from all over the planet.",
+    "end_date": null,
+    "image": "https://nhm.org/sites/default/files/styles/link_tile_slider/public/2024-12/TURTLE_170202_5O1A8447_live_animals_DD_1700x850_0.jpg?h=dd54426e",
+    "kind": "event",
+    "price_text": null,
+    "start_date": "2026-12-30",
+    "start_time": "10:30",
+    "title": "Animals Alive!",
+    "url": "https://nhm.org/calendar/animals-alive"
+   },
+   {
+    "description": "Step into a world millions of years in the making with an exclusive behind the scenes Insider Tour at the Natural History Museum of Los Angeles County.",
+    "end_date": "2027-01-09",
+    "image": "https://nhm.org/sites/default/files/styles/link_tile_slider/public/2026-06/22-4266_NHMT_Web_Header_FHH_260602.jpg?h=d9e73d59",
+    "kind": "event",
+    "price_text": null,
+    "start_date": "2026-12-30",
+    "start_time": "11:00",
+    "title": "NHM Insider Tour",
+    "url": "https://nhm.org/calendar/nhm-insider-museum-tour"
+   },
+   {
+    "description": "Dig into the past as we uncover the mysteries of extinct creatures who roamed Ice Age Los Angeles over 10,000 years ago.",
+    "end_date": null,
+    "image": "https://nhm.org/sites/default/files/styles/link_tile_slider/public/2026-11/22-4234_IceAgeEncounters_Web_FHH%20%281%29.jpg?h=d9e73d59",
+    "kind": "event",
+    "price_text": null,
+    "start_date": "2026-12-30",
+    "start_time": "11:30",
+    "title": "Ice Age Encounters",
+    "url": "https://nhm.org/calendar/ice-age-encounters"
+   },
+   {
+    "description": "In the Commons Theater, see T. REX 3D which animates the life of T. Rex, including NHM's own Thomas the T. Rex, in this all-new, family-friendly film.",
+    "end_date": null,
+    "image": null,
+    "kind": "event",
+    "price_text": null,
+    "start_date": "2026-12-30",
+    "start_time": "12:30",
+    "title": "T. REX 3D Film",
+    "url": "https://nhm.org/calendar/t-rex-3d-film"
    }
   ]
  },
@@ -5541,13 +5668,13 @@
   ]
  },
  "v2|natural_history_museum|exhibitions|https://nhm.org/experience-nhm/exhibitions-natural-history-museum": {
-  "at": "2026-12-29T15:47:20+00:00",
-  "hash": "d8c62ffcbf6b47bb8b60",
+  "at": "2026-12-30T14:57:08+00:00",
+  "hash": "5f9379a87c670bd244b0",
   "items": []
  },
  "v2|natural_history_museum|exhibitions|https://nhm.org/experience-nhm/exhibitions-natural-history-museum|rendered": {
-  "at": "2026-12-29T15:47:26+00:00",
-  "hash": "b6e7a1a619a1b6c4a592",
+  "at": "2026-12-30T14:57:14+00:00",
+  "hash": "bde16a66305c1db6ce32",
   "items": []
  },
  "v2|norton_simon|exhibitions|https://www.nortonsimon.org/exhibitions/current|rendered": {
@@ -5782,8 +5909,8 @@
   "items": []
  },
  "v2|the_mistake_room|events|https://www.tmr.la/|rendered": {
-  "at": "2026-12-29T15:47:24+00:00",
-  "hash": "4dae456ef5ac7f87ebfc",
+  "at": "2026-12-30T14:57:14+00:00",
+  "hash": "b86ea007b25edf9f129d",
   "items": []
  },
  "v2|the_wallis|events|https://thewallis.org/whats-on": {
@@ -5792,8 +5919,8 @@
   "items": []
  },
  "v2|tierra_del_sol|events|https://www.tierradelsol.org/homepage-3/events/|rendered": {
-  "at": "2026-12-29T05:22:24+00:00",
-  "hash": "a9564ab27c791a5a58c4",
+  "at": "2026-12-30T14:57:21+00:00",
+  "hash": "f89a6a72fcfd384d7cd7",
   "items": []
  },
  "v2|torrance_art_museum|events|https://www.torranceartmuseum.com/onview": {

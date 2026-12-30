@@ -3120,7 +3120,7 @@
     "artists": [],
     "location_override": null,
     "source": "amoca.org",
-    "scraped_at": "2026-12-29T15:47:05+00:00",
+    "scraped_at": "2026-12-30T14:56:53+00:00",
     "event_types": [
       "workshop"
     ],
@@ -3526,7 +3526,7 @@
     "artists": [],
     "location_override": null,
     "source": "amoca.org",
-    "scraped_at": "2026-12-29T15:47:05+00:00",
+    "scraped_at": "2026-12-30T14:56:53+00:00",
     "event_types": [
       "workshop"
     ],
@@ -3927,7 +3927,7 @@
     "artists": [],
     "location_override": null,
     "source": "amoca.org",
-    "scraped_at": "2026-12-29T15:47:05+00:00",
+    "scraped_at": "2026-12-30T14:56:53+00:00",
     "event_types": [
       "other"
     ],
@@ -4453,7 +4453,7 @@
     "artists": [],
     "location_override": null,
     "source": "amoca.org",
-    "scraped_at": "2026-12-29T15:47:05+00:00",
+    "scraped_at": "2026-12-30T14:56:53+00:00",
     "event_types": [
       "lecture"
     ],
@@ -4936,7 +4936,7 @@
     "artists": [],
     "location_override": null,
     "source": "amoca.org",
-    "scraped_at": "2026-12-29T15:47:05+00:00",
+    "scraped_at": "2026-12-30T14:56:53+00:00",
     "event_types": [
       "workshop"
     ],
@@ -6403,7 +6403,7 @@
     "artists": [],
     "location_override": null,
     "source": "amoca.org",
-    "scraped_at": "2026-12-29T15:47:05+00:00",
+    "scraped_at": "2026-12-30T14:56:53+00:00",
     "event_types": [
       "other"
     ],
@@ -58600,6 +58600,29 @@
     "_default_type": "screening"
   },
   {
+    "id": "academy_museum-2026-12-28-the-pirates-band-of-misfits-in-3d-7818aa147c",
+    "venue_id": "academy_museum",
+    "title": "The Pirates! Band of Misfits in 3D",
+    "description": "",
+    "event_type": "screening",
+    "start": "2026-12-28T14:00:00-08:00",
+    "end": "2026-12-29",
+    "all_day": false,
+    "url": "https://www.academymuseum.org/en/programs/detail/the-pirates-band-of-misfits-in-3-d-01a19d9a-1135-2b7e-bfb2-fe154e2c2d4f",
+    "image": "https://images.ctfassets.net/m3qyzuwrf176/48F8S9QdhaQpwKEvIOb3Zl/b7e7d7c3ee73c5a623bf4bfdad4a9693/SELECT_Dec28_PIRATES_BAND_OF_MISFITS_3December1MHL.jpg",
+    "artists": [],
+    "location_override": null,
+    "source": "academymuseum.org",
+    "scraped_at": "2026-12-28T17:35:05+00:00",
+    "event_types": [
+      "screening"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "screening"
+  },
+  {
     "id": "lacma-2026-12-28-holiday-member-monday-bring-your-guests-899ecc7489",
     "venue_id": "lacma",
     "title": "Holiday Member Monday | Bring Your Guests, Wander the David ...",
@@ -58644,5 +58667,28 @@
     "price_text": null,
     "audience": [],
     "_default_type": "screening"
+  },
+  {
+    "id": "huntington-2026-12-29-viewing-stones-show-731148ac55",
+    "venue_id": "huntington",
+    "title": "Viewing Stones Show",
+    "description": "",
+    "event_type": "other",
+    "start": "2026-12-29",
+    "end": null,
+    "all_day": true,
+    "url": "https://www.huntington.org/event/viewing-stones-show",
+    "image": "https://www.huntington.org/_next/image?url=https%3A%2F%2Fcms.huntington.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fevent_tombstone%2Fpublic%2Frail%2FHU140B7D.jpg%3Fh%3D693f1800%26itok%3D2erjgJ_O&w=3840&q=75",
+    "artists": [],
+    "location_override": null,
+    "source": "huntington.org",
+    "scraped_at": "2026-12-29T05:21:04+00:00",
+    "event_types": [
+      "other"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other"
   }
 ]
