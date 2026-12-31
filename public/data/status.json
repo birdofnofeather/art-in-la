@@ -1,34 +1,60 @@
 {
-  "generated_at": "2026-12-30T14:58:41.818375+00:00",
+  "generated_at": "2026-12-31T15:11:05.241152+00:00",
   "verdict": "yellow",
   "totals": {
     "events": 648,
-    "exhibitions": 170,
-    "venues_producing": 88,
+    "exhibitions": 173,
+    "venues_producing": 89,
     "venues_checked": 109,
     "unpublishable_records": 0
   },
   "counts": {
     "red": 0,
-    "yellow": 30,
-    "green": 79
+    "yellow": 34,
+    "green": 75
   },
   "unreachable": [
+    "18th_street",
     "esmoa",
+    "fowler",
+    "iamla",
+    "japan_house",
     "norton_simon",
+    "pacific_asia_museum",
     "tierra_del_sol",
-    "armory_pasadena",
-    "huntington"
+    "usc_fisher",
+    "arroyo_arts",
+    "chinese_american_museum",
+    "huntington",
+    "jaccc",
+    "pvac",
+    "sparc"
   ],
   "known_exhibition_gap": [
     "molaa",
+    "usc_fisher",
     "janm",
     "moah",
-    "skirball",
-    "usc_fisher"
+    "skirball"
   ],
   "uncovered": [],
   "venues": [
+    {
+      "venue_id": "18th_street",
+      "verdict": "yellow",
+      "unreachable": true,
+      "page_missing": false,
+      "events": 15,
+      "exhibitions": 5,
+      "dates_on_page": null,
+      "zero_streak": 1,
+      "uncovered": false,
+      "no_dated_listings": null,
+      "reasons": [
+        "found 0 listings, well below its recent average of 18"
+      ],
+      "known_gaps": []
+    },
     {
       "venue_id": "art_practice",
       "verdict": "yellow",
@@ -101,7 +127,7 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 12,
-      "zero_streak": 25,
+      "zero_streak": 26,
       "uncovered": false,
       "no_dated_listings": "Its events page lists only its weekly Saturday tour and workshop, which the site hides as standing programs. It has no one-off events until it posts new ones.",
       "reasons": [],
@@ -117,12 +143,12 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 1,
-      "zero_streak": 50,
+      "zero_streak": 51,
       "uncovered": false,
       "no_dated_listings": null,
       "reasons": [],
       "known_gaps": [
-        "no events for 50 runs, and the venue's page currently shows no upcoming dates either (nothing scheduled, or a bot wall)"
+        "no events for 51 runs, and the venue's page currently shows no upcoming dates either (nothing scheduled, or a bot wall)"
       ]
     },
     {
@@ -133,7 +159,7 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 0,
-      "zero_streak": 136,
+      "zero_streak": 137,
       "uncovered": false,
       "no_dated_listings": "Its events calendar has listed nothing since August 2024.",
       "reasons": [],
@@ -147,11 +173,27 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": null,
-      "zero_streak": 174,
+      "zero_streak": 175,
       "uncovered": false,
       "no_dated_listings": null,
       "reasons": [
-        "no events for 174 runs, but the website could not be reached at all — this looks like their site or a block on our address, not our parser"
+        "no events for 175 runs, but the website could not be reached at all — this looks like their site or a block on our address, not our parser"
+      ],
+      "known_gaps": []
+    },
+    {
+      "venue_id": "fowler",
+      "verdict": "yellow",
+      "unreachable": true,
+      "page_missing": false,
+      "events": 3,
+      "exhibitions": 4,
+      "dates_on_page": null,
+      "zero_streak": 1,
+      "uncovered": false,
+      "no_dated_listings": null,
+      "reasons": [
+        "found 0 listings, well below its recent average of 6"
       ],
       "known_gaps": []
     },
@@ -180,28 +222,12 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 1,
-      "zero_streak": 33,
+      "zero_streak": 34,
       "uncovered": false,
       "no_dated_listings": null,
       "reasons": [],
       "known_gaps": [
-        "no events for 33 runs, and the venue's page currently shows no upcoming dates either (nothing scheduled, or a bot wall)"
-      ]
-    },
-    {
-      "venue_id": "highways",
-      "verdict": "yellow",
-      "unreachable": false,
-      "page_missing": false,
-      "events": 0,
-      "exhibitions": 0,
-      "dates_on_page": 0,
-      "zero_streak": 20,
-      "uncovered": false,
-      "no_dated_listings": null,
-      "reasons": [],
-      "known_gaps": [
-        "no events for 20 runs, and the venue's page currently shows no upcoming dates either (nothing scheduled, or a bot wall)"
+        "no events for 34 runs, and the venue's page currently shows no upcoming dates either (nothing scheduled, or a bot wall)"
       ]
     },
     {
@@ -211,7 +237,7 @@
       "page_missing": false,
       "events": 2,
       "exhibitions": 0,
-      "dates_on_page": 1,
+      "dates_on_page": 0,
       "zero_streak": 0,
       "uncovered": false,
       "no_dated_listings": null,
@@ -223,15 +249,31 @@
     {
       "venue_id": "iamla",
       "verdict": "yellow",
-      "unreachable": false,
+      "unreachable": true,
       "page_missing": false,
       "events": 0,
       "exhibitions": 0,
-      "dates_on_page": 0,
-      "zero_streak": 66,
+      "dates_on_page": null,
+      "zero_streak": 67,
       "uncovered": false,
       "no_dated_listings": "Its program and exhibition pages list no dates; it announces programs by newsletter.",
       "reasons": [],
+      "known_gaps": []
+    },
+    {
+      "venue_id": "japan_house",
+      "verdict": "yellow",
+      "unreachable": true,
+      "page_missing": false,
+      "events": 2,
+      "exhibitions": 1,
+      "dates_on_page": null,
+      "zero_streak": 1,
+      "uncovered": false,
+      "no_dated_listings": null,
+      "reasons": [
+        "found 0 listings, well below its recent average of 3"
+      ],
       "known_gaps": []
     },
     {
@@ -274,7 +316,7 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 0,
-      "zero_streak": 66,
+      "zero_streak": 67,
       "uncovered": false,
       "no_dated_listings": "Its website has no events or exhibitions calendar.",
       "reasons": [],
@@ -324,7 +366,7 @@
       "uncovered": false,
       "no_dated_listings": null,
       "reasons": [
-        "scraped 8 record(s) but published none — everything it found was filtered out, so the site shows nothing for this venue"
+        "scraped 10 record(s) but published none — everything it found was filtered out, so the site shows nothing for this venue"
       ],
       "known_gaps": []
     },
@@ -336,7 +378,7 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 0,
-      "zero_streak": 66,
+      "zero_streak": 67,
       "uncovered": false,
       "no_dated_listings": "Its website lists no current dated exhibitions or events.",
       "reasons": [],
@@ -384,7 +426,7 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 1,
-      "zero_streak": 66,
+      "zero_streak": 67,
       "uncovered": false,
       "no_dated_listings": "Its exhibits page gives each show an opening date but no closing date, so a show cannot be listed once it has opened. A new show is listed until its opening day.",
       "reasons": [],
@@ -407,6 +449,22 @@
       "known_gaps": []
     },
     {
+      "venue_id": "pacific_asia_museum",
+      "verdict": "yellow",
+      "unreachable": true,
+      "page_missing": false,
+      "events": 0,
+      "exhibitions": 4,
+      "dates_on_page": null,
+      "zero_streak": 1,
+      "uncovered": false,
+      "no_dated_listings": null,
+      "reasons": [
+        "found 0 listings, well below its recent average of 4"
+      ],
+      "known_gaps": []
+    },
+    {
       "venue_id": "plaza_de_la_raza",
       "verdict": "yellow",
       "unreachable": false,
@@ -414,7 +472,7 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 0,
-      "zero_streak": 66,
+      "zero_streak": 67,
       "uncovered": false,
       "no_dated_listings": "Its News & Events page lists posts by publish date, not by event date.",
       "reasons": [],
@@ -428,12 +486,12 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 0,
-      "zero_streak": 24,
+      "zero_streak": 25,
       "uncovered": false,
       "no_dated_listings": null,
       "reasons": [],
       "known_gaps": [
-        "no events for 24 runs, and the venue's page currently shows no upcoming dates either (nothing scheduled, or a bot wall)"
+        "no events for 25 runs, and the venue's page currently shows no upcoming dates either (nothing scheduled, or a bot wall)"
       ]
     },
     {
@@ -444,7 +502,7 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 0,
-      "zero_streak": 66,
+      "zero_streak": 67,
       "uncovered": false,
       "no_dated_listings": "It is open by appointment, and its website announces a winter 2026 program with no dates.",
       "reasons": [],
@@ -458,13 +516,31 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": null,
-      "zero_streak": 9,
+      "zero_streak": 10,
       "uncovered": false,
       "no_dated_listings": null,
       "reasons": [
-        "no events for 9 runs, but the website could not be reached at all — this looks like their site or a block on our address, not our parser"
+        "no events for 10 runs, but the website could not be reached at all — this looks like their site or a block on our address, not our parser"
       ],
       "known_gaps": []
+    },
+    {
+      "venue_id": "usc_fisher",
+      "verdict": "yellow",
+      "unreachable": true,
+      "page_missing": false,
+      "events": 0,
+      "exhibitions": 1,
+      "dates_on_page": null,
+      "zero_streak": 1,
+      "uncovered": false,
+      "no_dated_listings": null,
+      "reasons": [
+        "found 0 listings, well below its recent average of 13"
+      ],
+      "known_gaps": [
+        "exhibitions"
+      ]
     },
     {
       "venue_id": "velaslavasay",
@@ -474,12 +550,12 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 1,
-      "zero_streak": 17,
+      "zero_streak": 18,
       "uncovered": false,
       "no_dated_listings": null,
       "reasons": [],
       "known_gaps": [
-        "no events for 17 runs, and the venue's page currently shows no upcoming dates either (nothing scheduled, or a bot wall)"
+        "no events for 18 runs, and the venue's page currently shows no upcoming dates either (nothing scheduled, or a bot wall)"
       ]
     },
     {
@@ -490,23 +566,9 @@
       "events": 0,
       "exhibitions": 0,
       "dates_on_page": 0,
-      "zero_streak": 66,
+      "zero_streak": 67,
       "uncovered": false,
       "no_dated_listings": "Its exhibitions page gives no dates, and the city lists only its yearly festivals.",
-      "reasons": [],
-      "known_gaps": []
-    },
-    {
-      "venue_id": "18th_street",
-      "verdict": "green",
-      "unreachable": false,
-      "page_missing": false,
-      "events": 15,
-      "exhibitions": 5,
-      "dates_on_page": 7,
-      "zero_streak": 0,
-      "uncovered": false,
-      "no_dated_listings": null,
       "reasons": [],
       "known_gaps": []
     },
@@ -529,7 +591,7 @@
       "verdict": "green",
       "unreachable": false,
       "page_missing": false,
-      "events": 86,
+      "events": 84,
       "exhibitions": 10,
       "dates_on_page": 0,
       "zero_streak": 0,
@@ -543,8 +605,8 @@
       "verdict": "green",
       "unreachable": false,
       "page_missing": false,
-      "events": 4,
-      "exhibitions": 3,
+      "events": 5,
+      "exhibitions": 4,
       "dates_on_page": 0,
       "zero_streak": 0,
       "uncovered": false,
@@ -569,11 +631,11 @@
     {
       "venue_id": "armory_pasadena",
       "verdict": "green",
-      "unreachable": true,
+      "unreachable": false,
       "page_missing": false,
       "events": 3,
       "exhibitions": 1,
-      "dates_on_page": null,
+      "dates_on_page": 3,
       "zero_streak": 0,
       "uncovered": false,
       "no_dated_listings": null,
@@ -583,11 +645,11 @@
     {
       "venue_id": "arroyo_arts",
       "verdict": "green",
-      "unreachable": false,
+      "unreachable": true,
       "page_missing": false,
       "events": 0,
       "exhibitions": 1,
-      "dates_on_page": 1,
+      "dates_on_page": null,
       "zero_streak": 0,
       "uncovered": false,
       "no_dated_listings": null,
@@ -684,7 +746,7 @@
       "unreachable": false,
       "page_missing": false,
       "events": 9,
-      "exhibitions": 5,
+      "exhibitions": 6,
       "dates_on_page": 0,
       "zero_streak": 0,
       "uncovered": false,
@@ -765,11 +827,11 @@
     {
       "venue_id": "chinese_american_museum",
       "verdict": "green",
-      "unreachable": false,
+      "unreachable": true,
       "page_missing": false,
       "events": 0,
       "exhibitions": 1,
-      "dates_on_page": 0,
+      "dates_on_page": null,
       "zero_streak": 0,
       "uncovered": false,
       "no_dated_listings": null,
@@ -867,7 +929,7 @@
       "page_missing": false,
       "events": 2,
       "exhibitions": 4,
-      "dates_on_page": 20,
+      "dates_on_page": 21,
       "zero_streak": 0,
       "uncovered": false,
       "no_dated_listings": null,
@@ -945,20 +1007,6 @@
       "known_gaps": []
     },
     {
-      "venue_id": "fowler",
-      "verdict": "green",
-      "unreachable": false,
-      "page_missing": false,
-      "events": 3,
-      "exhibitions": 4,
-      "dates_on_page": 5,
-      "zero_streak": 0,
-      "uncovered": false,
-      "no_dated_listings": null,
-      "reasons": [],
-      "known_gaps": []
-    },
-    {
       "venue_id": "fulcrum",
       "verdict": "green",
       "unreachable": false,
@@ -1029,11 +1077,25 @@
       "known_gaps": []
     },
     {
+      "venue_id": "highways",
+      "verdict": "green",
+      "unreachable": false,
+      "page_missing": false,
+      "events": 1,
+      "exhibitions": 0,
+      "dates_on_page": 3,
+      "zero_streak": 0,
+      "uncovered": false,
+      "no_dated_listings": null,
+      "reasons": [],
+      "known_gaps": []
+    },
+    {
       "venue_id": "huntington",
       "verdict": "green",
       "unreachable": true,
       "page_missing": false,
-      "events": 17,
+      "events": 16,
       "exhibitions": 8,
       "dates_on_page": null,
       "zero_streak": 0,
@@ -1059,11 +1121,11 @@
     {
       "venue_id": "jaccc",
       "verdict": "green",
-      "unreachable": false,
+      "unreachable": true,
       "page_missing": false,
-      "events": 3,
-      "exhibitions": 1,
-      "dates_on_page": 10,
+      "events": 2,
+      "exhibitions": 3,
+      "dates_on_page": null,
       "zero_streak": 0,
       "uncovered": false,
       "no_dated_listings": null,
@@ -1085,20 +1147,6 @@
       "known_gaps": [
         "exhibitions"
       ]
-    },
-    {
-      "venue_id": "japan_house",
-      "verdict": "green",
-      "unreachable": false,
-      "page_missing": false,
-      "events": 2,
-      "exhibitions": 1,
-      "dates_on_page": 5,
-      "zero_streak": 0,
-      "uncovered": false,
-      "no_dated_listings": null,
-      "reasons": [],
-      "known_gaps": []
     },
     {
       "venue_id": "joan",
@@ -1231,9 +1279,9 @@
       "verdict": "green",
       "unreachable": false,
       "page_missing": false,
-      "events": 1,
+      "events": 2,
       "exhibitions": 1,
-      "dates_on_page": 10,
+      "dates_on_page": 12,
       "zero_streak": 0,
       "uncovered": false,
       "no_dated_listings": null,
@@ -1289,9 +1337,9 @@
       "verdict": "green",
       "unreachable": false,
       "page_missing": false,
-      "events": 1,
+      "events": 3,
       "exhibitions": 0,
-      "dates_on_page": 1,
+      "dates_on_page": 3,
       "zero_streak": 0,
       "uncovered": false,
       "no_dated_listings": null,
@@ -1303,9 +1351,9 @@
       "verdict": "green",
       "unreachable": false,
       "page_missing": false,
-      "events": 1,
-      "exhibitions": 4,
-      "dates_on_page": 9,
+      "events": 0,
+      "exhibitions": 3,
+      "dates_on_page": 7,
       "zero_streak": 0,
       "uncovered": false,
       "no_dated_listings": null,
@@ -1320,20 +1368,6 @@
       "events": 3,
       "exhibitions": 0,
       "dates_on_page": 6,
-      "zero_streak": 0,
-      "uncovered": false,
-      "no_dated_listings": null,
-      "reasons": [],
-      "known_gaps": []
-    },
-    {
-      "venue_id": "pacific_asia_museum",
-      "verdict": "green",
-      "unreachable": false,
-      "page_missing": false,
-      "events": 0,
-      "exhibitions": 4,
-      "dates_on_page": 1,
       "zero_streak": 0,
       "uncovered": false,
       "no_dated_listings": null,
@@ -1385,12 +1419,12 @@
     {
       "venue_id": "pvac",
       "verdict": "green",
-      "unreachable": false,
+      "unreachable": true,
       "page_missing": false,
       "events": 3,
       "exhibitions": 0,
-      "dates_on_page": 3,
-      "zero_streak": 0,
+      "dates_on_page": null,
+      "zero_streak": 1,
       "uncovered": false,
       "no_dated_listings": null,
       "reasons": [],
@@ -1457,12 +1491,12 @@
     {
       "venue_id": "sparc",
       "verdict": "green",
-      "unreachable": false,
+      "unreachable": true,
       "page_missing": false,
       "events": 0,
       "exhibitions": 1,
-      "dates_on_page": 1,
-      "zero_streak": 0,
+      "dates_on_page": null,
+      "zero_streak": 1,
       "uncovered": false,
       "no_dated_listings": null,
       "reasons": [],
@@ -1537,22 +1571,6 @@
       "no_dated_listings": null,
       "reasons": [],
       "known_gaps": []
-    },
-    {
-      "venue_id": "usc_fisher",
-      "verdict": "green",
-      "unreachable": false,
-      "page_missing": false,
-      "events": 0,
-      "exhibitions": 1,
-      "dates_on_page": 3,
-      "zero_streak": 0,
-      "uncovered": false,
-      "no_dated_listings": null,
-      "reasons": [],
-      "known_gaps": [
-        "exhibitions"
-      ]
     },
     {
       "venue_id": "vincent_price",

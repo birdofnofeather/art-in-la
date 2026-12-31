@@ -1,7 +1,7 @@
 {
  "v2|18th_street|events|https://www.18thstreet.org/events/|rendered": {
-  "at": "2026-12-28T17:35:02+00:00",
-  "hash": "4c1987c364f6891342d4",
+  "at": "2026-12-31T15:08:41+00:00",
+  "hash": "95fb8637d18cf44011ef",
   "items": []
  },
  "v2|a_noise_within|events|https://www.anoisewithin.org/2026-27-season-those-better-angels/": {
@@ -187,8 +187,8 @@
   ]
  },
  "v2|artcenter|events|https://www.artcenter.edu/about/exhibitions/overview.html": {
-  "at": "2026-12-30T14:56:42+00:00",
-  "hash": "9512d7628d567d5f6db1",
+  "at": "2026-12-31T15:09:24+00:00",
+  "hash": "1b4f7eb41ac2808153e9",
   "items": [
    {
     "description": "Created in collaboration with artist collective, Torolab. The unique exhibition examines the dynamics of life across the political and physical boundaries of the US/Mexico border.",
@@ -409,7 +409,7 @@
   ]
  },
  "v2|caam|exhibitions|https://caamuseum.org/exhibitions|rendered": {
-  "at": "2026-12-09T22:12:02+00:00",
+  "at": "2026-12-31T15:09:21+00:00",
   "hash": "e622d79dcdc09570329d",
   "items": [
    {
@@ -422,6 +422,17 @@
     "start_time": null,
     "title": "Free and Queer: Black Californian Roots of Gay Liberation",
     "url": "https://caamuseum.org/exhibitions/2026/free-and-queer-black-californian-roots-of-gay-liberation"
+   },
+   {
+    "description": null,
+    "end_date": "2027-02-27",
+    "image": "https://caamuseum.org/content/3-exhibitions/43-2026/1-reggie-burrows-hodges-a-theater-of-dreams/screenshot-2026-09-03-at-2.56.13pm.png",
+    "kind": "exhibition",
+    "price_text": null,
+    "start_date": "2026-10-20",
+    "start_time": null,
+    "title": "Reggie Burrows Hodges: A Theater of Dreams",
+    "url": "https://caamuseum.org/exhibitions/2026/reggie-burrows-hodges-a-theater-of-dreams"
    },
    {
     "description": null,
@@ -2462,6 +2473,122 @@
    },
    {
     "description": "A world premiere folk-infused mystery-box musical about two friends at a secluded wellness retreat in the California wilderness.",
+    "end_date": "2027-10-17",
+    "image": "https://ctgla.queue-it.net/media/qgbpk1sl/c5-turn-thumbnail-1920x1080.jpg?v=1dd240462d75050",
+    "kind": "event",
+    "price_text": null,
+    "start_date": "2027-09-08",
+    "start_time": null,
+    "title": "The Turning",
+    "url": "https://ctgla.queue-it.net/shows-tickets/taper/202627/the-turning/"
+   },
+   {
+    "description": "A joyous new musical bringing Kristy, Mary Anne, Claudia, and Stacey's world to life onstage.",
+    "end_date": "2027-06-13",
+    "image": "https://ctgla.queue-it.net/media/xdwnmeva/baby-thumbnail-1920x1080.jpg?v=1dd5b3863b73470",
+    "kind": "event",
+    "price_text": null,
+    "start_date": "2027-05-06",
+    "start_time": null,
+    "title": "The Baby-sitters Club: A New Musical",
+    "url": "https://ctgla.queue-it.net/shows-tickets/douglas/2026-27/baby-sitters-club/"
+   }
+  ]
+ },
+ "v2|center_theatre_group|events|https://ctgla.queue-it.net/?c=ctgla&e=247protect&ver=javascript-4.4.3&cver=57&man=247%20Site%20Protection&enqueuetoken=eyJ0eXAiOiJRVDEiLCJlbmMiOiJBRVMyNTYiLCJpc3MiOjE3OTg3Mjk4MDU1OTcsImV4cCI6MTc5ODczMDA0NTU5NywidGkiOiJmNDZmZGE4My1lZGZhLTRmYzYtODJkYS1kMzA5ODkzYjYyMGIiLCJjIjoiY3RnbGEiLCJlIjoiMjQ3cHJvdGVjdCIsImlwIjoiMy40Mi4xNTcuNDkifQ.EtISjUMzl24e9GYrBC8h4Q.uK9EiBeIbb39CPeUawyyRijrOaAYmuIurZcZV__5R9c&t=https%3A%2F%2Fwww.centertheatregroup.org%2Ftickets%2F&kupver=cloudflare-4.4.2|rendered": {
+  "at": "2026-12-31T15:10:11+00:00",
+  "hash": "20f58375614b9e688bbc",
+  "items": [
+   {
+    "description": "The Cornley Amateur Drama Society are back with tidings of chaos and joy, ready to tackle the Charles Dickens' classic, A Christmas Carol.",
+    "end_date": "2027-01-10",
+    "image": "https://ctgla.queue-it.net/media/epjfucmc/f2-ccgw-thumbnail-1920x1080.jpg?v=1dd30c9ef684250",
+    "kind": "event",
+    "price_text": null,
+    "start_date": "2026-12-12",
+    "start_time": null,
+    "title": "Christmas Carol Goes Wrong",
+    "url": "https://ctgla.queue-it.net/shows-tickets/ahmanson/2026-27/christmas-carol-goes-wrong/"
+   },
+   {
+    "description": "Drama Desk Award-winning production of one of the greatest musicals ever written, presented in Yiddish with English and Russian supertitles.",
+    "end_date": "2027-03-14",
+    "image": "https://ctgla.queue-it.net/media/543cl5wi/fidd-thumbnail-1920x1080.jpg?v=1dd2402bd944bd0",
+    "kind": "event",
+    "price_text": null,
+    "start_date": "2027-02-13",
+    "start_time": null,
+    "title": "Fiddler on the Roof",
+    "url": "https://ctgla.queue-it.net/shows-tickets/ahmanson/2026-27/fiddler-on-the-roof/"
+   },
+   {
+    "description": "A thrilling celebration of music and dance, Riverdance returns in a spectacular new production with Grammy Award-winning music.",
+    "end_date": "2027-04-18",
+    "image": "https://ctgla.queue-it.net/media/d0lmindy/river-thumbnail-1920x1080.jpg?v=1dd23ff1ab4c4b0",
+    "kind": "event",
+    "price_text": null,
+    "start_date": "2027-04-13",
+    "start_time": null,
+    "title": "Riverdance 30: The New Generation",
+    "url": "https://ctgla.queue-it.net/shows-tickets/ahmanson/2026-27/riverdance/"
+   },
+   {
+    "description": "An evening with a chic cocktail hour and dinner by chef Suzanne Goin, followed by a one-night only performance at the Ahmanson.",
+    "end_date": null,
+    "image": "https://ctgla.queue-it.net/media/te3pcfu2/c1_gala27_digital_1200x675.jpg?v=1dd7f1c9a6783f0",
+    "kind": "event",
+    "price_text": null,
+    "start_date": "2027-05-01",
+    "start_time": null,
+    "title": "CTG: The Gala",
+    "url": "https://ctgla.queue-it.net/shows-tickets/ahmanson/2026-27/ctg-the-gala/"
+   },
+   {
+    "description": "The new Broadway musical-comedy brings the iconic Betty Boop character to life in New York City.",
+    "end_date": "2027-08-01",
+    "image": "https://ctgla.queue-it.net/media/ms5lllfe/c3-boop-thumbnail-1920x1080.jpg?v=1dcbe0b7a997fb0",
+    "kind": "event",
+    "price_text": null,
+    "start_date": "2027-07-06",
+    "start_time": null,
+    "title": "BOOP!® The Musical",
+    "url": "https://ctgla.queue-it.net/shows-tickets/ahmanson/2026-27/boop-the-musical/"
+   },
+   {
+    "description": "Studio Ghibli's Oscar-winning film re-imagined for the stage with puppets, set and costume designs, and a live orchestra.",
+    "end_date": "2027-10-24",
+    "image": "https://ctgla.queue-it.net/media/lhglonh2/f-spirit-thumbnail-1920x1080.jpg?v=1dcf35a97ca5c60",
+    "kind": "event",
+    "price_text": null,
+    "start_date": "2027-09-02",
+    "start_time": null,
+    "title": "Spirited Away",
+    "url": "https://ctgla.queue-it.net/shows-tickets/ahmanson/202728/spirited-away/"
+   },
+   {
+    "description": "In a one-stoplight town in Georgia, five young women begin questioning the stories and heroes they've been taught to believe in.",
+    "end_date": "2027-04-25",
+    "image": "https://ctgla.queue-it.net/media/kntjoj2q/john-thumbnail-1920x1080.jpg?v=1dd503d1dbff750",
+    "kind": "event",
+    "price_text": null,
+    "start_date": "2027-03-17",
+    "start_time": null,
+    "title": "John Proctor is the Villain",
+    "url": "https://ctgla.queue-it.net/shows-tickets/taper/202627/john-proctor-is-the-villain/"
+   },
+   {
+    "description": "August Wilson's Fences explores the walls we build around ourselves and our loved ones in a racist society.",
+    "end_date": "2027-07-03",
+    "image": "https://ctgla.queue-it.net/media/wgal2kvc/fenctemp2-thumbnail-1920x1080.jpg?v=1dd2404d1f24e90",
+    "kind": "event",
+    "price_text": null,
+    "start_date": "2027-05-26",
+    "start_time": null,
+    "title": "Fences",
+    "url": "https://ctgla.queue-it.net/shows-tickets/taper/202627/fences/"
+   },
+   {
+    "description": "A world premiere folk-infused mystery-box musical about best friends who leave Los Angeles for a secluded wellness retreat.",
     "end_date": "2027-10-17",
     "image": "https://ctgla.queue-it.net/media/qgbpk1sl/c5-turn-thumbnail-1920x1080.jpg?v=1dd240462d75050",
     "kind": "event",
@@ -5062,38 +5189,16 @@
   "items": []
  },
  "v2|lucas_museum|events|https://lucasmuseum.org/events": {
-  "at": "2026-12-30T14:57:03+00:00",
-  "hash": "5dee3f22a9bb54d21439",
+  "at": "2026-12-31T15:09:48+00:00",
+  "hash": "892cdbfaedb91770dfa6",
   "items": [
-   {
-    "description": null,
-    "end_date": null,
-    "image": "https://lucasmuseum.org/media/a628da81-edb5-4bb9-aaf9-c9b3e7d397e3/comic-book-confidential.png?crop=821,513,x38,y808,safe&format=jpg&quality=80&width=821",
-    "kind": "event",
-    "price_text": null,
-    "start_date": "2026-12-30",
-    "start_time": "10:15",
-    "title": "Robert Flaherty Theater: Wednesday Film Program",
-    "url": "https://lucasmuseum.org/events/robert-flaherty-theater-wednesday-film-program"
-   },
-   {
-    "description": null,
-    "end_date": null,
-    "image": "https://lucasmuseum.org/media/a628da81-edb5-4bb9-aaf9-c9b3e7d397e3/colourbox2.jpg?crop=1433,896,x0,y134,safe&format=jpg&quality=80&width=1000",
-    "kind": "event",
-    "price_text": null,
-    "start_date": "2026-12-30",
-    "start_time": "10:15",
-    "title": "Slavko Vorkapich Theater: Wednesday Film Program",
-    "url": "https://lucasmuseum.org/events/slavko-vorkapich-theater-wednesday-film-program"
-   },
    {
     "description": null,
     "end_date": null,
     "image": "https://lucasmuseum.org/media/a628da81-edb5-4bb9-aaf9-c9b3e7d397e3/comic-book-confidential.png?crop=821,513,x44,y808,safe&format=jpg&quality=80&width=821",
     "kind": "event",
     "price_text": null,
-    "start_date": "2026-12-31",
+    "start_date": "2027-01-01",
     "start_time": "10:15",
     "title": "Robert Flaherty Theater: Thursday Film Program",
     "url": "https://lucasmuseum.org/events/robert-flaherty-theater-thursday-film-program"
@@ -5104,7 +5209,7 @@
     "image": "https://lucasmuseum.org/media/a628da81-edb5-4bb9-aaf9-c9b3e7d397e3/colourbox2.jpg?crop=1433,896,x0,y134,safe&format=jpg&quality=80&width=1000",
     "kind": "event",
     "price_text": null,
-    "start_date": "2026-12-31",
+    "start_date": "2027-01-01",
     "start_time": "10:15",
     "title": "Slavko Vorkapich Theater: Thursday Film Program",
     "url": "https://lucasmuseum.org/events/slavko-vorkapich-theater-thursday-film-program"
@@ -5174,6 +5279,28 @@
     "start_time": "09:15",
     "title": "Slavko Vorkapich Theater: Sunday Film Program",
     "url": "https://lucasmuseum.org/events/slavko-vorkapich-theater-sunday-film-program"
+   },
+   {
+    "description": null,
+    "end_date": null,
+    "image": "https://lucasmuseum.org/media/a628da81-edb5-4bb9-aaf9-c9b3e7d397e3/comic-book-confidential.png?crop=815,509,x44,y808,safe&format=jpg&quality=80&width=815",
+    "kind": "event",
+    "price_text": null,
+    "start_date": "2027-01-04",
+    "start_time": "10:15",
+    "title": "Robert Flaherty Theater: Monday Film Program",
+    "url": "https://lucasmuseum.org/events/robert-flaherty-theater-monday-film-program"
+   },
+   {
+    "description": null,
+    "end_date": null,
+    "image": "https://lucasmuseum.org/media/a628da81-edb5-4bb9-aaf9-c9b3e7d397e3/colourbox2.jpg?crop=1433,896,x0,y134,safe&format=jpg&quality=80&width=1000",
+    "kind": "event",
+    "price_text": null,
+    "start_date": "2027-01-04",
+    "start_time": "10:15",
+    "title": "Slavko Vorkapich Theater: Monday Film Program",
+    "url": "https://lucasmuseum.org/events/slavko-vorkapich-theater-monday-film-program"
    }
   ]
  },
@@ -5479,8 +5606,8 @@
   "items": []
  },
  "v2|mona|events|https://www.neonmona.org/exhibits/": {
-  "at": "2026-12-30T14:57:05+00:00",
-  "hash": "832cafac698ae427f14a",
+  "at": "2026-12-31T15:09:59+00:00",
+  "hash": "71a710d18b0fd1002d52",
   "items": [
    {
     "description": "Wonderlanes: The Signs and Style of Midcentury Bowling presented by Lucky Strike Entertainment, celebrates the rise of the family-friendly, architecturally designed bowling alley.",
@@ -5535,20 +5662,9 @@
   ]
  },
  "v2|natural_history_museum|events|https://nhm.org/calendar": {
-  "at": "2026-12-30T14:57:01+00:00",
-  "hash": "ada0a683460b52b4861e",
+  "at": "2026-12-31T15:09:47+00:00",
+  "hash": "ec8cf5fcdbf364745913",
   "items": [
-   {
-    "description": "Through life-size orca replicas and dynamic installations, explore the powerful connections between orcas, people, and the oceans we share.",
-    "end_date": "2027-04-25",
-    "image": "https://nhm.org/sites/default/files/styles/link_tile_slider/public/2026-03/Alternative_Orcas.jpg?h=d9e73d59",
-    "kind": "exhibition",
-    "price_text": null,
-    "start_date": "2026-12-29",
-    "start_time": "09:30",
-    "title": "Orcas: Our Shared Future",
-    "url": "https://nhm.org/calendar/orcas-our-shared-future"
-   },
    {
     "description": "Experience our newest exhibition showcasing some of the rarest and most spectacular mineral specimens ever discovered.",
     "end_date": "2027-04-18",
@@ -5561,12 +5677,23 @@
     "url": "https://nhm.org/calendar/unearthed-rare-mineral-exhibition"
    },
    {
+    "description": "Through life-size orca replicas and dynamic installations, explore the powerful connections between orcas, people, and the oceans we share.",
+    "end_date": "2027-04-25",
+    "image": "https://nhm.org/sites/default/files/styles/link_tile_slider/public/2026-03/Alternative_Orcas.jpg?h=d9e73d59",
+    "kind": "exhibition",
+    "price_text": null,
+    "start_date": "2026-12-31",
+    "start_time": "09:30",
+    "title": "Orcas: Our Shared Future",
+    "url": "https://nhm.org/calendar/orcas-our-shared-future"
+   },
+   {
     "description": "Get up close and personal with the Museum's resident animals!",
     "end_date": null,
     "image": "https://nhm.org/sites/default/files/styles/link_tile_slider/public/2024-07/MD_20130620_212.jpeg?h=062af3f7",
     "kind": "event",
     "price_text": null,
-    "start_date": "2026-12-29",
+    "start_date": "2026-12-31",
     "start_time": "15:00",
     "title": "Meet a Live Animal",
     "url": "https://nhm.org/calendar/meet-live-animal"
@@ -5575,78 +5702,12 @@
     "description": "Step into the extraordinary this holiday season with a premium indoor-outdoor after-dark experience, featuring artwork by Maggie West.",
     "end_date": "2027-01-10",
     "image": "https://nhm.org/sites/default/files/styles/link_tile_slider/public/2026-09/22-4429_NightTales_WebHeader_FHH_260821%20%282%29.jpg?h=d9e73d59",
-    "kind": "event",
+    "kind": "exhibition",
     "price_text": null,
-    "start_date": "2026-12-29",
+    "start_date": "2026-12-31",
     "start_time": "18:00",
     "title": "NightTales",
     "url": "https://nhm.org/calendar/nighttales-museum-experience"
-   },
-   {
-    "description": "Dive into our multimedia-rich, immersive exhibition. Discover L.A.'s prehistoric past through the stories of nearly 40 fossils that are uncovering the secrets of our submerged prehistory.",
-    "end_date": null,
-    "image": "https://nhm.org/sites/default/files/styles/link_tile_slider/public/2022-03/21-1649_lau_web_header_image_whale_220310.jpg?h=bc17d587",
-    "kind": "exhibition",
-    "price_text": null,
-    "start_date": "2026-12-30",
-    "start_time": "09:30",
-    "title": "L.A. Underwater",
-    "url": "https://nhm.org/calendar/la-underwater"
-   },
-   {
-    "description": "Take a fresh look at NHM's collections through the lens of photographer Craig Cutler.",
-    "end_date": null,
-    "image": "https://nhm.org/sites/default/files/styles/link_tile_slider/public/2024-11/22-2260_CK_WebHeader.jpg?h=2e111cc1",
-    "kind": "exhibition",
-    "price_text": null,
-    "start_date": "2026-12-30",
-    "start_time": "09:30",
-    "title": "Collective Knowledge from Our Changing World",
-    "url": "https://nhm.org/calendar/collective-knowledge-our-changing-world"
-   },
-   {
-    "description": "Meet our Living Collections team and their furry, scaly, slimy, and leggy friends that help make L.A. a biodiversity hotspot—along with creatures from all over the planet.",
-    "end_date": null,
-    "image": "https://nhm.org/sites/default/files/styles/link_tile_slider/public/2024-12/TURTLE_170202_5O1A8447_live_animals_DD_1700x850_0.jpg?h=dd54426e",
-    "kind": "event",
-    "price_text": null,
-    "start_date": "2026-12-30",
-    "start_time": "10:30",
-    "title": "Animals Alive!",
-    "url": "https://nhm.org/calendar/animals-alive"
-   },
-   {
-    "description": "Step into a world millions of years in the making with an exclusive behind the scenes Insider Tour at the Natural History Museum of Los Angeles County.",
-    "end_date": "2027-01-09",
-    "image": "https://nhm.org/sites/default/files/styles/link_tile_slider/public/2026-06/22-4266_NHMT_Web_Header_FHH_260602.jpg?h=d9e73d59",
-    "kind": "event",
-    "price_text": null,
-    "start_date": "2026-12-30",
-    "start_time": "11:00",
-    "title": "NHM Insider Tour",
-    "url": "https://nhm.org/calendar/nhm-insider-museum-tour"
-   },
-   {
-    "description": "Dig into the past as we uncover the mysteries of extinct creatures who roamed Ice Age Los Angeles over 10,000 years ago.",
-    "end_date": null,
-    "image": "https://nhm.org/sites/default/files/styles/link_tile_slider/public/2026-11/22-4234_IceAgeEncounters_Web_FHH%20%281%29.jpg?h=d9e73d59",
-    "kind": "event",
-    "price_text": null,
-    "start_date": "2026-12-30",
-    "start_time": "11:30",
-    "title": "Ice Age Encounters",
-    "url": "https://nhm.org/calendar/ice-age-encounters"
-   },
-   {
-    "description": "In the Commons Theater, see T. REX 3D which animates the life of T. Rex, including NHM's own Thomas the T. Rex, in this all-new, family-friendly film.",
-    "end_date": null,
-    "image": null,
-    "kind": "event",
-    "price_text": null,
-    "start_date": "2026-12-30",
-    "start_time": "12:30",
-    "title": "T. REX 3D Film",
-    "url": "https://nhm.org/calendar/t-rex-3d-film"
    }
   ]
  },
@@ -5783,57 +5844,18 @@
   "items": []
  },
  "v2|plaza_de_la_raza|events|https://www.plazadelaraza.org/news": {
-  "at": "2026-12-16T02:52:38+00:00",
-  "hash": "3b44e8a969b4e14d8b89",
+  "at": "2026-12-31T15:09:56+00:00",
+  "hash": "7e21e26f32d8ccb211ce",
+  "items": []
+ },
+ "v2|plaza_de_la_raza|events|https://www.plazadelaraza.org/news|rendered": {
+  "at": "2026-12-31T15:10:03+00:00",
+  "hash": "8c30faa8125873d1ef77",
   "items": [
    {
     "description": null,
     "end_date": null,
-    "image": "https://images.squarespace-cdn.com/content/v1/5769909d59cc685fff52347d/1796161162823-KAPLL59G2N4H2QONOSJS/GivingTuesday+2026+_1_.jpg",
-    "kind": "event",
-    "price_text": null,
-    "start_date": "2026-12-01",
-    "start_time": null,
-    "title": "Giving Tuesday",
-    "url": "https://www.plazadelaraza.org/news/2026/12/1/giving-tuesday-1"
-   },
-   {
-    "description": null,
-    "end_date": null,
-    "image": "https://images.squarespace-cdn.com/content/v1/5769909d59cc685fff52347d/1796161043931-2P5BNT24QHEQ3T7FVSUW/Holiday+26+Flyer+SideA.JPG",
-    "kind": "event",
-    "price_text": null,
-    "start_date": "2026-12-01",
-    "start_time": null,
-    "title": "Holiday Celebration 2026",
-    "url": "https://www.plazadelaraza.org/news/2026/12/1/holiday-celebration-2026"
-   },
-   {
-    "description": null,
-    "end_date": null,
-    "image": "https://images.squarespace-cdn.com/content/v1/5769909d59cc685fff52347d/1796160682464-YBII5WYKGVUGXKCSTFXU/1111111.jpg",
-    "kind": "event",
-    "price_text": null,
-    "start_date": "2026-12-01",
-    "start_time": null,
-    "title": "Holiday Toy Drive",
-    "url": "https://www.plazadelaraza.org/news/2026/12/1/holiday-toy-drive"
-   },
-   {
-    "description": null,
-    "end_date": null,
-    "image": "https://images.squarespace-cdn.com/content/v1/5769909d59cc685fff52347d/1796160962209-AYIEH2KFRWN99ODMTEW9/Plaza+FB+Banner.jpg",
-    "kind": "event",
-    "price_text": null,
-    "start_date": "2026-12-01",
-    "start_time": null,
-    "title": "Giving Tuesday",
-    "url": "https://www.plazadelaraza.org/news/2026/12/1/giving-tuesday"
-   },
-   {
-    "description": null,
-    "end_date": null,
-    "image": "https://images.squarespace-cdn.com/content/v1/5769909d59cc685fff52347d/1796080417652-SKQUDVXHNEZWE17GLV1Q/Holiday_Art_Sale_2026-1.jpg",
+    "image": "https://images.squarespace-cdn.com/content/v1/5769909d59cc685fff52347d/1791831243162-OYAW4KTP7L4TDL9QICBM/PDLR+DDLM+2026+flyer+for+digital_Page_1.jpg?format=300w",
     "kind": "event",
     "price_text": null,
     "start_date": "2026-11-25",
@@ -5876,8 +5898,8 @@
   "items": []
  },
  "v2|sparc|events|https://sparcinla.org/calendar/|rendered": {
-  "at": "2026-12-25T14:36:27+00:00",
-  "hash": "1d957eade6f49e2906fa",
+  "at": "2026-12-31T15:09:10+00:00",
+  "hash": "cb52ceceab6001291632",
   "items": [
    {
     "description": "This exhibition follows the groundbreaking career of artist and educator Judith F. Baca and the creation of The Great Wall of Los Angeles.",
@@ -5885,7 +5907,7 @@
     "image": "https://sparcinla.org/wp-content/uploads/2026/03/SPARC50_the-BLUEPRINT_Horizontal_WEB.jpg",
     "kind": "exhibition",
     "price_text": "Free",
-    "start_date": "2026-12-22",
+    "start_date": "2026-12-29",
     "start_time": null,
     "title": "Exhibition: A People's Legacy: Public Memory, Social Justice, and The Great Wall of Los Angeles",
     "url": "https://sparcinla.org/event/exhibition-a-peoples-legacy-public-memory-social-justice-and-the-great-wall-of-los-angeles/"
@@ -5896,7 +5918,7 @@
     "image": "https://sparcinla.org/wp-content/uploads/2026/05/2025.05.15_Painting-Day-31_edtied.jpg",
     "kind": "exhibition",
     "price_text": "Free",
-    "start_date": "2026-12-22",
+    "start_date": "2026-12-29",
     "start_time": null,
     "title": "Exhibition: The 1980s: The Taste of Bitter Fruit",
     "url": "https://sparcinla.org/event/exhibition-the-1980s-the-taste-of-bitter-fruit/"
@@ -5909,8 +5931,8 @@
   "items": []
  },
  "v2|the_mistake_room|events|https://www.tmr.la/|rendered": {
-  "at": "2026-12-30T14:57:14+00:00",
-  "hash": "b86ea007b25edf9f129d",
+  "at": "2026-12-31T15:10:02+00:00",
+  "hash": "e469236784f187ca9528",
   "items": []
  },
  "v2|the_wallis|events|https://thewallis.org/whats-on": {
@@ -6063,7 +6085,7 @@
   ]
  },
  "v2|velaslavasay|events|https://www.panoramaonview.org/upcoming-events": {
-  "at": "2026-12-09T22:12:10+00:00",
+  "at": "2026-12-31T15:09:41+00:00",
   "hash": "c25bee49be4d404b1dcc",
   "items": [
    {
@@ -6073,7 +6095,7 @@
     "kind": "exhibition",
     "price_text": "$7 suggested donation",
     "start_date": "2026-11-13",
-    "start_time": "11:00",
+    "start_time": null,
     "title": "Florence In Ruin: An Excavation",
     "url": "https://www.panoramaonview.org/events/florence-ruin-excavation"
    },
@@ -6191,32 +6213,9 @@
   ]
  },
  "v2|watts_towers|events|https://culture.lacity.gov/cultural-centers/watts-towers-campus": {
-  "at": "2026-12-16T02:52:42+00:00",
-  "hash": "5c9ff3371c06266250b8",
-  "items": [
-   {
-    "description": "Featuring Danza Azteca Xochipilli, TAIKOPROJECT, S.H.I.N.E. Mawusi, Kati Hernandez and Kimbambula Cuban Dance & Music Ensemble, Gan Gan Akojopo, Drum Talk, and Bloco Obini.",
-    "end_date": null,
-    "image": "https://culture.lacity.gov/sites/culture.lacity.gov/files/styles/optimized_embed/public/2026-09/0926_festposter-IG_0.jpg.webp?itok=oyWCqRNt",
-    "kind": "event",
-    "price_text": "Free",
-    "start_date": "2026-09-26",
-    "start_time": "10:00",
-    "title": "44th Annual Watts Towers Day of the Drum Festival",
-    "url": null
-   },
-   {
-    "description": "Featuring Alaadun, Adaawe, the Todd Cochran Trio | TC3, Bobby Matos Tribute Band, Larry Nash and The Jazz Symphonic All-Stars, Caribbean Allstars, and MEDUSA Tha Gangsta Goddess.",
-    "end_date": null,
-    "image": "https://culture.lacity.gov/sites/culture.lacity.gov/files/styles/optimized_embed/public/2026-09/2026_WT_Festival_PC_mailer_v03-%281%29_Page_2.jpg.webp?itok=rwmY9o7n",
-    "kind": "event",
-    "price_text": "Free",
-    "start_date": "2026-09-27",
-    "start_time": "10:00",
-    "title": "49th Annual Simon Rodia Watts Towers Jazz Festival",
-    "url": null
-   }
-  ]
+  "at": "2026-12-31T15:09:58+00:00",
+  "hash": "46774b165350680ffb2d",
+  "items": []
  },
  "v2|watts_towers|events|https://www.wattstowers.org/events": {
   "at": "2026-11-26T17:38:12+00:00",
