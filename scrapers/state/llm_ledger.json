@@ -148,5 +148,22 @@
   "input_tokens": 2057215,
   "output_tokens": 331176,
   "usd": 0.37131
+ },
+ "2027-01": {
+  "by_purpose": {
+   "listing:center_theatre_group": 1,
+   "listing:craft_in_america": 2,
+   "listing:lacma": 1,
+   "listing:lucas_museum": 1,
+   "listing:mona": 1,
+   "listing:self_help_graphics": 1,
+   "listing:the_mistake_room": 1,
+   "listing:velaslavasay": 2,
+   "recover": 6
+  },
+  "calls": 16,
+  "input_tokens": 50117,
+  "output_tokens": 9553,
+  "usd": 0.0098
  }
 }

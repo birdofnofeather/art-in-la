@@ -1,24 +1,16 @@
 {
-  "red": [],
+  "red": [
+    "grand_performances"
+  ],
   "last_digest": "2026-12-21",
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "unreachable_streak": {
-    "18th_street": 1,
-    "arroyo_arts": 1,
-    "chinese_american_museum": 1,
-    "esmoa": 14,
-    "fowler": 1,
-    "huntington": 14,
-    "iamla": 1,
-    "jaccc": 1,
-    "japan_house": 1,
-    "norton_simon": 14,
-    "pacific_asia_museum": 1,
-    "pvac": 1,
-    "sparc": 1,
-    "tierra_del_sol": 14,
-    "usc_fisher": 1
+    "armory_pasadena": 1,
+    "esmoa": 15,
+    "huntington": 15,
+    "norton_simon": 15,
+    "tierra_del_sol": 15
   },
-  "alert_open": false,
+  "alert_open": true,
   "refused": false
 }

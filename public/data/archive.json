@@ -3107,6 +3107,29 @@
     "audience": []
   },
   {
+    "id": "amoca-2025-06-13-intro-class-with-isabella-a022e467a4",
+    "venue_id": "amoca",
+    "title": "Intro Class with Isabella",
+    "description": "Join with Google Meet: https://meet.google.com/qzd-pocu-bcy Or dial: (US) +1 402-855-5222 PIN: 524117800# More phone numbers: https://tel.meet/qzd-pocu-bcy?pin=7465392615734&hs=7 Learn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "event_type": "workshop",
+    "start": "2025-06-13T17:30:00-07:00",
+    "end": "2025-06-13T18:30:00-07:00",
+    "all_day": false,
+    "url": "https://www.amoca.org/calendar/",
+    "image": null,
+    "artists": [],
+    "location_override": null,
+    "source": "amoca.org",
+    "scraped_at": "2027-01-01T15:41:22+00:00",
+    "event_types": [
+      "workshop"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other"
+  },
+  {
     "id": "colburn-2025-06-13-sounding-point-academy-simone-porter-vio-f7cb6c3960",
     "venue_id": "colburn",
     "title": "Sounding Point Academy: Simone Porter, Violin",
@@ -3128,29 +3151,6 @@
     "price_text": null,
     "audience": [],
     "_default_type": "performance"
-  },
-  {
-    "id": "amoca-2025-06-13-intro-class-with-isabella-a022e467a4",
-    "venue_id": "amoca",
-    "title": "Intro Class with Isabella",
-    "description": "Join with Google Meet: https://meet.google.com/jiy-scgz-vfo Or dial: (US) +1 224-702-0198 PIN: 534839448# More phone numbers: https://tel.meet/jiy-scgz-vfo?pin=3041227529777&hs=7 Learn more about Meet at: https://support.google.com/a/users/answer/9282720",
-    "event_type": "workshop",
-    "start": "2025-06-13T19:30:00-07:00",
-    "end": "2025-06-13T20:30:00-07:00",
-    "all_day": false,
-    "url": "https://www.amoca.org/calendar/",
-    "image": null,
-    "artists": [],
-    "location_override": null,
-    "source": "amoca.org",
-    "scraped_at": "2026-12-31T15:09:38+00:00",
-    "event_types": [
-      "workshop"
-    ],
-    "is_free": null,
-    "price_text": null,
-    "audience": [],
-    "_default_type": "other"
   },
   {
     "id": "armory_pasadena-2025-06-14-5th-annual-dena-juneteenth-community-par-a99249f427",
@@ -3526,7 +3526,7 @@
     "artists": [],
     "location_override": null,
     "source": "amoca.org",
-    "scraped_at": "2026-12-31T15:09:38+00:00",
+    "scraped_at": "2027-01-01T15:41:22+00:00",
     "event_types": [
       "workshop"
     ],
@@ -3927,7 +3927,7 @@
     "artists": [],
     "location_override": null,
     "source": "amoca.org",
-    "scraped_at": "2026-12-31T15:09:38+00:00",
+    "scraped_at": "2027-01-01T15:41:22+00:00",
     "event_types": [
       "other"
     ],
@@ -4453,7 +4453,7 @@
     "artists": [],
     "location_override": null,
     "source": "amoca.org",
-    "scraped_at": "2026-12-31T15:09:38+00:00",
+    "scraped_at": "2027-01-01T15:41:22+00:00",
     "event_types": [
       "lecture"
     ],
@@ -4936,7 +4936,7 @@
     "artists": [],
     "location_override": null,
     "source": "amoca.org",
-    "scraped_at": "2026-12-31T15:09:38+00:00",
+    "scraped_at": "2027-01-01T15:41:22+00:00",
     "event_types": [
       "workshop"
     ],
@@ -6403,7 +6403,7 @@
     "artists": [],
     "location_override": null,
     "source": "amoca.org",
-    "scraped_at": "2026-12-31T15:09:38+00:00",
+    "scraped_at": "2027-01-01T15:41:22+00:00",
     "event_types": [
       "other"
     ],
@@ -7533,28 +7533,6 @@
     "_default_type": "performance"
   },
   {
-    "id": "las_fotos_project-2026-01-24-fall-2025-culmination-resistencia-y-orgu-b4c8062892",
-    "venue_id": "las_fotos_project",
-    "title": "FALL 2025 CULMINATION: Resistencia Y Orgullo",
-    "description": "",
-    "event_type": "opening",
-    "start": "2026-01-24",
-    "end": null,
-    "all_day": true,
-    "url": "https://www.lasfotosproject.org/events/resistencia-y-orgullo",
-    "image": "https://images.squarespace-cdn.com/content/v1/68194120b9fd46197daadae6/0473605b-ca6d-487c-9d50-4d8f3f0aa4bd/IMG_9248.png",
-    "artists": [],
-    "location_override": null,
-    "source": "lasfotosproject.org",
-    "scraped_at": "2026-05-31T00:05:02+00:00",
-    "_default_type": "other",
-    "_asserted_type": "opening",
-    "event_types": [
-      "opening"
-    ],
-    "audience": []
-  },
-  {
     "id": "colburn-2026-01-24-dance-camera-west-2026-festival-centerpi-8771efbf4b",
     "venue_id": "colburn",
     "title": "Dance Camera West 2026 Festival Centerpiece Program",
@@ -8342,28 +8320,6 @@
     "_default_type": "performance"
   },
   {
-    "id": "benton-2026-02-21-john-sparagana-interference-patterns-131c1a81ee",
-    "venue_id": "benton",
-    "title": "John Sparagana Interference Patterns",
-    "description": "",
-    "event_type": "exhibition",
-    "start": "2026-02-21",
-    "end": "2026-06-28",
-    "all_day": true,
-    "url": "https://www.pomona.edu/museum/exhibitions/2026/john-sparagana",
-    "image": null,
-    "artists": [],
-    "location_override": null,
-    "source": "pomona.edu/museum",
-    "scraped_at": "2026-06-29T12:02:19+00:00",
-    "event_types": [
-      "exhibition"
-    ],
-    "_default_type": "other",
-    "_asserted_type": "exhibition",
-    "audience": []
-  },
-  {
     "id": "marciano-2026-02-21-pretenzione-intenzione-objects-of-beauty-8910adc02a",
     "venue_id": "marciano",
     "title": "Pretenzione Intenzione: Objects of Beauty and Bewilderment from the Archive of Harald Szeemann",
@@ -8405,28 +8361,6 @@
     "event_types": [
       "exhibition"
     ],
-    "audience": []
-  },
-  {
-    "id": "benton-2026-02-21-the-meditative-object-20fcf53dec",
-    "venue_id": "benton",
-    "title": "The Meditative Object",
-    "description": "",
-    "event_type": "exhibition",
-    "start": "2026-02-21",
-    "end": "2026-06-28",
-    "all_day": true,
-    "url": "https://www.pomona.edu/museum/exhibitions/2026/meditative-object",
-    "image": null,
-    "artists": [],
-    "location_override": null,
-    "source": "pomona.edu/museum",
-    "scraped_at": "2026-06-29T12:02:19+00:00",
-    "event_types": [
-      "exhibition"
-    ],
-    "_default_type": "other",
-    "_asserted_type": "exhibition",
     "audience": []
   },
   {
@@ -9031,27 +8965,6 @@
     ]
   },
   {
-    "id": "las_fotos_project-2026-03-13-makerspace-temporary-tatts-mats-877634c7d9",
-    "venue_id": "las_fotos_project",
-    "title": "Makerspace: Temporary Tatts & Mats",
-    "description": "",
-    "event_type": "other",
-    "start": "2026-03-13",
-    "end": null,
-    "all_day": true,
-    "url": "https://www.lasfotosproject.org/events/vkajnfv73gt36a173sti0pcxumt4pa",
-    "image": "https://images.squarespace-cdn.com/content/v1/68194120b9fd46197daadae6/1773088989308-2QLXQOFTAHCZGRO6DFXF/0313_makerspace_720.png",
-    "artists": [],
-    "location_override": null,
-    "source": "lasfotosproject.org",
-    "scraped_at": "2026-05-31T00:05:02+00:00",
-    "_default_type": "other",
-    "event_types": [
-      "other"
-    ],
-    "audience": []
-  },
-  {
     "id": "colburn-2026-03-13-faculty-recital-adn-fernndez-and-ian-pri-900449b24c",
     "venue_id": "colburn",
     "title": "Faculty Recital: Adán Fernández and Ian Pritchard, Harpsichord",
@@ -9259,6 +9172,44 @@
     "price_text": null,
     "audience": [],
     "_default_type": "performance"
+  },
+  {
+    "id": "sparc-2026-03-19-exhibition-a-peoples-legacy-public-memor-5882b40d99",
+    "venue_id": "sparc",
+    "title": "[Exhibition] A People’s Legacy: Public Memory, Social Justice, and the Great Wall of Los Angeles",
+    "description": "This exhibition follows the groundbreaking career of artist and educator Judith F. Baca and the creation of The Great Wall of Los Angeles. Emerging from her early work as a teacher and youth counselor in Los Angeles, Baca developed innovative models of mural-making that combined community collaboration, rigorous historical research, and collective storytelling. Produced with... \\n",
+    "event_type": "exhibition",
+    "start": "2026-03-19",
+    "end": "2026-12-31T23:59:59-08:00",
+    "all_day": true,
+    "url": "https://sparcinla.org/event/exhibition-a-peoples-legacy-public-memory-social-justice-and-the-great-wall-of-los-angeles/",
+    "image": "https://sparcinla.org/wp-content/uploads/2026/03/SPARC50_the-BLUEPRINT_Horizontal_WEB.jpg",
+    "artists": [
+      "O",
+      "r",
+      "g",
+      "a",
+      "n",
+      "i",
+      "z",
+      "a",
+      "t",
+      "i",
+      "o",
+      "n"
+    ],
+    "location_override": "Durón Gallery at SPARC",
+    "source": "sparcinla.org",
+    "scraped_at": "2027-01-01T15:40:40+00:00",
+    "event_types": [
+      "exhibition"
+    ],
+    "is_free": true,
+    "price_text": "Free",
+    "audience": [
+      "teen"
+    ],
+    "_default_type": "other"
   },
   {
     "id": "moah-2026-03-19-giras-en-espaol-ms-arte-ms-conexin-8640482226",
@@ -9858,27 +9809,6 @@
     "_default_type": "performance"
   },
   {
-    "id": "las_fotos_project-2026-04-04-vientos-familiares-opening-reception-1131cb2d0e",
-    "venue_id": "las_fotos_project",
-    "title": "Vientos familiares - Opening Reception",
-    "description": "",
-    "event_type": "opening",
-    "start": "2026-04-04T17:00:00-07:00",
-    "end": "2026-04-04T19:00:00-07:00",
-    "all_day": false,
-    "url": "https://www.lasfotosproject.org/events/vientosfamiliares",
-    "image": "https://images.squarespace-cdn.com/content/v1/68194120b9fd46197daadae6/1771972223794-I9LN4LCDZPMHNWX87BX6/1000x750.png",
-    "artists": [],
-    "location_override": null,
-    "source": "lasfotosproject.org",
-    "scraped_at": "2026-06-18T00:39:01+00:00",
-    "_default_type": "other",
-    "event_types": [
-      "opening"
-    ],
-    "audience": []
-  },
-  {
     "id": "colburn-2026-04-04-colburn-baroque-ensemble-e137635c0c",
     "venue_id": "colburn",
     "title": "Colburn Baroque Ensemble",
@@ -9994,27 +9924,6 @@
     "price_text": null,
     "audience": [],
     "_default_type": "performance"
-  },
-  {
-    "id": "las_fotos_project-2026-04-11-creative-career-event-panel-pitchfest-a046cb0211",
-    "venue_id": "las_fotos_project",
-    "title": "Creative Career Event: Panel + Pitchfest",
-    "description": "",
-    "event_type": "lecture",
-    "start": "2026-04-11",
-    "end": null,
-    "all_day": true,
-    "url": "https://www.lasfotosproject.org/events/pitchfest26",
-    "image": "https://images.squarespace-cdn.com/content/v1/68194120b9fd46197daadae6/1774900533520-CM9V6HSXFK8DCJX73GIQ/0411_Panel%2BPitchfest.png",
-    "artists": [],
-    "location_override": null,
-    "source": "lasfotosproject.org",
-    "scraped_at": "2026-05-31T00:05:02+00:00",
-    "_default_type": "other",
-    "event_types": [
-      "lecture"
-    ],
-    "audience": []
   },
   {
     "id": "amoca-2026-04-11-labubootlegs-soft-sculpture-workshop-66d3c6c8f1",
@@ -10970,6 +10879,42 @@
     "price_text": null,
     "audience": [],
     "_default_type": "performance"
+  },
+  {
+    "id": "sparc-2026-05-05-exhibition-the-1980s-the-taste-of-bitter-51d7f7c6b4",
+    "venue_id": "sparc",
+    "title": "[Exhibition] The 1980s: The Taste of Bitter Fruit",
+    "description": "The 1980s: The Taste of Bitter Fruit focuses on grassroots organizing that formed in resistance to the turn towards conservatism in American politics. This section of the Great Wall of Los Angeles highlights the rise and ruin of Reaganomics, which was an economic policy based on a trickle-down theory that assumed the working class would... \\n",
+    "event_type": "workshop",
+    "start": "2026-05-05",
+    "end": "2026-12-31T23:59:59-08:00",
+    "all_day": true,
+    "url": "https://sparcinla.org/event/exhibition-the-1980s-the-taste-of-bitter-fruit/",
+    "image": "https://sparcinla.org/wp-content/uploads/2026/05/2025.05.15_Painting-Day-31_edtied.jpg",
+    "artists": [
+      "O",
+      "r",
+      "g",
+      "a",
+      "n",
+      "i",
+      "z",
+      "a",
+      "t",
+      "i",
+      "o",
+      "n"
+    ],
+    "location_override": "SPARC at Bergamot Station",
+    "source": "sparcinla.org",
+    "scraped_at": "2027-01-01T15:40:40+00:00",
+    "event_types": [
+      "workshop"
+    ],
+    "is_free": true,
+    "price_text": "Free",
+    "audience": [],
+    "_default_type": "other"
   },
   {
     "id": "marciano-2026-05-06-magdalena-suarez-frimkess-ninetysix-and-95d938a00e",
@@ -58787,6 +58732,29 @@
     "_default_type": "other"
   },
   {
+    "id": "academy_museum-2026-12-30-the-young-and-prodigious-ts-spivet-in-3d-3a73d883a8",
+    "venue_id": "academy_museum",
+    "title": "The Young and Prodigious T.S. Spivet in 3D",
+    "description": "",
+    "event_type": "screening",
+    "start": "2026-12-30T14:00:00-08:00",
+    "end": "2026-12-31",
+    "all_day": false,
+    "url": "https://www.academymuseum.org/en/programs/detail/the-young-and-prodigious-t-s-spivet-in-3-d-01a19d9a-f4c4-6b91-ce47-f6c6ef97b28f",
+    "image": "https://images.ctfassets.net/m3qyzuwrf176/4uqIsmZ5idPUJZqvFEd3cK/1e2357c22dc8fe0d9bd8a20194d104ae/SELECT_Dec30_YOUNG_AND_PRODIGIOUS_3December1.jpg",
+    "artists": [],
+    "location_override": null,
+    "source": "academymuseum.org",
+    "scraped_at": "2026-12-30T14:56:05+00:00",
+    "event_types": [
+      "screening"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "screening"
+  },
+  {
     "id": "academy_museum-2026-12-31-life-of-pi-in-3d-99a1233d89",
     "venue_id": "academy_museum",
     "title": "Life of Pi in 3D",
@@ -58808,5 +58776,146 @@
     "price_text": null,
     "audience": [],
     "_default_type": "screening"
+  },
+  {
+    "id": "brand_library-2026-12-31-artifacts-from-an-unborn-empire-8badf1a736",
+    "venue_id": "brand_library",
+    "title": "Artifacts from an Unborn Empire",
+    "description": "",
+    "event_type": "exhibition",
+    "start": "2026-12-31",
+    "end": null,
+    "all_day": true,
+    "url": "https://www.brandlibrary.org/",
+    "image": null,
+    "artists": [],
+    "location_override": null,
+    "source": "brandlibrary.org",
+    "scraped_at": "2026-12-30T14:56:13+00:00",
+    "event_types": [
+      "exhibition"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other",
+    "_asserted_type": "exhibition"
+  },
+  {
+    "id": "academy_museum-2026-12-31-dropin-workshop-laika-stopmotion-animati-66080ecaba",
+    "venue_id": "academy_museum",
+    "title": "Drop-in Workshop: LAIKA Stop-Motion Animation",
+    "description": "",
+    "event_type": "workshop",
+    "start": "2026-12-31T12:30:00-08:00",
+    "end": "2026-12-31T14:30:00-08:00",
+    "all_day": false,
+    "url": "https://www.academymuseum.org/en/programs/detail/drop-in-workshop-laika-stop-motion-animation-01a20afa-4e4f-1e7b-7fed-fdf9c4398ef8",
+    "image": "https://images.ctfassets.net/m3qyzuwrf176/122T5D6UJpXnotD6tKzkyz/428a97d138c5b436b13239484641f1fe/laika_workshop.jpg",
+    "artists": [],
+    "location_override": null,
+    "source": "academymuseum.org",
+    "scraped_at": "2026-12-31T15:08:40+00:00",
+    "event_types": [
+      "workshop"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "screening"
+  },
+  {
+    "id": "la_phil-2026-12-31-a-yacht-rock-nye-with-christopher-cross-3fb43f506a",
+    "venue_id": "la_phil",
+    "title": "A Yacht Rock NYE with Christopher Cross",
+    "description": "",
+    "event_type": "performance",
+    "start": "2026-12-31T19:00:00-08:00",
+    "end": null,
+    "all_day": false,
+    "url": "https://www.laphil.com/events/instances/a7cmq0ay/2026-12-31/a-yacht-rock-nye-with-christopher-cross",
+    "image": "https://images.baskercdn.com/laphil/media/v/1792178453302/2627_DIGITAL_NYEWEB_1080x1080.png?w=250&h=250&f=cover&fx=50&fy=50",
+    "artists": [],
+    "location_override": null,
+    "source": "laphil.com",
+    "scraped_at": "2026-12-31T15:09:28+00:00",
+    "event_types": [
+      "performance"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "performance"
+  },
+  {
+    "id": "grand_annex-2026-12-31-sold-out-andy-038-renee-038-hard-rain-ne-387efa6ee0",
+    "venue_id": "grand_annex",
+    "title": "SOLD OUT Andy & Renee & Hard Rain New Year’s Party",
+    "description": "[et_pb_section fb_built=”1″ _builder_version=”4.27.4″ custom_margin=”0px|0px|0px|0px|false|false” custom_padding=”0px|0px|0px|0px|false|false” da_disable_devices=”off|off|off” global_colors_info=”{}” da_is_popup=”off” da_exit_intent=”off” da_has_close=”on” da_alt_close=”off” da_dark_close=”off” da_not_modal=”on” da_is_singular=”off” da_with_loader=”off” da_has_shadow=”on”][et_pb_row _builder_version=”4.27.9″ _module_preset=”default” width=”100%” custom_margin=”12px||12px||false|false” custom_padding=”12px||12px||false|false” global_colors_info=”{}”][et_pb_column type=”4_4″ _builder_version=”4.27.4″ _module_preset=”default” global_colors_info=”{}”][et_pb_text _builder_version=”4.27.9″ _module_preset=”default” hover_enabled=”0″ global_colors_info=”{}” sticky_enabled=”0″] Premium Sparkling Wi",
+    "event_type": "performance",
+    "start": "2026-12-31T20:30:00-08:00",
+    "end": "2026-12-31T20:30:00-08:00",
+    "all_day": false,
+    "url": "https://grandvision.org/event/new-years-party-andy-renee-hard-rain-2026/",
+    "image": "https://grandvision.org/wp-content/uploads/2024/01/Andy-Renee-SOLD-OUT.png",
+    "artists": [],
+    "location_override": null,
+    "source": "grandvision.org",
+    "scraped_at": "2026-12-31T15:10:18+00:00",
+    "event_types": [
+      "performance"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "performance"
+  },
+  {
+    "id": "benton-2027-02-21-john-sparagana-interference-patterns-8e55f8556d",
+    "venue_id": "benton",
+    "title": "John Sparagana: Interference Patterns",
+    "description": "",
+    "event_type": "exhibition",
+    "start": "2027-02-21",
+    "end": "2026-06-28",
+    "all_day": true,
+    "url": "https://www.pomona.edu/museum/exhibitions/2026/john-sparagana",
+    "image": null,
+    "artists": [],
+    "location_override": null,
+    "source": "pomona.edu/museum",
+    "scraped_at": "2027-01-01T15:40:32+00:00",
+    "event_types": [
+      "exhibition"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other",
+    "_asserted_type": "exhibition"
+  },
+  {
+    "id": "benton-2027-02-21-the-meditative-object-ca069e5d75",
+    "venue_id": "benton",
+    "title": "The Meditative Object",
+    "description": "",
+    "event_type": "exhibition",
+    "start": "2027-02-21",
+    "end": "2026-06-28",
+    "all_day": true,
+    "url": "https://www.pomona.edu/museum/exhibitions/2026/meditative-object",
+    "image": null,
+    "artists": [],
+    "location_override": null,
+    "source": "pomona.edu/museum",
+    "scraped_at": "2027-01-01T15:40:32+00:00",
+    "event_types": [
+      "exhibition"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other",
+    "_asserted_type": "exhibition"
   }
 ]
