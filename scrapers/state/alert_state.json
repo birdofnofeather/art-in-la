@@ -1,16 +1,19 @@
 {
-  "red": [
-    "grand_performances"
-  ],
+  "red": [],
   "last_digest": "2026-12-21",
   "updated": "2027-01-01",
   "unreachable_streak": {
-    "armory_pasadena": 1,
-    "esmoa": 15,
-    "huntington": 15,
-    "norton_simon": 15,
-    "tierra_del_sol": 15
+    "18th_street": 1,
+    "esmoa": 16,
+    "fowler": 1,
+    "huntington": 16,
+    "iamla": 1,
+    "japan_house": 1,
+    "norton_simon": 16,
+    "pacific_asia_museum": 1,
+    "tierra_del_sol": 16,
+    "usc_fisher": 1
   },
-  "alert_open": true,
+  "alert_open": false,
   "refused": false
 }

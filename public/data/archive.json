@@ -3120,7 +3120,7 @@
     "artists": [],
     "location_override": null,
     "source": "amoca.org",
-    "scraped_at": "2027-01-01T15:41:22+00:00",
+    "scraped_at": "2027-01-02T05:25:33+00:00",
     "event_types": [
       "workshop"
     ],
@@ -3526,7 +3526,7 @@
     "artists": [],
     "location_override": null,
     "source": "amoca.org",
-    "scraped_at": "2027-01-01T15:41:22+00:00",
+    "scraped_at": "2027-01-02T05:25:33+00:00",
     "event_types": [
       "workshop"
     ],
@@ -3927,7 +3927,7 @@
     "artists": [],
     "location_override": null,
     "source": "amoca.org",
-    "scraped_at": "2027-01-01T15:41:22+00:00",
+    "scraped_at": "2027-01-02T05:25:33+00:00",
     "event_types": [
       "other"
     ],
@@ -4453,7 +4453,7 @@
     "artists": [],
     "location_override": null,
     "source": "amoca.org",
-    "scraped_at": "2027-01-01T15:41:22+00:00",
+    "scraped_at": "2027-01-02T05:25:33+00:00",
     "event_types": [
       "lecture"
     ],
@@ -4936,7 +4936,7 @@
     "artists": [],
     "location_override": null,
     "source": "amoca.org",
-    "scraped_at": "2027-01-01T15:41:22+00:00",
+    "scraped_at": "2027-01-02T05:25:33+00:00",
     "event_types": [
       "workshop"
     ],
@@ -5037,6 +5037,29 @@
     ],
     "is_free": null,
     "price_text": "$75",
+    "audience": [],
+    "_default_type": "other"
+  },
+  {
+    "id": "las_fotos_project-2025-10-10-estoy-aqu-opening-reception-2ce6092d88",
+    "venue_id": "las_fotos_project",
+    "title": "Estoy Aquí - Opening Reception",
+    "description": "",
+    "event_type": "opening",
+    "start": "2025-10-10T18:00:00-07:00",
+    "end": null,
+    "all_day": false,
+    "url": "https://www.lasfotosproject.org/events/estoy-aqui",
+    "image": "https://images.squarespace-cdn.com/content/v1/68194120b9fd46197daadae6/1746486134066-H0JOYAKZM7NM1ZKU1VP0/WebBanner_2500x1500.jpg",
+    "artists": [],
+    "location_override": null,
+    "source": "lasfotosproject.org",
+    "scraped_at": "2027-01-02T05:24:47+00:00",
+    "event_types": [
+      "opening"
+    ],
+    "is_free": null,
+    "price_text": null,
     "audience": [],
     "_default_type": "other"
   },
@@ -5347,6 +5370,29 @@
     "price_text": null,
     "audience": [],
     "_default_type": "performance"
+  },
+  {
+    "id": "las_fotos_project-2025-10-19-lfp-fundraiser-breathe-and-pause-276a730265",
+    "venue_id": "las_fotos_project",
+    "title": "LFP Fundraiser: Breathe and Pause",
+    "description": "",
+    "event_type": "other",
+    "start": "2025-10-19T16:00:00-07:00",
+    "end": null,
+    "all_day": false,
+    "url": "https://www.lasfotosproject.org/events/lfp-fundraiser-breathe-and-pause",
+    "image": "https://images.squarespace-cdn.com/content/v1/68194120b9fd46197daadae6/1761345501517-QZLLNKSK7WKJ9GSJV9C4/Soundbathfundraiser.webp",
+    "artists": [],
+    "location_override": null,
+    "source": "lasfotosproject.org",
+    "scraped_at": "2027-01-02T05:24:47+00:00",
+    "event_types": [
+      "other"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other"
   },
   {
     "id": "colburn-2025-10-20-master-class-viano-quartet-7bcf674a12",
@@ -6403,7 +6449,7 @@
     "artists": [],
     "location_override": null,
     "source": "amoca.org",
-    "scraped_at": "2027-01-01T15:41:22+00:00",
+    "scraped_at": "2027-01-02T05:25:33+00:00",
     "event_types": [
       "other"
     ],
@@ -7531,6 +7577,30 @@
     "price_text": null,
     "audience": [],
     "_default_type": "performance"
+  },
+  {
+    "id": "las_fotos_project-2026-01-24-fall-2025-culmination-resistencia-y-orgu-b4c8062892",
+    "venue_id": "las_fotos_project",
+    "title": "FALL 2025 CULMINATION: Resistencia Y Orgullo",
+    "description": "",
+    "event_type": "opening",
+    "start": "2026-01-24T12:00:00-08:00",
+    "end": null,
+    "all_day": false,
+    "url": "https://www.lasfotosproject.org/events/resistencia-y-orgullo",
+    "image": "https://images.squarespace-cdn.com/content/v1/68194120b9fd46197daadae6/0473605b-ca6d-487c-9d50-4d8f3f0aa4bd/IMG_9248.png",
+    "artists": [],
+    "location_override": null,
+    "source": "lasfotosproject.org",
+    "scraped_at": "2027-01-02T05:24:47+00:00",
+    "event_types": [
+      "opening"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other",
+    "_asserted_type": "opening"
   },
   {
     "id": "colburn-2026-01-24-dance-camera-west-2026-festival-centerpi-8771efbf4b",
@@ -8965,6 +9035,29 @@
     ]
   },
   {
+    "id": "las_fotos_project-2026-03-13-makerspace-temporary-tatts-mats-877634c7d9",
+    "venue_id": "las_fotos_project",
+    "title": "Makerspace: Temporary Tatts & Mats",
+    "description": "",
+    "event_type": "other",
+    "start": "2026-03-13T16:30:00-07:00",
+    "end": null,
+    "all_day": false,
+    "url": "https://www.lasfotosproject.org/events/vkajnfv73gt36a173sti0pcxumt4pa",
+    "image": "https://images.squarespace-cdn.com/content/v1/68194120b9fd46197daadae6/1773088989308-2QLXQOFTAHCZGRO6DFXF/0313_makerspace_720.png",
+    "artists": [],
+    "location_override": null,
+    "source": "lasfotosproject.org",
+    "scraped_at": "2027-01-02T05:24:47+00:00",
+    "event_types": [
+      "other"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other"
+  },
+  {
     "id": "colburn-2026-03-13-faculty-recital-adn-fernndez-and-ian-pri-900449b24c",
     "venue_id": "colburn",
     "title": "Faculty Recital: Adán Fernández and Ian Pritchard, Harpsichord",
@@ -9809,6 +9902,29 @@
     "_default_type": "performance"
   },
   {
+    "id": "las_fotos_project-2026-04-04-vientos-familiares-opening-reception-1131cb2d0e",
+    "venue_id": "las_fotos_project",
+    "title": "Vientos familiares - Opening Reception",
+    "description": "",
+    "event_type": "opening",
+    "start": "2026-04-04T17:00:00-07:00",
+    "end": "2026-04-04T19:00:00-07:00",
+    "all_day": false,
+    "url": "https://www.lasfotosproject.org/events/vientosfamiliares",
+    "image": "https://images.squarespace-cdn.com/content/v1/68194120b9fd46197daadae6/1771972223794-I9LN4LCDZPMHNWX87BX6/1000x750.png",
+    "artists": [],
+    "location_override": null,
+    "source": "lasfotosproject.org",
+    "scraped_at": "2027-01-02T05:24:47+00:00",
+    "event_types": [
+      "opening"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other"
+  },
+  {
     "id": "colburn-2026-04-04-colburn-baroque-ensemble-e137635c0c",
     "venue_id": "colburn",
     "title": "Colburn Baroque Ensemble",
@@ -9966,6 +10082,29 @@
     "event_types": [
       "workshop",
       "tour"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "other"
+  },
+  {
+    "id": "las_fotos_project-2026-04-11-creative-career-event-panel-pitchfest-a046cb0211",
+    "venue_id": "las_fotos_project",
+    "title": "Creative Career Event: Panel + Pitchfest",
+    "description": "",
+    "event_type": "lecture",
+    "start": "2026-04-11T16:45:00-07:00",
+    "end": null,
+    "all_day": false,
+    "url": "https://www.lasfotosproject.org/events/pitchfest26",
+    "image": "https://images.squarespace-cdn.com/content/v1/68194120b9fd46197daadae6/1774900533520-CM9V6HSXFK8DCJX73GIQ/0411_Panel%2BPitchfest.png",
+    "artists": [],
+    "location_override": null,
+    "source": "lasfotosproject.org",
+    "scraped_at": "2027-01-02T05:24:47+00:00",
+    "event_types": [
+      "lecture"
     ],
     "is_free": null,
     "price_text": null,
@@ -58869,6 +59008,29 @@
     "price_text": null,
     "audience": [],
     "_default_type": "performance"
+  },
+  {
+    "id": "academy_museum-2027-01-01-dropin-workshop-laika-stopmotion-animati-70b2212659",
+    "venue_id": "academy_museum",
+    "title": "Drop-in Workshop: LAIKA Stop-Motion Animation",
+    "description": "",
+    "event_type": "workshop",
+    "start": "2027-01-01T12:30:00-08:00",
+    "end": "2027-01-01T14:30:00-08:00",
+    "all_day": false,
+    "url": "https://www.academymuseum.org/en/programs/detail/drop-in-workshop-laika-stop-motion-animation-01a20afa-4e4f-1e7b-7fed-fdf9c4398ef8",
+    "image": "https://images.ctfassets.net/m3qyzuwrf176/122T5D6UJpXnotD6tKzkyz/428a97d138c5b436b13239484641f1fe/laika_workshop.jpg",
+    "artists": [],
+    "location_override": null,
+    "source": "academymuseum.org",
+    "scraped_at": "2027-01-01T15:40:25+00:00",
+    "event_types": [
+      "workshop"
+    ],
+    "is_free": null,
+    "price_text": null,
+    "audience": [],
+    "_default_type": "screening"
   },
   {
     "id": "benton-2027-02-21-john-sparagana-interference-patterns-8e55f8556d",
