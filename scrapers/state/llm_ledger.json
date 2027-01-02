@@ -151,25 +151,27 @@
  },
  "2027-01": {
   "by_purpose": {
+   "listing:artcenter": 1,
    "listing:beyond_baroque": 1,
-   "listing:center_theatre_group": 2,
+   "listing:center_theatre_group": 3,
+   "listing:claremont_lewis": 1,
    "listing:craft_in_america": 2,
    "listing:geffen_playhouse": 1,
    "listing:hammer": 1,
    "listing:lacma": 1,
-   "listing:lucas_museum": 1,
+   "listing:lucas_museum": 2,
    "listing:moca_geffen": 1,
    "listing:moca_grand": 2,
-   "listing:mona": 2,
-   "listing:natural_history_museum": 2,
+   "listing:mona": 3,
+   "listing:natural_history_museum": 5,
    "listing:self_help_graphics": 1,
-   "listing:the_mistake_room": 2,
+   "listing:the_mistake_room": 3,
    "listing:velaslavasay": 2,
-   "recover": 9
+   "recover": 15
   },
-  "calls": 30,
-  "input_tokens": 102575,
-  "output_tokens": 22559,
-  "usd": 0.02156
+  "calls": 45,
+  "input_tokens": 155163,
+  "output_tokens": 31234,
+  "usd": 0.03115
  }
 }
