@@ -71,6 +71,7 @@ _JUNK_TITLE = re.compile(
     r"\W*)$",
     re.I,
 )
+_PAST_SECTION = re.compile(r"^(archives?|past(?: (?:events?|exhibitions?|programs?|shows?|performances?))?)$", re.I)
 _SKIP_TAGS = ("script", "style", "noscript", "nav", "header", "footer", "form", "svg", "iframe")
 
 # Past items more than this many days old are ignored (a listing often shows
@@ -84,11 +85,12 @@ def _month(s: str) -> Optional[int]:
 
 def _infer_year(m: int, d: int, today: date) -> Optional[date]:
     """No year printed: take the occurrence nearest to (but not long before) today."""
-    for y in (today.year, today.year + 1):
+    # Last year first: on January 1, "December 17" is two weeks ago.
+    for y in (today.year - 1, today.year, today.year + 1):
         try:
             cand = date(y, m, d)
-        except ValueError:
-            return None
+        except ValueError:          # Feb 29 outside a leap year
+            continue
         if cand >= today - timedelta(days=60):
             return cand
     return None
@@ -247,6 +249,13 @@ def extract(html: str, base_url: str, today: Optional[date] = None,
     for t in soup.find_all(_SKIP_TAGS):
         t.decompose()
     root = soup.find("main") or soup.body or soup
+    # A block that opens with the heading "Archive" or "Past events" is history.
+    # Fulcrum's archive prints "April 11" without a year: that was 2026.
+    for h in root.find_all(["h1", "h2", "h3", "h4"]):
+        box = h.parent
+        if (box is not None and box is not root and box.find(True) is h
+                and _PAST_SECTION.match(h.get_text(" ", strip=True))):
+            box.decompose()
 
     # 1. date-bearing text fragments
     anchors: list[Tag] = []
@@ -304,14 +313,16 @@ def extract(html: str, base_url: str, today: Optional[date] = None,
         yrs = [int(y) for y in re.findall(r"(?<!\d)(20\d\d)(?!\d)", text + " " + (href or ""))]
         if yrs and max(yrs) < today.year:
             continue
-        # The year was NOT printed with the date and we inferred "next year".
-        # Listing pages often show recent PAST events without a year (a summer
-        # series seen in November), which inference would push into next
-        # year. Only trust an inferred next-year date if it is near (<7
-        # months) and nothing in the card names an earlier year.
+        # The year was NOT printed with the date, so we inferred it. Listing
+        # pages often show PAST events without a year (a summer series seen in
+        # November or January), which inference would push far ahead. Only trust
+        # an inferred date if it is near (<7 months) and, when it falls next
+        # year, nothing in the card names an earlier year.
         year_printed = bool(re.search(r"(?<!\d)20\d\d(?!\d)", date_text))
-        if not year_printed and start.year > today.year:
-            if (start - today).days > 210 or (yrs and min(yrs) <= today.year and max(yrs) <= today.year):
+        if not year_printed:
+            if (start - today).days > 210:
+                continue
+            if start.year > today.year and yrs and max(yrs) <= today.year:
                 continue
         last_day = end or start
         if last_day < today - timedelta(days=PAST_GRACE_DAYS):

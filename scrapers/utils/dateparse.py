@@ -87,5 +87,31 @@ def infer_years(start_md: tuple[int, int], end_md: Optional[tuple[int, int]] = N
     return None, None
 
 
+def recent_or_soon(month: int, day: int, weekday: Optional[int] = None,
+                   today: Optional[date] = None, soon_days: int = 120) -> Optional[date]:
+    """Give a year to a date that prints none, on a page that MIXES past and
+    upcoming events (`infer_years` is for upcoming calendars only).
+
+    With a printed weekday (Monday = 0) the year is the nearest one in which the
+    date falls on that weekday. Without one, the date is upcoming only if it is
+    within `soon_days`; otherwise it is the last time that date came round.
+    Assuming the current year turned finished 2026 events into 2027 ones on
+    New Year's Day (Las Fotos Project, Laband).
+    """
+    today = today or la_today()
+    options = []
+    for y in (today.year - 1, today.year, today.year + 1):
+        try:
+            options.append(date(y, month, day))
+        except ValueError:          # Feb 29 outside a leap year
+            continue
+    if weekday is not None:
+        match = [d for d in options if d.weekday() == weekday]
+        if match:
+            return min(match, key=lambda d: abs((d - today).days))
+    near = [d for d in options if (d - today).days <= soon_days]
+    return max(near) if near else None
+
+
 def now_utc_iso() -> str:
     return datetime.now(tz=timezone.utc).isoformat(timespec="seconds")

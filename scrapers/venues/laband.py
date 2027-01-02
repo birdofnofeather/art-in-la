@@ -4,12 +4,12 @@ The gallery's events page (cfa.lmu.edu/labandgallery/events/) is server-
 rendered: each event is a heading followed by description, a "Thu. Apr. 23"
 date line and a "5–7p.m." time line. LMU's Localist calendar (cal.lmu.edu)
 bot-gates with a 403, so we parse the gallery page itself. No year appears on
-the page; we assume the nearest future occurrence (or this year).
+the page; the printed weekday tells us which year it is.
 """
 from __future__ import annotations
 
 import re
-from datetime import date, datetime
+from datetime import datetime
 from typing import Iterable
 
 import pytz
@@ -18,7 +18,7 @@ from ..base import BaseScraper, Event
 from ..utils.http import get
 from ..utils.event_id import event_id
 from ..utils.event_type import infer as infer_type
-from ..utils.dateparse import now_utc_iso
+from ..utils.dateparse import now_utc_iso, recent_or_soon
 from bs4 import BeautifulSoup
 
 LA = pytz.timezone("America/Los_Angeles")
@@ -26,8 +26,9 @@ LA = pytz.timezone("America/Los_Angeles")
 _MONTHS = {m[:3].lower(): i for i, m in enumerate(
     ["January","February","March","April","May","June","July",
      "August","September","October","November","December"], 1)}
+_WEEKDAYS = ["mon", "tue", "wed", "thu", "fri", "sat", "sun"]
 # "Thu. Apr. 23" / "Tues. May, 12"
-_DATE_RE = re.compile(r"\b(?:Mon|Tue|Tues|Wed|Thu|Thur|Thurs|Fri|Sat|Sun)\.?,?\s+([A-Za-z]{3,9})\.?,?\s+(\d{1,2})\b")
+_DATE_RE = re.compile(r"\b(Mon|Tue|Tues|Wed|Thu|Thur|Thurs|Fri|Sat|Sun)\.?,?\s+([A-Za-z]{3,9})\.?,?\s+(\d{1,2})\b")
 # "5–7p.m." / "12-1p.m." / "6:30–8 p.m."
 _TIME_RE = re.compile(
     r"(\d{1,2})(?::(\d{2}))?\s*(a\.?m\.?|p\.?m\.?)?\s*[–—-]\s*(\d{1,2})(?::(\d{2}))?\s*(a\.?m\.?|p\.?m\.?)",
@@ -60,7 +61,6 @@ class Scraper(BaseScraper):
     def custom_parse(self, html: str, base_url: str) -> Iterable[Event]:
         soup = BeautifulSoup(html, "lxml")
         now_iso = now_utc_iso()
-        today = date.today()
 
         # Event cards are div.feature blocks: .feature__title (name),
         # .feature__preheading (description), .feature__heading (date / time /
@@ -80,20 +80,13 @@ class Scraper(BaseScraper):
             dm = _DATE_RE.search(block)
             if not title or not dm:
                 continue
-            mon = _MONTHS.get(dm.group(1)[:3].lower())
+            mon = _MONTHS.get(dm.group(2)[:3].lower())
             if not mon:
                 continue
-            day = int(dm.group(2))
-            # Year inference: the page shows no year. Assume this year; only
-            # roll to next year when the date is ~a year past (e.g. a January
-            # listing scraped in December). Recently-past events stay this
-            # year and are archived by the pipeline rather than misdated.
-            year = today.year
-            try:
-                d = date(year, mon, day)
-                if (today - d).days > 300:
-                    d = date(year + 1, mon, day)
-            except ValueError:
+            # "Sat. Sept. 26" was a Saturday in 2026, not in 2027. Assuming the
+            # current year moved finished shows a year ahead every January 1.
+            d = recent_or_soon(mon, int(dm.group(3)), _WEEKDAYS.index(dm.group(1)[:3].lower()))
+            if d is None:
                 continue
 
             tm = _TIME_RE.search(block)

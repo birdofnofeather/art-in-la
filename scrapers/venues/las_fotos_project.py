@@ -4,6 +4,10 @@ The listing cards carry both the date and a clock time (often a range like
 "6:00 PM – 8:00 PM"), using narrow no-break spaces. We attach the time to
 single-date events; multi-date programs keep an all-day date range, since a
 single session time can't represent the whole run.
+
+Each card prints its date twice: a badge "Dec 5", then "Saturday, December 5,
+2026". The one with the year is used. Reading the badge as "this year" turned 21
+finished 2026 events into 2027 ones on Jan 1, 2027.
 """
 from __future__ import annotations
 import re
@@ -14,9 +18,8 @@ from ..base import BaseScraper, Event
 from ..utils.http import get
 from ..utils.event_id import event_id
 from ..utils.event_type import infer as infer_type
-from ..utils.dateparse import to_la_iso, now_utc_iso
+from ..utils.dateparse import la_today, recent_or_soon, to_la_iso, now_utc_iso
 BASE = "https://www.lasfotosproject.org"
-_CUR_YEAR = datetime.now().year
 _MONTH = (r"(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?"
           r"|Jul(?:y)?|Aug(?:ust)?|Sep(?:tember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)")
 _DATE_RE = re.compile(
@@ -64,13 +67,16 @@ class Scraper(BaseScraper):
             seen.add(title)
             # Normalize narrow/no-break spaces so the time regexes match.
             text=art.get_text(" ",strip=True).replace(" "," ").replace("\xa0"," ")
-            m=_DATE_RE.search(text)
+            m=next((x for x in _DATE_RE.finditer(text) if re.search(r"\d{4}",x.group(0))),None) or _DATE_RE.search(text)
             start=None; end=None; all_day=True
             if m:
                 date_text=m.group(0)
                 is_range=bool(_RANGE_RE.search(date_text))
                 try:
-                    d0=du_parser.parse(date_text,fuzzy=True,default=datetime(_CUR_YEAR,1,1))
+                    d0=du_parser.parse(date_text,fuzzy=True,default=datetime(la_today().year,1,1))
+                    if not re.search(r"\d{4}",date_text):
+                        d=recent_or_soon(d0.month,d0.day)
+                        d0=d and datetime(d.year,d.month,d.day)
                 except Exception:
                     d0=None
                 if d0 and not is_range:
