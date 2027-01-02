@@ -5,12 +5,18 @@ no WP Tribe API. We parse HTML directly and paginate via ?page=N.
 
 Date format on page: "Sat Apr 25 | 10 am PT" (no year).
 Year inference: if the parsed date is >14 days in the past, assume next year.
+
+Exhibitions (/art/exhibitions/current) are `article` cards: title, then
+"Oct 18, 2026–Jan 24, 2027 | Resnick Pavilion". They are parsed here because the
+LLM reader, used until Jan 2027, sometimes skips a card: on Jan 1, 2027 it
+returned 9 of 11 and two shows that were still open left the site.
 """
 from __future__ import annotations
 
 import re
 from datetime import datetime
 from typing import Iterable
+from urllib.parse import urljoin
 
 import pytz
 from bs4 import BeautifulSoup
@@ -33,6 +39,29 @@ _TIME_RANGE_RE = re.compile(
 )
 # Single time with no range: "6 pm", "10:30 am"
 _SINGLE_TIME_RE = re.compile(r'(\d{1,2})(?::(\d{2}))?\s*(am|pm)', re.IGNORECASE)
+
+
+# "Dec 20, 2026–Jun 20, 2027" / "Aug 23–Nov 3, 2026" / "Dec 20, 2026–Fall 2027"
+_EXH_RANGE_RE = re.compile(
+    r"([A-Z][a-z]{2,8}\.? \d{1,2})(?:, (\d{4}))?\s*[-–—]\s*"
+    r"(?:([A-Z][a-z]{2,8}\.? \d{1,2}), (\d{4})|(Spring|Summer|Fall|Winter) (\d{4}))")
+# The last day a season printed as a closing date can mean.
+_SEASON_END = {"Spring": "Jun 20", "Summer": "Sep 22", "Fall": "Dec 31", "Winter": "Mar 20"}
+
+
+def _parse_exhibition_dates(text: str) -> tuple[str | None, str | None]:
+    m = _EXH_RANGE_RE.search(text)
+    if not m:
+        return None, None
+    end_day, end_year = (m[3], m[4]) if m[3] else (_SEASON_END[m[5]], m[6])
+    try:
+        end = du_parser.parse(f"{end_day}, {end_year}").date()
+        start = du_parser.parse(f"{m[1]}, {m[2] or end_year}").date()
+        if start > end and not m[2]:        # "Nov 20–Jan 10, 2027"
+            start = start.replace(year=start.year - 1)
+    except ValueError:
+        return None, None
+    return (start.isoformat(), end.isoformat()) if start <= end else (None, None)
 
 
 def _to24(h: int, m: int, ap: str) -> tuple[int, int]:
@@ -139,6 +168,37 @@ class Scraper(BaseScraper):
 
             if new_count == 0 and page_idx > 0:
                 break
+
+    def custom_parse_exhibitions(self, html: str, base_url: str) -> Iterable[Event]:
+        soup = BeautifulSoup(html, "lxml")
+        seen = set()                        # each show has two or more cards
+        for card in soup.find_all("article"):
+            link = card.find("a", href=re.compile(r"/art/exhibition/"))
+            heading = card.find("h3")
+            if not link or not heading or link["href"] in seen:
+                continue
+            seen.add(link["href"])
+            title = re.sub(r"\s+", " ", heading.get_text(" ", strip=True))
+            dates = heading.find_next_sibling("p")
+            start, end = _parse_exhibition_dates(dates.get_text(" ", strip=True) if dates else "")
+            if not title or not start:      # "Ongoing": no dates to list
+                continue
+            desc = card.select_one(".rich-text")
+            img = card.find("img", src=True)
+            yield Event(
+                id=event_id(self.venue_id, start, title),
+                venue_id=self.venue_id,
+                title=title,
+                description=desc.get_text(" ", strip=True)[:800] if desc else "",
+                event_type="exhibition",
+                start=start,
+                end=end,
+                all_day=True,
+                url=urljoin(base_url, link["href"]),
+                image=urljoin(base_url, img["src"]) if img else None,
+                source=self.source_label,
+                scraped_at=now_utc_iso(),
+            )
 
     def _parse_card(self, card) -> Event | None:
         name_el = card.select_one(".card-event__name a")
