@@ -59,12 +59,14 @@ _DATE_ON_PAGE = re.compile(
     re.IGNORECASE,
 )
 
+_HAS_YEAR = re.compile(r"\d{4}|/\d{2}$")
+
 # Below this many FUTURE dates a page is too sparse to judge — it may genuinely
 # have nothing coming up, and calling that a break would cry wolf daily.
 MIN_DATES_TO_JUDGE = 6
 
-# A date printed without a year that has already passed this year is read as
-# next year's only if that lands within this many days.
+# A date printed without a year counts as upcoming only if its next occurrence
+# is within this many days (see _parse_loose_date).
 BARE_DATE_ROLL_DAYS = 120
 
 # A page this rich in future dates, from which we harvested almost nothing,
@@ -141,12 +143,21 @@ def count_future_dates_in_soup(soup, today) -> int:
     text = (soup.find("main") or soup.body or soup).get_text(" ", strip=True)
 
     horizon = today.replace(year=today.year + 2)
-    future = set()
+    future, printed = set(), set()
     for raw in set(_DATE_ON_PAGE.findall(text)):
         parsed = _parse_loose_date(raw, today)
-        if parsed and today <= parsed <= horizon:
+        if not parsed:
+            continue
+        if _HAS_YEAR.search(raw):
+            printed.add(parsed)
+        if today <= parsed <= horizon:
             future.add(parsed)
-    return len(future)
+    # Squarespace prints each date twice: a badge "Aug 29" and the full
+    # "Saturday, August 29, 2026". The full one says which year the badge means.
+    # On Jan 1, 2027 the badges of a finished summer season counted as 27
+    # upcoming dates and turned Grand Performances red.
+    dated = {(d.month, d.day) for d in printed}
+    return len({d for d in future if d in printed or (d.month, d.day) not in dated})
 
 
 def _parse_loose_date(raw: str, today):
@@ -159,10 +170,13 @@ def _parse_loose_date(raw: str, today):
         # start of a range like "October 17 – November 15, 2026". Rolling those
         # a year ahead made finished shows look like upcoming ones, and turned
         # quiet venues (Crenshaw Dairy Mart, Dec 2026) red as "broken".
+        # The same limit applies when the date is still ahead this year: in
+        # January, "October 17" is last autumn's show, not one ten months away.
         parsed = dateparser.parse(raw, default=datetime(today.year, 1, 1)).date()
-        if parsed < today and not re.search(r"\d{4}", raw):
-            rolled = parsed.replace(year=today.year + 1)
-            return rolled if (rolled - today).days <= BARE_DATE_ROLL_DAYS else None
+        if not _HAS_YEAR.search(raw):
+            if parsed < today:
+                parsed = parsed.replace(year=today.year + 1)
+            return parsed if (parsed - today).days <= BARE_DATE_ROLL_DAYS else None
         return parsed
     except Exception:
         return None
