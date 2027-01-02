@@ -69,6 +69,14 @@ while its site listed 18 shows for spring 2027. For UPCOMING calendars use
 stored wrong-year copies once the corrected record arrives. REDCAT's calendar
 is paged; its scraper follows the "next" link. CalArts' page also lists
 REDCAT's shows: they belong to REDCAT only, on the LLM path too.
+For pages that MIX past and upcoming dates use `dateparse.recent_or_soon`
+(Laband: the printed weekday gives the year). On Jan 1, 2027 "assume this year"
+published 24 finished 2026 events as 2027 ones (Las Fotos Project, Laband). Las
+Fotos prints each date twice; its reader uses the one with the year. The generic
+reader tries last year first, drops year-less dates >210 days ahead, and skips a
+block headed "Archive" / "Past events".
+LACMA's exhibitions are read from their cards (`custom_parse_exhibitions`): the
+LLM reader sometimes skipped a show that was still open.
 Geffen Playhouse's calendar grid shows one month; later productions come from
 the season list above it, as dated runs.
 
@@ -303,7 +311,9 @@ and Monte Vista Projects (artist-run galleries).
 2026-12-13 the year was dropped, so "February 9, 2023" counted as an upcoming
 date and quiet venues (Crenshaw Dairy Mart, Grand Performances, TSA) were
 flagged red as broken. A bare "January 9" still counts as next year's only if
-that is within 120 days. A calendar page that says "page not found" is RED
+that is within 120 days; this also applies to dates later in the current year,
+and a bare date whose full form with a year is on the page follows that year
+(Grand Performances turned red on Jan 1, 2027 over its finished season). A calendar page that says "page not found" is RED
 (the address in venues.json needs updating).
 
 Output: `public/data/status.json` + a GitHub Actions step summary table + the
@@ -403,7 +413,7 @@ custom_parse_exhibitions → generic → llm.
   and also when output collapses below 30% of the venue's median recent count.
 - Tier 2: `.github/workflows/repair-scraper.yml` + `scrapers/repair_plan.py` —
   after a bespoke scraper is silent 4+ runs (tier 1 failed too) and the site
-  is reachable, an agent (claude-sonnet-5-5) edits ONLY that module; kept only
+  is reachable, and it has no `no_dated_listings` note, an agent (claude-sonnet-5-5) edits ONLY that module; kept only
   if tests, check_rules and a live dry-run scrape pass. Max 2 runs/month,
   21-day cooldown per venue, each fix its own revertable commit.
 
