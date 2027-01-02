@@ -14,6 +14,8 @@ Tier 2 costs more per run, so it is rationed here:
   a row (i.e. tier 1 did not rescue it either);
 * never a venue whose site is unreachable (yellow — their problem, not ours;
   "repairing" working code against a site that blocks us does harm);
+* never a venue that is silent for a known reason (its hand-checked
+  `no_dated_listings` note in venues.json): there is nothing to repair;
 * at most MAX_REPAIRS_PER_MONTH runs a month, and never the same venue twice
   within REPAIR_COOLDOWN_DAYS.
 
@@ -55,6 +57,10 @@ def decide(today: date | None = None) -> dict:
     health = _load(ROOT / "public" / "data" / "health.json", {})
     status = _load(ROOT / "public" / "data" / "status.json", {})
     unreachable = set(status.get("unreachable") or [])
+    # Corita lists only its weekly tour and workshop, hidden by rule. It took one
+    # of January 2027's two repair runs although its scraper works.
+    quiet = {v["id"] for v in _load(ROOT / "public" / "data" / "venues.json", [])
+             if v.get("no_dated_listings")}
     recent = {}
     for a in ledger["attempts"]:
         try:
@@ -69,7 +75,7 @@ def decide(today: date | None = None) -> dict:
             continue
         if int(h.get("zero_streak") or 0) < REPAIR_AFTER_ZERO_RUNS or not h.get("last_success"):
             continue        # never worked → not a regression; nothing to restore
-        if vid in unreachable:
+        if vid in unreachable or vid in quiet:
             continue
         module = modules.get(vid)          # venue ids don't always match file names
         if module is None:
